@@ -1,0 +1,14 @@
+api_keys:
+  gemini_api_key: "${GEMINI_API_KEY}"
+
+data_sources:
+  government:
+    base_url: "https://data.go.th/api/3/action/package_search"
+    default_query: "น่าน"
+  private:
+    mock_url: "https://jsonplaceholder.typicode.com/posts"
+
+processing:
+  model_name: "gemini-2.0-flash"
+  batch_size: 5
+  max_retries: 3
