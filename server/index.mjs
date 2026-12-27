@@ -1,0 +1,342 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import express from 'express';
+import cors from 'cors';
+import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
+import {
+  getHubStats,
+  listProvinces,
+  listSources,
+  listDatasets,
+  getDatasetDetail,
+  queryTabularRecords,
+  listEnvironmentReadings,
+  listNews,
+  listSyncRuns,
+  hybridSearch,
+  liveEnvCache,
+  runtimeConfig,
+  firebaseConfig,
+  upsertRows,
+} from './lib/db.mjs';
+import { createGovDataMcpServer } from './mcp.mjs';
+import { buildOpenApiSpec, buildSwaggerHtml, buildLlmsTxt } from './openapi.mjs';
+import { fetchEnvironmentReadings } from './connectors/environment.mjs';
+
+const app = express();
+app.use(cors());
+app.use(express.json({ limit: '4mb' }));
+
+function getOrigin(req) {
+  const proto = req.get('x-forwarded-proto') || req.protocol || 'http';
+  const host = req.get('x-forwarded-host') || req.get('host') || `localhost:${PORT}`;
+  return `${proto}://${host}`;
+}
+
+async function verifySyncAuth(req) {
+  const configuredSecret = process.env.SYNC_API_SECRET;
+  const headerSecret = req.get('x-sync-secret');
+  if (configuredSecret && headerSecret && headerSecret === configuredSecret) {
+    return { authorized: true, by: 'sync_secret' };
+  }
+  const authHeader = req.get('authorization') || '';
+  if (authHeader.startsWith('Bearer ')) {
+    const idToken = authHeader.slice(7).trim();
+    try {
+      const verifyUrl = `https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${encodeURIComponent(firebaseConfig.apiKey)}`;
+      const r = await fetch(verifyUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ idToken }),
+        signal: AbortSignal.timeout(5000),
+      });
+      if (r.ok) {
+        const data = await r.json();
+        if (data?.users?.length > 0) {
+          return { authorized: true, by: 'firebase_auth', uid: data.users[0].localId };
+        }
+      }
+    } catch {
+      return { authorized: false };
+    }
+  }
+  return { authorized: false };
+}
+
+// ============================================================
+// AI Discovery, OpenAPI & Swagger Docs
+// ============================================================
+
+app.get('/openapi.json', (req, res) => {
+  res.json(buildOpenApiSpec(getOrigin(req)));
+});
+
+app.get('/docs', (req, res) => {
+  res.type('html').send(buildSwaggerHtml(getOrigin(req)));
+});
+
+app.get('/llms.txt', (req, res) => {
+  res.type('text/plain; charset=utf-8').send(buildLlmsTxt(getOrigin(req)));
+});
+
+// ============================================================
+// Remote MCP Server (Streamable HTTP, stateless per request)
+// ============================================================
+
+app.post('/mcp', async (req, res) => {
+  try {
+    const server = createGovDataMcpServer();
+    const transport = new StreamableHTTPServerTransport({
+      sessionIdGenerator: undefined,
+    });
+    res.on('close', () => {
+      transport.close().catch(() => {});
+      server.close().catch(() => {});
+    });
+    await server.connect(transport);
+    await transport.handleRequest(req, res, req.body);
+  } catch (err) {
+    console.error('MCP error:', err);
+    if (!res.headersSent) {
+      res.status(500).json({
+        jsonrpc: '2.0',
+        error: { code: -32603, message: err.message || 'Internal MCP server error' },
+        id: null,
+      });
+    }
+  }
+});
+
+app.get('/mcp', (_req, res) => {
+  res.status(405).json({
+    jsonrpc: '2.0',
+    error: { code: -32000, message: 'Method not allowed. Use POST /mcp for stateless Streamable HTTP MCP.' },
+    id: null,
+  });
+});
+
+app.delete('/mcp', (_req, res) => {
+  res.status(405).json({
+    jsonrpc: '2.0',
+    error: { code: -32000, message: 'Session termination not needed in stateless mode.' },
+    id: null,
+  });
+});
+
+// ============================================================
+// REST API v1
+// ============================================================
+
+app.get('/api/v1/health', (_req, res) => {
+  res.json({
+    status: 'ok',
+    service: runtimeConfig.serviceId,
+    default_province: runtimeConfig.defaultProvince,
+    timestamp: new Date().toISOString(),
+  });
+});
+
+app.get('/api/v1/stats', async (req, res) => {
+  try {
+    const province = String(req.query.province || 'nan');
+    const stats = await getHubStats(province);
+    res.json(stats);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/provinces', async (_req, res) => {
+  try {
+    const items = await listProvinces();
+    res.json({ count: items.length, items });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/sources', async (req, res) => {
+  try {
+    const province = String(req.query.province || 'nan');
+    const items = await listSources(province);
+    res.json({ province, count: items.length, items });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/datasets', async (req, res) => {
+  try {
+    const data = await listDatasets({
+      province: String(req.query.province || 'nan'),
+      q: String(req.query.q || ''),
+      category: String(req.query.category || ''),
+      organization: String(req.query.organization || ''),
+      format: String(req.query.format || ''),
+      limit: Number(req.query.limit || 20),
+      offset: Number(req.query.offset || 0),
+    });
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/datasets/:id', async (req, res) => {
+  try {
+    const detail = await getDatasetDetail(req.params.id);
+    if (!detail) return res.status(404).json({ error: 'Dataset not found' });
+    res.json(detail);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/datasets/:id/records', async (req, res) => {
+  try {
+    const data = await queryTabularRecords({
+      datasetId: req.params.id,
+      province: 'all',
+      q: String(req.query.q || ''),
+      limit: Number(req.query.limit || 50),
+      offset: Number(req.query.offset || 0),
+    });
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/search', async (req, res) => {
+  try {
+    const data = await hybridSearch({
+      q: String(req.query.q || ''),
+      province: String(req.query.province || 'nan'),
+      category: String(req.query.category || ''),
+      type: String(req.query.type || 'all'),
+      limit: Number(req.query.limit || 10),
+    });
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/environment', async (req, res) => {
+  try {
+    const province = String(req.query.province || 'nan');
+    const metricType = String(req.query.type || 'all');
+    const wantLive = String(req.query.live || '').toLowerCase() === 'true';
+
+    let items = [];
+    let source = 'database';
+
+    if (wantLive) {
+      const live = await fetchEnvironmentReadings(province);
+      if (live.readings.length > 0) {
+        liveEnvCache.set(province, { readings: live.readings, updatedAt: new Date().toISOString() });
+        items = metricType === 'all' ? live.readings : live.readings.filter((r) => r.metric_type === metricType);
+        source = 'live_upstream';
+      }
+    }
+
+    if (items.length === 0) {
+      items = await listEnvironmentReadings({ province, metricType });
+    }
+
+    res.json({
+      province,
+      type: metricType,
+      source,
+      count: items.length,
+      items,
+    });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/news', async (req, res) => {
+  try {
+    const province = String(req.query.province || 'nan');
+    const items = await listNews({
+      province,
+      q: String(req.query.q || ''),
+      limit: Number(req.query.limit || 20),
+    });
+    res.json({ province, count: items.length, items });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/v1/sync/runs', async (req, res) => {
+  try {
+    const province = String(req.query.province || 'nan');
+    const items = await listSyncRuns({ province, limit: Number(req.query.limit || 15) });
+    res.json({ province, count: items.length, items });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.post('/api/v1/sync/trigger', async (req, res) => {
+  const auth = await verifySyncAuth(req);
+  if (!auth.authorized) {
+    return res.status(401).json({ error: 'Unauthorized: provide X-Sync-Secret or valid Firebase Bearer ID token.' });
+  }
+  const province = String(req.body?.province || 'nan');
+  try {
+    const live = await fetchEnvironmentReadings(province);
+    liveEnvCache.set(province, {
+      readings: live.readings,
+      updatedAt: new Date().toISOString(),
+    });
+    let persisted = false;
+    let note = '';
+    try {
+      await upsertRows('env_readings', live.readings, { chunkSize: 30 });
+      persisted = true;
+    } catch (dbErr) {
+      note = `Updated live cache; DB write skipped (${dbErr.message.slice(0, 140)})`;
+    }
+    res.json({
+      ok: true,
+      province,
+      triggered_by: auth.by,
+      env_readings_refreshed: live.readings.length,
+      persisted_to_db: persisted,
+      source_results: live.sourceResults,
+      note,
+    });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ============================================================
+// Static SPA Hosting (./dist)
+// ============================================================
+
+const distDir = path.resolve(process.cwd(), 'dist');
+if (fs.existsSync(distDir)) {
+  app.use(express.static(distDir));
+  app.use((req, res, next) => {
+    if (req.method !== 'GET' || req.path.startsWith('/api/') || req.path.startsWith('/mcp')) {
+      return next();
+    }
+    const indexPath = path.join(distDir, 'index.html');
+    if (fs.existsSync(indexPath)) {
+      res.sendFile(indexPath);
+    } else {
+      next();
+    }
+  });
+}
+
+const PORT = Number(process.env.PORT || 8080);
+const HOST = process.env.K_SERVICE ? '0.0.0.0' : '127.0.0.1';
+
+app.listen(PORT, HOST, () => {
+  console.log(`Nan Open Government Data Hub listening at http://localhost:${PORT}`);
+});

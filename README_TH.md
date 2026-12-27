@@ -1,115 +1,64 @@
-# 🏭 nan-data-scaler
+# ศูนย์ข้อมูลเปิดภาครัฐจังหวัดน่าน (Thai Open Government Data Hub — Nan Pilot)
 
-**ระบบขยายขีดความสามารถข้อมูลจังหวัดน่าน (Hybrid RAG: Vector + Knowledge Graph)**
+ระบบรวบรวมข้อมูลเปิดภาครัฐจังหวัดน่านไว้ในที่เดียว เพื่อให้ **AI ทุกโมเดล** (Claude, ChatGPT, Gemini, Cursor, Antigravity, n8n, Ollama) เรียกใช้งานได้ง่าย อัปเดตต่อเนื่อง และออกแบบพร้อมขยายสู่ทั้ง 77 จังหวัดของประเทศไทย
 
-เปลี่ยนข้อมูลดิบให้เป็นปัญญาประดิษฐ์ที่พร้อมใช้งาน รองรับการขยายตัวของข้อมูลจังหวัดน่านอย่างไร้ขีดจำกัด
+## ความสามารถหลัก
 
-## ✨ คุณสมบัติหลัก
+- **ฐานข้อมูลเดียวครบจบ**: PostgreSQL + `pgvector` + `pg_trgm` (ผ่าน Firebase SQL Connect) เก็บทั้งบัญชีชุดข้อมูล ตารางข้อมูลที่แตกไฟล์แล้ว ค่าตรวจวัดสิ่งแวดล้อม ข่าวประกาศราชการ และประวัติซิงก์
+- **เชื่อมต่อ AI ได้ทุกช่องทาง**:
+  - **Remote MCP Server**: `POST /mcp` (Streamable HTTP พร้อม 7 Tools และ 3 Resources)
+  - **REST API v1 + OpenAPI 3.1**: `/api/v1/*`, `/openapi.json`, `/docs` (Swagger UI), `/llms.txt`
+  - **Web Dashboard & Interactive Playground**: `/`
+  - **CLI & Local stdio MCP Bridge**: `cli/govdata.mjs`, `cli/mcp-stdio.mjs`
+  - **Zero-dependency Python SDK**: `sdk/python/thai_gov_data` (พร้อม `as_openai_tools()` / `as_gemini_tools()`)
+- **แหล่งข้อมูลจริงของจังหวัดน่าน (นำร่อง)**:
+  1. `nan.gdcatalog.go.th` (CKAN API แบบแบ่งหน้า + ตรวจจับการเปลี่ยนแปลงด้วย SHA-256)
+  2. ตารางอ้างอิง 15 อำเภอจังหวัดน่าน (รหัสกรมการปกครอง DOPA `5501`–`5515` และพิกัด)
+  3. Air4Thai (กรมควบคุมมลพิษ — ฝุ่น PM2.5 / AQI สถานีจังหวัดน่าน)
+  4. Open-Meteo Air Quality (ค่าดัชนีคุณภาพอากาศเสริม)
+  5. ThaiWater / สสน. (ระดับน้ำท่าและฝนสะสม 24 ชม. สถานีในจังหวัดน่าน)
+  6. กรมอุตุนิยมวิทยา TMD WeatherToday V2 (อุณหภูมิ ความชื้น ความกดอากาศ 4 สถานีน่าน)
+  7. ข่าวประกาศและภารกิจราชการจังหวัดน่าน (Google News Thai RSS)
+- **อัปเดตอัตโนมัติ**: GitHub Actions (`.github/workflows/sync-gov-data.yml`) รันทุก 6 ชั่วโมง
 
-- **ดาวน์โหลดแบบ Async** - ดึงข้อมูลหลายไฟล์พร้อมกันด้วย `aiohttp`
-- **AI หลายโมเดล** - Gemini (หลัก) + Groq (สำรอง) พร้อมหมุนเวียน Key
-- **ฐานข้อมูลหลายชั้น**:
-  - 📊 MongoDB - เก็บข้อมูลเมตา
-  - 🔍 Qdrant - ค้นหาเชิงความหมาย (Semantic Search)
-  - 🕸️ Neo4j - กราฟความรู้ (Knowledge Graph)
-  - ⚡ Redis - แคชข้อมูล
-- **Dashboard** - ติดตามสถานะผ่าน Terminal
-- **GraphRAG** - สกัดความสัมพันธ์เพื่อ AI ที่ฉลาดขึ้น
+## โครงสร้างโปรเจกต์
 
-## 🚀 วิธีเริ่มต้นใช้งาน
+```text
+├── sql/migrations/          # PostgreSQL + pgvector + RLS + Hybrid Search RPC
+├── server/
+│   ├── index.mjs            # Express 5 REST API v1 + /mcp + /docs + Static SPA
+│   ├── mcp.mjs              # Remote MCP Server (7 tools, 3 resources)
+│   ├── openapi.mjs          # OpenAPI 3.1 + Swagger UI + llms.txt
+│   ├── connectors/          # Provinces, CKAN, Environment, News, DOPA Geo
+│   └── lib/                 # DB client (firebase/sql + PostgREST), Embeddings, HTTP
+├── scripts/sync.mjs         # Incremental sync pipeline
+├── web/                     # React + Vite + Vanilla CSS Dashboard
+├── cli/                     # Node CLI & stdio MCP bridge
+├── sdk/python/              # Zero-dependency Python SDK
+└── .github/workflows/       # Auto-sync GitHub Actions workflow
+```
+
+## คำสั่งใช้งานหลัก
 
 ```bash
-# 1. เปิด Services ด้วย Docker
-docker compose up -d
+# 1. ติดตั้งแพ็กเกจ
+npm install
 
-# 2. ติดตั้ง Dependencies
-pip install -r requirements.txt
+# 2. ซิงก์ข้อมูลจังหวัดน่านจริงเข้าสู่ PostgreSQL
+npm run sync -- --province nan --export-snapshot
 
-# 3. ตั้งค่า Environment
-cp .env.example .env
-# แก้ไข .env ใส่ API Keys ของคุณ
+# 3. ตรวจสอบ Type และ Build หน้าเว็บ
+npm run typecheck
+npm run build
 
-# 4. ตรวจสอบความพร้อม
-python -m src.ui.dashboard health
-
-# 5. รัน Pipeline
-python -m src.main
+# 4. รันเซิร์ฟเวอร์
+npm start
 ```
 
-## 📊 คำสั่ง Dashboard
+## การเพิ่มจังหวัดใหม่ (ขยายระดับประเทศ)
+
+เพิ่มรายการจังหวัดใน `server/connectors/provinces.mjs` แล้วตั้งค่า `is_active: true` จากนั้นรัน:
 
 ```bash
-python -m src.ui.dashboard          # ดูสถานะ
-python -m src.ui.dashboard live     # ดูแบบ Real-time
-python -m src.ui.dashboard health   # ตรวจสอบ Services
-python -m src.ui.dashboard errors   # ดู Errors ล่าสุด
+npm run sync -- --province chiangmai
 ```
-
-## 🏗️ โครงสร้างระบบ
-
-```mermaid
-graph TD
-    subgraph "แหล่งข้อมูล"
-        A[API รัฐ] --> C[AsyncLoader]
-        B[Web Scraper] --> C
-    end
-    
-    C --> D["GeminiScaler<br/>(ทำความสะอาด)"]
-    
-    D --> E[GraphExtractor]
-    
-    subgraph "ชั้นจัดเก็บข้อมูล"
-        E --> F[("MongoDB<br/>(เมตา)")]
-        E --> G[("Qdrant<br/>(เวกเตอร์)")]
-        E --> H[("Neo4j<br/>(กราฟ)")]
-    end
-    
-    subgraph "ชั้นแคช"
-        I[("Redis<br/>(แคช)")]
-        F <-.-> I
-        G <-.-> I
-    end
-    
-    J[Dashboard] -.-> F
-    J -.-> G
-    J -.-> H
-```
-
-## 📁 โครงสร้างไฟล์
-
-```
-data-pipeline/
-├── docker-compose.yml      # ตั้งค่า Docker
-├── requirements.txt        # Dependencies
-├── .env.example           # ตัวอย่างการตั้งค่า
-├── src/
-│   ├── main.py            # โปรแกรมหลัก
-│   ├── collectors/        # ตัวดึงข้อมูล
-│   ├── processors/        # ตัวประมวลผล AI
-│   ├── storage/           # ตัวเชื่อมต่อฐานข้อมูล
-│   ├── utils/             # เครื่องมือช่วย
-│   └── ui/                # Dashboard
-└── config/                # ไฟล์ตั้งค่า
-```
-
-## ⚙️ การตั้งค่า
-
-สร้างไฟล์ `.env`:
-
-```env
-# Gemini API Keys (คั่นด้วย comma)
-GEMINI_API_KEYS=key1,key2,key3
-
-# Groq API Keys (สำรอง)
-GROQ_API_KEYS=key1,key2,key3
-
-# Services
-MONGODB_URI=mongodb://localhost:27017
-REDIS_URL=redis://localhost:6379
-QDRANT_HOST=localhost
-NEO4J_URI=bolt://localhost:7687
-```
-
-## 📝 สัญญาอนุญาต
-
-MIT

@@ -1,0 +1,29 @@
+# Keep node_modules/, dist/, server/, config/, firebase-applet-config.json, package.json, package-lock.json
+.git/
+.github/
+.env*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/cache/
+node_modules/.cache/
+.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+
+# Root-anchored exclusions (NEVER exclude nested folders inside node_modules/)
+/web/
+/sdk/
+/cli/
+/sql/
+/data/
+/scripts/
+/README.md
+/README_TH.md
+/tsconfig.json
+/vite.config.ts
+/.firebaserc

@@ -1,63 +1,29 @@
-# === Environment & Secrets ===
+# Dependencies & build
+node_modules/
+dist/
+
+# Environment & secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 *.key
 *.pem
 
-# === Python ===
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# === Virtual Environment ===
-venv/
-.venv/
-ENV/
-env/
-
-# === IDE ===
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# === Logs ===
+# Logs & caches
 *.log
 logs/
-
-# === Data & Cache ===
-data/chroma_db/
-data/state/
 .cache/
-*.sqlite3
-
-# === Testing ===
 .pytest_cache/
-.coverage
-htmlcov/
+__pycache__/
+*.py[cod]
 
-# === OS ===
+# OS / IDE
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
 
-# === Docker ===
-docker-compose.override.yml
+# Local legacy / temp state
+data/chroma_db/
+data/state/
+*.sqlite3

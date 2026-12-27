@@ -1,0 +1,2802 @@
+{
+  "province": "nan",
+  "generated_at": "2026-12-27T15:02:51.698Z",
+  "stats": {
+    "checked": 350,
+    "inserted": 350,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "nan_civic_geo": {
+      "ok": true,
+      "count": 15
+    },
+    "nan_gdcatalog": {
+      "ok": true,
+      "count": 256
+    },
+    "nan_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "nan_air4thai": {
+      "ok": true,
+      "count": 2
+    },
+    "nan_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "nan_thaiwater_level": {
+      "ok": true,
+      "count": 26
+    },
+    "nan_thaiwater_rain": {
+      "ok": true,
+      "count": 30
+    },
+    "nan_tmd_weather": {
+      "ok": true,
+      "count": 4
+    },
+    "nan_news_rss": {
+      "ok": true,
+      "count": 30
+    }
+  },
+  "datasets_count": 257,
+  "datasets_preview": [
+    {
+      "id": "nan:ref:dopa_districts_55",
+      "external_id": "dopa_districts_55",
+      "province_slug": "nan",
+      "source_id": "nan_civic_geo",
+      "title": "ข้อมูลโครงสร้างการปกครอง 15 อำเภอ จังหวัดน่าน (รหัส DOPA และพิกัด)",
+      "description": "ตารางข้อมูลอ้างอิงกลาง 15 อำเภอของจังหวัดน่าน พร้อมรหัสกรมการปกครอง (5501–5515) จำนวนตำบล พิกัดภูมิศาสตร์ และสถานที่สำคัญสำหรับให้ AI สืบค้นข้อมูลเชิงพื้นที่และตารางได้โดยตรง",
+      "organization": "กรมการปกครอง (DOPA) / ข้อมูลอ้างอิงกลาง",
+      "category": "demographics",
+      "tags": [
+        "น่าน",
+        "อำเภอ",
+        "รหัสปกครอง",
+        "DOPA",
+        "พิกัด",
+        "ตำบล"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Open Government Data (Public Reference)",
+      "update_frequency": "annual",
+      "source_url": "https://stat.bora.dopa.go.th/",
+      "source_created_at": "2026-12-27T15:01:22.617Z",
+      "source_modified_at": "2026-12-27T15:01:22.617Z",
+      "content_hash": "851445427f4cc229bfd7ed63040f1232720b1542fa4e9f00ff25a6d4b7fafb9b",
+      "search_text": "รายชื่ออำเภอจังหวัดน่าน 15 อำเภอ รหัสกรมการปกครอง DOPA พิกัด ตำบล 5501 อำเภอเมืองน่าน Mueang Nan ศาลากลางจังหวัดน่าน, วัดภูมินทร์, เทศบาลเมืองน่าน, ท่าอากาศยานน่านนคร 5502 อำเภอแม่จริม Mae Charim อุทยานแห่งชาติแม่จริม, ล่องแก่งน้ำว้า 5503 อำเภอบ้านหลวง Ban Luang เส้นทางเชื่อมต่อจังหวัดพะเยา, พื้นที่เกษตรกรรม 5504 อำเภอนาน้อย Na Noi เสาดินนาน้อย, อุทยานแห่งชาติศรีน่าน, ดอยเสมอดาว 5505 อำเภอปัว Pua วัดภูเก็ต, ศูนย์กลางน่านตอนบน, พื้นที่เกษตรอินทรีย์ 5506 อำเภอท่าวังผา Tha Wang Pha สถานีอุตุนิยมวิทยาท่าวังผา, ชุมชนไทลื้อบ้านหนองบัว 5507 อำเภอเวียงสา Wiang Sa สถานีวัดน้ำสำคัญตอนล่างลุ่มน้ำน่าน, ทางหลวง 101 5508 อำเภอทุ่งช้าง Thung Chang พื้นที่ชายแดนไทย-ลาว, พิพิธภัณฑ์ทหาร 5509 อำเภอเชียงกลาง Chiang Klang พระธาตุจอมทอง, พื้นที่เกษตรลุ่มน้ำน่าน 5510 อำเภอนาหมื่น Na Muen ปากนาย, เขื่อนสิริกิติ์ตอนบน, รอยต่ออุตรดิตถ์ 5511 อำเภอสันติสุข Santi Suk สะพานน้ำมวบ, พื้นที่ต้นน้ำภูเขา 5512 อำเภอบ่อเกลือ Bo Kluea บ่อเกลือสินเธาว์ภูเขาโบราณ, บ้านสะปัน, อุทยานแห่งชาติขุนน่าน 5513 อำเภอสองแคว Song Khwae รอยต่อจังหวัดพะเยา, พื้นที่ป่าอนุรักษ์ 5514 อำเภอภูเพียง Phu Phiang พระธาตุแช่แห้ง, สถานีวัดน้ำท่าเมืองน่าน 5515 อำเภอเฉลิมพระเกียรติ Chaloem Phra Kiat ด่านสากลห้วยโก๋น, สถานี Air4Thai รพ.เฉลิมพระเกียรติ",
+      "raw_metadata": {
+        "district_total": 15,
+        "province_code": "55"
+      },
+      "fetched_at": "2026-12-27T15:01:22.617Z",
+      "updated_at": "2026-12-27T15:01:22.617Z"
+    },
+    {
+      "id": "nan:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:39:46.642Z",
+      "source_modified_at": "2026-12-26T17:11:41.447Z",
+      "content_hash": "4c00fe37eab4fcbb5a85d130968da1c0a7c4e9c221c939141a2e764dd1ee149e",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ศูนย์เทคโนโลยีสารสนเทศและการสื่อสาร",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:6098c3b8-f83a-4f2c-8c01-6cc41b870551",
+      "external_id": "6098c3b8-f83a-4f2c-8c01-6cc41b870551",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:15:42.663Z",
+      "source_modified_at": "2026-12-26T17:11:24.280Z",
+      "content_hash": "21e56bbcb616cbd25c63a5a1f4aac5370cf74290f250bc05feae1b2dcf4a41b3",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ส่วนข้อมูลสารสนเทศสิ่งแวดล้อมและบริการ ศูนย์เทคโนโลยีสารสนเทศและการสื่อสาร",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:15:13.801Z",
+      "source_modified_at": "2026-12-26T17:09:59.146Z",
+      "content_hash": "4681851603744ec9787d96e184b7057f08840be1146efa2d414c610d073a30a3",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX น่าน",
+      "raw_metadata": {
+        "maintainer": "ศูนย์สารสนเทศการเกษตร ส่วนสารสนเทศการผลิตพืชไร่นา",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:3d2114a3-ad6c-4958-98f2-8574a922ac97",
+      "external_id": "3d2114a3-ad6c-4958-98f2-8574a922ac97",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:15:39.280Z",
+      "source_modified_at": "2026-12-26T17:08:17.130Z",
+      "content_hash": "f17bfa821074b6a4d0df38a80a0450bcdfca3141fc5e45d3db0cfca4f51eb0c6",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ส่วนข้อมูลสารสนเทศสิ่งแวดล้อมและบริการ ศูนย์เทคโนโลยีสารสนเทศและการสื่อสาร",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:4ab022b3-4303-4d46-9f04-18c3717fc2a7",
+      "external_id": "4ab022b3-4303-4d46-9f04-18c3717fc2a7",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:12.811Z",
+      "source_modified_at": "2026-12-26T17:06:20.909Z",
+      "content_hash": "9e340a1d1f03a2cd1b3d5150317af368c73257db69819698fe2d60ba031cbab3",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX น่าน",
+      "raw_metadata": {
+        "maintainer": "ส่วนปฏิบัติการข้อมูลการเกษตร ศูนย์สารสนเทศการเกษตร",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:8bda09a9-6d79-41e3-a51a-1658f7d3f921",
+      "external_id": "8bda09a9-6d79-41e3-a51a-1658f7d3f921",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:15:35.708Z",
+      "source_modified_at": "2026-12-26T17:05:29.767Z",
+      "content_hash": "c19bd5fd58c21f7a421195c0b7ab675ccb1868651e066e790cf2e3c57f0e217e",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ส่วนข้อมูลสารสนเทศสิ่งแวดล้อมและบริการ ศูนย์เทคโนโลยีสารสนเทศและการสื่อสาร",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:9684760b-8f23-4df0-ae72-d6f035d8c31b",
+      "external_id": "9684760b-8f23-4df0-ae72-d6f035d8c31b",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "สุขภาพชนเผ่ามละบริ",
+      "description": "ข้อมูลสุขภาพชนเผ่ามละบริ",
+      "organization": "สำนักงานสาธารณสุขจังหวัดน่าน",
+      "category": "health",
+      "tags": [
+        "ชนเผ่า",
+        "มละบริ",
+        "สุขภาพ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Creative Commons Attribution Non-Commercial",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/nph_2569_01",
+      "source_created_at": "2026-10-14T03:28:12.662Z",
+      "source_modified_at": "2026-10-14T03:59:00.025Z",
+      "content_hash": "6517f15cf2f438d65f290753ef8f9d1308b9f4a3f0b4a62be0f21a6237cb6d02",
+      "search_text": "สุขภาพชนเผ่ามละบริ ข้อมูลสุขภาพชนเผ่ามละบริ สำนักงานสาธารณสุขจังหวัดน่าน health ชนเผ่า มละบริ สุขภาพ CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "สุขภาพ",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:15a65d78-056d-479e-a6df-9c4b02f9f641",
+      "external_id": "15a65d78-056d-479e-a6df-9c4b02f9f641",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ผู้สูงอายุจากการทะเบียน",
+      "description": "จำนวนและร้อยละของประชากรสัญชาติไทยอายุตั้งแต่ 60 ปีขึ้นไป ที่มีชื่ออยู่ในทะเบียนบ้าน ณ วันที่ 31 ธันวาคม",
+      "organization": "ที่ทำการปกครองจังหวัดน่าน",
+      "category": "health",
+      "tags": [
+        "60 ปี ขึ้นไป",
+        "การทะเบียน",
+        "สูงอายุ",
+        "ผู้สูงอายุ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/elder_2567_01",
+      "source_created_at": "2024-09-05T03:04:54.811Z",
+      "source_modified_at": "2026-09-01T09:40:53.395Z",
+      "content_hash": "c1e7f5395ca461400e8d298cb39f151b062754f05b8e56bfbf61ca5bc3ac69ef",
+      "search_text": "ผู้สูงอายุจากการทะเบียน จำนวนและร้อยละของประชากรสัญชาติไทยอายุตั้งแต่ 60 ปีขึ้นไป ที่มีชื่ออยู่ในทะเบียนบ้าน ณ วันที่ 31 ธันวาคม ที่ทำการปกครองจังหวัดน่าน health 60 ปี ขึ้นไป การทะเบียน สูงอายุ ผู้สูงอายุ CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "กลุ่มงานปกครอง",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:30362c70-4a76-44d6-a4bf-18689218db52",
+      "external_id": "30362c70-4a76-44d6-a4bf-18689218db52",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ดัชนีการสูงวัยจากการทะเบียน",
+      "description": "ดัชนีการสูงวัย คือ ตัวชี้วัดแสดงการเปรียบเทียบโครงสร้างการทดแทนกันของกลุ่มประชากรสูงอายุ (อายุ 60 ปีขึ้นไป) กับกลุ่มประชากรวัยเด็ก (อายุต่ำกว่า 15 ปี) คำนวณจากจำนวนประชากรอายุ 60 ปีขึ้นไป ต่อประชากรอายุต่ำกว่า 15 ปี 100 คน (ประชากรสัญชาติไทย ที่มีชื่ออยู่ในทะเบียนบ้าน ณ วันที่ 31 ธันวาคม)",
+      "organization": "ที่ทำการปกครองจังหวัดน่าน",
+      "category": "health",
+      "tags": [
+        "60 ปี ขึ้นไป",
+        "การทะเบียน",
+        "ดัชนี",
+        "ผู้สูงอายุ",
+        "สูงอายุ",
+        "สูงอายุสูงวัย",
+        "ดัชนีการสูงวัย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/elder_2567_02",
+      "source_created_at": "2024-09-05T03:11:16.886Z",
+      "source_modified_at": "2026-09-01T08:48:07.182Z",
+      "content_hash": "817f3e5028409d97f8f5ba59c9fe5111d9f5a169956f94c3c4db43a04467ecb3",
+      "search_text": "ดัชนีการสูงวัยจากการทะเบียน ดัชนีการสูงวัย คือ ตัวชี้วัดแสดงการเปรียบเทียบโครงสร้างการทดแทนกันของกลุ่มประชากรสูงอายุ (อายุ 60 ปีขึ้นไป) กับกลุ่มประชากรวัยเด็ก (อายุต่ำกว่า 15 ปี) คำนวณจากจำนวนประชากรอายุ 60 ปีขึ้นไป ต่อประชากรอายุต่ำกว่า 15 ปี 100 คน (ประชากรสัญชาติไทย ที่มีชื่ออยู่ในทะเบียนบ้าน ณ วันที่ 31 ธันวาคม) ที่ทำการปกครองจังหวัดน่าน health 60 ปี ขึ้นไป การทะเบียน ดัชนี ผู้สูงอายุ สูงอายุ สูงอายุสูงวัย ดัชนีการสูงวัย CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "กลุ่มงานปกครอง",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:04f05051-6eee-41fb-b8fd-5d44581ad4af",
+      "external_id": "04f05051-6eee-41fb-b8fd-5d44581ad4af",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคม",
+      "description": "จำนวนผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคมทั้งหมด และจำนวนผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคมในมาตรา 33 (สำหรับพนักงานเอกชนทั่วไป ภาคบังคับ) มาตรา 39 (สำหรับผู้ที่ไม่ได้ทำงานประจำ ภาคสมัครใจ) และมาตรา 40 (สำหรับแรงงานนอกระบบ อาชีพอิสระ ภาคสมัครใจ) ข้อมูลจากสำนักงานประกันสังคม",
+      "organization": "สำนักงานประกันสังคมจังหวัดน่าน",
+      "category": "health",
+      "tags": [
+        "ประกันตน",
+        "ประกันสังคม",
+        "สูงอายุ",
+        "ผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคม"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/elder_2567_04",
+      "source_created_at": "2024-09-05T03:52:01.993Z",
+      "source_modified_at": "2026-09-01T08:39:07.737Z",
+      "content_hash": "3dff9febc528e8fd442d279748f50625d8f498b65277c27e0b72e2594ee1c21a",
+      "search_text": "ผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคม จำนวนผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคมทั้งหมด และจำนวนผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคมในมาตรา 33 (สำหรับพนักงานเอกชนทั่วไป ภาคบังคับ) มาตรา 39 (สำหรับผู้ที่ไม่ได้ทำงานประจำ ภาคสมัครใจ) และมาตรา 40 (สำหรับแรงงานนอกระบบ อาชีพอิสระ ภาคสมัครใจ) ข้อมูลจากสำนักงานประกันสังคม สำนักงานประกันสังคมจังหวัดน่าน health ประกันตน ประกันสังคม สูงอายุ ผู้สูงอายุที่เป็นผู้ประกันตนในระบบประกันสังคม CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "กลุ่มงานประกันสังคม",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:8034be7e-dcb9-4e49-a55b-99bfe4096b2a",
+      "external_id": "8034be7e-dcb9-4e49-a55b-99bfe4096b2a",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ผู้สูงอายุที่รับเบี้ยยังชีพผู้สูงอายุ",
+      "description": "จำนวนผู้สูงอายุที่รับเบี้ยยังชีพผู้สูงอายุ คือ ผู้สูงอายุที่มีอายุ 60 ปีขึ้นไปที่ได้รับเงินช่วยเหลือ เพื่อแบ่งเบาภาระค่าใช้จ่ายในการครองชีพในแต่ละเดือน การจ่ายเบี้ยผู้สูงอายุจะแบ่งเป็นขั้นบันไดตามช่วงอายุ คือ - อายุ 60 - 69 ปี ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 600 บาท- อายุ 70 - 79 ปี ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 700 บาท- อายุ 80 - 89 ปี ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 800 บาท- อายุ 90 ปีขึ้นไป ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 1,000 บาท โดยมีการรวบรวมข้อมูลจาก 3 แหล่งที่มา ได้แก่1. กรุงเทพมหานคร ณ สิงหาคม 25662. เมืองพัทยา ณ วันที่ 26 กรกฏาคม 25663. กรมส่งเสริมการปกครองท้องถิ่น (ตั้งแต่วันที่ 1 ตุลาคม 2564 - 30 กันยายน 2565)",
+      "organization": "สำนักงานท้องถิ่นจังหวัดน่าน",
+      "category": "health",
+      "tags": [
+        "ผู้สูงอายุที่รับเบี้ยยังชีพ",
+        "ผู้สูงอายุที่รับเบี้ยยังชีพผู้สูงอายุ",
+        "สูงอายุ",
+        "เบี้ยยังชีพ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/elder_2567_03",
+      "source_created_at": "2024-09-05T03:24:00.924Z",
+      "source_modified_at": "2026-09-01T08:35:20.216Z",
+      "content_hash": "91b97793a5fb9751fcdacaa01a1621f44b9e1140a35785c3b5294ad4f88e2894",
+      "search_text": "ผู้สูงอายุที่รับเบี้ยยังชีพผู้สูงอายุ จำนวนผู้สูงอายุที่รับเบี้ยยังชีพผู้สูงอายุ คือ ผู้สูงอายุที่มีอายุ 60 ปีขึ้นไปที่ได้รับเงินช่วยเหลือ เพื่อแบ่งเบาภาระค่าใช้จ่ายในการครองชีพในแต่ละเดือน การจ่ายเบี้ยผู้สูงอายุจะแบ่งเป็นขั้นบันไดตามช่วงอายุ คือ - อายุ 60 - 69 ปี ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 600 บาท- อายุ 70 - 79 ปี ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 700 บาท- อายุ 80 - 89 ปี ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 800 บาท- อายุ 90 ปีขึ้นไป ได้รับเบี้ยยังชีพผู้สูงอายุ เดือนละ 1,000 บาท โดยมีการรวบรวมข้อมูลจาก 3 แหล่งที่มา ได้แก่1. กรุงเทพมหานคร ณ สิงหาคม 25662. เมืองพัทยา ณ วันที่ 26 กรกฏาคม 25663. กรมส่งเสริมการปกครองท้องถิ่น (ตั้งแต่วันที่ 1 ตุลาคม 2564 - 30 กันยายน 2565) สำนักงานท้องถิ่นจังหวัดน่าน health ผู้สูงอายุที่รับเบี้ยยังชีพ ผู้สูงอายุที่รับเบี้ยยังชีพผู้สูงอายุ สูงอายุ เบี้ยยังชีพ CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "กลุ่มงานส่งเสริมและพัฒนาท้องถิ่น",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "external_id": "a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ปริมาณการผลิตยางพารา",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ยางพารา"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/oae-dataoae1404",
+      "source_created_at": "2025-01-09T09:38:23.693Z",
+      "source_modified_at": "2026-08-23T17:12:31.277Z",
+      "content_hash": "d8d2c2f2d7039d4a69e1228ecdd7a6dde0dd29087cef669fee76a22d28413d25",
+      "search_text": "ปริมาณการผลิตยางพารา ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ยางพารา PDF CSV XLSX น่าน",
+      "raw_metadata": {
+        "maintainer": "ศูนย์สารสนเทศการเกษตร ส่วนสารสนเทศการผลิตพืชสวน",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
+      "external_id": "c10379a2-791b-44ae-87a0-53355a99be1b",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ปริมาณการผลิตปาล์มน้ำมัน",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ปาล์มน้ำมัน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/oae-dataoae1504",
+      "source_created_at": "2025-01-09T09:38:19.877Z",
+      "source_modified_at": "2026-08-23T17:10:45.156Z",
+      "content_hash": "ba92fc8db867bffb01937b041c4e7c012040b3d5dcf5549462c2ff3bfa52ad85",
+      "search_text": "ปริมาณการผลิตปาล์มน้ำมัน ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ปาล์มน้ำมัน PDF CSV XLSX น่าน",
+      "raw_metadata": {
+        "maintainer": "ศูนย์สารสนเทศการเกษตร ส่วนสารสนเทศการผลิตพืชสวน",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "external_id": "a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าวโพดเลี้ยงสัตว์",
+        "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/oae-dataoae1204",
+      "source_created_at": "2025-01-09T09:38:27.907Z",
+      "source_modified_at": "2026-08-18T17:05:27.617Z",
+      "content_hash": "9e71acca7dd3e8f100ecf3386862f9a8f331755783e04c1083b4e538256fe824",
+      "search_text": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าวโพดเลี้ยงสัตว์ ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ PDF CSV XLSX น่าน",
+      "raw_metadata": {
+        "maintainer": "ศูนย์สารสนเทศการเกษตร ส่วนสารสนเทศการผลิตพืชไร่นา",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "external_id": "5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ปริมาณการผลิตมันสำปะหลัง",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิตมันสำปะหลัง",
+        "มันสำปะหลังโรงงาน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/oae-dataoae1304",
+      "source_created_at": "2025-01-09T09:38:25.907Z",
+      "source_modified_at": "2026-08-18T17:04:29.287Z",
+      "content_hash": "b1994b9f19c2d4c6f3495611966ca4629f21124ed8cf4044ee32f9ea2d3a0fea",
+      "search_text": "ปริมาณการผลิตมันสำปะหลัง ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิตมันสำปะหลัง มันสำปะหลังโรงงาน PDF CSV XLSX น่าน",
+      "raw_metadata": {
+        "maintainer": "ศูนย์สารสนเทศการเกษตร ส่วนสารสนเทศการผลิตพืชไร่นา",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:25235cc8-f7d3-4bd4-9657-1ddbd60d7ba8",
+      "external_id": "25235cc8-f7d3-4bd4-9657-1ddbd60d7ba8",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ผู้ป่วยโรคที่เกี่ยวข้องกับการรับสัมผัสฝุ่นละอองขนาดไม่เกิน 2.5 ไมครอน (PM2.5)",
+      "description": "ผู้ป่วยโรคที่เกี่ยวข้องกับการรับสัมผัสฝุ่นละอองขนาดไม่เกิน 2.5 ไมครอน (PM2.5) จำแนกตามกลุ่มโรค",
+      "organization": "สำนักงานสาธารณสุขจังหวัดน่าน",
+      "category": "health",
+      "tags": [
+        "PM2.5",
+        "ผู้ป่วย",
+        "ฝุ่น"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_27-2-5-pm2-5",
+      "source_created_at": "2026-08-11T01:41:53.991Z",
+      "source_modified_at": "2026-08-11T01:44:19.968Z",
+      "content_hash": "1e768220ff1f66a23958f26cc709e97caadd44655a69f01808afe521e4dd5451",
+      "search_text": "ผู้ป่วยโรคที่เกี่ยวข้องกับการรับสัมผัสฝุ่นละอองขนาดไม่เกิน 2.5 ไมครอน (PM2.5) ผู้ป่วยโรคที่เกี่ยวข้องกับการรับสัมผัสฝุ่นละอองขนาดไม่เกิน 2.5 ไมครอน (PM2.5) จำแนกตามกลุ่มโรค สำนักงานสาธารณสุขจังหวัดน่าน health PM2.5 ผู้ป่วย ฝุ่น CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "กลุ่มงานพัฒนายุทธศาสตร์สาธารณสุข",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:b61b19e8-c822-4b51-9f3f-c9fb7b2e4898",
+      "external_id": "b61b19e8-c822-4b51-9f3f-c9fb7b2e4898",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "สารสนเทศในรูปแบบแผนภาพประเด็นสาธารณภัย",
+      "description": "สารสนเทศในรูปแบบแผนภาพ (Visualization) ประเด็นสาธารณภัย ประกอบด้วย ภัยไฟป่าและหมอกควัน และอุทกภัย เพื่อสนับสนุนข้อมูลสารสนเทศเพื่อการตัดสินใจของจังหวัด",
+      "organization": "สำนักงานสถิติจังหวัดน่าน",
+      "category": "tourism",
+      "tags": [
+        "สาธารณภัย",
+        "หมอกควัน",
+        "อุทกภัย",
+        "ไฟป่า"
+      ],
+      "formats": [
+        "HTML"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_32",
+      "source_created_at": "2026-08-10T07:39:26.427Z",
+      "source_modified_at": "2026-08-10T07:45:31.948Z",
+      "content_hash": "b56147ac003d9c575d3cc0c22c7deb6a354b3d37297b47972d6da9933571585c",
+      "search_text": "สารสนเทศในรูปแบบแผนภาพประเด็นสาธารณภัย สารสนเทศในรูปแบบแผนภาพ (Visualization) ประเด็นสาธารณภัย ประกอบด้วย ภัยไฟป่าและหมอกควัน และอุทกภัย เพื่อสนับสนุนข้อมูลสารสนเทศเพื่อการตัดสินใจของจังหวัด สำนักงานสถิติจังหวัดน่าน tourism สาธารณภัย หมอกควัน อุทกภัย ไฟป่า HTML น่าน",
+      "raw_metadata": {
+        "maintainer": "กลุ่มวิชาการสถิติและวางแผน",
+        "author": "",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:a0ba99ba-bd90-4236-8868-fe93b9330830",
+      "external_id": "a0ba99ba-bd90-4236-8868-fe93b9330830",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "ความชื้นสัมพัทธ์",
+      "description": "ความชื้นสัมพัทธ์",
+      "organization": "สถานีอุตุนิยมวิทยาน่าน",
+      "category": "environment",
+      "tags": [
+        "ความชื้นสัมพัทธ์"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_50_20",
+      "source_created_at": "2024-07-17T04:33:50.376Z",
+      "source_modified_at": "2026-08-08T11:32:52.544Z",
+      "content_hash": "bbc4e7d66e14547d4142b726ca722a3e24d981fe1c1a2a7f69f9e6b6931bad8a",
+      "search_text": "ความชื้นสัมพัทธ์ ความชื้นสัมพัทธ์ สถานีอุตุนิยมวิทยาน่าน environment ความชื้นสัมพัทธ์ CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "สถานีอุตุนิยมวิทยาน่าน",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:456363cb-1195-4747-af35-65207269ef6a",
+      "external_id": "456363cb-1195-4747-af35-65207269ef6a",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "แผนเผชิญเหตุภัยจากไฟป่าหมอกควันและฝุ่นละอองขนาดเล็ก (PM 2.5)",
+      "description": "แผนเผชิญเหตุภัยจากไฟป่าหมอกควันและฝุ่นละอองขนาดเล็ก (PM2.5) จังหวัดน่าน พ.ศ.2568 - 2569",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน",
+      "category": "environment",
+      "tags": [
+        "PM 2.5",
+        "ฝุ่นละอองขนาดเล็ก",
+        "หมอกควัน",
+        "แผนเผชิญเหตุ",
+        "ไฟป่า"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_07",
+      "source_created_at": "2026-02-11T07:46:58.044Z",
+      "source_modified_at": "2026-08-07T09:08:16.491Z",
+      "content_hash": "26596c3d90ec6b2180a779af5844de1c25922444226c5036ba938f8b255447fa",
+      "search_text": "แผนเผชิญเหตุภัยจากไฟป่าหมอกควันและฝุ่นละอองขนาดเล็ก (PM 2.5) แผนเผชิญเหตุภัยจากไฟป่าหมอกควันและฝุ่นละอองขนาดเล็ก (PM2.5) จังหวัดน่าน พ.ศ.2568 - 2569 สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน environment PM 2.5 ฝุ่นละอองขนาดเล็ก หมอกควัน แผนเผชิญเหตุ ไฟป่า PDF น่าน",
+      "raw_metadata": {
+        "maintainer": "ฝ่ายสงเคราะห์ ช่วยเหลือ และฟื้นฟู",
+        "author": "",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:fab0e6e6-319d-40c0-9150-8b9db1072c1e",
+      "external_id": "fab0e6e6-319d-40c0-9150-8b9db1072c1e",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "จำนวนชุมชนเสี่ยงภัยที่ได้รับการเสริมสร้างศักยภาพเครือข่ายอาสาเตือนภัย",
+      "description": "จำนวนชุมชนเสี่ยงภัยที่ได้รับการเสริมสร้างศักยภาพเครือข่ายอาสาเตือนภัย",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน",
+      "category": "general",
+      "tags": [
+        "ชุมชน",
+        "อาสาเตือนภัย",
+        "เครือข่าย",
+        "เสริมสร้างศักยภาพ",
+        "เสี่ยงภัย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_08",
+      "source_created_at": "2026-02-11T08:02:55.999Z",
+      "source_modified_at": "2026-08-07T09:05:38.472Z",
+      "content_hash": "d5f53ba839083a96bc44d06baa760a3851c596c020c347adfe54bb1445615dc2",
+      "search_text": "จำนวนชุมชนเสี่ยงภัยที่ได้รับการเสริมสร้างศักยภาพเครือข่ายอาสาเตือนภัย จำนวนชุมชนเสี่ยงภัยที่ได้รับการเสริมสร้างศักยภาพเครือข่ายอาสาเตือนภัย สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน general ชุมชน อาสาเตือนภัย เครือข่าย เสริมสร้างศักยภาพ เสี่ยงภัย CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ฝ่ายสงเคราะห์ ช่วยเหลือ และฟื้นฟู",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:d792e7da-f58c-4b80-ac96-a899ca58c4e9",
+      "external_id": "d792e7da-f58c-4b80-ac96-a899ca58c4e9",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "แผนเผชิญเหตุอุทกภัย วาตภัย น้ำป่าไหลหลาก และดินโคลนถล่ม",
+      "description": "แผนเผชิญเหตุอุทกภัย วาตภัย น้ำป่าไหลหลาก และดินโคลนถล่ม",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน",
+      "category": "agriculture",
+      "tags": [
+        "ดินโคลนถล่ม",
+        "น้ำป่าไหลหลาก",
+        "วาตภัย",
+        "อุทกภัย",
+        "แผนเผชิญเหตุ"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_10",
+      "source_created_at": "2026-02-11T09:20:16.790Z",
+      "source_modified_at": "2026-08-07T09:01:48.960Z",
+      "content_hash": "457cd061e60202d7aad6ff0bf1c133080766bab5c32fabf3be5404be17d804b1",
+      "search_text": "แผนเผชิญเหตุอุทกภัย วาตภัย น้ำป่าไหลหลาก และดินโคลนถล่ม แผนเผชิญเหตุอุทกภัย วาตภัย น้ำป่าไหลหลาก และดินโคลนถล่ม สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน agriculture ดินโคลนถล่ม น้ำป่าไหลหลาก วาตภัย อุทกภัย แผนเผชิญเหตุ PDF น่าน",
+      "raw_metadata": {
+        "maintainer": "ฝ่ายสงเคราะห์ ช่วยเหลือ และฟื้นฟู",
+        "author": "",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:3990b5de-f9a9-4113-9e62-03ba1e470719",
+      "external_id": "3990b5de-f9a9-4113-9e62-03ba1e470719",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "สถานีเตือนภัยล่วงหน้าน้ำท่วม ดินถล่ม (Early Warning) ในพื้นที่ลาดชันและที่ราบเชิงเขา",
+      "description": "สถานีเตือนภัยล่วงหน้าน้ำท่วม ดินถล่ม (Early Warning) ในพื้นที่ลาดชันและที่ราบเชิงเขา",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน",
+      "category": "agriculture",
+      "tags": [
+        "ดินถล่ม",
+        "น้ำท่วม",
+        "เตือนภัย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_11",
+      "source_created_at": "2026-02-11T09:28:05.590Z",
+      "source_modified_at": "2026-08-07T08:04:33.999Z",
+      "content_hash": "ada96c0d50d82bd3dc05a7dfa1985e05a0d71c0152c896b89a895d7c97d71a16",
+      "search_text": "สถานีเตือนภัยล่วงหน้าน้ำท่วม ดินถล่ม (Early Warning) ในพื้นที่ลาดชันและที่ราบเชิงเขา สถานีเตือนภัยล่วงหน้าน้ำท่วม ดินถล่ม (Early Warning) ในพื้นที่ลาดชันและที่ราบเชิงเขา สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน agriculture ดินถล่ม น้ำท่วม เตือนภัย CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ฝ่ายสงเคราะห์ ช่วยเหลือ และฟื้นฟู",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:ad571cb6-e049-4596-9e75-e600e25c2eaf",
+      "external_id": "ad571cb6-e049-4596-9e75-e600e25c2eaf",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "สถานีสูบน้ำด้วยไฟฟ้า",
+      "description": "สถานีสูบน้ำด้วยไฟฟ้า",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน",
+      "category": "environment",
+      "tags": [
+        "สถานี",
+        "สูบน้ำ",
+        "ไฟฟ้า"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_13",
+      "source_created_at": "2026-03-10T09:33:56.447Z",
+      "source_modified_at": "2026-08-07T08:00:00.372Z",
+      "content_hash": "1e09c498203e51d9dd5de1c43327218f80228b7f82d5022e18eaaed4386aa6c4",
+      "search_text": "สถานีสูบน้ำด้วยไฟฟ้า สถานีสูบน้ำด้วยไฟฟ้า สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน environment สถานี สูบน้ำ ไฟฟ้า CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ฝ่ายสงเคราะห์ ช่วยเหลือ และฟื้นฟู",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    },
+    {
+      "id": "nan:ckan:f62bd46d-3bdb-478f-938b-d2b49f233f77",
+      "external_id": "f62bd46d-3bdb-478f-938b-d2b49f233f77",
+      "province_slug": "nan",
+      "source_id": "nan_gdcatalog",
+      "title": "จำนวนชุมชนที่ได้รับการเสริมสร้างศักยภาพด้านการป้องกันและบรรเทาภัยพิบัติ อุทกภัย น้ำป่าไหลหลากและดินโคลนถล่ม",
+      "description": "จำนวนชุมชนที่ได้รับการเสริมสร้างศักยภาพด้านการป้องกันและบรรเทาภัยพิบัติ อุทกภัย น้ำป่าไหลหลากและดินโคลนถล่ม",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน",
+      "category": "agriculture",
+      "tags": [
+        "ชุมชน",
+        "ดินโคลนถล่ม",
+        "น้ำป่าไหลหลาก",
+        "บรรเทา",
+        "ป้องกัน",
+        "ภัยพิบัติ",
+        "อุทกภัย",
+        "เสริมสร้างศักยภาพ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://nan.gdcatalog.go.th/dataset/dataset_60_16",
+      "source_created_at": "2026-03-12T03:56:44.720Z",
+      "source_modified_at": "2026-08-07T02:45:02.279Z",
+      "content_hash": "68498f2596957cbee1103aed3f8ca4774c3131d8c587f45cc5f9fee6b1ff734f",
+      "search_text": "จำนวนชุมชนที่ได้รับการเสริมสร้างศักยภาพด้านการป้องกันและบรรเทาภัยพิบัติ อุทกภัย น้ำป่าไหลหลากและดินโคลนถล่ม จำนวนชุมชนที่ได้รับการเสริมสร้างศักยภาพด้านการป้องกันและบรรเทาภัยพิบัติ อุทกภัย น้ำป่าไหลหลากและดินโคลนถล่ม สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดน่าน agriculture ชุมชน ดินโคลนถล่ม น้ำป่าไหลหลาก บรรเทา ป้องกัน ภัยพิบัติ อุทกภัย เสริมสร้างศักยภาพ CSV น่าน",
+      "raw_metadata": {
+        "maintainer": "ฝ่ายสงเคราะห์ ช่วยเหลือ และฟื้นฟู",
+        "author": "",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-27T15:01:27.819Z",
+      "updated_at": "2026-12-27T15:01:27.819Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "nan:air_quality:air4thai:67t",
+      "province_slug": "nan",
+      "source_id": "nan_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "67t",
+      "station_name": "สำนักงานเทศบาลเมืองน่าน",
+      "district": "ต.ในเวียง อ.เมือง",
+      "latitude": 18.7888833,
+      "longitude": 100.7763166,
+      "primary_value": 28.1,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 28.1,
+        "pm10": null,
+        "aqi": 63,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ในเวียง อ.เมือง, น่าน"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:air_quality:air4thai:75t",
+      "province_slug": "nan",
+      "source_id": "nan_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "75t",
+      "station_name": "โรงพยาบาลเฉลิมพระเกียรติ",
+      "district": "ต.ห้วยโก๋น อ.เฉลิมพระเกียรติ",
+      "latitude": 19.5759666,
+      "longitude": 101.0815166,
+      "primary_value": 10.4,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ดีมาก",
+      "metrics": {
+        "pm25": 10.4,
+        "pm10": null,
+        "aqi": 17,
+        "o3": null,
+        "co": null,
+        "no2": 3,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ห้วยโก๋น อ.เฉลิมพระเกียรติ, น่าน"
+      },
+      "observed_at": "2026-12-27T04:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:air_quality:open_meteo:nan_center",
+      "province_slug": "nan",
+      "source_id": "nan_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_55",
+      "station_name": "จุดศูนย์กลางจังหวัดน่าน (Open-Meteo)",
+      "district": "อ.เมืองน่าน",
+      "latitude": 18.800003,
+      "longitude": 100.80002,
+      "primary_value": 26.1,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 26.1,
+        "pm10": 26.6,
+        "us_aqi": 66,
+        "ozone": 61,
+        "no2": 6.9,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-27T15:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:516216",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP011",
+      "station_name": "สะพานน้ำมวบ (บ้านภูแยง)",
+      "district": "อ.สันติสุข",
+      "latitude": 18.924017,
+      "longitude": 100.92668,
+      "primary_value": 262.01,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 262.01,
+        "waterlevel_m": null,
+        "storage_percent": 49,
+        "situation_level": 3,
+        "river": "น้ำมวบ",
+        "diff_wl_bank": 3.26,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ดู่พงษ์",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:523",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN003",
+      "station_name": "เมืองน่าน",
+      "district": "อ.ภูเพียง",
+      "latitude": 18.73796,
+      "longitude": 100.75609,
+      "primary_value": 190.27,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 190.27,
+        "waterlevel_m": null,
+        "storage_percent": 38.58,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 5.16,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ท่าน้าว",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:512",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN009",
+      "station_name": "เวียงสา",
+      "district": "อ.เวียงสา",
+      "latitude": 18.54992,
+      "longitude": 100.76151,
+      "primary_value": 178.73,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 178.73,
+        "waterlevel_m": null,
+        "storage_percent": 36.67,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 6.28,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ส้าน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:3219",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.1",
+      "station_name": "หน้าสำนักงานป่าไม้",
+      "district": "อ.ภูเพียง",
+      "latitude": 18.77488,
+      "longitude": 100.77968,
+      "primary_value": 192.44,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 192.44,
+        "waterlevel_m": null,
+        "storage_percent": 36.05,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 6.76,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ฝายแก้ว",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-27T05:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:3221",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.75",
+      "station_name": "สะพานท่าลี่",
+      "district": "อ.เวียงสา",
+      "latitude": 18.548229,
+      "longitude": 100.808617,
+      "primary_value": 184.34,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 184.34,
+        "waterlevel_m": null,
+        "storage_percent": 26.27,
+        "situation_level": 2,
+        "river": "แม่น้ำน้ำว้า",
+        "diff_wl_bank": 8.46,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ไหล่น่าน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-27T05:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:3245",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.49",
+      "station_name": "บ้านน้ำยาว",
+      "district": "อ.ปัว",
+      "latitude": 18.99374,
+      "longitude": 100.9401,
+      "primary_value": 265.03,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 265.03,
+        "waterlevel_m": null,
+        "storage_percent": 24.51,
+        "situation_level": 2,
+        "river": "น้ำยาว",
+        "diff_wl_bank": 3.45,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "อวน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-27T05:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:1113291",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKU03",
+      "station_name": "อ.เมืองน่าน (N.1)",
+      "district": "อ.ภูเพียง",
+      "latitude": 18.77485,
+      "longitude": 100.77974,
+      "primary_value": 192.48,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 192.48,
+        "waterlevel_m": null,
+        "storage_percent": 24.34,
+        "situation_level": 2,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 11.67,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ฝายแก้ว",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:1113292",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKU04",
+      "station_name": "อ.เวียงสา (N.13A) น้ำน่าน",
+      "district": "อ.เวียงสา",
+      "latitude": 18.549993,
+      "longitude": 100.760637,
+      "primary_value": 177.5,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 177.5,
+        "waterlevel_m": null,
+        "storage_percent": 21.9,
+        "situation_level": 2,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 12.82,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ส้าน",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:642753",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU035",
+      "station_name": "สะพานน้ำขว้าง บ้านร้องแง",
+      "district": "อ.ปัว",
+      "latitude": 19.175901,
+      "longitude": 100.92981,
+      "primary_value": 256.78,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 256.78,
+        "waterlevel_m": null,
+        "storage_percent": 21.28,
+        "situation_level": 2,
+        "river": "น้ำขว้าง",
+        "diff_wl_bank": 2.54,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วรนคร",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:3267",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.65",
+      "station_name": "บ้านปางสา",
+      "district": "อ.ท่าวังผา",
+      "latitude": 19.23041,
+      "longitude": 100.75409,
+      "primary_value": 249.77,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 249.77,
+        "waterlevel_m": null,
+        "storage_percent": 21.22,
+        "situation_level": 2,
+        "river": "น้ำยาว",
+        "diff_wl_bank": 4.12,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ผาทอง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-27T05:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:510",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN001",
+      "station_name": "ท่าวังผา",
+      "district": "อ.ท่าวังผา",
+      "latitude": 19.09611,
+      "longitude": 100.80258,
+      "primary_value": 217.79,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 217.79,
+        "waterlevel_m": null,
+        "storage_percent": 20.91,
+        "situation_level": 2,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 5.52,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ท่าวังผา",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:685650",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU045",
+      "station_name": "สะพานน้ำว้า บ้านน้ำว้า",
+      "district": "อ.แม่จริม",
+      "latitude": 18.643177,
+      "longitude": 101.010826,
+      "primary_value": 243.81,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 243.81,
+        "waterlevel_m": null,
+        "storage_percent": 20.74,
+        "situation_level": 2,
+        "river": "แม่น้ำน้ำว้า",
+        "diff_wl_bank": 9.44,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "น้ำพาง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:1113295",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKU07",
+      "station_name": "อ.เวียงสา (N.75)  น้ำว้า",
+      "district": "อ.เวียงสา",
+      "latitude": 18.548273,
+      "longitude": 100.808617,
+      "primary_value": 184.37,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 184.37,
+        "waterlevel_m": null,
+        "storage_percent": 20.11,
+        "situation_level": 2,
+        "river": "แม่น้ำน้ำว้า",
+        "diff_wl_bank": 12.22,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ไหล่น่าน",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:3246",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.64",
+      "station_name": "บ้านผาขวาง",
+      "district": "อ.เมืองน่าน",
+      "latitude": 19.01517,
+      "longitude": 100.78022,
+      "primary_value": 212.2,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 212.2,
+        "waterlevel_m": null,
+        "storage_percent": 12.3,
+        "situation_level": 2,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 8.2,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ่อ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-27T05:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:522",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN002",
+      "station_name": "ภูเพียง",
+      "district": "อ.ภูเพียง",
+      "latitude": 18.85971,
+      "longitude": 100.8171,
+      "primary_value": 196.35,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 196.35,
+        "waterlevel_m": null,
+        "storage_percent": 12.15,
+        "situation_level": 2,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 9.3,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เมืองจัง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:1198081",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN015",
+      "station_name": "แม่น้ำสา",
+      "district": "อ.เวียงสา",
+      "latitude": 18.571873,
+      "longitude": 100.74266,
+      "primary_value": 183.45,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 183.45,
+        "waterlevel_m": null,
+        "storage_percent": 11.41,
+        "situation_level": 2,
+        "river": "แม่น้ำสา",
+        "diff_wl_bank": 6.2,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "กลางเวียง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:685637",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU032",
+      "station_name": "สะพานน้ำกอน บ้านพญาแก้ว",
+      "district": "อ.เชียงกลาง",
+      "latitude": 19.286142,
+      "longitude": 100.90128,
+      "primary_value": 265.98,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 265.98,
+        "waterlevel_m": null,
+        "storage_percent": 5.74,
+        "situation_level": 1,
+        "river": "น้ำกอน",
+        "diff_wl_bank": 2.35,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "พญาแก้ว",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:516213",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP008",
+      "station_name": "ลำน้ำกูน",
+      "district": "อ.ปัว",
+      "latitude": 19.14892,
+      "longitude": 100.946396,
+      "primary_value": 295.62,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 295.62,
+        "waterlevel_m": null,
+        "storage_percent": 3.44,
+        "situation_level": 1,
+        "river": "น้ำคูณ",
+        "diff_wl_bank": 3.12,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ศิลาแลง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:642750",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU025",
+      "station_name": "สะพานแม่น้ำน่าน บ้านเปียงก่อ",
+      "district": "อ.เฉลิมพระเกียรติ",
+      "latitude": 19.432049,
+      "longitude": 101.15271,
+      "primary_value": 621.03,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 621.03,
+        "waterlevel_m": null,
+        "storage_percent": 2.69,
+        "situation_level": 1,
+        "river": "น้ำราง",
+        "diff_wl_bank": 7.86,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ขุนน่าน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:648042",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU027",
+      "station_name": "สะพานน้ำยาว บ้านสองแคว",
+      "district": "อ.สองแคว",
+      "latitude": 19.356688,
+      "longitude": 100.706436,
+      "primary_value": 278.98,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 278.98,
+        "waterlevel_m": null,
+        "storage_percent": 2.44,
+        "situation_level": 1,
+        "river": "น้ำยาว",
+        "diff_wl_bank": 4.25,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "นาไร่หลวง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:685643",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU038",
+      "station_name": "สะพานห้วยน้ำสาย",
+      "district": "อ.ท่าวังผา",
+      "latitude": 19.026337,
+      "longitude": 100.73505,
+      "primary_value": 263.63,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 263.63,
+        "waterlevel_m": null,
+        "storage_percent": 1.17,
+        "situation_level": 1,
+        "river": "น้ำสบสาย",
+        "diff_wl_bank": 2.53,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ตาลชุม",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:685638",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU033",
+      "station_name": "สะพานแม่น้ำว้า บ้านบ่อหยวก",
+      "district": "อ.บ่อเกลือ",
+      "latitude": 19.27036,
+      "longitude": 101.17805,
+      "primary_value": 845.73,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 845.73,
+        "waterlevel_m": null,
+        "storage_percent": 0.04,
+        "situation_level": 1,
+        "river": "น้ำว้า",
+        "diff_wl_bank": 2.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ่อเกลือเหนือ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:516218",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP013",
+      "station_name": "บ้านตอง",
+      "district": "อ.แม่จริม",
+      "latitude": 18.846567,
+      "longitude": 101.028946,
+      "primary_value": 356.69,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 356.69,
+        "waterlevel_m": null,
+        "storage_percent": -0.55,
+        "situation_level": 1,
+        "river": "น้ำมวบ",
+        "diff_wl_bank": 3.99,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่จริม",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:685653",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU048",
+      "station_name": "สะพานห้วยแม่ถาบ้านปาหุ่ง",
+      "district": "อ.เวียงสา",
+      "latitude": 18.584373,
+      "longitude": 100.50956,
+      "primary_value": 289.66,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 289.66,
+        "waterlevel_m": null,
+        "storage_percent": -6.92,
+        "situation_level": 1,
+        "river": "ห้วยแม่ถา",
+        "diff_wl_bank": 6.02,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ยาบหัวนา",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:685658",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU053",
+      "station_name": "สะพานน้ำมวบ บ้านน้ำมวบ",
+      "district": "อ.เวียงสา",
+      "latitude": 18.484377,
+      "longitude": 100.93808,
+      "primary_value": 290.79,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 290.79,
+        "waterlevel_m": null,
+        "storage_percent": -10.07,
+        "situation_level": 1,
+        "river": "น้ำมวบ",
+        "diff_wl_bank": 4.48,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "น้ำมวบ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:water_level:thaiwater:1316571",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TY.46",
+      "station_name": "บ้านวังยาว จ.น่าน",
+      "district": "อ.บ้านหลวง",
+      "latitude": 18.843087,
+      "longitude": 100.427468,
+      "primary_value": 342.83,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 342.83,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 342.83,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ป่าคาหลวง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:685650",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU045",
+      "station_name": "สะพานน้ำว้า บ้านน้ำว้า",
+      "district": "อ.แม่จริม",
+      "latitude": 18.643177,
+      "longitude": 101.010826,
+      "primary_value": 2.8,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 2.8,
+        "rain_1h": 0,
+        "tambon": "น้ำพาง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:685658",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU053",
+      "station_name": "สะพานน้ำมวบ บ้านน้ำมวบ",
+      "district": "อ.เวียงสา",
+      "latitude": 18.484377,
+      "longitude": 100.93808,
+      "primary_value": 2.6,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 2.6,
+        "rain_1h": 0,
+        "tambon": "น้ำมวบ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:685631",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU026",
+      "station_name": "ที่ทำการอุทยานแห่งชาติถ้ำสะเกิน",
+      "district": "อ.สองแคว",
+      "latitude": 19.383726,
+      "longitude": 100.53885,
+      "primary_value": 1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 1,
+        "rain_1h": 0,
+        "tambon": "ยอด",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:642748",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU023",
+      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์ขุนน้ำพริก",
+      "district": "อ.สองแคว",
+      "latitude": 19.457697,
+      "longitude": 100.65635,
+      "primary_value": 0.8,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.8,
+        "rain_1h": 0,
+        "tambon": "ชนแดน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:648042",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU027",
+      "station_name": "สะพานน้ำยาว บ้านสองแคว",
+      "district": "อ.สองแคว",
+      "latitude": 19.356688,
+      "longitude": 100.706436,
+      "primary_value": 0.4,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.4,
+        "rain_1h": 0,
+        "tambon": "นาไร่หลวง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1118491",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TC92",
+      "station_name": "หอประชุมหมู่บ้าน บ้านนาคอก หมู่ 6",
+      "district": "อ.บ่อเกลือ",
+      "latitude": 19.11879,
+      "longitude": 101.14834,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "บ่อเกลือใต้",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-27T13:50:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1454",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0715",
+      "station_name": "บ้านถ้ำเวียงแก",
+      "district": "อ.สองแคว",
+      "latitude": 19.310209,
+      "longitude": 100.751267,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นาไร่หลวง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1455",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0846",
+      "station_name": "บ้านสองแคว",
+      "district": "อ.สองแคว",
+      "latitude": 19.357041,
+      "longitude": 100.706574,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นาไร่หลวง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1456",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0088",
+      "station_name": "บ้านน้ำปาน",
+      "district": "อ.สองแคว",
+      "latitude": 19.436745,
+      "longitude": 100.677951,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ชนแดน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1457",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0342",
+      "station_name": "บ้านผาหลัก",
+      "district": "อ.สองแคว",
+      "latitude": 19.380296,
+      "longitude": 100.606276,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ยอด",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1458",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0336",
+      "station_name": "บ้านห้วยโก๋น",
+      "district": "อ.เฉลิมพระเกียรติ",
+      "latitude": 19.578778,
+      "longitude": 101.06699,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยโก๋น",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1459",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0056",
+      "station_name": "บ้านสบปืน",
+      "district": "อ.เฉลิมพระเกียรติ",
+      "latitude": 19.569396,
+      "longitude": 101.017327,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยโก๋น",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1460",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0713",
+      "station_name": "บ้านน้ำรีพัฒนา",
+      "district": "อ.เฉลิมพระเกียรติ",
+      "latitude": 19.51781,
+      "longitude": 101.223628,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ขุนน่าน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1461",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0712",
+      "station_name": "บ้านกิ่วจันทร์",
+      "district": "อ.เฉลิมพระเกียรติ",
+      "latitude": 19.541201,
+      "longitude": 101.143102,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ขุนน่าน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:1462",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0540",
+      "station_name": "บ้านเปียงซ้อ",
+      "district": "อ.เฉลิมพระเกียรติ",
+      "latitude": 19.3819,
+      "longitude": 101.186999,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ขุนน่าน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:3638",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48307",
+      "station_name": "ทุ่งช้าง",
+      "district": "อ.ทุ่งช้าง",
+      "latitude": 19.41194,
+      "longitude": 100.88353,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "และ",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-27T12:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:3640",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48315",
+      "station_name": "ท่าวังผา",
+      "district": "อ.ท่าวังผา",
+      "latitude": 19.11056,
+      "longitude": 100.8025,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "ริม",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-27T12:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:3647",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48331",
+      "station_name": "น่าน",
+      "district": "อ.เมืองน่าน",
+      "latitude": 18.77972,
+      "longitude": 100.77778,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "ในเวียง",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-27T12:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:3648",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48333",
+      "station_name": "น่าน สกษ.",
+      "district": "อ.เมืองน่าน",
+      "latitude": 18.86667,
+      "longitude": 100.75,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "ผาสิงห์",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-27T12:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:457249",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FOP001",
+      "station_name": "ชุมชนบ้านร้องแง",
+      "district": "อ.ปัว",
+      "latitude": 19.174837,
+      "longitude": 100.936386,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วรนคร",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T14:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:500151",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1542",
+      "station_name": "บ้านสลี",
+      "district": "อ.ทุ่งช้าง",
+      "latitude": 19.405133,
+      "longitude": 100.880954,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "และ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501238",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1204",
+      "station_name": "บ้านน้ำดั้น",
+      "district": "อ.ปัว",
+      "latitude": 19.187081,
+      "longitude": 101.076902,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ภูคา",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501242",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1208",
+      "station_name": "บ้านบ่อหอย",
+      "district": "อ.เวียงสา",
+      "latitude": 18.502661,
+      "longitude": 100.400493,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ยาบหัวนา",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501278",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1245",
+      "station_name": "บ้านห้วยเลา",
+      "district": "อ.สองแคว",
+      "latitude": 19.516668,
+      "longitude": 100.630772,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ชนแดน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501279",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1246",
+      "station_name": "บ้านห้วยสะแตง",
+      "district": "อ.ทุ่งช้าง",
+      "latitude": 19.442399,
+      "longitude": 100.893743,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "และ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501283",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1250",
+      "station_name": "บ้านแหน 2",
+      "district": "อ.ท่าวังผา",
+      "latitude": 19.175511,
+      "longitude": 100.77183,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ผาตอ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501303",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1270",
+      "station_name": "บ้านห้วยเลา",
+      "district": "อ.นาน้อย",
+      "latitude": 18.33723,
+      "longitude": 100.95749,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "เชียงของ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501329",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1296",
+      "station_name": "บ้านปางส้าน",
+      "district": "อ.สองแคว",
+      "latitude": 19.431711,
+      "longitude": 100.604248,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ยอด",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501330",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1297",
+      "station_name": "บ้านยอด",
+      "district": "อ.สองแคว",
+      "latitude": 19.393346,
+      "longitude": 100.578984,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ยอด",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:rainfall:thaiwater:501331",
+      "province_slug": "nan",
+      "source_id": "nan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1298",
+      "station_name": "บ้านภูคำ",
+      "district": "อ.ทุ่งช้าง",
+      "latitude": 19.483998,
+      "longitude": 100.859708,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "งอบ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-27T13:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:weather:tmd:48331",
+      "province_slug": "nan",
+      "source_id": "nan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48331",
+      "station_name": "สถานีอุตุนิยมวิทยา น่าน",
+      "district": "สถานีน่าน",
+      "latitude": 18.77972,
+      "longitude": 100.77778,
+      "primary_value": 19.4,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 19.4,
+        "max_temp_c": 30.5,
+        "min_temp_c": 17.8,
+        "relative_humidity_pct": 85,
+        "pressure_hpa": 1021.67,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-27T00:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:weather:tmd:48333",
+      "province_slug": "nan",
+      "source_id": "nan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48333",
+      "station_name": "สถานีอุตุนิยมวิทยา น่าน สกษ.",
+      "district": "สถานีน่าน สกษ.",
+      "latitude": 18.86667,
+      "longitude": 100.75,
+      "primary_value": 17.8,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 17.8,
+        "max_temp_c": 30.3,
+        "min_temp_c": 17.6,
+        "relative_humidity_pct": 92,
+        "pressure_hpa": 1021.99,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-27T00:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:weather:tmd:48315",
+      "province_slug": "nan",
+      "source_id": "nan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48315",
+      "station_name": "สถานีอุตุนิยมวิทยา ท่าวังผา",
+      "district": "สถานีท่าวังผา",
+      "latitude": 19.11056,
+      "longitude": 100.8025,
+      "primary_value": 18.1,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 18.1,
+        "max_temp_c": 29.8,
+        "min_temp_c": 17.1,
+        "relative_humidity_pct": 82,
+        "pressure_hpa": 1022.79,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-27T00:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    },
+    {
+      "id": "nan:weather:tmd:48307",
+      "province_slug": "nan",
+      "source_id": "nan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48307",
+      "station_name": "สถานีอุตุนิยมวิทยา ทุ่งช้าง",
+      "district": "สถานีทุ่งช้าง",
+      "latitude": 19.41194,
+      "longitude": 100.88353,
+      "primary_value": 17.4,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 17.4,
+        "max_temp_c": 29.6,
+        "min_temp_c": 17.4,
+        "relative_humidity_pct": 68,
+        "pressure_hpa": 1022.17,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-27T00:00:00.000Z",
+      "fetched_at": "2026-12-27T15:02:36.352Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "nan_news_74496cf73e89ba343fc01592",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จังหวัดน่านเป็นเจ้าภาพจัดประชุมเหล่ากาชาดจังหวัด ภาค 9 ครั้งที่ 1/2570 ผนึกกำลัง 6 จังหวัด แลกเปลี่ยนแนวทางขับเคลื่อน 4 ภารกิจมนุษยธรรม - topnews.co.th",
+      "summary": "จังหวัดน่านเป็นเจ้าภาพจัดประชุมเหล่ากาชาดจังหวัด ภาค 9 ครั้งที่ 1/2570 ผนึกกำลัง 6 จังหวัด แลกเปลี่ยนแนวทางขับเคลื่อน 4 ภารกิจมนุษยธรรม topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Xc2tQeTB4WVlVZEpZN21BM1g0Wk1neHl5elhYZzZBM3B0ZmlVMlI2QUJwc19TaGE5ZmFDVndiMERVMjhMMmNrZkFXRFVSRFk?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-27T06:10:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_f040668727b318a52893ff1e",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "ทสจ.น่าน ผนึกกำลังทุกภาคส่วน Kick Off ป้องกันไฟป่า-หมอกควัน และ PM2.5 - Thai PBS",
+      "summary": "ทสจ.น่าน ผนึกกำลังทุกภาคส่วน Kick Off ป้องกันไฟป่า-หมอกควัน และ PM2.5 Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0Qm1TUkxKSnd0Q3pCdDEwaEFJTHZHMTZ2cEFlQ0JRU011Z1IzVUxmaW9DOWJfak5ObDg5NFBqeG9mUXhuU1FPVjFLQ3BmQzhrc2tXMVRQb2E?oc=5",
+      "agency": "Thai PBS",
+      "published_at": "2026-12-26T02:20:55.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_d28e2eb05b25670b0e619fc1",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "ผู้ว่าราชการจังหวัดน่าน และนายกเหล่ากาชาดจังหวัดน่าน ร่วมพิธีเปิดงานยิ่งใหญ่ OTOP City 2026 “SAWADEEKA 2026” หนุนของดีชุมชนกว่า 2,900 ร้านค้า กระตุ้นเศรษฐกิจฐานรากส่งท้ายปี - ทอล์คนิวส์ ออนไลน์",
+      "summary": "ผู้ว่าราชการจังหวัดน่าน และนายกเหล่ากาชาดจังหวัดน่าน ร่วมพิธีเปิดงานยิ่งใหญ่ OTOP City 2026 “SAWADEEKA 2026” หนุนของดีชุมชนกว่า 2,900 ร้านค้า กระตุ้นเศรษฐกิจฐานรากส่งท้ายปี ทอล์คนิวส์ ออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xb2FVQXBFVExJWHFyNG1XajVYUUxHLThFZ2wxSHIyMXhXSFdUZnh0RXBCd0FoS0F2Y3hQZUpPdjFVRFlQWEVqSnVMWVRjazFBaG9QZw?oc=5",
+      "agency": "ทอล์คนิวส์ ออนไลน์",
+      "published_at": "2026-12-24T18:27:20.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_c373b5eba3fb5f21cdc14be7",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "UPDATE:ผู้ว่าราชการจ.น่าน สั่งระดมทีมช่วยเหลือประชาชาชน อ.ปัว-ท่าวังผา-เฉลิมพระเกียรติ จ.น่าน เจอน้ำป่า-น้ำท่วมฉับพลัน ถนนหลายเส้นถูกตัดขาด วันที่ 19 สิงหาคม 2569 เวลา 08.00 น. นายบรรจง ขุนเพชร รองผู้ว่าราชการ จังหวัดน่าน ประชุมติดตาม สถานการณ์เส้นทางและพื้นที่ประสบภัย ซึ่งเกิดน้ำป่าไหลหลากเข้าท่วมหลายตำบลในพื้นที่อำเภอปัว ถนนทางหลวงหมายเลข 101 ช่วงสะพานบ้านร้อง–ปั๊ม ปตท. หน้าโลตัสปัว รวมถึงถนนสายรองหลายแห่งถูกตัดขาด ไม่สามารถสัญจรได้ โดยมีพื้นที่ได้รับผลกระทบ 8 จาก 12 ตำบล พื้นที่ด้านทิศตะวันออกของอำเภอท่าวังผา โดยเฉพาะตำบลยมและตำบลจอมพระ ได้รับผลกระทบจากน้ำท่วม ระดับน้ำสูงจนมองไม่เห็นผิวถนนและไม่สามารถสัญจรได้ ทั้งนี้ พื้นที่ฝายน้ำย่างรับมวลน้ำที่ไหลมาจากอำเภอปัว สำหรับการเดินทาง การเดินทางในพื้นที่ จากอำเภอเมืองน่าน ยังสามารถเดินทางไปถึงที่ว่าการอำเภอปัวได้ จากอำเภอเฉลิมพระเกียรติ หากต้องการเดินทางเข้าอำเภอเมืองน่าน ให้ใช้เส้นทางเลี่ยงเฉลิมพระเกียรติ–บ่อเกลือ–สันติสุข จากอำเภอบ่อเกลือไปอำเภอปัว เส้นทางปกติถูกตัดขาด ให้ใช้ทางหลวงหมายเลข 1081 เชื่อมต่อถนนหมายเลข 3 แทน สถานการณ - Facebook",
+      "summary": "UPDATE:ผู้ว่าราชการจ.น่าน สั่งระดมทีมช่วยเหลือประชาชาชน อ.ปัว-ท่าวังผา-เฉลิมพระเกียรติ จ.น่าน เจอน้ำป่า-น้ำท่วมฉับพลัน ถนนหลายเส้นถูกตัดขาด วันที่ 19 สิงหาคม 2569 เวลา 08.00 น. นายบรรจง ขุนเพชร รองผู้ว่าราชการ จังหวัดน่าน ประชุมติดตาม สถานการณ์เส้นทางและพื้นที่ประสบภัย ซึ่งเกิดน้ำป่าไหลหลากเข้าท่วมหลายตำบลในพื้นที่อำเภอปัว ถนนทางหลวงหมายเลข 101 ช่วงสะพานบ้านร้อง–ปั๊ม ปตท. หน้าโลตัสปัว รวมถึงถนนสายรองหลายแห่งถูกตัดขาด ไม่สามารถสัญจรได้ โดยมีพื้นที่ได้รับผลกระทบ 8 จาก 12 ตำบล พื้นที่ด้านทิศตะวันออกของอำเภอท่าวังผา โดยเฉพาะตำบลยมและตำบลจอมพระ ได้รับผลกระทบจากน้ำท่วม ระดับน้ำสูงจนมองไม่เห็นผิวถนนแ",
+      "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxNcmx3a2doeWNTM1RfYmxKVUtaNkVyS1d6MDA0NkxvNVR6ZUZQRWYzcjhGczZQTUIyYnRoQU1lVDhYZEgxUTk5R3doVThkbUZBbEpCNWo1THdmSERuTjVSUlRKenhHWWo0VXFLdHlNR2FSenlhcW1yM0dUM2NURS15RzJYLVdLYnRHamticEs1OXAyZmt4ek1QQmt5TXFjbW1FZFpQQWUwVGNtelhUWTcxejk3a09xLTBGcEktcHM0cG1mTUpFeEtoOXZhZFM4dGE4WnpRYU1teDZRbDROazJWYldRM3dKMTk2NWhpRUNieUZKa0VoVVRTRjVGWmtfMFlpbVNkMzc3Q3hTZDFKUlJlajZJOXlHeGR1a1ZMblpkS25qUVdYV1ZJcDU3Ql9aejU0VXBPXy1INVlhRlJSVUVOZTFaeWhTU0Y4T3F5VWJmcjVjMUJpMDNmUlFVTzAzZFdZcEo2cU5aYmRRdkRFVGEwbkVnNUVnajM1VzZoZ202eW4tZWNTMUVrZWIyRnJMZFN2eVVKaVMyaFlvdFF2WjU1MS05d0swdDFReUc4dDZMSm9aNXdJSWlPWHNHbENRLXlmbDNBY2tlNW5MSE93X2JpNlg4M1cwZ19hcExzTjc5SS1lYlF3WlpGS1Ezck5QWThKOW8tVkFFVDlMM0hYYmdBdk1HcDl0bjNSWndkbEpubWIyckx5OFZGQVZxQ0YzaE9rNFp6ampHU3V5U2lsdTZPd2pOR2pPSXBVZ3kwWUFkRjhZWVZyWlE0SVQydTB0RzM5ZGZiYUtMWHphekFmYWxwSTNpVUhCU25VYktrdmRaZ2FYTVNuVVhiYW95NG1TVHZSaHZBU0MzajAzU3d2WmE5MlBiYUpvdHl0QWg5VDcwUkR6NjIwb25QTjN6ZVhQRWd1TVlBYVhmVG5hUVZ2M3ZRX1A4OWlkajQ3MEN1QUpZaTI0R2IzSGZyVkk1T3JDX0VIdEJSS1RVMWJGWHBaM0hheVN0bjNEeXB6YnBtaHRiNjJBOWlJREZnR18ycnNSazZJbHZ2azNnTUVydGRELVppbjVuUGJ5WnVuVGgzVzNFOXVEWjR2S1pCTDRuVlZOZnJVR2t5Wk9JZWNyNXpHVy0zRURoaFhrdG9VS1NhZ3pxYkJVTDBUQURESTJMX3pEc3RoQ290TlJhTDllUG9GWm9vaVZKeGF6Ykw2UnFUdnVRc0ZOR0tWNUY1SGJrbllBT3lVcXNpUjVmdEVfUnI2bFZzZElRa3c5NG8xWWl2UmpZckpUdG5pU293?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-18T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_e2c6eff094d8240bd06add50",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จ.น่านหารือทูตอิสราเอล แลกข้อมูลสถานการณ์ ขยายโอกาสการจ้างงาน - แนวหน้า",
+      "summary": "จ.น่านหารือทูตอิสราเอล แลกข้อมูลสถานการณ์ ขยายโอกาสการจ้างงาน แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YWlHWEtwUUk2S1B6WlIxdTNjUjNlQlhCVHdFVkhCa0o0QVJrdlE0QU1fSlR6TEFMWks0OUd1ZXFVOVN4WFgxZzRVd29TNWYwS05mMkNKckFLdw?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-17T23:02:18.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_8b8cdb10290d3e424fa91fa8",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "มูลนิธิกสิกรไทยผนึกน่าน และศิริราช เปิดต้นแบบ “One Health Transformation” ขับเคลื่อนสุขภาวะแบบองค์รวมผ่านพลังความร่วมมือข้ามภาคส่วน - ThaiPublica",
+      "summary": "มูลนิธิกสิกรไทยผนึกน่าน และศิริราช เปิดต้นแบบ “One Health Transformation” ขับเคลื่อนสุขภาวะแบบองค์รวมผ่านพลังความร่วมมือข้ามภาคส่วน ThaiPublica",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENzBkbElISXZIZGZSTFFaZ2NDeGJHcGMybTZ6WUxfT2tJaTViems2QVhpOVdJaTdQUW5ySDRadDBhTFQ0SWVKT3VaTldueUJSSVlJQlg2TVNPT3F2TE83aDdiVkF6cEpfTWhyT29LY3JTN0FzUkxV?oc=5",
+      "agency": "ThaiPublica",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_4d72c21b1d8b05ed69b29547",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จังหวัดน่าน สรุปผลการฝึกซ้อมแผนฉุกเฉิน NAN ECMEX 2026 ยกระดับการเตรียมพร้อมรับสถานการณ์ฉุกเฉินท่าอากาศยานน่านนคร - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "จังหวัดน่าน สรุปผลการฝึกซ้อมแผนฉุกเฉิน NAN ECMEX 2026 ยกระดับการเตรียมพร้อมรับสถานการณ์ฉุกเฉินท่าอากาศยานน่านนคร สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44ZmFKZGotQlQwVjVSWmR5RTdJaVlQM2VxOV9kTXNNUWVPY2hXeUk1VEdHNjhGU2hWaU1qZWVROGxtVXg5dVhnUWE4c3J6OGpfQVpZOVJRYlpLTWJqR0tLbDhvTF9XMUtwT0w2M3F2S25XYmhtVUZmcFdfbw?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-07-08T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_a1c32e699112667fcb409811",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จังหวัดน่าน นำส่วนราชการประกอบพิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ ก่อนอัญเชิญโปรยลงสู่แม่น้ำน่าน เพื่อน้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - ทอล์คนิวส์ ออนไลน์",
+      "summary": "จังหวัดน่าน นำส่วนราชการประกอบพิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ ก่อนอัญเชิญโปรยลงสู่แม่น้ำน่าน เพื่อน้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ทอล์คนิวส์ ออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBreERTV3lXdGRwbXVSR0pNcDA4VHc0STdVLXJtVkZxck1OZzNKRzRtRGZoLTRGZ1hCLWFFOXZDVlVMMnNPNnpRbnpIZ3hLWjRvblFWSA?oc=5",
+      "agency": "ทอล์คนิวส์ ออนไลน์",
+      "published_at": "2026-12-24T18:19:15.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_ac89ac170f6190ad51340aea",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "นายกฯ “อนุทิน” ลงพื้นที่น่าน สั่งเร่งช่วย-ฟื้นฟู กำชับเตือนมวลน้ำล่วงหน้า ย้ำ “อย่ารอให้น้ำมาถึง” เตรียมพื้นที่ท้ายน้ำรับมวลน้ำทันที - Thaigov",
+      "summary": "นายกฯ “อนุทิน” ลงพื้นที่น่าน สั่งเร่งช่วย-ฟื้นฟู กำชับเตือนมวลน้ำล่วงหน้า ย้ำ “อย่ารอให้น้ำมาถึง” เตรียมพื้นที่ท้ายน้ำรับมวลน้ำทันที Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nMElNb1dES25xM3JnYWhSMnRYLXoteGJQQ3ZkbTZuU2lDSVBNV0hTUjFlWjVjZmR4UkVpYUk5ZlhPV3NPanpzbXl2WjU3QQ?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-08-22T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_af1aa6e172bb893691083d25",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "ผู้ตรวจฯ แรงงาน ลงพื้นที่จังหวัดน่าน ติดตามผลการดำเนินงานตามแผนตรวจราชการ รอบที่ 3 - กระทรวงแรงงาน",
+      "summary": "ผู้ตรวจฯ แรงงาน ลงพื้นที่จังหวัดน่าน ติดตามผลการดำเนินงานตามแผนตรวจราชการ รอบที่ 3 กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kYUFINzlGc2tra0Jmd3lDYzUzWGV3RFZtZFJiak43NU5jcVFuQUNucXVwWWluRTNmUDdCeEwzWlFiR01rSVBtOQ?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-08-17T10:20:07.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_9b4fbb6b743fd6b2f45a3dbd",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จังหวัดน่านรายงานสถานการณ์น้ำท่วมในพื้นที่ อ.ปัว อ.ภูเพียง อ.สันติสุข ของวันที่ 19 ส.ค. 69 ตั้งแต่เวลา 04.00 - 08.30 น. เตือนประชาชนฝนตกต่อเนื่องถึง 21 ส.ค. 69 . #TheStandardNewsMoments - Facebook",
+      "summary": "จังหวัดน่านรายงานสถานการณ์น้ำท่วมในพื้นที่ อ.ปัว อ.ภูเพียง อ.สันติสุข ของวันที่ 19 ส.ค. 69 ตั้งแต่เวลา 04.00 - 08.30 น. เตือนประชาชนฝนตกต่อเนื่องถึง 21 ส.ค. 69 . #TheStandardNewsMoments Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxOaUZ0LU92VXZOV2dZYmdRVFFCRW9xNmFRbGNUNVI1dV9Xa2RINHdnaUYyZmVWTmstc2k1R1pTNDVXMDdBU0RsS0R5REtLZXE4SG85LUlmcUNWMmRGOWFqeEZRRXJvdnNpMnNrRnlhN0pkWmtRT25RMDYweUpmelBhenIxMFJ2cWtTUFNzaURDUVh2eXNtT09IaW1yY2stM0c3cFJZRkZKZXotaUI3QnZEc1gzOGYxajFSUWdxMWVibjVUaTZzZm1XWGxZWFFuTGNDMWx5Wl9Cc1k1dUZXSFoyd01TVEFUbnVBRUoweVdXVDNXaUNpMERkM29iNFFPTzNtMG5qNjdmZW92U0tnMFZ2c09rNkRPZldwMTRzY0RmRWpJRnZiYXFVeEZtZ0dTSTdVdDNZUjlDSm9IejZ3UzdBbjhSdWtWWGVBTk05eWxLNXBFZEMyUXYyT21QTEJRTlplWWF1d1Qzbk5GaGluTnR2bHJzbi0welhQeW5OQ3d5cHh6Y3RVMnRLdlZJdzY1VWx4TkZTcm5pbUFLNjB5eHJQUVhKaU9yMEEzR185STNoQ21ZT05EZmcyU2VSWF9HaGQwaFNINWdyaE8yZFFJNWVNQUxqUUVDejJhVG5KTDVVTlRrNThLd1M4aVdZd1Azang3SnE2cVdEZGZqQm9HVkVNRjNxeDAtaEthdzZZWHpBSVFiMHRYc1NfeDVRQmhWTVdFcTZIaEI5NXJyWHVxeF82LXM2S0k1Qm1mekcyUXZ0NENyTkVyOFNtYmJ2MWJzbGRSdnRlVXZ0X0ttT0tUaDh3cjJhTWNWUEtOb1UxSkd6Nm1IcVdvZDAzQ3poU2tLN2JhTWFQajhlSEgxVDZtdUE5SFBXTnlmTmt3TFlLVzUzX3NQT0dpTWxuWXpXZ0l6cjRsYWlxNkM3RDhOUTF4Rzc1UElwMFpsT3dEdlU2LTNmOWNYZmtaODA4YlR6WlRhS2psNmpXeE5XdHVVaTBKUmFPVFAxbmpoakV6YjlSWlhxOFdSVy1tUUx3enhuNF8xOExqM0RLeENRSTdsSmV6WUo2aWVsNmNjRGxNWDBoZHZKZjJ5VWJLanVuak9oUnZ5MHI5U0VFejlfbmJCZS15TTN1emZXS0VmRWxWcUQ1MGRrLTQ1V2MxWkVjSXNjR1ZoQnVzdlRDRTRjd1RmZmx4SmZSc1NRczBzdTFTMHpKLTlSLXh6bEpfNTBialh5eXhVOEF6TnFZVU1fZWs4ZUdnb0I4bGZjWlhWR1prU0N4NzlSX0NLUFpYUGx6elN5S1gtZnFVdzQ3b0pGQ3VkcHF3bU1kcHJDN3hncWs?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-18T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_0676d098f2af7007781d254c",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จ.น่าน ประกาศพื้นที่ภัยพิบัติ หลังน้ำป่าหลากท่วม อ.ปัว กระทบ 12 ตำบล 107 หมู่บ้าน - Thai PBS",
+      "summary": "จ.น่าน ประกาศพื้นที่ภัยพิบัติ หลังน้ำป่าหลากท่วม อ.ปัว กระทบ 12 ตำบล 107 หมู่บ้าน Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83MzhVR3FBR2M3SjRJT21tQWxIMXpaWHlSeXFJV0VVXzc4WUg5T2dRalNpVHUtZ3cwTlFjT3VKU1RsRGhaTDNPQlktN2cwTnlHRWpKQWQyRzE?oc=5",
+      "agency": "Thai PBS",
+      "published_at": "2026-08-18T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_2e0c9bd2e11999c9be224383",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "UPDATE: น่านเร่งรับมือน้ำป่า-น้ำท่วม หลายพื้นที่ได้รับผลกระทบ ปภ.ส่ง Cell Broadcast เตือนระดับแม่น้ำน่านเพิ่มสูง ผู้ว่าฯ กำชับพื้นที่ลุ่มต่ำขนของขึ้นที่สูง เฝ้าระวังต่ออีก 2-3 วัน วันนี้ (19 ส.ค. 69) จังหวัดน่านสรุปสถานการณ์อุทกภัย น้ำป่าไหลหลาก และดินโคลนถล่มในพื้นที่ หลังมีฝนตกหนักและตกสะสมต่อเนื่อง ส่งผลกระทบต่อบ้านเรือนประชาชน พื้นที่การเกษตร เส้นทางคมนาคม และสิ่งสาธารณประโยชน์หลายแห่ง โดยหน่วยงานภาครัฐ ทหาร ตำรวจ องค์กรปกครองส่วนท้องถิ่น และหน่วยกู้ภัย ระดมกำลังและอุปกรณ์เข้าช่วยเหลือประชาชน พร้อมเฝ้าระวังสถานการณ์ตลอด 24 ชั่วโมง ที่ห้องประชุมศูนย์ข้อมูลน้ำจังหวัดน่าน ชั้น 3 องค์การบริหารส่วนจังหวัดน่าน นายชัยนรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน มอบหมายให้นายบรรจง ขุนเพชร รองผู้ว่าราชการจังหวัดน่าน เป็นประธานการประชุมศูนย์บัญชาการเหตุการณ์ป้องกันและแก้ไขปัญหาอุทกภัย วาตภัย น้ำป่าไหลหลาก และดินโคลนถล่ม เพื่อติดตามสถานการณ์และวางแผนให้ความช่วยเหลือประชาชน ล่าสุด กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) ส่งข้อความ Cell Broadcast แจ้งเตือนประชาชนในพื้นที่ อ.เมืองน่าน และ อ.ภูเพียง หลัง - Facebook",
+      "summary": "UPDATE: น่านเร่งรับมือน้ำป่า-น้ำท่วม หลายพื้นที่ได้รับผลกระทบ ปภ.ส่ง Cell Broadcast เตือนระดับแม่น้ำน่านเพิ่มสูง ผู้ว่าฯ กำชับพื้นที่ลุ่มต่ำขนของขึ้นที่สูง เฝ้าระวังต่ออีก 2-3 วัน วันนี้ (19 ส.ค. 69) จังหวัดน่านสรุปสถานการณ์อุทกภัย น้ำป่าไหลหลาก และดินโคลนถล่มในพื้นที่ หลังมีฝนตกหนักและตกสะสมต่อเนื่อง ส่งผลกระทบต่อบ้านเรือนประชาชน พื้นที่การเกษตร เส้นทางคมนาคม และสิ่งสาธารณประโยชน์หลายแห่ง โดยหน่วยงานภาครัฐ ทหาร ตำรวจ องค์กรปกครองส่วนท้องถิ่น และหน่วยกู้ภัย ระดมกำลังและอุปกรณ์เข้าช่วยเหลือประชาชน พร้อมเฝ้าระวังสถานการณ์ตลอด 24 ชั่วโมง ที่ห้องประชุมศูนย์ข้อมูลน้ำจังหวัดน่าน ชั้น 3 องค์การบริหาร",
+      "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQREZRR01FVV9HWTczVllHblVydVgzOWtFYV9UZF9ZeVFISWlSeVVGSUVKU3ZyTmJ3T0FvakN0SmdXR2R2b0dnWk5lYVB0Xzh5bjNJX1VOYTVuMmpqYnZkdWVwUFl2WWMzRlNQeHB6d01UNmQtQlI4TEZNZm9RdjI0aE9iUy1YTkdLU1VxbzNJS201VzIyMnJSMXFoNXM2YndfejZzbnVMM1FnU1JtanMxWWJNeWRmNmxHVHMxSVFmN2N6RHJqdmxYWUJleXViSHQtOXNtS2FNMlVTWTN6S3FTZnhSUG54M0Q4elFaeHpZWFc4U3B4YUZYcmo3c010QTdhZUNITG9hZGlDMTN2UU8wQ1hoYWZDM0JtMGxhdUU1WGgzNmdTN0d1emp0UEQzZ25YX3dwaThra182WGNvS2Q4X3dGdTNPdUdmRWJMdndQWGthNHE3dEZYckNFU01aWmxnRUpFRTJrQkFFZ1ItQkg5OGNJWFpfZU1Xb2dUeGtJMTE3X1FlNGVkbEY1Tkdwbk5vci1iSWZrblB2UUNPSHdzbVJqQnVkdlVENUlydlBmUVZWSlJzS0swYzhSd2R5MnJ2bkdsM2xidS1McVlMdldZM2tLTUJ4ZmFGT090eWZHOU51cmlERkpmLS1zaFEzY3BpaVJRRzNVVUNlamZlRGNmTGVic053TW9hUXBEdXdmLTVacVVrOHNDbHNxbVVzT2V5dWI3aDFNUWZtbVRTS1VqUWx5b1R2bjQ4aUR5cjJVTWJndGk2MEktQ1VyMTUyRnUtdzd2Mmt5VFZxbks4NmJlYzhkbmdhb0JwZ0p2dU1CcTRvQ1RlNXlQSHUxT21oczBuRW8xMGhIYjNZeDg3eE40UlczYjVabXZmRGd2ejJyREdEc2lGalNKREdSd0Zpb3dOMXN4eHI2LXdaWkNGMzlFaHAyZkJialZBOWhaS19wckFQbTloWUxiUU1RSzdDbm9oX3dfM21PS2ZHV1ktaE1PQlBGMGZnSWlkTkpJbW02SDJEUnlINlRRSTNwUDg2SF9UcUtnMTVVUzBvUlFJRVBwQ2p3YXdWcHBmZEstS0tHaVJ1dw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-19T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_2e916ea6e5a79248559a9045",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "POLITICS: ‘ยศชนัน‘ นำประชุมศูนย์บัญชาการเหตุการณ์จังหวัดน่าน ร่วมผู้ว่า 17 จังหวัดภาคเหนือ สั่งรับมือฝน - มวลน้ำ ยกเหตุจังหวัดน่าน สะท้อนรัฐบาลมีเอกภาพในการจัดการภัยพิบัติ ชูบทเรียน หาดใหญ่ - น่าน วางระบบ Single Command สื่อสารทางเดียว ลดความสับสนของประชาชน เตือน อ.เวียงสา ยังรับมวลน้ำสมทบ พร้อมระดมอุปกรณ์เข้าฟื้นฟูอย่างต่อเนื่อง วันนี้ (20 ส.ค. 69) เวลา 18.00 น. ที่องค์การบริหารส่วนจังหวัด (อบจ.) น่าน นายยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) พร้อมด้วยนายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย นายธีรพัฒน์ คัชมาตย์ อธิบดีกรมป้องกันและบรรเทาสาธารณภัย (ปภ.) นายชัยณรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน รวมทั้งผู้ว่าราชการจังหวัด 17 จังหวัดภาคเหนือ และส่วนราชการ ร่วมประชุมศูนย์บัญชาการเหตุการณ์จังหวัดน่าน ติดตามสถานการณ์น้ำท่วม และการช่วยเหลือผู้ประสบภัยในจังหวัดน่าน ภายหลังการประชุม นายยศชนัน เปิดเผยว่า เมื่อสักครู่มีการประชุมร่วมกัน โดยเราได้โฟกัสที่จังหวัดน่านมา 2-3 วันแล้ว โดยเป็นจุดที่เกิดเหตุอุทกภัยใหญ่ - Facebook",
+      "summary": "POLITICS: ‘ยศชนัน‘ นำประชุมศูนย์บัญชาการเหตุการณ์จังหวัดน่าน ร่วมผู้ว่า 17 จังหวัดภาคเหนือ สั่งรับมือฝน - มวลน้ำ ยกเหตุจังหวัดน่าน สะท้อนรัฐบาลมีเอกภาพในการจัดการภัยพิบัติ ชูบทเรียน หาดใหญ่ - น่าน วางระบบ Single Command สื่อสารทางเดียว ลดความสับสนของประชาชน เตือน อ.เวียงสา ยังรับมวลน้ำสมทบ พร้อมระดมอุปกรณ์เข้าฟื้นฟูอย่างต่อเนื่อง วันนี้ (20 ส.ค. 69) เวลา 18.00 น. ที่องค์การบริหารส่วนจังหวัด (อบจ.) น่าน นายยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) พร้อมด้วยนายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย นายธีรพัฒน์ คัชมาตย์ ",
+      "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxPaTBFRHp1NmNYNG56ZkdtNTZfbnljMXJHNFNWYWZadG00NDhyWENoeTNRdUpMZlhEMXE3VnlVOGU4NnphREZNZzhSNHJlazhmb25WaG44aUlnWWdLYU53b1dIQ3QzLUJ3YWxMc1Frbmk4Ry1VcXlzaHBPMXk1Smc0V0RBUmE1RUlrMzJmdGdRV0lfQVg1NDV4ejhYUFZMREljcmdwQmZXNkNCazQxNXROSHQxY1pLM1BIZmMzZGxPLWpKV3VOVkgtTUoyeXk0RHFsVnExclR5X2dSekdLbk9vRmVobVNRa01HdWU1dzFGMnpZN2RCbktSLWpKWFNsX2doeC1QVFNZY1d0cmNoZl83VUM4dWtJVi1SNV9ZTl9aRDhDZ0ZDblVIMGY2c01SejFySTZIaGk3YmNYbi1CSmc2VjBSbjVsdjlrTXdZUEgxNmkyRG5yTTdvUm5uRGlieGpncHhrclJiVG44ZTlxWXkwOENlSDRJbElzd1NOcXlNVF9TdXdPZjU1dlRjUThCTkVvcUkwakQwRVJxa3o1dW9qVmVJSWNvUDV5b0o5X0tMeDB1VEpHN1MtQUpIMHQtb1JSNk0wSEY1S3BSX3lwWnNJMm9HQjhlNGJtbmhkM3pDdGNKNTRvNkZXUGN4SWtQN2dUbFhEaVVlTU0yUTlrVlVJd0xKNnpBdFVsTlFQUzR3V25QbWJHZUUzRUlvVm1vczdXVzFjazI4Sk4wT2M4cEJkMTdzdUZQVXBDbmtGSFJVdU5tWGVDNGQ5QldSVjN1VC1aY1ktRUpEVzZhVW83NzFMR1R6NTU2ZFo2eWJoMEZWenkwTk5xZWFKU2Z3YU54VXpGMUpLeVh0OGc3a3poQng2MEdrRHhrM0R2RElGdVF6MXpGVGY0WnBzNVl2dTBMa1NocGIzbTc0SkhFb3pta3dCRXdNNjBkUWZQVWRzbnA4ZHN5NldJWkhyTHkxcTFQM3VwRHF3YzBHZ2NTMnlITEFtQmhQUlZhM3VtaEI4ZTktSXVBQnVnLXNTaWtFNTRrT3FyQlU3UV9qUkQ2UW9Ja3VJV25XRzFCSHh4eGlFMjBVeVRndUNhZkRjZVc2S1BkeFB0czMyT2NUWWFhbkNhVGNMejIwaVNneFQwZzc3R254R3RBaXUtVUpnRGRrVkE4TEg3YlFOLUNNNGpOcU96ZWtqTkM1QlNqc3pNMWo3T0NwQzhzQQ?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-20T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_84c8f8aaf6a8afb5d0fcb5dc",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "UPDATE: ยศชนัน-ผู้ว่าฯ น่าน ย้ำมวลน้ำทะลักจ่อท่วมเขตเศรษฐกิจเมืองน่าน-ภูเพียง คืนนี้ เตือนอพยพด่วน พร้อมเริ่มฟื้นฟู อ.ปัว หลังน้ำลดพรุ่งนี้ วันนี้ (19 สิงหาคม) ที่จังหวัดน่าน ศ.ดร.ยศชนันท์ วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) พร้อมด้วย ชัยนรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน และหน่วยงานที่เกี่ยวข้อง ร่วมแถลงข่าวสรุปสถานการณ์อุทกภัยในพื้นที่จังหวัดน่าน พร้อมสั่งการรับมือมวลน้ำล้นตลิ่งเข้าสู่เขตเศรษฐกิจคืนนี้ และวางแผนเร่งฟื้นฟูพื้นที่ที่ระดับน้ำเริ่มลดลง ผู้ว่าราชการจังหวัดน่าน เปิดเผยว่า ฝนที่ตกหนักต่อเนื่องทำให้น้ำป่าไหลหลากและเกิดน้ำท่วมฉับพลันใน 4 อำเภอหลัก คือ อำเภอปัว ท่าวังผา สันติสุข และภูเพียง โดยขณะนี้ระดับน้ำในอำเภอปัวและท่าวังผาเริ่มลดลงแล้ว ในวันที่ 20 สิงหาคม จังหวัดร่วมกับกรมโยธาธิการและผังเมืองจะส่งเจ้าหน้าที่และเครื่องจักรกลเข้าทำความสะอาดและฟื้นฟูบ้านเรือนประชาชนทันที อย่างไรก็ตาม มวลน้ำได้ไหลลงสู่พื้นที่ตอนล่าง ล้นตลิ่งเข้าท่วม 5 ตำบลในอำเภอภูเพียง และกำลังเคลื่อนตัวเข้าสู่เขตเศรษฐกิจอำเภอเมืองน่าน คาด - Facebook",
+      "summary": "UPDATE: ยศชนัน-ผู้ว่าฯ น่าน ย้ำมวลน้ำทะลักจ่อท่วมเขตเศรษฐกิจเมืองน่าน-ภูเพียง คืนนี้ เตือนอพยพด่วน พร้อมเริ่มฟื้นฟู อ.ปัว หลังน้ำลดพรุ่งนี้ วันนี้ (19 สิงหาคม) ที่จังหวัดน่าน ศ.ดร.ยศชนันท์ วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) พร้อมด้วย ชัยนรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน และหน่วยงานที่เกี่ยวข้อง ร่วมแถลงข่าวสรุปสถานการณ์อุทกภัยในพื้นที่จังหวัดน่าน พร้อมสั่งการรับมือมวลน้ำล้นตลิ่งเข้าสู่เขตเศรษฐกิจคืนนี้ และวางแผนเร่งฟื้นฟูพื้นที่ที่ระดับน้ำเริ่มลดลง ผู้ว่าราชการจังหวัดน่าน เปิดเผยว่า ฝนที่ตกหนักต่อเนื่องทำให้น้ำป่าไหลหลากและเก",
+      "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxPV2kzemdKU3g1cmxUX0czNVg5UkMtQ0VnSjFLTnJJc3h0eDh2bVZ3NW9wZmR4a21TMk55TlVGVURoeWl6QjBHZU5Sa193OW1JMlF5VUF3NG53ZFljVUhNbmxQMTdpQURBelNwNFhIeFZiMHJOUkotN0VrOGdsYUlfT0Q5alVHajJLSVhHQ25yak5EZEQtaWlmSWcxTkZYLTE5dWpuckpNZmZ4VTRtQlY4RXlLZ21uUUZDNmw3UWk0ajA2R3RTQjdnM3dyaUZ0aW14UmVzTlM3MFF2dXp0UUZ4QTRaT3FPVk90SVVLeUswQ3FVTXZUdkNBSjlvQjI2UjRRV0xhc2liaUZVdTZHNEpvZ2c1dzVtUExTTjVTeWZwZENDOFYtakJtRTVvSWc4Ml9BX0NhazFjMDk5dWpPemJrZ2xpWEEwYUtUMExRN1Y1dm8yWXVIQXpSaHZkRmVIQnJrZTRsa3dCSWc5cXlaZjgxblBPX3h2cDlaQThIWWNhLWt5Nk9sRnZ0R1hXby0yNE5naDJLZTlZM0dkLUFhc19CNllNeHl1eF9aQ3BFdVZTYk9jZER5czVGLURMRWplZjRDd2pla1lRTDJlNWl3NlpMSDlDVTdWRlg1OFJIUk8ycTFHZ0xyci1GQUVzaTNlSWZfQWozV0dHdnlaYmx4YU81N3lKcjNoTnNKZjZKZEVEcGlaWUdqXzFPN1NrUDR2Z1VlcnZSejBhVzFzVU5XMUJvbXItRlhFa0lpWE81N3VpYzhCaWg3R2dqWGFSOWJ5SGstaVFQQVVWVWd5cW1hTGh5X3UtcUZJUGhCSTJGa25la1VpbUVoTWlCMzUzWjUxM2hqY0pTdlZBUjA0MVlIbVlzdDgzUm5KU3lmUnBWelA0b0kwVTd4U3hHV3o4S2ZhQXhvZnRoQjlTSHUteHJSRnZhdk9NaHhTUks0ZVVGTjM0VnhfQkgtdW5UQkZBNURVRUlmaXE1TjBfajE2TXhkSEswTXdqUnlRS1NteXVhdGt6YzlCdlJ3cHBOanFycHBoNGtVdVZsa2tncWFfVi1VQmJqRF8yaG8xNUV5T2JWYUpuNW1rNDdVZGlUSi1yd0hlWlQ5SFI4YURkWGJwYW5scjF2LWhVLVlaYzBSMjZIZm5SODRxZ2lxazJrcHJOWi1IMzk3bHJjQy1LbVc0OThmTHJfaWs3N2tEWTRNb1hlRFhsRGJXeU45a2M4WnZvUDhIelkyWGRvUEpUOWwzclRwaFJVRw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-19T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_369212900f33ce9c5987c7d5",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "POLITICS: ’เจเศรษฐ์’ ลงพื้นที่ติดตามสถานการณ์น้ำเขตเทศบาลเมืองน่าน กลางดึก ขณะที่ ระดับน้ำอยู่ที่ 8.5 เมตร คาดการณ์สถานการณ์น้ำจะลดลง แต่ยังคงเฝ้าระวังปริมาณน้ำจากฝนตกหนักที่อำเภอท่าวังผา - อำเภอปัว ย้ำ \"สายด่วน\" พร้อมให้ความช่วยเหลือชาวน่านตลอด 24 ชั่วโมง วันนี้ (20 ส.ค. 69) เวลา 01.20 น. นายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย พร้อมด้วย นายธีรพัฒน์ คัชมาตย์ อธิบดีกรมป้องกันและบรรเทาสาธารณภัย นายชัยนรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน นางเหมือนใจ วงศ์ใหญ่ นายกเหล่ากาชาดจังหวัดน่าน และประธานแม่บ้านมหาดไทยจังหวัดน่าน และนายนาคร ศิลาชัย ลงพื้นที่ติดตามสถานการณ์น้ำบริเวณสถานีวัดระดับน้ำ N1 เขตเทศบาลเมืองน่าน นายเจเศรษฐ์ กล่าวว่า สำหรับสถานการณ์น้ำในเวลานี้ ปริ่มระดับแนวคันกันน้ำ อยู่ที่ระดับ 8.5 เมตร ต่ำกว่าที่คาดการณ์ที่ระดับ 9.10 เมตร สำหรับในส่วนพนังกันน้ำที่ได้รับความเสียหาย ได้สั่งการอธิบดีกรมโยธาธิการและผังเมืองเร่งซ่อมแซม ซึ่งในระยะยาวจะต้องทำให้พนังกั้นน้ำมีประสิทธิภาพมากขึ้นเพื่อพี่น้องประชาชนชาวจังหวัดน่านไม่ต้องประสบกับสภาพปัญหาซ้ำเดิมทุกปี ขณะที่ นายชัยนรง - Facebook",
+      "summary": "POLITICS: ’เจเศรษฐ์’ ลงพื้นที่ติดตามสถานการณ์น้ำเขตเทศบาลเมืองน่าน กลางดึก ขณะที่ ระดับน้ำอยู่ที่ 8.5 เมตร คาดการณ์สถานการณ์น้ำจะลดลง แต่ยังคงเฝ้าระวังปริมาณน้ำจากฝนตกหนักที่อำเภอท่าวังผา - อำเภอปัว ย้ำ \"สายด่วน\" พร้อมให้ความช่วยเหลือชาวน่านตลอด 24 ชั่วโมง วันนี้ (20 ส.ค. 69) เวลา 01.20 น. นายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย พร้อมด้วย นายธีรพัฒน์ คัชมาตย์ อธิบดีกรมป้องกันและบรรเทาสาธารณภัย นายชัยนรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน นางเหมือนใจ วงศ์ใหญ่ นายกเหล่ากาชาดจังหวัดน่าน และประธานแม่บ้านมหาดไทยจังหวัดน่าน และนายนาคร ศิลาชัย ลงพื้นที่ติดตามสถานการณ์น้ำบริเวณสถานีวัดร",
+      "url": "https://news.google.com/rss/articles/CBMipgdBVV95cUxPdC13Tmdfd0JNWkFJdDhGT1NZOHVZSGF4dHpwV1VvLWllUm9SdFh3d2x6UFVKRUI2ZXRvRkdndGRfNXM3eDdRd2h6X2ZQT0JsQjlYSzg2Ni1JQzlTd3E2T3NDU2dQYzdfS1RPTFA3Q1ZiWXlfVWVNODJzODVtMlRIOWlvNHlrTzNMZkZnNnZ5TFB1MGQzZVV1eXFldC1YS1QtOG9USnVaTUpqd1ZYUW15M1REZl9YMGpydkZtcl80eDB2UGRZQ0RQVE9rSkVoNk55MkJ2Wi1IVmtrODU0dXU3VDVXdzVncVZ0Y2xHTmtDQlNYWVNJakt6UFQwdTQ2SUY4RUI4Zk9USVgxMDlCWlNpMFlJbG9oREZRMl9TWE5VNTFrc292M21pWXlKZlZfQlo4d1RpbEc2Rjc2NnJOMEY2dEdmLXRQQjJNZU93dVBSZF92NEFDRkhPRnppY0lvOU5qYzBTd0FaMUlDdWVISmpjVTRQWUEwN3FRMGtBTUpzY0o3WFRFU2RLT2RiMXoweXlHQ3AzbURtOTFXaWRGU2Z0enhJOTdFb1JVRHY1bW5PVFBRa0lRckRBTVVuRDBxU2w3UFFnSGdvWDJXSktYdS02MWd1UnptOTNQQkpRbE00WGJpWWFDN3hDUUlRQkdsYWc1MjRBaGRFZmU5cndYQ2xJVXBBSUNPbHJXSFd2S1EwM1NiRjhKOTBMcW1BZUR6R1pUSWltTGFub3dNWUo2d3lxLWRvcFhucVVGaUJsUU95X1g3M0owVFE4UEZFRGVRaDBDMmRDVTAtZGhOaUIxUEc1THdpM0tGSkFKSm44ZlJ3cGdmNzBDWkRnV1I2b3A3NUtCNGt6alZMd3Iza1U1QktkWkxSanRKeGVSZm5pZjFIaW51LUN5eWlaM0tjMGNHalhUb3JxSWp6aGxzclg1b0lQNGw4Z3Y4YWdjVzlYTmYtdlBtS2cxZXRhTlhyQ0RGZTYwMGxqVTI4TjlQdS1UUjhLYl8zQ2Y4bXJoQzluOUZUVzlwdHhHX3ZucTFrTGZXbTlNYjFpcXN5bnJIQlY2TVNSeE9GRDkybnJKMDNGY2FCMmxXNUtkbGRBdncyWXFnU3RnNWRWMV9KVW9YZWZ1bHVlUWhrbTkzSDBHZ1NONnRBZWRqREFWYU0wcGFLeXN2QWZRZnM2RXVzOF9ZbnhmbURaYXZrYi1SN1I4R2xVZ0sxRlMzSXRhVG1yckNiWTNPelI0TXl2YWhR?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-19T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_581a80496b5c427d4ace421f",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "POLITICS: ‘เจเศรษฐ์ - อรรษิษฐ์‘ ระดมเจ็ตสกี - เรือ - เฮลิคอปเตอร์ ช่วยน้ำท่วมน่าน เตือนมวลน้ำถึง อ.เมือง พรุ่งนี้ สั่งเตรียมพร้อมสูงสุด ย้ำ “ห้ามมีผู้เสียชีวิต” วันนี้ (19 ส.ค. 69) เวลา 09.45 น. นายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เป็นประธานประชุมกองอำนวยการป้องกันและบรรเทาสาธารณภัยกลาง เพื่อติดตามสถานการณ์และการให้ความช่วยเหลือภัยจากน้ำป่าไหลหลากพื้นที่จังหวัดน่าน และการเตรียมความพร้อมบริหารสถานการณ์อุทกภัย น้ำป่าไหลหลาก พื้นที่ภาคเหนือ โดยมี นายอรรษิษฐ์ สัมพันธรัตน์ ปลัดกระทรวงมหาดไทย นางสาวชัชดาพร บุญพีระณัช รองอธิบดีกรมป้องกันและบรรเทาสาธารณภัย นายชัยรัตน์ แก้วเพียงเพ็ญ รองอธิบดีกรมป้องกันและบรรเทาสาธารณภัย พร้อมด้วยเจ้าหน้าที่ป้องกันและบรรเทาสาธารณภัยพื้นที่จังหวัดน่าน รวมถึงหัวหน้า ปภ. และเจ้าหน้าที่ ปภ. พื้นที่ภาคเหนือ นายเจเศรษฐ์ ได้หารือร่วมกับรองผู้ว่าราชการจังหวัดน่าน และปลัดอำเภอปัว ผ่านระบบคอนเฟอเรนซ์ โดยกำชับเร่งเคลื่อนย้ายกลุ่มเปราะบาง และบริหารการรับเรื่องร้องขอความช่วยเหลือ พร้อมจัดเจ้าหน้าที่ลงไปช่วยเหลือกลุ่มเสี่ยงออกจากพื้นที่โดยด่วน โดยขอให้ติด - Facebook",
+      "summary": "POLITICS: ‘เจเศรษฐ์ - อรรษิษฐ์‘ ระดมเจ็ตสกี - เรือ - เฮลิคอปเตอร์ ช่วยน้ำท่วมน่าน เตือนมวลน้ำถึง อ.เมือง พรุ่งนี้ สั่งเตรียมพร้อมสูงสุด ย้ำ “ห้ามมีผู้เสียชีวิต” วันนี้ (19 ส.ค. 69) เวลา 09.45 น. นายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เป็นประธานประชุมกองอำนวยการป้องกันและบรรเทาสาธารณภัยกลาง เพื่อติดตามสถานการณ์และการให้ความช่วยเหลือภัยจากน้ำป่าไหลหลากพื้นที่จังหวัดน่าน และการเตรียมความพร้อมบริหารสถานการณ์อุทกภัย น้ำป่าไหลหลาก พื้นที่ภาคเหนือ โดยมี นายอรรษิษฐ์ สัมพันธรัตน์ ปลัดกระทรวงมหาดไทย นางสาวชัชดาพร บุญพีระณัช รองอธิบดีกรมป้องกันและบรรเทาสาธารณภัย นายชัยรัตน์ แก้วเพียงเพ็ญ ",
+      "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxQNEFtd1U1b3c0TGJ1aFNTc2FuMG0wOG42ZjJQeHZ0bjJnR1RsM2NfNzdFQWgzbEVQejlkWDc1QmJzcmcwQmlzdEdkZmZ3Y09NQ1BQTkZRRU1wdXZiZ1hLOXoxUFNsdFBLZnZSdmhQZmNrZWJMcnlkV2ZiUlVsSldpLTB2UXlFOW4zRnE1V3k4SDJ2VUY3MTIwWHdqZTNSd1N2TWY2MjJyQjBBeU9OamMzR3JXSHNoVXJBWU1ZUlhHZThhSlprLXVBT0ZXQlRFcXczTzREd1VSS2F3OFZkMDAzb1ZxVzM2amhRdlFlS3NLbHl0V1JOU2RWQy1sNVhBcUFrTTd1T3Nhd2MxNUlSNWdEd2hmM0o2MmhYV0NkYU94aUJWcWhfQm80R2lvT0FzLW1kQWstblVMU1NJSC1PdGJZZ3VkZ19SNjJqRklfclVnQXRRaUl2UVNLRnRqVTFTeDFYMzBYdkVhdVRLc2U4UFJFaXpqVjlBX1I3STRUMHZYTUtoalZhNGZfZmNuMW9ycXE5Zzg2NGM1TTIzUU11ZlQ2TmhQWHdvalZrMjVsdDZnVFV4VlZwWjQxTHhmc1FBRVdXbUQ5RFRsYThEd2daaU9fZUlEVTFBOS16NEdOb3YxWU14bWZrUTdHcW9ZWVdORkp1cUp1UFRBYm5KU2JuQXJvUFNZRXBnQ1BYSy15aVF0ams1QXk3eVdfdGlkNktKT2R2ZmVKNmJRdHV3RUo5enM0R2ZwdWlLM2YwOXgwWEFkdGJ1d1dzdFpIaHZRQ01vN1BiRnJwOTJEeDVydmtUQUlXQnBucEwtTHdFbVZCRVpIbkpEM3NHREl2bXZHbHQwamZwQmlKVVVyemNPbUlvYi05VGpIOE9CZGhuaXhzRDRiUTlMVTJGR1ZZVWF4NThGLVQ1M0RqNkVaWlU4OXVmR2Ryd2pMRHRjMHg5eVZWakZsVVhwVHNKQ1czNmhTLUlTNjN5MHhyUzlJdlUxcjdsWWFsM1pHN0FfLUNxOGlLcFFNVDAwTTF4dWw0Y3U1NkxLbEIyeWFzOUVkdUdORlJrcUJxTHlXb0ktem5iSGxOVEVoZnVadVNQdWFmZS02VnlDNDdwM1Y0MDRlOTFUOXBnemdrZ2tLT014cFhqZllCSzhpeGVIeUI3RXdPY2M1b24tdHFvYl9ialZvWUZMY3FpTWRqQVBqWk03OVhBSDg5Yl9oTTFZZw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-18T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_6e43ee9a677ef3411ee4a38c",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "FLOOD: รองนายกฯ 'ยศชนัน' นำทีม Big Cleaning เทศบาลเมืองน่าน หลังน้ำเริ่มลดลง นายกเทศมนตรีเมืองน่าน คาดกลับคืนสู่ปกติค่ำนี้ วันนี้ (21 ส.ค. 69) นายยศชนัน วงศ์สวัสดิ์ ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) ลงพื้นที่ ถ.สุมนเทวราช เทศบาลเมืองน่าน อ.เมือง จ.น่าน ร่วม Big Cleaning ทำความสะอาดถนนและพื้นที่หลังน้ำลด ร่วมกับนายชัยณรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน นายสุรพล เธียรสูตร นายกเทศมนตรีเมืองน่าน และหน่วยงานที่เกี่ยวข้อง ทั้ง อบจ.เทศบาล ทหาร กรมชลประทาน น้ำรถฉีดน้ำ และอุปกรณ์ทำความสะอาดมาระดมทำความสะอาดถนนสายหลักพื้นที่เขตเศรษฐกิจของเทศบาลเมืองน่าน รวมถึงทางเข้ากาดศรีคำ และตลาดตั้งจิตนุสรณ์ ที่น้ำเริ่มลดลงแล้ว นายสุรพล เธียรสูตร นายกเทศมนตรีเมืองน่าน กล่าวว่า ขณะนี้น้ำในแม่น้ำน่านลดต่ำกว่าตลิ่งอย่างต่อเนื่อง คาดว่าอีก 3 ชม.จะสามารถเปิดประตูระบายน้ำได้ ทำให้น้ำที่ท่วมอยู่ทุกพื้นที่จะเริ่มลดลง คาดว่าจะคืนสภาพปกติภายในค่ำวันนี้ ขอให้พี่น้องประชาชนเตรียมตัวทำความสะอาด เนื่องจากยังมีสภาพดินโคลน ให้นำน้ำท่วมที่เหลืออยู่ - Facebook",
+      "summary": "FLOOD: รองนายกฯ 'ยศชนัน' นำทีม Big Cleaning เทศบาลเมืองน่าน หลังน้ำเริ่มลดลง นายกเทศมนตรีเมืองน่าน คาดกลับคืนสู่ปกติค่ำนี้ วันนี้ (21 ส.ค. 69) นายยศชนัน วงศ์สวัสดิ์ ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) ลงพื้นที่ ถ.สุมนเทวราช เทศบาลเมืองน่าน อ.เมือง จ.น่าน ร่วม Big Cleaning ทำความสะอาดถนนและพื้นที่หลังน้ำลด ร่วมกับนายชัยณรงค์ วงศ์ใหญ่ ผู้ว่าราชการจังหวัดน่าน นายสุรพล เธียรสูตร นายกเทศมนตรีเมืองน่าน และหน่วยงานที่เกี่ยวข้อง ทั้ง อบจ.เทศบาล ทหาร กรมชลประทาน น้ำรถฉีดน้ำ และอุปกรณ์ทำความสะอาดมาระดมทำความสะอาดถนนสายหลักพื้นที่เขตเ",
+      "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPVDNSUW9Bem9qQ0l0dUNPRUYxbWZXNzk3MFZ3VlFkc0ZXMWc3MFk2Rm5JdVdzRDlzM3NVQmFyR0hCSTlZcFBCSjN1aE0yM1MxdHFGMEtpLU1MamdlX0hpanR5QmpLS2FqTnVITVFOWV9ybmJicEU5ODNWTndqWVpWV2JqbVFnMXFnU1BGamtvZGFmVzZCcmx0eVpsZVZDWnJaUHpsaGVMRnVBdTNpRVZYcjhqS0N1dWRVdVV1NmFrdkNvck9UaDJCZlgtX19sTTFjMmlZQXRnWHlVMXJ0SVc2bnR6N0FQSWp3V3ZsUm9BMGgxZWZyVnZ2RUdEbHlzNGtRNldJVFV4REJUd2E0eTFrdTNjMTlDYTBRS3VpNERrQm9VeWFua0ROejdQNDlHd2FWZXRCRV9WTUVaVzFxeDJMYlcyX1Zjd1RZMjB3N0d5dF9xX0V6Vi1PUDdZWDNXRGRseE45a3didGZZdFlDZmRDajhxNzdMa0diS3Z2UFJNMURTRjhpdVdhS2dsYzVsVjlmNjJET2tzak1OZ0V1dElLOVRTcElIZHVjbFFWOHNPeU5RNm0zRGEyTGpfTl91X2Jkb3ZrMTllNlpJRFJ4SmFuWGVZaENrckdoYm04bDJnd2JldGtBajJZdGFxcy1rLVdjN0hzNXBwOWJPeThwZDdkeTB1bjNVZkxEejB5cWNlbFh1LXpFWTVsZXpENlpmZlFTV2E3NmZXZFVCSWF4LUN2QzhnRng2YlNkSzlRcEt5T0hoY09tbFBZSHpMN3BrLXRPeWwzX0dwQ3Rlc3MwVWg5THhmQ1paZlJ1WlFqUzIteFFJQkpDX0tTMDh3cEE4ejM1R0otekZmbFZSRkVvZTkwaUFIeXRCWFRHZHV3MkZ1SUxJUXljTW1HaHdYMXpxcWpRTWtTSzY3bGYxaDVVUVBmWVNpdWd6blRTYVJyUHFJVFFOX19tb2ttZzRSRlNIcmxpQ3g2cVdVZVMydks0dXZvWC1LemRmakhUUmJOOS1sRGRqTVAzMm1ZMlZoZm9OUl9FaFUteFhOYU91YmlOS1ZiNG8xR0JlTFVuc1phZEFMYjhCdw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-20T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_63a64faa15bfcb38a110c2b3",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "จ.น่าน ยกระดับสินค้าเกษตรปลอดภัย ดันนวัตกรรมเพิ่มมูลค่า อาหารสุขภาพ - แนวหน้า",
+      "summary": "จ.น่าน ยกระดับสินค้าเกษตรปลอดภัย ดันนวัตกรรมเพิ่มมูลค่า อาหารสุขภาพ แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XLS1HQlNIa19WbmVSTEtWTlJuQlQ0VHlhNDE2WjJnVTZ2NGFaU0x2dXdDblhKUE9Sc3AyanJPNlE3bER0Ri1WaFdGM0xmbDdVZVBhRTF0a2hnZw?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-18T23:04:13.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    },
+    {
+      "id": "nan_news_d46ec9dcbc0ba5939a001cc7",
+      "province_slug": "nan",
+      "source_id": "nan_news_rss",
+      "title": "ศธภ.16 ผู้ตรวจราชการกระทรวงศึกษาธิการ ลงพื้นที่จังหวัดน่าน ติดตามการขับเคลื่อนนโยบายการศึกษา ประจำปีงบประมาณ พ.ศ. 2569 รอบที่ 2 - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "ศธภ.16 ผู้ตรวจราชการกระทรวงศึกษาธิการ ลงพื้นที่จังหวัดน่าน ติดตามการขับเคลื่อนนโยบายการศึกษา ประจำปีงบประมาณ พ.ศ. 2569 รอบที่ 2 สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNWThUNU5ud3dmWUlLbWxxZXoxUmxVYTdBaTg4R2UydC1JNnhYWGRxQ19Hdl93U2lvLVNLd1FBNFhDQXViUnFhOEFOV2xPdllrWWllQlZra2ZPMHFZR1p0NXk1WW9XS1hTUXd4SG4tVUd4aHh6dGo0SjFxaXNTTXRCWWN0NFBTYVdhc2RsbnZGQU1qdTFIWm4xOE5qaHZuR2FfSXVzaF9kY3hyZGVYX0FtbmZzdlBmUFQ2NGpVTFdjQ1BQbk9yUFNuZkhWbl9wMWM0Z1FNRDhtY2VEVjRJemdxUWlabnVxcUpORFo1SnBmWjlWX2VXN280cF9ZUmRDZ3l0THNxUktqUWNKekF3VVFCTlBpa2RwdEM4cDZ0ZVRGWWdEVVdjMS15elg5SzU1SnM1VlJpQV9BY2FIa1VQ?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-08-31T07:00:00.000Z",
+      "tags": [
+        "น่าน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-27T15:02:48.437Z"
+    }
+  ]
+}

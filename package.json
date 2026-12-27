@@ -1,0 +1,36 @@
+{
+  "name": "nan-gov-data-hub",
+  "version": "2.0.0",
+  "description": "AI-ready Thai Open Government Data Hub (Nan Province pilot, architected for all 77 provinces) with Remote MCP, REST API/OpenAPI, Web Dashboard, CLI, and Python SDK",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "sync": "node scripts/sync.mjs",
+    "mcp:stdio": "node cli/mcp-stdio.mjs",
+    "cli": "node cli/govdata.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase": "13.5.0-eap-sql.75952e77f",
+    "google-auth-library": "^9.15.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

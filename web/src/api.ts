@@ -1,0 +1,181 @@
+export interface HubStats {
+  province: string;
+  provinces_total: number;
+  provinces_active: number;
+  sources_count: number;
+  datasets_count: number;
+  resources_count: number;
+  tabular_records_count: number;
+  env_readings_count: number;
+  news_count: number;
+  last_synced_at: string | null;
+}
+
+export interface ProvinceItem {
+  slug: string;
+  code: string;
+  name_th: string;
+  name_en: string;
+  region: string;
+  gdcatalog_url: string | null;
+  district_count: number;
+  is_active: boolean;
+}
+
+export interface DataSourceItem {
+  id: string;
+  province_slug: string;
+  name: string;
+  agency: string;
+  source_type: string;
+  base_url: string;
+  sync_interval_minutes: number;
+  is_enabled: boolean;
+  last_synced_at: string | null;
+  last_status: string;
+  record_count: number;
+}
+
+export interface DatasetItem {
+  id: string;
+  external_id: string;
+  province_slug: string;
+  source_id: string;
+  title: string;
+  description: string;
+  organization: string;
+  category: string;
+  tags: string[];
+  formats: string[];
+  license: string;
+  update_frequency: string;
+  source_url: string;
+  source_modified_at: string | null;
+  fetched_at: string;
+  updated_at: string;
+  score?: number;
+}
+
+export interface DatasetResource {
+  id: string;
+  dataset_id: string;
+  name: string;
+  format: string;
+  url: string;
+  size_bytes: number | null;
+  row_count: number | null;
+  columns: string[];
+  extracted_text: string;
+}
+
+export interface TabularRecord {
+  id: number;
+  dataset_id?: string;
+  row_index: number;
+  record_data: Record<string, unknown>;
+  row_text: string;
+}
+
+export interface EnvReading {
+  id: string;
+  province_slug: string;
+  source_id: string;
+  metric_type: 'air_quality' | 'air_quality_model' | 'water_level' | 'rainfall' | 'weather';
+  station_id: string;
+  station_name: string;
+  district: string;
+  primary_value: number | null;
+  primary_unit: string;
+  status_label: string;
+  metrics: Record<string, unknown>;
+  observed_at: string | null;
+}
+
+export interface NewsItem {
+  id: string;
+  title: string;
+  summary: string;
+  url: string;
+  agency: string;
+  published_at: string | null;
+  tags: string[];
+}
+
+export interface SyncRunItem {
+  id: number;
+  province_slug: string;
+  trigger_type: string;
+  status: string;
+  items_checked: number;
+  items_inserted: number;
+  items_updated: number;
+  items_skipped: number;
+  error_message: string | null;
+  started_at: string;
+  finished_at: string | null;
+}
+
+async function getJson<T>(url: string): Promise<T> {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json() as Promise<T>;
+}
+
+export const api = {
+  stats: (province = 'nan') => getJson<HubStats>(`/api/v1/stats?province=${encodeURIComponent(province)}`),
+  provinces: () => getJson<{ items: ProvinceItem[] }>('/api/v1/provinces'),
+  sources: (province = 'nan') => getJson<{ items: DataSourceItem[] }>(`/api/v1/sources?province=${encodeURIComponent(province)}`),
+  datasets: (params: { province?: string; q?: string; category?: string; format?: string; limit?: number; offset?: number }) => {
+    const sp = new URLSearchParams();
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== undefined && v !== '' && v !== 'all') sp.set(k, String(v));
+    });
+    return getJson<{ items: DatasetItem[]; total: number; limit: number; offset: number }>(`/api/v1/datasets?${sp}`);
+  },
+  datasetDetail: (id: string) =>
+    getJson<{ dataset: DatasetItem; resources: DatasetResource[]; sample_records: TabularRecord[] }>(
+      `/api/v1/datasets/${encodeURIComponent(id)}`
+    ),
+  datasetRecords: (id: string, q = '', limit = 50) =>
+    getJson<{ items: TabularRecord[]; total: number }>(
+      `/api/v1/datasets/${encodeURIComponent(id)}/records?q=${encodeURIComponent(q)}&limit=${limit}`
+    ),
+  search: (q: string, province = 'nan', type = 'all', limit = 12) =>
+    getJson<{ query: string; datasets: DatasetItem[]; news: NewsItem[]; tabular_records: TabularRecord[] }>(
+      `/api/v1/search?q=${encodeURIComponent(q)}&province=${encodeURIComponent(province)}&type=${encodeURIComponent(type)}&limit=${limit}`
+    ),
+  environment: (province = 'nan', type = 'all', live = false) =>
+    getJson<{ items: EnvReading[]; source: string; count: number }>(
+      `/api/v1/environment?province=${encodeURIComponent(province)}&type=${encodeURIComponent(type)}&live=${live}`
+    ),
+  news: (province = 'nan', q = '', limit = 20) =>
+    getJson<{ items: NewsItem[]; count: number }>(
+      `/api/v1/news?province=${encodeURIComponent(province)}&q=${encodeURIComponent(q)}&limit=${limit}`
+    ),
+  syncRuns: (province = 'nan') =>
+    getJson<{ items: SyncRunItem[] }>(`/api/v1/sync/runs?province=${encodeURIComponent(province)}&limit=15`),
+};
+
+export const CATEGORY_LABELS: Record<string, string> = {
+  all: 'ทุกหมวดหมู่',
+  agriculture: 'เกษตรและปศุสัตว์',
+  environment: 'สิ่งแวดล้อมและพลังงาน',
+  health: 'สาธารณสุข',
+  demographics: 'ประชากรและปกครอง',
+  tourism: 'ท่องเที่ยวและวัฒนธรรม',
+  economy: 'เศรษฐกิจและการคลัง',
+  education: 'การศึกษา',
+  infrastructure: 'คมนาคมและโครงสร้างพื้นฐาน',
+  general: 'ทั่วไป',
+};
+
+export function formatThaiDateTime(iso: string | null | undefined): string {
+  if (!iso) return '—';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '—';
+  return d.toLocaleString('th-TH', {
+    dateStyle: 'medium',
+    timeStyle: 'short',
+    timeZone: 'Asia/Bangkok',
+  });
+}

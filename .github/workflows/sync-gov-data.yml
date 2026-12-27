@@ -1,0 +1,68 @@
+name: Sync Thai Gov Data Hub
+
+on:
+  schedule:
+    # Run every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      province:
+        description: 'Province slug to sync (default: nan)'
+        required: false
+        default: 'nan'
+      source:
+        description: 'Source group (all, ckan, env, news, geo)'
+        required: false
+        default: 'all'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --omit=dev
+
+      - name: Trigger live API incremental sync (if configured)
+        env:
+          GOVDATA_API_URL: ${{ secrets.GOVDATA_API_URL }}
+          SYNC_API_SECRET: ${{ secrets.SYNC_API_SECRET }}
+          PROVINCE: ${{ github.event.inputs.province || 'nan' }}
+          SOURCE: ${{ github.event.inputs.source || 'all' }}
+        run: |
+          if [ -n "$GOVDATA_API_URL" ] && [ -n "$SYNC_API_SECRET" ]; then
+            echo "Triggering live sync at $GOVDATA_API_URL"
+            curl -sf -X POST "${GOVDATA_API_URL%/}/api/v1/sync/trigger" \
+              -H "Content-Type: application/json" \
+              -H "X-Sync-Secret: ${SYNC_API_SECRET}" \
+              -d "{\"province\":\"${PROVINCE}\",\"source\":\"${SOURCE}\"}"
+          else
+            echo "GOVDATA_API_URL / SYNC_API_SECRET not set — skipping live webhook trigger."
+          fi
+
+      - name: Export fresh snapshot JSON
+        env:
+          PROVINCE: ${{ github.event.inputs.province || 'nan' }}
+          SOURCE: ${{ github.event.inputs.source || 'all' }}
+        run: node scripts/sync.mjs --province "$PROVINCE" --source "$SOURCE" --export-snapshot --snapshot-only
+
+      - name: Commit updated snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain data/snapshots/)" ]; then
+            git add data/snapshots/
+            git commit -m "chore(data): auto-sync ${{ github.event.inputs.province || 'nan' }} gov data snapshot"
+            git push
+          else
+            echo "No snapshot changes."
+          fi
