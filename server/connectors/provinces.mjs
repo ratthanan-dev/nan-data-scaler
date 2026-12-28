@@ -1,9 +1,11 @@
 /**
- * Thai Province Registry — Wave 1 active: 9 Upper North provinces (ภาคเหนือตอนบน).
- * Wave 2 planned: 8 Lower North provinces + Bangkok (flip `is_active: true` to enable).
+ * Thai Province Registry
+ * - Wave 1 (Active): 9 Upper North provinces (ภาคเหนือตอนบน)
+ * - Wave 2 (Active): 8 Lower North provinces (ภาคเหนือตอนล่าง) + Bangkok (กรุงเทพมหานคร) — 18 active total
+ * - Wave 3 (Planned): Regional hubs across Northeast, East, and South toward all 77 provinces
  */
 export const PROVINCES = [
-  // ==================== Wave 1: Upper North (Active) ====================
+  // ==================== Wave 1: Upper North (Active — 9) ====================
   {
     slug: 'nan',
     code: '55',
@@ -131,7 +133,7 @@ export const PROVINCES = [
     is_active: true,
   },
 
-  // ==================== Wave 2: Lower North & Bangkok (Planned) ====================
+  // ==================== Wave 2: Lower North (8) & Bangkok (1) (Active — 9) ====================
   {
     slug: 'phitsanulok',
     code: '65',
@@ -144,7 +146,7 @@ export const PROVINCES = [
     longitude: 100.2659,
     bbox: [16.4, 17.75, 99.85, 101.1],
     district_count: 9,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'sukhothai',
@@ -158,7 +160,7 @@ export const PROVINCES = [
     longitude: 99.8264,
     bbox: [16.75, 17.85, 99.35, 100.1],
     district_count: 9,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'tak',
@@ -172,7 +174,7 @@ export const PROVINCES = [
     longitude: 99.1258,
     bbox: [15.18, 17.8, 97.9, 99.5],
     district_count: 9,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'phetchabun',
@@ -186,7 +188,7 @@ export const PROVINCES = [
     longitude: 101.1592,
     bbox: [15.32, 17.25, 100.6, 101.65],
     district_count: 11,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'nakhonsawan',
@@ -200,7 +202,7 @@ export const PROVINCES = [
     longitude: 100.1372,
     bbox: [15.05, 16.3, 99.2, 100.75],
     district_count: 15,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'kamphaengphet',
@@ -214,7 +216,7 @@ export const PROVINCES = [
     longitude: 99.5227,
     bbox: [15.85, 16.95, 98.95, 100.05],
     district_count: 11,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'phichit',
@@ -228,7 +230,7 @@ export const PROVINCES = [
     longitude: 100.3488,
     bbox: [15.9, 16.7, 99.95, 100.75],
     district_count: 12,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'uthaithani',
@@ -242,7 +244,7 @@ export const PROVINCES = [
     longitude: 100.0246,
     bbox: [14.95, 15.82, 99.05, 100.15],
     district_count: 8,
-    is_active: false,
+    is_active: true,
   },
   {
     slug: 'bangkok',
@@ -256,8 +258,92 @@ export const PROVINCES = [
     longitude: 100.5018,
     bbox: [13.49, 13.96, 100.32, 100.94],
     district_count: 50,
+    is_active: true,
+  },
+
+  // ==================== Wave 3: Regional Hubs Nationwide (Planned — 5) ====================
+  {
+    slug: 'khonkaen',
+    code: '40',
+    name_th: 'ขอนแก่น',
+    name_en: 'Khon Kaen',
+    region: 'ภาคตะวันออกเฉียงเหนือ',
+    subregion: 'อีสานตอนกลาง',
+    gdcatalog_url: 'https://khonkaen.gdcatalog.go.th',
+    latitude: 16.4419,
+    longitude: 102.8359,
+    bbox: [15.6, 17.1, 101.7, 103.2],
+    district_count: 26,
     is_active: false,
   },
+  {
+    slug: 'nakhonratchasima',
+    code: '30',
+    name_th: 'นครราชสีมา',
+    name_en: 'Nakhon Ratchasima',
+    region: 'ภาคตะวันออกเฉียงเหนือ',
+    subregion: 'อีสานตอนล่าง',
+    gdcatalog_url: 'https://nakhonratchasima.gdcatalog.go.th',
+    latitude: 14.9799,
+    longitude: 102.0978,
+    bbox: [14.1, 15.8, 101.2, 103.0],
+    district_count: 32,
+    is_active: false,
+  },
+  {
+    slug: 'chonburi',
+    code: '20',
+    name_th: 'ชลบุรี',
+    name_en: 'Chonburi',
+    region: 'ภาคตะวันออก',
+    subregion: 'EEC / ภาคตะวันออก',
+    gdcatalog_url: 'https://chonburi.gdcatalog.go.th',
+    latitude: 13.3611,
+    longitude: 100.9847,
+    bbox: [12.5, 13.6, 100.7, 101.7],
+    district_count: 11,
+    is_active: false,
+  },
+  {
+    slug: 'phuket',
+    code: '83',
+    name_th: 'ภูเก็ต',
+    name_en: 'Phuket',
+    region: 'ภาคใต้',
+    subregion: 'อันดามัน',
+    gdcatalog_url: 'https://phuket.gdcatalog.go.th',
+    latitude: 7.8804,
+    longitude: 98.3923,
+    bbox: [7.74, 8.2, 98.25, 98.48],
+    district_count: 3,
+    is_active: false,
+  },
+  {
+    slug: 'songkhla',
+    code: '90',
+    name_th: 'สงขลา',
+    name_en: 'Songkhla',
+    region: 'ภาคใต้',
+    subregion: 'ภาคใต้ตอนล่าง',
+    gdcatalog_url: 'https://songkhla.gdcatalog.go.th',
+    latitude: 7.1897,
+    longitude: 100.5951,
+    bbox: [6.28, 7.95, 100.0, 101.1],
+    district_count: 16,
+    is_active: false,
+  },
+];
+
+export const WAVE2_SLUGS = [
+  'phitsanulok',
+  'sukhothai',
+  'tak',
+  'phetchabun',
+  'nakhonsawan',
+  'kamphaengphet',
+  'phichit',
+  'uthaithani',
+  'bangkok',
 ];
 
 export function getProvince(slug = 'nan') {
@@ -293,12 +379,12 @@ export function getProvinceDbRows() {
 export function buildDefaultSources(provinceSlug = 'nan') {
   const p = getProvince(provinceSlug);
   const nameTh = p.name_th;
-  return [
+  const list = [
     {
       id: `${p.slug}_gdcatalog`,
       province_slug: p.slug,
-      name: `บัญชีข้อมูลภาครัฐจังหวัด${nameTh} (GD Catalog)`,
-      agency: `สำนักงานสถิติจังหวัด${nameTh} / สสช.`,
+      name: `บัญชีข้อมูลภาครัฐ${p.slug === 'bangkok' ? '' : 'จังหวัด'}${nameTh} (GD Catalog)`,
+      agency: p.slug === 'bangkok' ? 'กรุงเทพมหานคร (BMA Open Data)' : `สำนักงานสถิติจังหวัด${nameTh} / สสช.`,
       source_type: 'ckan_api',
       base_url: `${p.gdcatalog_url}/api/3/action/package_search`,
       sync_interval_minutes: 360,
@@ -337,7 +423,7 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_thaiwater_level`,
       province_slug: p.slug,
-      name: `ระดับน้ำท่าและสถานการณ์น้ำจังหวัด${nameTh} (ThaiWater)`,
+      name: `ระดับน้ำท่าและสถานการณ์น้ำ${p.slug === 'bangkok' ? '' : 'จังหวัด'}${nameTh} (ThaiWater)`,
       agency: 'สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)',
       source_type: 'realtime_api',
       base_url: 'https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load',
@@ -347,7 +433,7 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_thaiwater_rain`,
       province_slug: p.slug,
-      name: `ปริมาณฝนสะสม 24 ชม. จังหวัด${nameTh} (ThaiWater)`,
+      name: `ปริมาณฝนสะสม 24 ชม. ${p.slug === 'bangkok' ? '' : 'จังหวัด'}${nameTh} (ThaiWater)`,
       agency: 'สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)',
       source_type: 'realtime_api',
       base_url: 'https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h',
@@ -357,7 +443,7 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_thaiwater_dam`,
       province_slug: p.slug,
-      name: `ปริมาณน้ำเขื่อนหลักจังหวัด${nameTh} (ThaiWater)`,
+      name: `ปริมาณน้ำเขื่อนหลัก${p.slug === 'bangkok' ? '' : 'จังหวัด'}${nameTh} (ThaiWater)`,
       agency: 'สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)',
       source_type: 'realtime_api',
       base_url: 'https://api-v3.thaiwater.net/api/v1/thaiwater30/public/thailand_main_dam',
@@ -377,7 +463,7 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_tmd_weather`,
       province_slug: p.slug,
-      name: `รายงานอากาศวันนี้จังหวัด${nameTh} (TMD)`,
+      name: `รายงานอากาศวันนี้${p.slug === 'bangkok' ? '' : 'จังหวัด'}${nameTh} (TMD)`,
       agency: 'กรมอุตุนิยมวิทยา (TMD)',
       source_type: 'realtime_api',
       base_url: 'https://data.tmd.go.th/api/WeatherToday/V2/',
@@ -387,8 +473,8 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_news_rss`,
       province_slug: p.slug,
-      name: `ข่าวประกาศและภารกิจราชการจังหวัด${nameTh} (RSS)`,
-      agency: `สำนักงานประชาสัมพันธ์ / รวมข่าวราชการจังหวัด${nameTh}`,
+      name: `ข่าวประกาศและภารกิจราชการ${p.slug === 'bangkok' ? '' : 'จังหวัด'}${nameTh} (RSS)`,
+      agency: `สำนักงานประชาสัมพันธ์ / รวมข่าวราชการ${nameTh}`,
       source_type: 'news_rss',
       base_url: 'https://news.google.com/rss/search',
       sync_interval_minutes: 180,
@@ -397,7 +483,10 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_civic_geo`,
       province_slug: p.slug,
-      name: `ข้อมูลโครงสร้างอำเภอและรหัสกรมการปกครองจังหวัด${nameTh}`,
+      name:
+        p.slug === 'bangkok'
+          ? 'ข้อมูลโครงสร้าง 50 เขตกรุงเทพมหานคร (รหัส DOPA)'
+          : `ข้อมูลโครงสร้างอำเภอและรหัสกรมการปกครองจังหวัด${nameTh}`,
       agency: 'กรมการปกครอง (DOPA) / ข้อมูลอ้างอิงกลาง',
       source_type: 'reference_table',
       base_url: 'https://stat.bora.dopa.go.th/',
@@ -415,4 +504,19 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       is_enabled: false,
     },
   ];
+
+  if (p.slug === 'bangkok') {
+    list.push({
+      id: 'bangkok_traffy_fondue',
+      province_slug: 'bangkok',
+      name: 'ข้อมูลรับแจ้งปัญหาเมือง กทม. แบบเรียลไทม์ (Traffy Fondue)',
+      agency: 'กรุงเทพมหานคร (กทม.) / สวทช. (NECTEC)',
+      source_type: 'realtime_api',
+      base_url: 'https://publicapi.traffy.in.th/share/teamchadchart/search',
+      sync_interval_minutes: 60,
+      is_enabled: true,
+    });
+  }
+
+  return list;
 }

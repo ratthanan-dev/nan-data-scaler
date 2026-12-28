@@ -3,9 +3,9 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
     openapi: '3.1.0',
     info: {
       title: 'Thai Open Government Data Hub API',
-      version: '2.1.0',
+      version: '2.2.0',
       description:
-        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (เฟส 1: ภาคเหนือตอนบน 9 จังหวัด — น่าน, เชียงใหม่, เชียงราย, ลำปาง, ลำพูน, แพร่, พะเยา, แม่ฮ่องสอน, อุตรดิตถ์ พร้อมขยายครบ 77 จังหวัด) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
+        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (เฟส 1–2: 18 จังหวัด — ภาคเหนือครบทั้ง 17 จังหวัด + กรุงเทพมหานคร พร้อมขยายสู่ 77 จังหวัด) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
     servers: [{ url: origin, description: 'Active Hub Server' }],
     paths: {
@@ -150,7 +150,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>API Docs — ศูนย์ข้อมูลเปิดภาครัฐไทย (ภาคเหนือ 9 จังหวัด)</title>
+  <title>API Docs — ศูนย์ข้อมูลเปิดภาครัฐไทย (18 จังหวัด)</title>
   <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5.18.2/swagger-ui.css" />
   <style>
     body { margin: 0; background: #F7F6F2; font-family: system-ui, sans-serif; }
@@ -161,7 +161,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 </head>
 <body>
   <div class="top-bar">
-    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v2.1)</strong>
+    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v2.2 · 18 จังหวัด)</strong>
     <div class="top-bar-links"><a href="${origin}/llms.txt">llms.txt</a> · <a href="${origin}/openapi.json">openapi.json</a> · <a href="${origin}/">กลับหน้าหลัก</a></div>
   </div>
   <div id="swagger-ui"></div>
@@ -174,20 +174,19 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 }
 
 export function buildLlmsTxt(origin = 'http://localhost:8080') {
-  return `# Thai Open Government Data Hub — Upper North Wave 1 (9 Provinces)
+  return `# Thai Open Government Data Hub — Wave 1 & 2 (18 Provinces Live)
 
-> Unified, auto-updating Thai government open data hub covering 9 Upper North provinces (scaling toward all 77 provinces of Thailand).
+> Unified, auto-updating Thai government open data hub covering all 17 Northern provinces + Bangkok (18 active provinces, scaling toward all 77 provinces of Thailand).
 
-## Active Provinces (Wave 1: Upper North)
-- nan (น่าน, 55)
-- chiangmai (เชียงใหม่, 50)
-- chiangrai (เชียงราย, 57)
-- lampang (ลำปาง, 52)
-- lamphun (ลำพูน, 51)
-- phrae (แพร่, 54)
-- phayao (พะเยา, 56)
-- maehongson (แม่ฮ่องสอน, 58)
-- uttaradit (อุตรดิตถ์, 53)
+## Active Provinces (18 Live)
+### Upper North (9)
+- nan (น่าน, 55), chiangmai (เชียงใหม่, 50), chiangrai (เชียงราย, 57), lampang (ลำปาง, 52), lamphun (ลำพูน, 51), phrae (แพร่, 54), phayao (พะเยา, 56), maehongson (แม่ฮ่องสอน, 58), uttaradit (อุตรดิตถ์, 53)
+
+### Lower North (8)
+- phitsanulok (พิษณุโลก, 65), sukhothai (สุโขทัย, 64), tak (ตาก, 63), phetchabun (เพชรบูรณ์, 67), nakhonsawan (นครสวรรค์, 60), kamphaengphet (กำแพงเพชร, 62), phichit (พิจิตร, 66), uthaithani (อุทัยธานี, 61)
+
+### Central / Capital (1)
+- bangkok (กรุงเทพมหานคร, 10) — includes 50 DOPA districts, live Traffy Fondue civic reports, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
 
 ## AI Agent Integration Endpoints
 - Remote MCP Server (Streamable HTTP): ${origin}/mcp
@@ -197,11 +196,11 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - Base REST API v1: ${origin}/api/v1
 
 ## Key Endpoints
-- GET ${origin}/api/v1/stats?province=all — Summary counts across all active provinces (or pass specific slug)
+- GET ${origin}/api/v1/stats?province=all — Summary counts across all 18 active provinces (or pass specific slug)
 - GET ${origin}/api/v1/search?q=<keyword>&province=all — Hybrid keyword + vector search across datasets, news, and hydrated CSV/XLSX/JSON rows
 - GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog
 - GET ${origin}/api/v1/datasets/<id> — Full metadata, downloadable resource links, and sample tabular rows
-- GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows
+- GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows (e.g. nan:ref:dopa_districts_55, bangkok:ref:dopa_districts_50, bangkok:traffy:live_reports)
 - GET ${origin}/api/v1/environment?province=all&type=all — Latest PM2.5 (Air4Thai & Open-Meteo), water levels/rainfall/dams (ThaiWater), 24h wildfire hotspots (NASA FIRMS VIIRS), and weather (TMD)
 - GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements & news
 

@@ -14,20 +14,20 @@ import {
 } from './lib/db.mjs';
 
 const PROVINCE_DESC =
-  'slug จังหวัด: all (ทุกจังหวัดภาคเหนือที่เปิดใช้งาน), nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit';
+  'slug จังหวัด: all (ทุกจังหวัดที่เปิดใช้งาน 18 จังหวัด), ภาคเหนือ 17 จังหวัด (nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit, phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani) และ bangkok';
 
 export function createGovDataMcpServer() {
   const server = new McpServer({
     name: 'thai-gov-data-hub',
-    version: '2.1.0',
+    version: '2.2.0',
   });
 
   // 1. Unified hybrid search
   server.tool(
     'search_gov_data',
-    'ค้นหาข้อมูลเปิดภาครัฐไทย (ภาคเหนือตอนบน 9 จังหวัด ขยายสู่ 77 จังหวัด) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid (คำสำคัญ + Vector Embedding) พร้อมลิงก์แหล่งอ้างอิงและวันที่อัปเดต',
+    'ค้นหาข้อมูลเปิดภาครัฐไทย (18 จังหวัด: ภาคเหนือครบ 17 จังหวัด + กรุงเทพมหานคร ขยายสู่ 77 จังหวัด) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid พร้อมลิงก์แหล่งอ้างอิง',
     {
-      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, ปัว, เชียงใหม่, PM2.5, เขื่อนสิริกิติ์'),
+      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, ปัว, เชียงใหม่, พิษณุโลก, กทม, Traffy, PM2.5, เขื่อนภูมิพล'),
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure'),
       type: z.enum(['all', 'datasets', 'news', 'tabular']).optional().default('all'),

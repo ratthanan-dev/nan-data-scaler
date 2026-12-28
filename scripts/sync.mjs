@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   PROVINCES,
+  WAVE2_SLUGS,
   getActiveProvinces,
   getNorthActiveProvinces,
   getProvinceDbRows,
@@ -17,6 +18,7 @@ import { fetchCkanDatasets } from '../server/connectors/ckan.mjs';
 import { fetchEnvironmentReadingsBatch } from '../server/connectors/environment.mjs';
 import { fetchProvincialNews } from '../server/connectors/news.mjs';
 import { buildNanReferenceData } from '../server/connectors/nan_geo.mjs';
+import { buildBangkokCivicData } from '../server/connectors/bangkok_civic.mjs';
 
 const args = process.argv.slice(2);
 function getFlag(name, fallback = '') {
@@ -35,6 +37,7 @@ const defaultHydrateLimit = hydrateLimitFlag > 0 ? hydrateLimitFlag : isFull ? 1
 
 function resolveTargetSlugs(raw) {
   if (raw === 'north') return getNorthActiveProvinces().map((p) => p.slug);
+  if (raw === 'wave2') return [...WAVE2_SLUGS];
   if (raw === 'active' || raw === 'all') return getActiveProvinces().map((p) => p.slug);
   const validSet = new Set(PROVINCES.map((p) => p.slug));
   const parts = raw
@@ -131,7 +134,7 @@ async function main() {
     const pErrors = perProvinceErrors.get(province);
     const snap = snapshotByProvince.get(province);
 
-    // 3a. Administrative reference dataset (Nan 15 DOPA districts)
+    // 3a. Administrative reference & civic datasets (Nan 15 DOPA districts / Bangkok 50 districts + Traffy Fondue)
     if (province === 'nan' && (sourceFilter === 'all' || sourceFilter === 'geo')) {
       try {
         console.log('[sync][nan] Building Nan 15 DOPA districts reference table...');
@@ -152,6 +155,38 @@ async function main() {
       } catch (err) {
         pErrors.push(`nan_civic_geo: ${err.message}`);
         globalErrors.push(`nan_civic_geo: ${err.message}`);
+      }
+    }
+
+    if (province === 'bangkok' && (sourceFilter === 'all' || sourceFilter === 'geo' || sourceFilter === 'traffy')) {
+      try {
+        console.log('[sync][bangkok] Building Bangkok 50 districts + Traffy Fondue live civic reports...');
+        const bkk = await buildBangkokCivicData();
+        pStats.checked += bkk.datasets.length;
+        pStats.inserted += bkk.datasets.length;
+        totalStats.checked += bkk.datasets.length;
+        totalStats.inserted += bkk.datasets.length;
+        for (const [k, v] of Object.entries(bkk.sourceResults)) {
+          pStatus.set(k, v);
+          if (!v.ok) {
+            pErrors.push(`${k}: ${v.error}`);
+            globalErrors.push(`${k}: ${v.error}`);
+          }
+        }
+        console.log(
+          `[sync][bangkok] Civic built: datasets=${bkk.datasets.length} resources=${bkk.resources.length} rows=${bkk.tabularRecords.length}`
+        );
+        snap.datasets.push(...bkk.datasets.map(({ embedding, ...rest }) => rest));
+        snap.resources.push(...bkk.resources);
+        if (db && bkk.datasets.length > 0) {
+          await db.upsertRows('datasets', bkk.datasets, { chunkSize: 20 });
+          await db.upsertRows('dataset_resources', bkk.resources, { chunkSize: 20 });
+          await batchDeleteTabularRecords(db, bkk.resources.map((r) => r.id), 25);
+          await db.insertRows('tabular_records', bkk.tabularRecords, { chunkSize: 150 });
+        }
+      } catch (err) {
+        pErrors.push(`bangkok_civic: ${err.message}`);
+        globalErrors.push(`bangkok_civic: ${err.message}`);
       }
     }
 

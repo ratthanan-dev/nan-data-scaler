@@ -1,7 +1,7 @@
 {
   "name": "thai-gov-mcp",
-  "version": "0.1.0",
-  "description": "Open-source MCP server for Thai Open Government Data Hub (Wave 1: 9 Upper North provinces, scaling to all 77 provinces) — datasets, tabular records, PM2.5, rivers, dams, NASA FIRMS hotspots, weather, and official news.",
+  "version": "0.2.0",
+  "description": "Open-source MCP server for Thai Open Government Data Hub (18 provinces live: all 17 Northern provinces + Bangkok, scaling to all 77 provinces) — datasets, CSV/XLSX/JSON tables, Traffy Fondue, PM2.5, rivers, dams, NASA FIRMS hotspots, weather, and official news.",
   "type": "module",
   "bin": {
     "thai-gov-mcp": "./bin/thai-gov-mcp.mjs"

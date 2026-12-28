@@ -136,43 +136,46 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
           (province.slug === 'bangkok' && /กรุงเทพ/.test(lastPart))
         );
       });
-      const rows = matched.map((s) => {
-        const aqiLast = s.AQILast || {};
-        const pm25 = toNum(aqiLast?.PM25?.value);
-        const pm10 = toNum(aqiLast?.PM10?.value);
-        const aqi = toNum(aqiLast?.AQI?.aqi);
-        const observedAt = aqiLast?.date
-          ? toIsoThaiDateTime(`${aqiLast.date} ${aqiLast.time || '00:00'}:00`)
-          : nowIso;
-        const areaClean = String(s.areaTH || '').split(',')[0]?.trim() || '';
-        return {
-          id: `${province.slug}:air_quality:air4thai:${s.stationID}`,
-          province_slug: province.slug,
-          source_id: `${province.slug}_air4thai`,
-          metric_type: 'air_quality',
-          station_id: String(s.stationID),
-          station_name: String(s.nameTH || s.nameEN || s.stationID).trim(),
-          district: areaClean,
-          latitude: toNum(s.lat),
-          longitude: toNum(s.long),
-          primary_value: pm25,
-          primary_unit: 'µg/m³ (PM2.5)',
-          status_label: aqiLabelFromValue(pm25),
-          metrics: {
-            pm25,
-            pm10,
-            aqi,
-            o3: toNum(aqiLast?.O3?.value),
-            co: toNum(aqiLast?.CO?.value),
-            no2: toNum(aqiLast?.NO2?.value),
-            so2: toNum(aqiLast?.SO2?.value),
-            provider: 'Air4Thai (กรมควบคุมมลพิษ)',
-            area: s.areaTH,
-          },
-          observed_at: observedAt,
-          fetched_at: nowIso,
-        };
-      });
+      const rows = matched
+        .map((s) => {
+          const aqiLast = s.AQILast || {};
+          const pm25 = toNum(aqiLast?.PM25?.value);
+          const pm10 = toNum(aqiLast?.PM10?.value);
+          const aqi = toNum(aqiLast?.AQI?.aqi);
+          const observedAt = aqiLast?.date
+            ? toIsoThaiDateTime(`${aqiLast.date} ${aqiLast.time || '00:00'}:00`)
+            : nowIso;
+          const areaClean = String(s.areaTH || '').split(',')[0]?.trim() || '';
+          return {
+            id: `${province.slug}:air_quality:air4thai:${s.stationID}`,
+            province_slug: province.slug,
+            source_id: `${province.slug}_air4thai`,
+            metric_type: 'air_quality',
+            station_id: String(s.stationID),
+            station_name: String(s.nameTH || s.nameEN || s.stationID).trim(),
+            district: areaClean,
+            latitude: toNum(s.lat),
+            longitude: toNum(s.long),
+            primary_value: pm25,
+            primary_unit: 'µg/m³ (PM2.5)',
+            status_label: aqiLabelFromValue(pm25),
+            metrics: {
+              pm25,
+              pm10,
+              aqi,
+              o3: toNum(aqiLast?.O3?.value),
+              co: toNum(aqiLast?.CO?.value),
+              no2: toNum(aqiLast?.NO2?.value),
+              so2: toNum(aqiLast?.SO2?.value),
+              provider: 'Air4Thai (กรมควบคุมมลพิษ)',
+              area: s.areaTH,
+            },
+            observed_at: observedAt,
+            fetched_at: nowIso,
+          };
+        })
+        .sort((a, b) => (b.primary_value ?? -1) - (a.primary_value ?? -1))
+        .slice(0, 15);
       readings.push(...rows);
       sourceResults[`${province.slug}_air4thai`] = { ok: true, count: rows.length };
     }

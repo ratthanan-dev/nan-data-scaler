@@ -137,19 +137,37 @@ export default function App() {
 
   const origin = useMemo(() => window.location.origin, []);
   const activeProvinces = useMemo(() => provinces.filter((p) => p.is_active), [provinces]);
+  const activeProvincesByRegion = useMemo(() => {
+    const groups = new Map<string, ProvinceItem[]>();
+    for (const p of activeProvinces) {
+      const key = p.region || 'อื่นๆ';
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key)!.push(p);
+    }
+    return Array.from(groups.entries());
+  }, [activeProvinces]);
   const provinceNameMap = useMemo(() => {
     const map: Record<string, string> = {};
     for (const p of provinces) map[p.slug] = p.name_th;
     return map;
   }, [provinces]);
+  const formatProvShort = useCallback(
+    (slug: string) => {
+      if (slug === 'bangkok') return 'กทม.';
+      return `จ.${provinceNameMap[slug] || slug}`;
+    },
+    [provinceNameMap]
+  );
   const currentProvinceObj = useMemo(
     () => (selectedProvince === 'all' ? null : provinces.find((p) => p.slug === selectedProvince) || null),
     [provinces, selectedProvince]
   );
-  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 9);
+  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 18);
   const provinceDisplayName = currentProvinceObj
-    ? `จังหวัด${currentProvinceObj.name_th}`
-    : `ภาคเหนือ (${activeCount} จังหวัด)`;
+    ? currentProvinceObj.slug === 'bangkok'
+      ? currentProvinceObj.name_th
+      : `จังหวัด${currentProvinceObj.name_th}`
+    : `ไทย (${activeCount} จังหวัด)`;
 
   useEffect(() => {
     try {
@@ -418,6 +436,10 @@ export default function App() {
         setPgResult(await api.environment(selectedProvince, 'hotspot', false));
       } else if (pgType === 'dam_storage') {
         setPgResult(await api.environment(selectedProvince, 'dam_storage', false));
+      } else if (pgType === 'traffy') {
+        setPgResult(await api.datasetRecords('bangkok:traffy:live_reports', pgQuery, 20));
+      } else if (pgType === 'bkk_districts') {
+        setPgResult(await api.datasetRecords('bangkok:ref:dopa_districts_50', pgQuery, 50));
       } else if (pgType === 'districts') {
         setPgResult(await api.datasetRecords('nan:ref:dopa_districts_55', pgQuery, 20));
       } else {
@@ -529,6 +551,18 @@ export default function App() {
         .sort((a, b) => (b.primary_value ?? 0) - (a.primary_value ?? 0)),
     [envReadings]
   );
+  const damHighlights = useMemo(() => {
+    if (selectedProvince !== 'all') return damStations;
+    const seen = new Set<string>();
+    const out: EnvReading[] = [];
+    for (const r of damStations) {
+      if (!seen.has(r.province_slug)) {
+        seen.add(r.province_slug);
+        out.push(r);
+      }
+    }
+    return out.length > 0 ? out : damStations;
+  }, [damStations, selectedProvince]);
   const airStations = useMemo(
     () =>
       envReadings
@@ -536,6 +570,18 @@ export default function App() {
         .sort((a, b) => (b.primary_value ?? 0) - (a.primary_value ?? 0)),
     [envReadings]
   );
+  const airHighlights = useMemo(() => {
+    if (selectedProvince !== 'all') return airStations;
+    const seen = new Set<string>();
+    const out: EnvReading[] = [];
+    for (const r of airStations) {
+      if (!seen.has(r.province_slug)) {
+        seen.add(r.province_slug);
+        out.push(r);
+      }
+    }
+    return out.length > 0 ? out : airStations;
+  }, [airStations, selectedProvince]);
   const weatherStations = useMemo(
     () => envReadings.filter((r) => r.metric_type === 'weather'),
     [envReadings]
@@ -603,7 +649,7 @@ tools = as_openai_tools()`;
                 <span className="brand-title-short">ข้อมูลรัฐไทย</span>
               </h1>
               <p className="brand-subtitle">
-                Thai Open Gov Data Hub · ภาคเหนือ {activeCount} จังหวัด (ขยายสู่ 77 จังหวัด)
+                Thai Open Gov Data Hub · {activeCount} จังหวัด (ภาคเหนือ 17 + กทม. · สู่ 77 จังหวัด)
               </p>
             </div>
           </div>
@@ -617,11 +663,15 @@ tools = as_openai_tools()`;
                 value={selectedProvince}
                 onChange={(e) => setSelectedProvince(e.target.value)}
               >
-                <option value="all">ภาคเหนือ ({activeCount} จังหวัด)</option>
-                {activeProvinces.map((p) => (
-                  <option key={p.slug} value={p.slug}>
-                    จ.{p.name_th}
-                  </option>
+                <option value="all">ทั้งหมด ({activeCount} จังหวัด)</option>
+                {activeProvincesByRegion.map(([region, list]) => (
+                  <optgroup key={region} label={`${region} (${list.length})`}>
+                    {list.map((p) => (
+                      <option key={p.slug} value={p.slug}>
+                        {formatProvShort(p.slug)}
+                      </option>
+                    ))}
+                  </optgroup>
                 ))}
               </select>
             </div>
@@ -742,7 +792,7 @@ tools = as_openai_tools()`;
 
         <nav className="nav-tabs" aria-label="เมนูหลัก">
           <button className={`nav-tab ${tab === 'overview' ? 'active' : ''}`} onClick={() => switchTab('overview')}>
-            <Activity size={15} /> ภาพรวม{selectedProvince === 'all' ? 'ภาคเหนือ' : currentProvinceObj?.name_th || ''}
+            <Activity size={15} /> ภาพรวม{selectedProvince === 'all' ? 'ทั้งหมด' : currentProvinceObj?.slug === 'bangkok' ? ' กทม.' : currentProvinceObj?.name_th || ''}
           </button>
           <button className={`nav-tab ${tab === 'datasets' ? 'active' : ''}`} onClick={() => switchTab('datasets')}>
             <Layers size={15} /> คลังชุดข้อมูลเปิด
@@ -768,11 +818,15 @@ tools = as_openai_tools()`;
             value={selectedProvince}
             onChange={(e) => setSelectedProvince(e.target.value)}
           >
-            <option value="all">ภาพรวมภาคเหนือ ({activeCount} จังหวัด)</option>
-            {activeProvinces.map((p) => (
-              <option key={p.slug} value={p.slug}>
-                จังหวัด{p.name_th}
-              </option>
+            <option value="all">ภาพรวมทั้งหมด ({activeCount} จังหวัด)</option>
+            {activeProvincesByRegion.map(([region, list]) => (
+              <optgroup key={region} label={`${region} (${list.length})`}>
+                {list.map((p) => (
+                  <option key={p.slug} value={p.slug}>
+                    {p.slug === 'bangkok' ? p.name_th : `จังหวัด${p.name_th}`}
+                  </option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </div>
@@ -801,13 +855,13 @@ tools = as_openai_tools()`;
                 <span className="province-chip hero-province-mobile">
                   <MapPin size={12} />
                   {selectedProvince === 'all'
-                    ? `เฟส 1: ภาคเหนือ ${activeCount}/${provinces.length || 18} จังหวัด`
-                    : `${provinceDisplayName} (${activeCount}/${provinces.length || 18} จังหวัด)`}
+                    ? `เปิดแล้ว ${activeCount}/${provinces.length || 23} จังหวัด · ภาคเหนือ 17 + กทม.`
+                    : `${provinceDisplayName} (${activeCount}/${provinces.length || 23} จังหวัด)`}
                 </span>
                 <h1>ข้อมูลรัฐ{provinceDisplayName} รวมไว้ที่เดียว พร้อมให้ AI เรียกใช้ได้ทันที</h1>
                 <p>
-                  รวบรวมบัญชีข้อมูลเปิดภาครัฐ ตารางข้อมูล CSV/XLSX/JSON ค่าฝุ่น PM2.5 จุดความร้อนไฟป่า 24 ชม.
-                  ระดับน้ำท่า เขื่อนหลัก ฝนสะสม สภาพอากาศ และข่าวราชการ พร้อมขยายสู่ครบ 77 จังหวัด
+                  รวบรวมบัญชีข้อมูลเปิดภาครัฐ ตาราง CSV/XLSX/JSON แจ้งปัญหาเมือง กทม. (Traffy Fondue) ค่าฝุ่น PM2.5
+                  จุดความร้อนไฟป่า 24 ชม. ระดับน้ำท่า เขื่อนหลัก และข่าวราชการ พร้อมขยายสู่ครบ 77 จังหวัด
                 </p>
                 <form
                   className="hero-search"
@@ -820,7 +874,7 @@ tools = as_openai_tools()`;
                 >
                   <input
                     className="input"
-                    placeholder="ค้นหา เช่น ขยะ, ข้าว, เชียงใหม่, ปัว..."
+                    placeholder="ค้นหา เช่น ขยะ, ข้าว, พิษณุโลก, เชียงใหม่, ทางเท้า..."
                     value={heroSearch}
                     onChange={(e) => setHeroSearch(e.target.value)}
                   />
@@ -883,7 +937,7 @@ tools = as_openai_tools()`;
                       <span className="env-metric-unit">จุด/24ชม.</span>
                     </div>
                     <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      สูงสุด: จ.{provinceNameMap[hotspotStations[0].province_slug] || hotspotStations[0].province_slug} ({hotspotStations[0].primary_value ?? 0} จุด) · NASA FIRMS VIIRS
+                      สูงสุด: {formatProvShort(hotspotStations[0].province_slug)} ({hotspotStations[0].primary_value ?? 0} จุด) · NASA FIRMS VIIRS
                     </div>
                     <div className="news-meta">
                       <span>{formatThaiDateTime(hotspotStations[0].observed_at)}</span>
@@ -913,12 +967,12 @@ tools = as_openai_tools()`;
                   </div>
                 ))}
 
-                {airStations.slice(0, 2).map((r) => (
+                {airHighlights.slice(0, 2).map((r) => (
                   <div className="env-card" key={r.id}>
                     <div className="env-card-head">
                       <span>
                         <Wind size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-                        ฝุ่น PM2.5 · {selectedProvince === 'all' ? `จ.${provinceNameMap[r.province_slug] || r.province_slug}` : r.district || provinceNameMap[r.province_slug] || r.province_slug}
+                        ฝุ่น PM2.5 · {selectedProvince === 'all' ? formatProvShort(r.province_slug) : r.district || formatProvShort(r.province_slug)}
                       </span>
                       <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
                     </div>
@@ -933,12 +987,12 @@ tools = as_openai_tools()`;
                   </div>
                 ))}
 
-                {damStations.slice(0, selectedProvince === 'all' ? 2 : 2).map((r) => (
+                {damHighlights.slice(0, 2).map((r) => (
                   <div className="env-card" key={r.id}>
                     <div className="env-card-head">
                       <span>
                         <Droplets size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--teal)' }} />
-                        เขื่อนหลัก · จ.{provinceNameMap[r.province_slug] || r.province_slug}
+                        เขื่อนหลัก · {formatProvShort(r.province_slug)}
                       </span>
                       <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
                     </div>
@@ -963,7 +1017,7 @@ tools = as_openai_tools()`;
                     <div className="env-card-head">
                       <span>
                         <Thermometer size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-                        สภาพอากาศ · จ.{provinceNameMap[r.province_slug] || r.province_slug}
+                        สภาพอากาศ · {formatProvShort(r.province_slug)}
                       </span>
                       <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
                     </div>
@@ -997,7 +1051,7 @@ tools = as_openai_tools()`;
                       <span className="env-metric-unit">มม.</span>
                     </div>
                     <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      {r.station_name} · {r.district} {selectedProvince === 'all' ? `(จ.${provinceNameMap[r.province_slug] || r.province_slug})` : ''}
+                      {r.station_name} · {r.district} {selectedProvince === 'all' ? `(${formatProvShort(r.province_slug)})` : ''}
                     </div>
                     <div className="news-meta">
                       <span>{formatThaiDateTime(r.observed_at)}</span>
@@ -1021,7 +1075,7 @@ tools = as_openai_tools()`;
                     <thead>
                       <tr>
                         <th>สถานี</th>
-                        <th>{selectedProvince === 'all' ? 'จังหวัด' : 'อำเภอ'}</th>
+                        <th>{selectedProvince === 'all' ? 'จังหวัด' : 'อำเภอ/เขต'}</th>
                         <th>ระดับน้ำ</th>
                         <th>สถานะ</th>
                       </tr>
@@ -1037,7 +1091,7 @@ tools = as_openai_tools()`;
                             <td>{w.station_name}</td>
                             <td>
                               {selectedProvince === 'all'
-                                ? `จ.${provinceNameMap[w.province_slug] || w.province_slug}`
+                                ? formatProvShort(w.province_slug)
                                 : w.district || '—'}
                             </td>
                             <td style={{ fontFamily: 'var(--font-mono)' }}>
@@ -1071,7 +1125,7 @@ tools = as_openai_tools()`;
                       <div className="news-meta">
                         <span>
                           {selectedProvince === 'all' && item.province_slug
-                            ? `จ.${provinceNameMap[item.province_slug] || item.province_slug} · `
+                            ? `${formatProvShort(item.province_slug)} · `
                             : ''}
                           {item.agency}
                         </span>
@@ -1210,7 +1264,7 @@ tools = as_openai_tools()`;
                             <span className="badge badge-teal">{CATEGORY_LABELS[ds.category] || ds.category}</span>
                             {selectedProvince === 'all' && (
                               <span className="badge badge-neutral">
-                                จ.{provinceNameMap[ds.province_slug] || ds.province_slug}
+                                {formatProvShort(ds.province_slug)}
                               </span>
                             )}
                           </div>
@@ -1372,13 +1426,15 @@ tools = as_openai_tools()`;
                 className="input"
                 value={pgQuery}
                 onChange={(e) => setPgQuery(e.target.value)}
-                placeholder="พิมพ์คำค้น เช่น PM2.5, ขยะ, ข้าว, ปัว, เชียงใหม่..."
+                placeholder="พิมพ์คำค้น เช่น PM2.5, ขยะ, ข้าว, พิษณุโลก, ทางเท้า..."
               />
               <select className="input" value={pgType} onChange={(e) => setPgType(e.target.value)}>
                 <option value="all">ค้นหาทั้งหมด (Hybrid)</option>
                 <option value="datasets">เฉพาะชุดข้อมูล</option>
                 <option value="tabular">เฉพาะตารางข้อมูล</option>
                 <option value="news">เฉพาะข่าวประกาศ</option>
+                <option value="traffy">Traffy Fondue กทม. (ล่าสุด)</option>
+                <option value="bkk_districts">ตาราง 50 เขต กทม.</option>
                 <option value="districts">ตาราง 15 อำเภอน่าน</option>
                 <option value="hotspot">จุดความร้อนไฟป่า 24 ชม.</option>
                 <option value="dam_storage">ปริมาณน้ำเขื่อนหลัก</option>
@@ -1791,7 +1847,7 @@ tools = as_openai_tools()`;
 
       <footer className="footer">
         <div className="footer-inner">
-          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เฟส 1: ภาคเหนือ {activeCount} จังหวัด (เป้าหมายครบ 77 จังหวัด)</span>
+          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เปิดแล้ว {activeCount} จังหวัด (ภาคเหนือครบ 17 จังหวัด + กทม. · เป้าหมาย 77 จังหวัด)</span>
           <span>
             <a href="/docs" target="_blank" rel="noopener noreferrer">เอกสาร API</a> ·{' '}
             <a href="/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a> ·{' '}

@@ -13,9 +13,9 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod';
 
 const DEFAULT_API_URL = 'https://nan-gov-data-hub-16017480817.asia-southeast1.run.app';
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 const PROVINCE_DESC =
-  'Province slug: all (all active Upper North provinces), nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit';
+  'Province slug: all (all 18 active provinces), Upper North (nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit), Lower North (phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani), and bangkok';
 
 const argv = process.argv.slice(2);
 if (argv.includes('--version') || argv.includes('-v')) {
@@ -35,8 +35,10 @@ Usage:
 Environment Variables:
   GOVDATA_API_URL   Hub API base URL (default: ${DEFAULT_API_URL})
 
-Active Provinces (Wave 1: Upper North 9 provinces):
-  nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit`);
+Active Provinces (18 live: all 17 Northern provinces + Bangkok):
+  Upper North: nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit
+  Lower North: phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani
+  Capital:     bangkok`);
   process.exit(0);
 }
 

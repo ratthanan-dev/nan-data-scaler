@@ -1,8 +1,8 @@
 # thai-gov-mcp
 
-Open-source **Model Context Protocol (MCP)** server for the **Thai Open Government Data Hub** — Wave 1 covers **9 Upper North provinces** (น่าน, เชียงใหม่, เชียงราย, ลำปาง, ลำพูน, แพร่, พะเยา, แม่ฮ่องสอน, อุตรดิตถ์) and scales toward all 77 provinces of Thailand.
+Open-source **Model Context Protocol (MCP)** server for the **Thai Open Government Data Hub** — currently covering **18 live provinces** (all **17 Northern provinces** + **Bangkok**, scaling toward all 77 provinces of Thailand).
 
-แพ็กเกจ MCP โอเพนซอร์สสำหรับให้ AI Client ทุกตัว (Claude Desktop, Cursor, VS Code, Windsurf, Antigravity) เรียกค้นข้อมูลเปิดภาครัฐไทย ฝุ่น PM2.5, ระดับน้ำ, เขื่อนหลัก, จุดความร้อนไฟป่า 24 ชม. และข่าวราชการได้ทันที
+แพ็กเกจ MCP โอเพนซอร์สสำหรับให้ AI Client ทุกตัว (Claude Desktop, Cursor, VS Code, Windsurf, Antigravity) เรียกค้นข้อมูลเปิดภาครัฐไทย 18 จังหวัด (ภาคเหนือครบ 17 จังหวัด + กทม.), Traffy Fondue, ฝุ่น PM2.5, ระดับน้ำ, เขื่อนหลัก, จุดความร้อนไฟป่า 24 ชม. และข่าวราชการได้ทันที
 
 ## Quick Start (Claude Desktop / Cursor / VS Code)
 
@@ -62,12 +62,18 @@ npx -y thai-gov-mcp --help          # แสดงวิธีใช้งาน
 
 ## Publishing to npm
 
+Option 1 — From your machine:
+
 ```bash
 cd packages/thai-gov-mcp
 npm pack --dry-run
 npm login
 npm publish --access public
 ```
+
+Option 2 — Via GitHub Actions (`.github/workflows/publish-thai-gov-mcp.yml`):
+1. Add an npm Automation/Granular Access Token as repository secret `NPM_TOKEN`.
+2. Run **Actions → Publish thai-gov-mcp to npm → Run workflow** (or push a tag like `thai-gov-mcp-v0.2.0`).
 
 ## License
 
