@@ -152,7 +152,7 @@ export async function deleteWhere(table, filterQuery) {
 const DATASET_LIST_COLS =
   'id,external_id,province_slug,source_id,title,description,organization,category,tags,formats,license,update_frequency,source_url,source_modified_at,fetched_at,updated_at';
 
-export async function getHubStats(province = 'nan') {
+export async function getHubStats(province = 'all') {
   const p = province && province !== 'all' ? province : null;
   const res = await sql.rpc('get_hub_stats', { p_province: p });
   if (!res.success) throw new Error(res.error?.message || 'get_hub_stats failed');
@@ -169,7 +169,7 @@ export async function listProvinces() {
   return res.data || [];
 }
 
-export async function listSources(province = 'nan') {
+export async function listSources(province = 'all') {
   let q = sql.from('data_sources').select('*').order('source_type', { ascending: true }).order('name', { ascending: true });
   if (province && province !== 'all') q = q.eq('province_slug', province);
   const res = await q;
@@ -177,7 +177,7 @@ export async function listSources(province = 'nan') {
   return res.data || [];
 }
 
-export async function listDatasets({ province = 'nan', q = '', category = '', organization = '', format = '', limit = 20, offset = 0 } = {}) {
+export async function listDatasets({ province = 'all', q = '', category = '', organization = '', format = '', limit = 20, offset = 0 } = {}) {
   const safeLimit = Math.max(1, Math.min(Number(limit) || 20, 100));
   const safeOffset = Math.max(0, Number(offset) || 0);
 
@@ -228,7 +228,7 @@ export async function getDatasetDetail(id) {
   };
 }
 
-export async function queryTabularRecords({ datasetId = '', province = 'nan', q = '', limit = 50, offset = 0 } = {}) {
+export async function queryTabularRecords({ datasetId = '', province = 'all', q = '', limit = 50, offset = 0 } = {}) {
   const safeLimit = Math.max(1, Math.min(Number(limit) || 50, 200));
   const safeOffset = Math.max(0, Number(offset) || 0);
 
@@ -252,7 +252,35 @@ export async function queryTabularRecords({ datasetId = '', province = 'nan', q 
   };
 }
 
-export async function listEnvironmentReadings({ province = 'nan', metricType = 'all' } = {}) {
+export async function listEnvironmentReadings({ province = 'all', metricType = 'all' } = {}) {
+  if ((!province || province === 'all') && (!metricType || metricType === 'all')) {
+    const quotas = [
+      ['air_quality', 40],
+      ['air_quality_model', 20],
+      ['dam_storage', 25],
+      ['hotspot', 25],
+      ['weather', 30],
+      ['water_level', 40],
+      ['rainfall', 25],
+    ];
+    const results = await Promise.all(
+      quotas.map(([mt, lim]) =>
+        sql
+          .from('env_readings')
+          .select('*')
+          .eq('metric_type', mt)
+          .order('primary_value', { ascending: false, nullsFirst: false })
+          .order('observed_at', { ascending: false, nullsFirst: false })
+          .limit(lim)
+      )
+    );
+    const merged = [];
+    for (const r of results) {
+      if (r.success && Array.isArray(r.data)) merged.push(...r.data);
+    }
+    return merged;
+  }
+
   let builder = sql
     .from('env_readings')
     .select('*')
@@ -262,12 +290,12 @@ export async function listEnvironmentReadings({ province = 'nan', metricType = '
   if (province && province !== 'all') builder = builder.eq('province_slug', province);
   if (metricType && metricType !== 'all') builder = builder.eq('metric_type', metricType);
 
-  const res = await builder.limit(120);
+  const res = await builder.limit(150);
   if (!res.success) throw new Error(res.error?.message || 'listEnvironmentReadings failed');
   return res.data || [];
 }
 
-export async function listNews({ province = 'nan', q = '', limit = 20 } = {}) {
+export async function listNews({ province = 'all', q = '', limit = 20 } = {}) {
   const safeLimit = Math.max(1, Math.min(Number(limit) || 20, 50));
   let builder = sql
     .from('gov_news')
@@ -282,7 +310,7 @@ export async function listNews({ province = 'nan', q = '', limit = 20 } = {}) {
   return res.data || [];
 }
 
-export async function listSyncRuns({ province = 'nan', limit = 15 } = {}) {
+export async function listSyncRuns({ province = 'all', limit = 15 } = {}) {
   const safeLimit = Math.max(1, Math.min(Number(limit) || 15, 50));
   let builder = sql.from('sync_runs').select('*').order('started_at', { ascending: false });
   if (province && province !== 'all') builder = builder.eq('province_slug', province);
@@ -291,7 +319,7 @@ export async function listSyncRuns({ province = 'nan', limit = 15 } = {}) {
   return res.data || [];
 }
 
-export async function hybridSearch({ q = '', province = 'nan', category = '', type = 'all', limit = 10 } = {}) {
+export async function hybridSearch({ q = '', province = 'all', category = '', type = 'all', limit = 10 } = {}) {
   const safeLimit = Math.max(1, Math.min(Number(limit) || 10, 50));
   const cleanQ = String(q || '').trim();
   const embedVec = cleanQ ? await generateEmbedding(cleanQ) : null;

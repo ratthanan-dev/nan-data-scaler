@@ -13,19 +13,22 @@ import {
   liveEnvCache,
 } from './lib/db.mjs';
 
+const PROVINCE_DESC =
+  'slug จังหวัด: all (ทุกจังหวัดภาคเหนือที่เปิดใช้งาน), nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit';
+
 export function createGovDataMcpServer() {
   const server = new McpServer({
-    name: 'nan-gov-data-hub',
-    version: '2.0.0',
+    name: 'thai-gov-data-hub',
+    version: '2.1.0',
   });
 
   // 1. Unified hybrid search
   server.tool(
     'search_gov_data',
-    'ค้นหาข้อมูลเปิดภาครัฐ ข่าวประกาศ และข้อมูลตาราง (แบบ Hybrid คำสำคัญ + Vector Embedding) พร้อมลิงก์แหล่งอ้างอิงและวันที่อัปเดต',
+    'ค้นหาข้อมูลเปิดภาครัฐไทย (ภาคเหนือตอนบน 9 จังหวัด ขยายสู่ 77 จังหวัด) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid (คำสำคัญ + Vector Embedding) พร้อมลิงก์แหล่งอ้างอิงและวันที่อัปเดต',
     {
-      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, ปัว, PM2.5, โรงพยาบาล'),
-      province: z.string().optional().default('nan').describe('slug จังหวัด เช่น nan (ค่าเริ่มต้น)'),
+      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, ปัว, เชียงใหม่, PM2.5, เขื่อนสิริกิติ์'),
+      province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure'),
       type: z.enum(['all', 'datasets', 'news', 'tabular']).optional().default('all'),
       limit: z.number().int().min(1).max(30).optional().default(10),
@@ -41,9 +44,9 @@ export function createGovDataMcpServer() {
   // 2. List datasets with filters
   server.tool(
     'list_datasets',
-    'แสดงรายการชุดข้อมูลเปิดภาครัฐจังหวัดน่าน กรองตามหมวดหมู่ รูปแบบไฟล์ (CSV, XLSX, PDF, TABLE) หรือหน่วยงานได้',
+    'แสดงรายการชุดข้อมูลเปิดภาครัฐ กรองตามจังหวัด หมวดหมู่ รูปแบบไฟล์ (CSV, XLSX, PDF, JSON, TABLE) หรือหน่วยงานได้',
     {
-      province: z.string().optional().default('nan'),
+      province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional(),
       format: z.string().optional().describe('เช่น CSV, XLSX, PDF, JSON, TABLE'),
       q: z.string().optional(),
@@ -60,7 +63,7 @@ export function createGovDataMcpServer() {
   // 3. Get dataset detail
   server.tool(
     'get_dataset_detail',
-    'ดูรายละเอียดชุดข้อมูล ลิงก์ดาวน์โหลดไฟล์ทั้งหมด (CSV/XLSX/PDF) ชื่อคอลัมน์ และตัวอย่างข้อมูลแถวตาราง',
+    'ดูรายละเอียดชุดข้อมูล ลิงก์ดาวน์โหลดไฟล์ทั้งหมด (CSV/XLSX/JSON/PDF) ชื่อคอลัมน์ และตัวอย่างข้อมูลแถวตาราง',
     {
       dataset_id: z.string().describe('รหัส id ของชุดข้อมูล เช่น nan:ref:dopa_districts_55'),
     },
@@ -81,10 +84,10 @@ export function createGovDataMcpServer() {
   // 4. Query tabular records directly
   server.tool(
     'query_tabular_data',
-    'สืบค้นตัวเลขและแถวข้อมูลตารางจริงจากชุดข้อมูลที่แตกตารางแล้ว เช่น 15 อำเภอจังหวัดน่าน หรือไฟล์ CSV จากหน่วยงานรัฐ',
+    'สืบค้นตัวเลขและแถวข้อมูลตารางจริงจากชุดข้อมูลที่แตกตารางแล้ว (รองรับไฟล์ CSV, XLSX และ JSON จากหน่วยงานรัฐ)',
     {
-      dataset_id: z.string().optional().describe('รหัสชุดข้อมูล (เว้นว่างเพื่อค้นทุกตารางในจังหวัด)'),
-      province: z.string().optional().default('nan'),
+      dataset_id: z.string().optional().describe('รหัสชุดข้อมูล (เว้นว่างเพื่อค้นทุกตารางในจังหวัดที่เลือก)'),
+      province: z.string().optional().default('all').describe(PROVINCE_DESC),
       query: z.string().optional().default(''),
       limit: z.number().int().min(1).max(100).optional().default(30),
     },
@@ -96,20 +99,22 @@ export function createGovDataMcpServer() {
     }
   );
 
-  // 5. Real-time environmental telemetry
+  // 5. Real-time environmental telemetry + hotspots + dams
   server.tool(
     'get_realtime_environment',
-    'ดึงค่าตรวจวัดสิ่งแวดล้อมล่าสุดของจังหวัดน่าน: ฝุ่น PM2.5/AQI (Air4Thai + Open-Meteo), ระดับน้ำท่า และฝนสะสม 24 ชม. (ThaiWater/สสน.), อุณหภูมิ/อากาศ (กรมอุตุฯ TMD)',
+    'ดึงค่าตรวจวัดสิ่งแวดล้อมล่าสุด: ฝุ่น PM2.5/AQI (Air4Thai + Open-Meteo), ระดับน้ำท่า/ฝน 24 ชม./เขื่อนหลัก (ThaiWater สสน.), จุดความร้อนไฟป่า 24 ชม. (NASA FIRMS VIIRS), และอากาศ (TMD)',
     {
-      province: z.string().optional().default('nan'),
+      province: z.string().optional().default('all').describe(PROVINCE_DESC),
       metric_type: z
-        .enum(['all', 'air_quality', 'air_quality_model', 'water_level', 'rainfall', 'weather'])
+        .enum(['all', 'air_quality', 'air_quality_model', 'water_level', 'rainfall', 'dam_storage', 'hotspot', 'weather'])
         .optional()
         .default('all'),
     },
     async ({ province, metric_type }) => {
       const cached = liveEnvCache.get(province);
-      let rows = cached?.readings?.length ? cached.readings : await listEnvironmentReadings({ province, metricType: metric_type });
+      let rows = cached?.readings?.length
+        ? cached.readings
+        : await listEnvironmentReadings({ province, metricType: metric_type });
       if (cached?.readings?.length && metric_type !== 'all') {
         rows = rows.filter((r) => r.metric_type === metric_type);
       }
@@ -137,9 +142,9 @@ export function createGovDataMcpServer() {
   // 6. Official news
   server.tool(
     'get_provincial_news',
-    'ดึงข่าวประกาศและภารกิจราชการจังหวัดน่านล่าสุด',
+    'ดึงข่าวประกาศและภารกิจราชการจังหวัดล่าสุด',
     {
-      province: z.string().optional().default('nan'),
+      province: z.string().optional().default('all').describe(PROVINCE_DESC),
       query: z.string().optional().default(''),
       limit: z.number().int().min(1).max(30).optional().default(15),
     },
@@ -156,7 +161,7 @@ export function createGovDataMcpServer() {
     'list_provinces_and_sources',
     'ดูรายชื่อจังหวัดที่รองรับ แหล่งข้อมูลภาครัฐที่เชื่อมต่อ สถานะการอัปเดตล่าสุด และสถิติรวม',
     {
-      province: z.string().optional().default('nan'),
+      province: z.string().optional().default('all').describe(PROVINCE_DESC),
     },
     async ({ province }) => {
       const [provinces, sources, stats] = await Promise.all([
@@ -170,13 +175,40 @@ export function createGovDataMcpServer() {
     }
   );
 
-  // Resources
+  // Resources (keep nan/* for backward compatibility + add north/*)
   server.resource('provinces', 'govdata://provinces', async (uri) => ({
     contents: [
       {
         uri: uri.href,
         mimeType: 'application/json',
         text: JSON.stringify(await listProvinces(), null, 2),
+      },
+    ],
+  }));
+
+  server.resource('north-summary', 'govdata://north/summary', async (uri) => ({
+    contents: [
+      {
+        uri: uri.href,
+        mimeType: 'application/json',
+        text: JSON.stringify(
+          {
+            stats: await getHubStats('all'),
+            provinces: await listProvinces(),
+          },
+          null,
+          2
+        ),
+      },
+    ],
+  }));
+
+  server.resource('north-environment', 'govdata://north/environment', async (uri) => ({
+    contents: [
+      {
+        uri: uri.href,
+        mimeType: 'application/json',
+        text: JSON.stringify(await listEnvironmentReadings({ province: 'all', metricType: 'all' }), null, 2),
       },
     ],
   }));

@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       province:
-        description: 'Province slug to sync (default: nan)'
+        description: 'Province slug to sync (default: active — all 9 Upper North provinces)'
         required: false
-        default: 'nan'
+        default: 'active'
       source:
         description: 'Source group (all, ckan, env, news, geo)'
         required: false
@@ -36,7 +36,7 @@ jobs:
         env:
           GOVDATA_API_URL: ${{ secrets.GOVDATA_API_URL }}
           SYNC_API_SECRET: ${{ secrets.SYNC_API_SECRET }}
-          PROVINCE: ${{ github.event.inputs.province || 'nan' }}
+          PROVINCE: ${{ github.event.inputs.province || 'active' }}
           SOURCE: ${{ github.event.inputs.source || 'all' }}
         run: |
           if [ -n "$GOVDATA_API_URL" ] && [ -n "$SYNC_API_SECRET" ]; then
@@ -51,7 +51,7 @@ jobs:
 
       - name: Export fresh snapshot JSON
         env:
-          PROVINCE: ${{ github.event.inputs.province || 'nan' }}
+          PROVINCE: ${{ github.event.inputs.province || 'active' }}
           SOURCE: ${{ github.event.inputs.source || 'all' }}
         run: node scripts/sync.mjs --province "$PROVINCE" --source "$SOURCE" --export-snapshot --snapshot-only
 
@@ -61,7 +61,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain data/snapshots/)" ]; then
             git add data/snapshots/
-            git commit -m "chore(data): auto-sync ${{ github.event.inputs.province || 'nan' }} gov data snapshot"
+            git commit -m "chore(data): auto-sync ${{ github.event.inputs.province || 'active' }} gov data snapshot"
             git push
           else
             echo "No snapshot changes."

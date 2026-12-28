@@ -80,7 +80,7 @@ export interface EnvReading {
   id: string;
   province_slug: string;
   source_id: string;
-  metric_type: 'air_quality' | 'air_quality_model' | 'water_level' | 'rainfall' | 'weather';
+  metric_type: 'air_quality' | 'air_quality_model' | 'water_level' | 'rainfall' | 'dam_storage' | 'hotspot' | 'weather';
   station_id: string;
   station_name: string;
   district: string;
@@ -93,6 +93,7 @@ export interface EnvReading {
 
 export interface NewsItem {
   id: string;
+  province_slug?: string;
   title: string;
   summary: string;
   url: string;
@@ -122,13 +123,18 @@ async function getJson<T>(url: string): Promise<T> {
 }
 
 export const api = {
-  stats: (province = 'nan') => getJson<HubStats>(`/api/v1/stats?province=${encodeURIComponent(province)}`),
+  stats: (province = 'all') => getJson<HubStats>(`/api/v1/stats?province=${encodeURIComponent(province)}`),
   provinces: () => getJson<{ items: ProvinceItem[] }>('/api/v1/provinces'),
-  sources: (province = 'nan') => getJson<{ items: DataSourceItem[] }>(`/api/v1/sources?province=${encodeURIComponent(province)}`),
+  sources: (province = 'all') => getJson<{ items: DataSourceItem[] }>(`/api/v1/sources?province=${encodeURIComponent(province)}`),
   datasets: (params: { province?: string; q?: string; category?: string; format?: string; limit?: number; offset?: number }) => {
     const sp = new URLSearchParams();
     Object.entries(params).forEach(([k, v]) => {
-      if (v !== undefined && v !== '' && v !== 'all') sp.set(k, String(v));
+      if (v === undefined || v === '') return;
+      if (k === 'province') {
+        sp.set(k, String(v));
+      } else if (v !== 'all') {
+        sp.set(k, String(v));
+      }
     });
     return getJson<{ items: DatasetItem[]; total: number; limit: number; offset: number }>(`/api/v1/datasets?${sp}`);
   },
@@ -140,19 +146,19 @@ export const api = {
     getJson<{ items: TabularRecord[]; total: number }>(
       `/api/v1/datasets/${encodeURIComponent(id)}/records?q=${encodeURIComponent(q)}&limit=${limit}`
     ),
-  search: (q: string, province = 'nan', type = 'all', limit = 12) =>
+  search: (q: string, province = 'all', type = 'all', limit = 12) =>
     getJson<{ query: string; datasets: DatasetItem[]; news: NewsItem[]; tabular_records: TabularRecord[] }>(
       `/api/v1/search?q=${encodeURIComponent(q)}&province=${encodeURIComponent(province)}&type=${encodeURIComponent(type)}&limit=${limit}`
     ),
-  environment: (province = 'nan', type = 'all', live = false) =>
+  environment: (province = 'all', type = 'all', live = false) =>
     getJson<{ items: EnvReading[]; source: string; count: number }>(
       `/api/v1/environment?province=${encodeURIComponent(province)}&type=${encodeURIComponent(type)}&live=${live}`
     ),
-  news: (province = 'nan', q = '', limit = 20) =>
+  news: (province = 'all', q = '', limit = 20) =>
     getJson<{ items: NewsItem[]; count: number }>(
       `/api/v1/news?province=${encodeURIComponent(province)}&q=${encodeURIComponent(q)}&limit=${limit}`
     ),
-  syncRuns: (province = 'nan') =>
+  syncRuns: (province = 'all') =>
     getJson<{ items: SyncRunItem[] }>(`/api/v1/sync/runs?province=${encodeURIComponent(province)}&limit=15`),
 };
 

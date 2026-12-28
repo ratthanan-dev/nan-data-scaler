@@ -138,7 +138,7 @@ app.get('/api/v1/health', (_req, res) => {
 
 app.get('/api/v1/stats', async (req, res) => {
   try {
-    const province = String(req.query.province || 'nan');
+    const province = String(req.query.province || 'all');
     const stats = await getHubStats(province);
     res.json(stats);
   } catch (err) {
@@ -157,7 +157,7 @@ app.get('/api/v1/provinces', async (_req, res) => {
 
 app.get('/api/v1/sources', async (req, res) => {
   try {
-    const province = String(req.query.province || 'nan');
+    const province = String(req.query.province || 'all');
     const items = await listSources(province);
     res.json({ province, count: items.length, items });
   } catch (err) {
@@ -168,7 +168,7 @@ app.get('/api/v1/sources', async (req, res) => {
 app.get('/api/v1/datasets', async (req, res) => {
   try {
     const data = await listDatasets({
-      province: String(req.query.province || 'nan'),
+      province: String(req.query.province || 'all'),
       q: String(req.query.q || ''),
       category: String(req.query.category || ''),
       organization: String(req.query.organization || ''),
@@ -211,7 +211,7 @@ app.get('/api/v1/search', async (req, res) => {
   try {
     const data = await hybridSearch({
       q: String(req.query.q || ''),
-      province: String(req.query.province || 'nan'),
+      province: String(req.query.province || 'all'),
       category: String(req.query.category || ''),
       type: String(req.query.type || 'all'),
       limit: Number(req.query.limit || 10),
@@ -224,7 +224,7 @@ app.get('/api/v1/search', async (req, res) => {
 
 app.get('/api/v1/environment', async (req, res) => {
   try {
-    const province = String(req.query.province || 'nan');
+    const province = String(req.query.province || 'all');
     const metricType = String(req.query.type || 'all');
     const wantLive = String(req.query.live || '').toLowerCase() === 'true';
 
@@ -258,7 +258,7 @@ app.get('/api/v1/environment', async (req, res) => {
 
 app.get('/api/v1/news', async (req, res) => {
   try {
-    const province = String(req.query.province || 'nan');
+    const province = String(req.query.province || 'all');
     const items = await listNews({
       province,
       q: String(req.query.q || ''),
@@ -272,7 +272,7 @@ app.get('/api/v1/news', async (req, res) => {
 
 app.get('/api/v1/sync/runs', async (req, res) => {
   try {
-    const province = String(req.query.province || 'nan');
+    const province = String(req.query.province || 'all');
     const items = await listSyncRuns({ province, limit: Number(req.query.limit || 15) });
     res.json({ province, count: items.length, items });
   } catch (err) {
@@ -285,7 +285,7 @@ app.post('/api/v1/sync/trigger', async (req, res) => {
   if (!auth.authorized) {
     return res.status(401).json({ error: 'Unauthorized: provide X-Sync-Secret or valid Firebase Bearer ID token.' });
   }
-  const province = String(req.body?.province || 'nan');
+  const province = String(req.body?.province || 'all');
   try {
     const live = await fetchEnvironmentReadings(province);
     liveEnvCache.set(province, {
@@ -338,5 +338,5 @@ const PORT = Number(process.env.PORT || 8080);
 const HOST = process.env.K_SERVICE ? '0.0.0.0' : '127.0.0.1';
 
 app.listen(PORT, HOST, () => {
-  console.log(`Nan Open Government Data Hub listening at http://localhost:${PORT}`);
+  console.log(`Thai Open Government Data Hub listening at http://localhost:${PORT}`);
 });

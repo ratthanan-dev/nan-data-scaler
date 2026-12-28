@@ -18,6 +18,7 @@
     "express": "^5.1.0",
     "firebase": "13.5.0-eap-sql.75952e77f",
     "google-auth-library": "^9.15.1",
+    "read-excel-file": "^9.3.32",
     "zod": "^3.24.2"
   },
   "devDependencies": {
