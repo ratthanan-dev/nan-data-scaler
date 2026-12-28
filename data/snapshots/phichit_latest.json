@@ -1,0 +1,1968 @@
+{
+  "province": "phichit",
+  "generated_at": "2026-12-28T15:57:43.694Z",
+  "stats": {
+    "checked": 344,
+    "inserted": 344,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "phichit_air4thai": {
+      "ok": true,
+      "count": 1
+    },
+    "phichit_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "phichit_thaiwater_level": {
+      "ok": true,
+      "count": 8
+    },
+    "phichit_thaiwater_rain": {
+      "ok": true,
+      "count": 15
+    },
+    "phichit_thaiwater_dam": {
+      "ok": true,
+      "count": 0
+    },
+    "phichit_tmd_weather": {
+      "ok": true,
+      "count": 1
+    },
+    "phichit_nasa_firms": {
+      "ok": true,
+      "count": 44
+    },
+    "phichit_gdcatalog": {
+      "ok": true,
+      "count": 292
+    },
+    "phichit_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "phichit_news_rss": {
+      "ok": true,
+      "count": 25
+    }
+  },
+  "datasets_count": 292,
+  "datasets_preview": [
+    {
+      "id": "phichit:ckan:873de852-884f-435f-9c55-d18363be22ef",
+      "external_id": "873de852-884f-435f-9c55-d18363be22ef",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "แผนดำเนินงานประจำปี องค์การบริหารส่วนตำบลบ้านน้อย",
+      "description": "แผนดำเนินงานประจำปีองค์การบริหารส่วนตำบลบ้านน้อย",
+      "organization": "องค์การบริหารส่วนตำบลบ้านน้อย",
+      "category": "demographics",
+      "tags": [
+        "การดำเนินงาน",
+        "ท้องถิ่น",
+        "แผนท้องถิ่น"
+      ],
+      "formats": [],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset-06_11_07",
+      "source_created_at": "2026-09-17T07:00:58.495Z",
+      "source_modified_at": "2026-09-17T07:00:58.495Z",
+      "content_hash": "7c87111301ee6566f14911ac7fc8cf39487250dbc1fe828877aa67a0f1b6d2df",
+      "search_text": "แผนดำเนินงานประจำปี องค์การบริหารส่วนตำบลบ้านน้อย แผนดำเนินงานประจำปีองค์การบริหารส่วนตำบลบ้านน้อย องค์การบริหารส่วนตำบลบ้านน้อย demographics การดำเนินงาน ท้องถิ่น แผนท้องถิ่น  พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset-06_11_07",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:0d88d94d-337e-4f85-8f5a-f543109f0f9f",
+      "external_id": "0d88d94d-337e-4f85-8f5a-f543109f0f9f",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ผลการประเมินประสิทธิภาพขององค์การบริหารส่วนตำบลดงตะขบ (LPA)",
+      "description": "รายงานผลการประเมินประสิทธิภาพขององค์การบริหารส่วนตำบลดงตะขบ (LPA)",
+      "organization": "องค์การบริหารส่วนตำบลดงตะขบ",
+      "category": "tourism",
+      "tags": [
+        "LAP",
+        "การประเมิน",
+        "ตัวชี้วัด",
+        "ประสิทธิภาพ"
+      ],
+      "formats": [],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_04_04_09",
+      "source_created_at": "2026-09-17T04:00:48.941Z",
+      "source_modified_at": "2026-09-17T04:00:48.941Z",
+      "content_hash": "d087b78a7fa75d48843636b59541dc1856059d50f4db51232d8ae1f9a2415b61",
+      "search_text": "ผลการประเมินประสิทธิภาพขององค์การบริหารส่วนตำบลดงตะขบ (LPA) รายงานผลการประเมินประสิทธิภาพขององค์การบริหารส่วนตำบลดงตะขบ (LPA) องค์การบริหารส่วนตำบลดงตะขบ tourism LAP การประเมิน ตัวชี้วัด ประสิทธิภาพ  พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_04_04_09",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:80a069e3-0893-490e-a2e0-220f7fc01c81",
+      "external_id": "80a069e3-0893-490e-a2e0-220f7fc01c81",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:05:55.324Z",
+      "source_modified_at": "2026-09-16T17:12:41.674Z",
+      "content_hash": "ad497c8b7fb841c825f5a6ae7b61e847d365e1057e81a2bf76c087b71fadbb5a",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:a1ecc6dc-c580-4374-9e2d-0c9627a8e2eb",
+      "external_id": "a1ecc6dc-c580-4374-9e2d-0c9627a8e2eb",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:05:49.457Z",
+      "source_modified_at": "2026-09-16T17:11:20.603Z",
+      "content_hash": "99c7632f9f96f0fdaa5961b303c846631aaee65f0bf396bb9084326edfc987bd",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:b2bc9a90-8bc8-4090-be63-e599ac6ba528",
+      "external_id": "b2bc9a90-8bc8-4090-be63-e599ac6ba528",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:05:52.206Z",
+      "source_modified_at": "2026-09-16T17:09:46.886Z",
+      "content_hash": "e9b99db97893a8f67344189ec1e8ac07a4b8aa0e9e82a223ac651a2c6d95e7cb",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:03a415f9-7bb6-40e2-8484-22083e49b1f3",
+      "external_id": "03a415f9-7bb6-40e2-8484-22083e49b1f3",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:18:18.856Z",
+      "source_modified_at": "2026-09-16T17:07:54.530Z",
+      "content_hash": "3c1514b3a3f6ea8086df6265495ec8545029f9448900976c9377108fe6abef96",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:14:02.780Z",
+      "source_modified_at": "2026-09-16T17:06:59.678Z",
+      "content_hash": "5809aa102777211115e830483d00092c023fcc5a835e5b75c1091c50820f31a9",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "สำนักงานปศุสัตว์จังหวัดพิจิตร",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:32:58.597Z",
+      "source_modified_at": "2026-09-15T17:13:14.933Z",
+      "content_hash": "e6ac969e42d508f4b5f728faffae912124835289ba98f55ac4f9c939668d37b6",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ สำนักงานปศุสัตว์จังหวัดพิจิตร agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "external_id": "a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ปริมาณการผลิตยางพารา",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ยางพารา"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/oae-dataoae1404",
+      "source_created_at": "2025-01-09T09:29:10.089Z",
+      "source_modified_at": "2026-08-23T17:13:53.834Z",
+      "content_hash": "a09b2aba0b1f409c2def9775124982c7e815094ffee01d25235a7fbb9d026e69",
+      "search_text": "ปริมาณการผลิตยางพารา ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ยางพารา PDF CSV XLSX พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1404",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
+      "external_id": "c10379a2-791b-44ae-87a0-53355a99be1b",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ปริมาณการผลิตปาล์มน้ำมัน",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ปาล์มน้ำมัน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/oae-dataoae1504",
+      "source_created_at": "2025-01-09T09:29:05.720Z",
+      "source_modified_at": "2026-08-23T17:12:02.289Z",
+      "content_hash": "fb2f3824baf19b05c14876ffdb704b89b7933024342c25c1748c6a5ff3c1ccdc",
+      "search_text": "ปริมาณการผลิตปาล์มน้ำมัน ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ปาล์มน้ำมัน PDF CSV XLSX พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1504",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:e7628782-87ff-4486-a067-f63fb8c0527f",
+      "external_id": "e7628782-87ff-4486-a067-f63fb8c0527f",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "การจัดประชุมหรืออบรม ในการถ่ายทอดเทคโนโลยีและองค์ความรู้",
+      "description": "การถ่ายทอดองค์ความรู้ให้กับเกษตรกรเพื่อพัฒนาศักยภาพและองค์ความรู้ในการทำเกษตร",
+      "organization": "สำนักงานเกษตรจังหวัดพิจิตร",
+      "category": "agriculture",
+      "tags": [
+        "ถ่ายทอด",
+        "องค์ความรู้",
+        "อบรม",
+        "เทคโนโลยี"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_10_05",
+      "source_created_at": "2023-03-07T07:58:13.694Z",
+      "source_modified_at": "2026-08-23T08:42:10.566Z",
+      "content_hash": "052c1bac335a46bb02399de0195d52cfa2fc638ce9c903980d17671ce22d2059",
+      "search_text": "การจัดประชุมหรืออบรม ในการถ่ายทอดเทคโนโลยีและองค์ความรู้ การถ่ายทอดองค์ความรู้ให้กับเกษตรกรเพื่อพัฒนาศักยภาพและองค์ความรู้ในการทำเกษตร สำนักงานเกษตรจังหวัดพิจิตร agriculture ถ่ายทอด องค์ความรู้ อบรม เทคโนโลยี CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_10_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การพัฒนาเศรษฐกิจจากฐานการเกษตร"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:d73822b8-393b-4ff6-84ac-97da45f980df",
+      "external_id": "d73822b8-393b-4ff6-84ac-97da45f980df",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "การจับกุมผู้ก่อคดียาเสพติด",
+      "description": "จำนวนการจับกุมผู้ก่อคดียาเสพติด ของจังหวัดพิจิตร",
+      "organization": "ตำรวจภูธรจังหวัดพิจิตร",
+      "category": "tourism",
+      "tags": [
+        "พิจิตร",
+        "ยาเสพติด",
+        "อาชญากรรม"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_30_24",
+      "source_created_at": "2024-06-04T07:31:44.217Z",
+      "source_modified_at": "2026-08-20T03:28:46.659Z",
+      "content_hash": "b350a5a89a5d6144a7875fff62269924cd090d0f2a8c9561d4542527b9138d11",
+      "search_text": "การจับกุมผู้ก่อคดียาเสพติด จำนวนการจับกุมผู้ก่อคดียาเสพติด ของจังหวัดพิจิตร ตำรวจภูธรจังหวัดพิจิตร tourism พิจิตร ยาเสพติด อาชญากรรม CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_24",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:d4bf6fd6-a44f-495a-af7a-8cb772ebec3a",
+      "external_id": "d4bf6fd6-a44f-495a-af7a-8cb772ebec3a",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "กล้อง CCTV ที่ติดตั้ง",
+      "description": "จำนวนกล้อง CCTV ที่ติดตั้งในจังหวัดพิจิตร",
+      "organization": "ตำรวจภูธรจังหวัดพิจิตร",
+      "category": "tourism",
+      "tags": [
+        "กล้อง CCTV",
+        "ท่องเที่ยว",
+        "พิจิตร"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_20_01",
+      "source_created_at": "2024-05-30T07:23:56.674Z",
+      "source_modified_at": "2026-08-19T07:13:38.399Z",
+      "content_hash": "fd8e23907b69773790a90395597b7d151dbd946478ed8e7d5e4503d1782a7bd9",
+      "search_text": "กล้อง CCTV ที่ติดตั้ง จำนวนกล้อง CCTV ที่ติดตั้งในจังหวัดพิจิตร ตำรวจภูธรจังหวัดพิจิตร tourism กล้อง CCTV ท่องเที่ยว พิจิตร CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_20_01",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:4efd3239-e813-4850-ad21-bf7460ba1d6a",
+      "external_id": "4efd3239-e813-4850-ad21-bf7460ba1d6a",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ตลาดกลางหรือตลาดค้าส่งมะม่วงน้ำดอกไม้สีทอง",
+      "description": "ศูนย์กลางการซื้อขายสินค้าเกษตรตลาดกลางหรือตลาดค้าส่งมะม่วงน้ำดอกไม้สีทอง",
+      "organization": "สำนักงานพาณิชย์จังหวัดพิจิตร",
+      "category": "agriculture",
+      "tags": [
+        "ตลาดกลาง",
+        "ตลาดค้าส่ง",
+        "มะม่วง",
+        "มะม่วงน้ำดอกไม้"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_10_22",
+      "source_created_at": "2023-03-07T08:23:54.343Z",
+      "source_modified_at": "2026-08-19T07:11:48.445Z",
+      "content_hash": "bf42ea1bcbe68556832f12121d62fd235f59a790823ba099ef5520c98c7ae831",
+      "search_text": "ตลาดกลางหรือตลาดค้าส่งมะม่วงน้ำดอกไม้สีทอง ศูนย์กลางการซื้อขายสินค้าเกษตรตลาดกลางหรือตลาดค้าส่งมะม่วงน้ำดอกไม้สีทอง สำนักงานพาณิชย์จังหวัดพิจิตร agriculture ตลาดกลาง ตลาดค้าส่ง มะม่วง มะม่วงน้ำดอกไม้ CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_10_22",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การพัฒนาเศรษฐกิจจากฐานการเกษตร"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "external_id": "a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าวโพดเลี้ยงสัตว์",
+        "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/oae-dataoae1204",
+      "source_created_at": "2025-01-09T09:29:13.027Z",
+      "source_modified_at": "2026-08-18T17:06:22.806Z",
+      "content_hash": "17f2c333a3946b6bc2738f8bd9b3bf681f4fb3eba0e5f273cc44c5be12c77d0a",
+      "search_text": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าวโพดเลี้ยงสัตว์ ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ PDF CSV XLSX พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1204",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "external_id": "5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ปริมาณการผลิตมันสำปะหลัง",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิตมันสำปะหลัง",
+        "มันสำปะหลังโรงงาน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/oae-dataoae1304",
+      "source_created_at": "2025-01-09T09:29:11.523Z",
+      "source_modified_at": "2026-08-18T17:05:34.207Z",
+      "content_hash": "4d0658e4defb37508c8650cc08208f39421a2965ccfa850846420c23090b76df",
+      "search_text": "ปริมาณการผลิตมันสำปะหลัง ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิตมันสำปะหลัง มันสำปะหลังโรงงาน PDF CSV XLSX พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1304",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:870b8175-4969-44a1-b978-1fb80d489e23",
+      "external_id": "870b8175-4969-44a1-b978-1fb80d489e23",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "สินค้าหนึ่งตำบลหนึ่งผลิตภัณฑ์ (OTOP)",
+      "description": "ทะเบียนสินค้าหนึ่งตำบลหนึ่งผลิตภัณฑ์ OTOP จำแนกตามอำเภอ จังหวัดพิจิตร",
+      "organization": "สำนักงานพัฒนาชุมชนจังหวัดพิจิตร",
+      "category": "tourism",
+      "tags": [
+        "ผลิตภัณฑ์(Otop)",
+        "สินค้า(Otop)",
+        "สินค้าในตำบล"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Creative Commons Attributions",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_20_10",
+      "source_created_at": "2026-06-02T01:59:22.261Z",
+      "source_modified_at": "2026-08-15T07:31:12.073Z",
+      "content_hash": "c81e4bbd00bcdf5d0ede8494ec6c1c10409df5391af4881c639f3ee009dc7428",
+      "search_text": "สินค้าหนึ่งตำบลหนึ่งผลิตภัณฑ์ (OTOP) ทะเบียนสินค้าหนึ่งตำบลหนึ่งผลิตภัณฑ์ OTOP จำแนกตามอำเภอ จังหวัดพิจิตร สำนักงานพัฒนาชุมชนจังหวัดพิจิตร tourism ผลิตภัณฑ์(Otop) สินค้า(Otop) สินค้าในตำบล CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_20_10",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:fd2714d6-bffc-4b0e-8c21-11afb76a2ed5",
+      "external_id": "fd2714d6-bffc-4b0e-8c21-11afb76a2ed5",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "การเกิดคดียาเสพติด",
+      "description": "จำนวนการเกิดคดียาเสพติดตามประมวลกฎหมายยาเสพติด พ.ศ.2564 มาตรา 1 ยาเสพติด หมายถึง ยาเสพติดให้โทษ วัตถุออกฤกธิ์ หรือสารระเหย",
+      "organization": "ตำรวจภูธรจังหวัดพิจิตร",
+      "category": "general",
+      "tags": [
+        "คดีอาญา",
+        "พิจิตร",
+        "ยาเสพติด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_30_23",
+      "source_created_at": "2024-06-04T07:26:38.182Z",
+      "source_modified_at": "2026-08-15T07:27:35.888Z",
+      "content_hash": "8b848eb2362249592a2141d86ba15dd7f54072724c048ff6c5e425519ef75b47",
+      "search_text": "การเกิดคดียาเสพติด จำนวนการเกิดคดียาเสพติดตามประมวลกฎหมายยาเสพติด พ.ศ.2564 มาตรา 1 ยาเสพติด หมายถึง ยาเสพติดให้โทษ วัตถุออกฤกธิ์ หรือสารระเหย ตำรวจภูธรจังหวัดพิจิตร general คดีอาญา พิจิตร ยาเสพติด CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_23",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:99bf3b85-26ab-4b8f-8bb8-2306d362da46",
+      "external_id": "99bf3b85-26ab-4b8f-8bb8-2306d362da46",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "สมาชิกของเครือข่ายชุมชนเพื่อสร้างความร่วมมือในการบริหารจัดการขยะ",
+      "description": "จำนวนสมาชิกของเครือข่ายชุมชนที่สร้างความร่วมมือในเรื่องการบริหารจัดการขยะจังหวัดพิจิตร",
+      "organization": "สำนักงานท้องถิ่นจังหวัดพิจิตร",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ความร่วมมือ",
+        "จำนวนชมาชิกของเครือข่ายชุมชน",
+        "ชุมชน",
+        "บริหารจัดการขยะ",
+        "สมาชิกเครือข่าย",
+        "เครือข่าย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_10_22_",
+      "source_created_at": "2023-02-22T05:54:24.307Z",
+      "source_modified_at": "2026-08-15T07:25:43.286Z",
+      "content_hash": "7fa3b5016b67a77ac50d252860a0b7e79d756288d712cdf6a7659a669eab6a4f",
+      "search_text": "สมาชิกของเครือข่ายชุมชนเพื่อสร้างความร่วมมือในการบริหารจัดการขยะ จำนวนสมาชิกของเครือข่ายชุมชนที่สร้างความร่วมมือในเรื่องการบริหารจัดการขยะจังหวัดพิจิตร สำนักงานท้องถิ่นจังหวัดพิจิตร environment ขยะ ความร่วมมือ จำนวนชมาชิกของเครือข่ายชุมชน ชุมชน บริหารจัดการขยะ สมาชิกเครือข่าย เครือข่าย CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_10_22_",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การบริหารจัดการขยะมูลฝอย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:e19d507c-3246-4bce-99c5-590ab9db3b33",
+      "external_id": "e19d507c-3246-4bce-99c5-590ab9db3b33",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ผู้สูงอายุที่ยากจนและมีภาระต้องเลี้ยงดูบุตรหลาน",
+      "description": "จำนวนผู้สูงอายุที่ยากจนและมีภาระต้องเลี้ยงดูบุตรหลาน จังหวัดพิจิตร",
+      "organization": "สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดพิจิตร",
+      "category": "health",
+      "tags": [
+        "ความยากจน",
+        "บุตรหลาน",
+        "ผู้สูงอายุ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_30_04",
+      "source_created_at": "2024-05-27T04:46:13.525Z",
+      "source_modified_at": "2026-08-14T09:18:23.573Z",
+      "content_hash": "4e11fac5b54f8fdb1a8c09801108d5d151138d771896eb269bfeb01290c81590",
+      "search_text": "ผู้สูงอายุที่ยากจนและมีภาระต้องเลี้ยงดูบุตรหลาน จำนวนผู้สูงอายุที่ยากจนและมีภาระต้องเลี้ยงดูบุตรหลาน จังหวัดพิจิตร สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดพิจิตร health ความยากจน บุตรหลาน ผู้สูงอายุ CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_04",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การพัฒนาคุณภาพชีวิตผู้สูงอายุ"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:fd0d25b5-ee9d-4b67-819e-b9c00e1c1b49",
+      "external_id": "fd0d25b5-ee9d-4b67-819e-b9c00e1c1b49",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ผลผลิตพืชเศรษฐกิจหลัก",
+      "description": "จำนวนผลผลิตพืชเศรษฐกิจหลักแยกตามชนิดที่สร้างรายได้ให้กับเกษตรกร จังหวัดพิจิตร",
+      "organization": "สำนักงานเกษตรจังหวัดพิจิตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ข้าวโพดเลี้ยงสัตว์",
+        "พืชเศรษฐกิจหลัก",
+        "มันสำปะหลัง"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Creative Commons Attributions",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_10_02",
+      "source_created_at": "2024-05-08T03:29:46.076Z",
+      "source_modified_at": "2026-08-13T04:45:31.416Z",
+      "content_hash": "c303e58c30abffd87c6e009f6831885e470f58afcd6ad8241da1377fb40a9003",
+      "search_text": "ผลผลิตพืชเศรษฐกิจหลัก จำนวนผลผลิตพืชเศรษฐกิจหลักแยกตามชนิดที่สร้างรายได้ให้กับเกษตรกร จังหวัดพิจิตร สำนักงานเกษตรจังหวัดพิจิตร agriculture ข้าวนาปรัง ข้าวนาปี ข้าวโพดเลี้ยงสัตว์ พืชเศรษฐกิจหลัก มันสำปะหลัง CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_10_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การพัฒนาเศรษฐกิจจากฐานการเกษตร"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:8313bd6a-2906-4dd4-b3df-744be3a5ddd9",
+      "external_id": "8313bd6a-2906-4dd4-b3df-744be3a5ddd9",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "พื้นที่เกษตรเสียหายจากภัยแล้งที่เกิดจากฝนแล้ง",
+      "description": "พื้นที่เกษตรเสียหายจากภัยแล้งที่เกิดจากฝนแล้ง จำแนกตามอำเภอ จังหวัดพิจิตร",
+      "organization": "สำนักงานเกษตรจังหวัดพิจิตร",
+      "category": "agriculture",
+      "tags": [
+        "ฝนแล้ง",
+        "พื้นที่เกษตรที่เสียหาย",
+        "ภัยเเล้ง"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_40_39",
+      "source_created_at": "2026-03-16T03:59:31.714Z",
+      "source_modified_at": "2026-08-12T06:15:38.783Z",
+      "content_hash": "ff123d707ae26df33cd2a617a7489c0362d63b626626db8c3df20e77df7862b9",
+      "search_text": "พื้นที่เกษตรเสียหายจากภัยแล้งที่เกิดจากฝนแล้ง พื้นที่เกษตรเสียหายจากภัยแล้งที่เกิดจากฝนแล้ง จำแนกตามอำเภอ จังหวัดพิจิตร สำนักงานเกษตรจังหวัดพิจิตร agriculture ฝนแล้ง พื้นที่เกษตรที่เสียหาย ภัยเเล้ง CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_40_39",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:30270b02-301a-4f26-9413-78801cb794b8",
+      "external_id": "30270b02-301a-4f26-9413-78801cb794b8",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "จำนวนบุคลากรที่ผ่านการอบรมมาตรฐานด้านความปลอดภัย",
+      "description": "จำนวนบุคลากรที่ผ่านการอบรมมาตรฐานด้านความปลอดภัย จำแนกตามหน่วยงานราชการ จังหวัดพิจิตร",
+      "organization": "สำนักงานจังหวัดพิจิตร",
+      "category": "tourism",
+      "tags": [
+        "ความปลอดภัย",
+        "จำนวนบุคลากรที่อบรม",
+        "มาตรฐาน",
+        "หน่วยงานราชการ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_40_53",
+      "source_created_at": "2026-03-18T06:41:11.880Z",
+      "source_modified_at": "2026-08-12T06:11:46.203Z",
+      "content_hash": "d21bb8401ff4c04005174502062467860604ffc2c50058d5a4a809ce6f57abf1",
+      "search_text": "จำนวนบุคลากรที่ผ่านการอบรมมาตรฐานด้านความปลอดภัย จำนวนบุคลากรที่ผ่านการอบรมมาตรฐานด้านความปลอดภัย จำแนกตามหน่วยงานราชการ จังหวัดพิจิตร สำนักงานจังหวัดพิจิตร tourism ความปลอดภัย จำนวนบุคลากรที่อบรม มาตรฐาน หน่วยงานราชการ CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_40_53",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:7871aaa7-42b6-4bc8-89ad-9fbf7b2af1e7",
+      "external_id": "7871aaa7-42b6-4bc8-89ad-9fbf7b2af1e7",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "ข้อมูลประชากร",
+      "description": "จำนวนประชากรของจังหวัดพิจิตร",
+      "organization": "สำนักงานสถิติจังหวัดพิจิตร",
+      "category": "tourism",
+      "tags": [
+        "ข้อมูลประชากร",
+        "จำนวนประชากร",
+        "โครงสร้างประชากร"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_40_009",
+      "source_created_at": "2026-08-03T04:30:59.757Z",
+      "source_modified_at": "2026-08-11T04:23:18.231Z",
+      "content_hash": "019fbba578692f4fb51b6f50def57d0499c4e58185ee275174591d81c2528a0b",
+      "search_text": "ข้อมูลประชากร จำนวนประชากรของจังหวัดพิจิตร สำนักงานสถิติจังหวัดพิจิตร tourism ข้อมูลประชากร จำนวนประชากร โครงสร้างประชากร CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_40_009",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    },
+    {
+      "id": "phichit:ckan:036231fa-387b-4ddd-b85f-a5f039568124",
+      "external_id": "036231fa-387b-4ddd-b85f-a5f039568124",
+      "province_slug": "phichit",
+      "source_id": "phichit_gdcatalog",
+      "title": "จุดความร้อน ที่เกิดขึ้นในจังหวัดใกล้เคียงจังหวัดพิจิตร",
+      "description": "จำนวนจุดความร้อนของจังหวัดใกล้เคียงของจังหวัดพิจิตร",
+      "organization": "สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดพิจิตร",
+      "category": "environment",
+      "tags": [
+        "จังหวัดใกล้เคียง",
+        "จุดความร้อน",
+        "จุดความร้อนใกล้เคียง"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_40_320",
+      "source_created_at": "2026-08-07T08:23:56.818Z",
+      "source_modified_at": "2026-08-07T08:26:53.486Z",
+      "content_hash": "fdf457b15f0e46a0de5b33a392b0ff28c030756ef6c93cca2785953af330daf9",
+      "search_text": "จุดความร้อน ที่เกิดขึ้นในจังหวัดใกล้เคียงจังหวัดพิจิตร จำนวนจุดความร้อนของจังหวัดใกล้เคียงของจังหวัดพิจิตร สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดพิจิตร environment จังหวัดใกล้เคียง จุดความร้อน จุดความร้อนใกล้เคียง CSV พิจิตร",
+      "raw_metadata": {
+        "ckan_name": "dataset_40_320",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:15.069Z",
+      "updated_at": "2026-12-28T15:57:15.069Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "phichit:air_quality:air4thai:95t",
+      "province_slug": "phichit",
+      "source_id": "phichit_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "95t",
+      "station_name": "สนามกีฬาจังหวัดพิจิตร",
+      "district": "ต.ในเมือง อ.เมือง",
+      "latitude": 16.442554,
+      "longitude": 100.322756,
+      "primary_value": 36.4,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 36.4,
+        "pm10": 61,
+        "aqi": 96,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ในเมือง อ.เมือง, พิจิตร"
+      },
+      "observed_at": "2026-12-28T13:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:air_quality:open_meteo:phichit_center",
+      "province_slug": "phichit",
+      "source_id": "phichit_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_66",
+      "station_name": "จุดศูนย์กลางจังหวัดพิจิตร (Open-Meteo)",
+      "district": "อ.เมืองพิจิตร",
+      "latitude": 16.400002,
+      "longitude": 100.30002,
+      "primary_value": 39.9,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "metrics": {
+        "pm25": 39.9,
+        "pm10": 40.2,
+        "us_aqi": 72,
+        "ozone": 75,
+        "no2": 31.9,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:680",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "YOM009",
+      "station_name": "โพธิ์ประทับช้าง",
+      "district": "อ.โพธิ์ประทับช้าง",
+      "latitude": 16.31077,
+      "longitude": 100.27173,
+      "primary_value": 28.09,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 28.09,
+        "waterlevel_m": null,
+        "storage_percent": 22.29,
+        "situation_level": 2,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 6.7,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "โพธิ์ประทับช้าง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:2906",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.17",
+      "station_name": "สามง่าม",
+      "district": "อ.สามง่าม",
+      "latitude": 16.50744,
+      "longitude": 100.20408,
+      "primary_value": 34.45,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 34.45,
+        "waterlevel_m": null,
+        "storage_percent": 55.45,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 3.8,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "สามง่าม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:2851",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.5",
+      "station_name": "หน้าอำเภอโพทะเล",
+      "district": "อ.โพทะเล",
+      "latitude": 16.09481,
+      "longitude": 100.2599,
+      "primary_value": 25.25,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 25.25,
+        "waterlevel_m": null,
+        "storage_percent": 47.65,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 4.9,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "โพทะเล",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:1161328",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.8B",
+      "station_name": "บางมูลนาก",
+      "district": "อ.บางมูลนาก",
+      "latitude": 16.00941,
+      "longitude": 100.3692,
+      "primary_value": 22.37,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 22.37,
+        "waterlevel_m": null,
+        "storage_percent": 43.51,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 8.22,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เนินมะกอก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:1161350",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.52",
+      "station_name": "บ้านวังจิก",
+      "district": "อ.โพธิ์ประทับช้าง",
+      "latitude": 16.35742,
+      "longitude": 100.26379,
+      "primary_value": 29.06,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 29.06,
+        "waterlevel_m": null,
+        "storage_percent": 38.56,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 4.94,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วังจิก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:683",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN007",
+      "station_name": "ตะพานหิน",
+      "district": "อ.ตะพานหิน",
+      "latitude": 16.27034,
+      "longitude": 100.41396,
+      "primary_value": 26.29,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 26.29,
+        "waterlevel_m": null,
+        "storage_percent": 36.84,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 7.88,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "งิ้วราย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:2895",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.7A",
+      "station_name": "บ้านราชช้างขวัญ",
+      "district": "อ.เมืองพิจิตร",
+      "latitude": 16.4695,
+      "longitude": 100.33088,
+      "primary_value": 28.86,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 28.86,
+        "waterlevel_m": null,
+        "storage_percent": 35.86,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 7.01,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ปากทาง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:water_level:thaiwater:1316559",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TY.42",
+      "station_name": "อำเภอโพธิ์ประทับช้าง จ.พิจิตร",
+      "district": "อ.โพธิ์ประทับช้าง",
+      "latitude": 16.310319,
+      "longitude": 100.271461,
+      "primary_value": 28.45,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 28.45,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 28.45,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "วังจิก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:1316621",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TN.7A",
+      "station_name": "อ.เมือง จ.พิจิตร",
+      "district": "อ.เมืองพิจิตร",
+      "latitude": 16.469355,
+      "longitude": 100.330766,
+      "primary_value": 1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 1,
+        "rain_1h": 0,
+        "tambon": "ปากทาง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:3674",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48386",
+      "station_name": "พิจิตร สกษ.",
+      "district": "อ.เมืองพิจิตร",
+      "latitude": 16.43806,
+      "longitude": 100.2925,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "โรงช้าง",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-28T12:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:435369",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TBR013",
+      "station_name": "อบต.ท่าเสา",
+      "district": "อ.โพทะเล",
+      "latitude": 15.98997,
+      "longitude": 100.22159,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ท่าเสา",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:1119595",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FT02",
+      "station_name": "อบต. งื้วราย",
+      "district": "อ.ตะพานหิน",
+      "latitude": 16.245528,
+      "longitude": 100.412673,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "งิ้วราย",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:1316559",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TY.42",
+      "station_name": "อำเภอโพธิ์ประทับช้าง จ.พิจิตร",
+      "district": "อ.โพธิ์ประทับช้าง",
+      "latitude": 16.310319,
+      "longitude": 100.271461,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วังจิก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:1316592",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TY.17",
+      "station_name": "อ.สามง่าม จ.พิจิตร",
+      "district": "อ.สามง่าม",
+      "latitude": 16.508553,
+      "longitude": 100.203704,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "สามง่าม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:9700784",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FT03",
+      "station_name": "องค์การบริหารส่วนตำบลบางลาย หมู่ที่ 3",
+      "district": "อ.บึงนาราง",
+      "latitude": 16.19118,
+      "longitude": 100.23879,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "บางลาย",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:678",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WTLG",
+      "station_name": "บ่อบำบัด ทม.พิจิตร",
+      "district": "อ.เมืองพิจิตร",
+      "latitude": 16.43317,
+      "longitude": 100.33195,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ในเมือง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:679",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WSPN",
+      "station_name": "อบต.วังทรายพูน",
+      "district": "อ.วังทรายพูน",
+      "latitude": 16.40616,
+      "longitude": 100.53869,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วังทรายพูน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:680",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "YOM009",
+      "station_name": "โพธิ์ประทับช้าง",
+      "district": "อ.โพธิ์ประทับช้าง",
+      "latitude": 16.31077,
+      "longitude": 100.27173,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "โพธิ์ประทับช้าง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:683",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NAN007",
+      "station_name": "ตะพานหิน",
+      "district": "อ.ตะพานหิน",
+      "latitude": 16.27034,
+      "longitude": 100.41396,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "งิ้วราย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:684",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BMNK",
+      "station_name": "เทศบาลตำบลหอไกร",
+      "district": "อ.บางมูลนาก",
+      "latitude": 16.04947,
+      "longitude": 100.37354,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หอไกร",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:685",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PTLE",
+      "station_name": "ทต.โพทะเล",
+      "district": "อ.โพทะเล",
+      "latitude": 16.09378,
+      "longitude": 100.26013,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "โพทะเล",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:687",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NSNO",
+      "station_name": "อบต.หนองโสน",
+      "district": "อ.สามง่าม",
+      "latitude": 16.39612,
+      "longitude": 100.05419,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หนองโสน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:688",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TPKO",
+      "station_name": "ทต.ทับคล้อ",
+      "district": "อ.ทับคล้อ",
+      "latitude": 16.16959,
+      "longitude": 100.566,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ทับคล้อ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:weather:tmd:48386",
+      "province_slug": "phichit",
+      "source_id": "phichit_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48386",
+      "station_name": "สถานีอุตุนิยมวิทยา พิจิตร สกษ.",
+      "district": "สถานีพิจิตร สกษ.",
+      "latitude": 16.33878,
+      "longitude": 100.36711,
+      "primary_value": 17.2,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 17.2,
+        "max_temp_c": 29.1,
+        "min_temp_c": 17.2,
+        "relative_humidity_pct": 95,
+        "pressure_hpa": 1017.59,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "phichit:hotspot:firms_viirs:phichit",
+      "province_slug": "phichit",
+      "source_id": "phichit_nasa_firms",
+      "metric_type": "hotspot",
+      "station_id": "VIIRS_66",
+      "station_name": "จุดความร้อนดาวเทียม 24 ชม. พื้นที่จังหวัดพิจิตรและแนวชายแดน",
+      "district": "ครอบคลุมพื้นที่จังหวัดพิจิตร",
+      "latitude": 16.4419,
+      "longitude": 100.3488,
+      "primary_value": 44,
+      "primary_unit": "จุด/24ชม.",
+      "status_label": "หนาแน่นสูง",
+      "metrics": {
+        "hotspot_count_24h": 44,
+        "high_confidence_count": 0,
+        "max_frp_mw": 28.39,
+        "satellite": "NOAA-20 VIIRS (375m)",
+        "matching_method": "province_bbox",
+        "bbox": [
+          15.9,
+          16.7,
+          99.95,
+          100.75
+        ],
+        "sample_hotspots": [
+          {
+            "lat": 16.04247,
+            "lon": 100.49975,
+            "frp": 28.39,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.28823,
+            "lon": 100.5064,
+            "frp": 9.54,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.20361,
+            "lon": 100.66129,
+            "frp": 6.61,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.20473,
+            "lon": 100.66849,
+            "frp": 6.4,
+            "confidence": "low",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.20417,
+            "lon": 100.66489,
+            "frp": 6.4,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.09239,
+            "lon": 100.55817,
+            "frp": 6.21,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.04837,
+            "lon": 100.10557,
+            "frp": 5.64,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 16.50661,
+            "lon": 100.44642,
+            "frp": 5.64,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0637"
+          },
+          {
+            "lat": 16.01449,
+            "lon": 100.02814,
+            "frp": 5.24,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 16.17513,
+            "lon": 100.046,
+            "frp": 4.65,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          }
+        ],
+        "provider": "NASA FIRMS"
+      },
+      "observed_at": "2026-12-28T06:18:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "phichit_news_b3d8b45ddf6f4a90d8761f85",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "พิจิตร - บรรยากาศเส้นทางขึ้น-ล่องท่องเที่ยวสู่ภาคเหนือบนเส้นทางหลวงหมายเลข11ที่ผ่านจังหวัดพิจิตรการจราจรคับคั่งแต่รถยังเคลื่อนตัวได้ดี - topnews.co.th",
+      "summary": "พิจิตร - บรรยากาศเส้นทางขึ้น-ล่องท่องเที่ยวสู่ภาคเหนือบนเส้นทางหลวงหมายเลข11ที่ผ่านจังหวัดพิจิตรการจราจรคับคั่งแต่รถยังเคลื่อนตัวได้ดี topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zYTdmY1JILW1aODFGWU1vZjBPX3pGM0o4SXpfM082OE9wQ2FEcFJNakQ1NUR3ejFwZk1ncUt3dUFJRkU4SnQzRTdGaEZWUlE?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-28T09:36:16.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_80dbe8b08feca877d82f5270",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "โรงพยาบาลพิจิตร ร่วมกิจกรรม “ปูเสื่อ นั่งสาด ตักบาตรรับอรุณ เสริมบุญที่บึงสีไฟ” เฉลิมพระเกียรติพระบาทสมเด็จพระเจ้าอยู่หัว ประจำเดือนธันวาคม ๒๕๖๙ - สำนัก สารนิเทศ",
+      "summary": "โรงพยาบาลพิจิตร ร่วมกิจกรรม “ปูเสื่อ นั่งสาด ตักบาตรรับอรุณ เสริมบุญที่บึงสีไฟ” เฉลิมพระเกียรติพระบาทสมเด็จพระเจ้าอยู่หัว ประจำเดือนธันวาคม ๒๕๖๙ สำนัก สารนิเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wb2IyM0RvR0tGQnhuejdmX1k3LXNMSEljV2hYcGdqZlVVZnV5T0ZuNDNFMGUxbGdFZ011ZWhrbFFuWlVFbFFSbEd3UkN4U1pIVEpKc0ZCZm5XUQ?oc=5",
+      "agency": "สำนัก สารนิเทศ",
+      "published_at": "2026-12-24T09:26:20.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_8d3ee487a6156b7fa1df1086",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "จ.พิจิตร จัดโครงการคลินิกเกษตรเคลื่อนที่ในพระราชานุเคราะห์สมเด็จพระบรมโอรสาธิราชฯ สยามมกุฎราชกุมาร และกิจกรรม “บำบัดทุกข์ บำรุงสุข สร้างรอยยิ้มให้ชาวพิจิตร” ประจำปีงบประมาณ พ ศ 2570 ครั้งที่ 1 ในพื้นที่ อ.เมืองพิจิตร จ.พิจิตร - กรมประชาสัมพันธ์",
+      "summary": "จ.พิจิตร จัดโครงการคลินิกเกษตรเคลื่อนที่ในพระราชานุเคราะห์สมเด็จพระบรมโอรสาธิราชฯ สยามมกุฎราชกุมาร และกิจกรรม “บำบัดทุกข์ บำรุงสุข สร้างรอยยิ้มให้ชาวพิจิตร” ประจำปีงบประมาณ พ ศ 2570 ครั้งที่ 1 ในพื้นที่ อ.เมืองพิจิตร จ.พิจิตร กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Q3g4VE84R2tWcmVGZ1F3TllOMU5CNUxta2JfQmtaQW5xR0VUdEZCQ1pUdmFZZTMwenl3dGZxSnlJakR3YkIxQVQ2cDhzTkZDeWhrV0tNTm5GVGJLN3pwXzc2aU5Jbk9CaS1yWXRuWUltSk56SGc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-22T09:54:27.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_420dfe75ba72aa98e04398f1",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "รมช.ภัทรพงศ์ ลงพื้นที่นครสวรรค์-พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน ชูประชาชนมีส่วนร่วมพัฒนาพื้นที่ - ภูมิใจ ไทย",
+      "summary": "รมช.ภัทรพงศ์ ลงพื้นที่นครสวรรค์-พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน ชูประชาชนมีส่วนร่วมพัฒนาพื้นที่ ภูมิใจ ไทย",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWDdXN1hnYmJyQXNCUGlzVXYzanlDaTN1ZXJuMkVsMERJRGxSRWc3dTg1dmNTdEpJcjM4MTlkdFV2MnhzUUUyUGt2VQ?oc=5",
+      "agency": "ภูมิใจ ไทย",
+      "published_at": "2026-12-13T11:06:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_da99e199cac8034e72f89f71",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ประกาศขายทอดตลาด - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ประกาศขายทอดตลาด สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMUkVYcDI3cVFtUzB4TFgwdmNLR0QtVXItMUpieHhreTd4ZUZYaXRJRDd1X1ctTk11aUt3T0pSZFlDQlczakFzSFlNaWt5eU1INl8tTERacTN2Y0U1eC1VTjctUm9qREUydXlTSA?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-08-16T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_4fc5a121499c8bb57965900f",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ในประเทศ - พิจิตรชี้แจงปมร้อน! นามสกุลดังสอบราชการคว้าที่ 1 ชี้อำนาจอยู่ที่ส่วนกลาง - แนวหน้า",
+      "summary": "ในประเทศ - พิจิตรชี้แจงปมร้อน! นามสกุลดังสอบราชการคว้าที่ 1 ชี้อำนาจอยู่ที่ส่วนกลาง แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RY0hKUk9KM1UyZ1ZXOVpXT3ZBR1JDelpRaS1ZQUw2MjV3OWJnUUkweEh2R3JEaDNZOEk1dDJPV2RuZHNsX0Ywckp1cw?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-06-26T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_ebac14587adea73a084751ce",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ขนลุก! น้ำในนาดำปี๋ ส่งกลิ่นเน่าเหม็น ห่างเหมืองทองอัคราเพียง 1 กม. ป.ป.ช.รุดตรวจสอบ! เพจพิจิตรทันข่าว เผยแพร่คลิปการลงพื้นที่ของ ป.ป.ช. ประจำจังหวัดพิจิตร ร่วมกับสำนักงานอุตสาหกรรมจังหวัดพิจิตร บริเวณหมู่ 3 ตำบลเขาเจ็ดลูก อำเภอทับคล้อ จังหวัดพิจิตร เพื่อค้นหาข้อเท็จจริงกรณีน้ำในพื้นที่นาข้าวกลายเป็นสีดำและส่งกลิ่นเน่าเหม็น โดยจุดดังกล่าวอยู่ห่างจากเหมืองทองอัคราเพียง 1 กิโลเมตร ปัญหาดังกล่าวไม่ได้สร้างความเดือดร้อนเฉพาะพื้นที่หมู่ 3 เท่านั้น แต่ยังมีชาวบ้านหมู่ 7 และหมู่ 8 ร้องเรียนปัญหาน้ำเน่าเสียเช่นเดียวกัน รวมเป็น 3 หมู่บ้าน โดยเมื่อวันที่ 21–22 พฤศจิกายน 2569 นายอำเภอทับคล้อพร้อมหน่วยงานที่เกี่ยวข้องลงพื้นที่ตรวจสอบและยืนยันว่าพบน้ำเน่าเสียจริง จึงเร่งแก้ไขด้วยการนำถ่านแกลบไบโอชาร์มาดักกรองตะกอนสีดำ พร้อมเติมน้ำหมักจุลินทรีย์ ขณะที่ตัวแทนเหมืองทองอัคราได้นำแผนที่แสดงผลการตรวจวิเคราะห์สารหนูมาชี้แจงต่อเจ้าหน้าที่ โดยยืนยันว่าผลตรวจสารหนูทั้งในน้ำผิวดินและน้ำใต้ดินนับตั้งแต่กลับมาเปิดเหมืองในปี 2566 ไม่เกินเกณฑ์มาตรฐาน และไม่เคยตรวจพบไซยาไนด์ในบ่อสังเกตการณ์ ทั้งนี้ พื้นที่โดยร - Facebook",
+      "summary": "ขนลุก! น้ำในนาดำปี๋ ส่งกลิ่นเน่าเหม็น ห่างเหมืองทองอัคราเพียง 1 กม. ป.ป.ช.รุดตรวจสอบ! เพจพิจิตรทันข่าว เผยแพร่คลิปการลงพื้นที่ของ ป.ป.ช. ประจำจังหวัดพิจิตร ร่วมกับสำนักงานอุตสาหกรรมจังหวัดพิจิตร บริเวณหมู่ 3 ตำบลเขาเจ็ดลูก อำเภอทับคล้อ จังหวัดพิจิตร เพื่อค้นหาข้อเท็จจริงกรณีน้ำในพื้นที่นาข้าวกลายเป็นสีดำและส่งกลิ่นเน่าเหม็น โดยจุดดังกล่าวอยู่ห่างจากเหมืองทองอัคราเพียง 1 กิโลเมตร ปัญหาดังกล่าวไม่ได้สร้างความเดือดร้อนเฉพาะพื้นที่หมู่ 3 เท่านั้น แต่ยังมีชาวบ้านหมู่ 7 และหมู่ 8 ร้องเรียนปัญหาน้ำเน่าเสียเช่นเดียวกัน รวมเป็น 3 หมู่บ้าน โดยเมื่อวันที่ 21–22 พฤศจิกายน 2569 นายอำเภอทับคล้อพร้อมหน่วยงาน",
+      "url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxPY3JrTzZ1QzM2cE9WN0oxOFctRkRiTHFaemZOcVRxQ3AwZUxJeGp2YWhUWjMxX09lQks3UWZiemx6VzFJQ2dCNXFIamNfaFo1OE9TazZsRVh2c2gyclNJV2F6SnZqVm9Ebmozd0NDLXliZEtJM0dBQjNNbldpb043VVdRSW11S0tnV3BzY2pCc1cyUXpMOXB3eWMtejdlOFJJaE8xLWd6cHkxVmk5Xy1CUFE0bnp6b1lWZmh4UE1Ua05UcHp5UjNLWXd4aW9sNUlHb0FIbmhYSVFoeUQ4d3Q2YlB2YVhuSHpZYm5SRXlXcl9JS2o0Z3ctanktcjZGMHRUMVVwUi1lT181dWtSWXh1U3g3ajNVbFRjb0U4d1JfZm1QT1RfZ0U3U2hWeGZSQ0Rha0gxVFl6THR0Q1FTdHhTZ3RzbTcwd3RwdEptdGZHRHlGejAzQi1XWEUxVWF6X3F1M2NjQXM0bmNmWUpac3JLZG1kZHdrS2EwSUFMUmNpTXpYOTZmX0VPblF2Wm9HM1VfQlBsUXVVVDU1R2FKQkJZQlZVZlp6TTJFdzM0RG9Ob3BuWElfSUlPZHF4ZVEzbTd0enVvQzB1NmV4ZVkxbU1lWWdrdUQ5T0Y2bFBWWXZrMWxQSTBFZVA3YmU5bHR4b0JaU29VdlEyWkkxNEdKNFdlbHY1Nk1lRXZVMjJRS2VQR3M0cTdJbGVvTmo5V2poQ1pxWm5jcXNnOGlkZkt0R0dpR1FCUnY0OXBMSTFWMC0tR1NiLVNHeU9weWlHd3o5YTNUX2ZibFhnSkhkdHpNVG9vT2tGdzcyY1ppeWNsZDlFb1c4MmRFWnFUcEZzOURYWTBrZVM1QUZBcnBxRlVpNUhNUEV0Zlhta2RFR0hSYm9pNkY1LTBoVFl4aUtRdXE1YXNMT1h6TTlvWS1ELXZwUWMtNjVnOVNnbjVxUmxlendYNjBkZFNreHdEWUlHY0FEWTZHMnNlbkRaSjE4NGlZaHpiTUdjR2l6bDF0OXdVeENVNmFwUkNwQkg3a3lfcEN3YkZXeFFZM1NFSURQYTlIRkZ4MThidXBiLW03d0QyNUw2cVh0Zk9WWkZyb2Ffcl93OVpiSTZhZFBQWmhyUUdfMkt6cXE2MktKblBOaTAyQlJoNmIzcTVKbzUxVkxlcU9VUXhHVmdfZGYtQUVRQ3pRWm9JSXpqZVpaamRqVW5aVUE3WDBJMjU1VzhaQll4SWxZMEtXSHVHTGdheVdkLWNYTzZxMWFjWTM0OEZBZzFuVnNrYlZZUUw3TnBsUVFqemQ2a1drUnpzY2w3d0FXMUQ5Xy1F?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-27T08:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_26b46fb3b35ae7eac95181c6",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "\"ภัทร​พงศ์\" เปิดงาน \"CHARM of Lower NORTH\" ดันพิจิตรนำทัพผลิก 5 จังหวัดภาคเหนือตอนล่าง สู่เมืองน่ารัก ชวนมาพักเมืองน่าเที่ยว - Thaigov",
+      "summary": "\"ภัทร​พงศ์\" เปิดงาน \"CHARM of Lower NORTH\" ดันพิจิตรนำทัพผลิก 5 จังหวัดภาคเหนือตอนล่าง สู่เมืองน่ารัก ชวนมาพักเมืองน่าเที่ยว Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qdXpCaW55VlhLNUNjM0RtV1BiVC10bEhHMGRBRmo5NzdXd1VqQUF3U0N0RWJaLV9fNW15ZnJPb0NMWUlMSFQ3cVRnSU1PSkNiNXc?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-10-14T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_bc12a5098d5a4b65fe7a6f22",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "\"ธนิต\" รองผู้ว่าพิจิตร นำทีมจิตอาสา พัฒนาสถานีรถไฟต้อนรับ ชาวพิจิตรกลับบ้านช่วงเทศกาลปีใหม่2570 - www.topnews.co.th",
+      "summary": "\"ธนิต\" รองผู้ว่าพิจิตร นำทีมจิตอาสา พัฒนาสถานีรถไฟต้อนรับ ชาวพิจิตรกลับบ้านช่วงเทศกาลปีใหม่2570 www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRjJHN0hKeUdXTXU0NW4wRTRDZ2hleklNdTViX2ZtbnlQM3pNUnMwOGdNV2ctemtXOHZXTEFkdzRTQWxMeDRXLS1hcUZ2UDg?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-25T09:25:40.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_73a44c32e8c0e74a53bc4032",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "รองผู้ว่าฯพิจิตร เผย บรรจุข้าราชการใหม่ 3 รอบ รวมเกือบ 1,000 คน ชี้ปมโกงสอบ ยังไม่มีใครลาออก - Matichon Online",
+      "summary": "รองผู้ว่าฯพิจิตร เผย บรรจุข้าราชการใหม่ 3 รอบ รวมเกือบ 1,000 คน ชี้ปมโกงสอบ ยังไม่มีใครลาออก Matichon Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Qel9VTE1fZlI1M2l6bmdkcHc2ZThMSk02M25TWXo3ZjFlVzNELU45dnJGWHFXMXlyNnVWMFVodnBYRmNfSUtVdG1aS3p0T01kY1BpUXBvSzVhZw?oc=5",
+      "agency": "Matichon Online",
+      "published_at": "2026-08-12T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_e512012b3f87806850fed263",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ครม.มีมติโยกย้าย มท. ล็อตใหญ่ 23 ตำแหน่ง - สำนักข่าวอินโฟเควสท์",
+      "summary": "ครม.มีมติโยกย้าย มท. ล็อตใหญ่ 23 ตำแหน่ง สำนักข่าวอินโฟเควสท์",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iRkxlaTE1dmFhTmhwU3dVR1ZKWWxOMWJ6eGx0TjQteUZHYUZ5bld0RGtiUjRpTThPV3dlSFZ4eklBS1VGYkVLVGI5ck44UGQ3?oc=5",
+      "agency": "สำนักข่าวอินโฟเควสท์",
+      "published_at": "2026-11-10T08:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_8c963a851ce7ad4db82cc142",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "จ.พิจิตร จัดประชุมคณะกรรมการผลักดันการดำเนินงานตามแผนแม่บทภายใต้ยุทธศาสตร์ชาติ ประเด็นต่อต้านการทุจริตและประพฤติมิชอบ ครั้งที่ 4/2569 - NBT CONNEXT",
+      "summary": "จ.พิจิตร จัดประชุมคณะกรรมการผลักดันการดำเนินงานตามแผนแม่บทภายใต้ยุทธศาสตร์ชาติ ประเด็นต่อต้านการทุจริตและประพฤติมิชอบ ครั้งที่ 4/2569 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uMGo0MTJOVzBoWGlDWXA4U2JnNDFhOUxlNjVqS1NQd1M5VV9lSnFEY295UGtMdnVYdXVTczl6QzJpR05oQ2pPZ29CNUs5NDNjWFlmMVNTNzlMcXRBZ0dkbFZzcTRmTEtuVGtUNg?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_0861429d7826341467da14cd",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "UPDATE: ครม. มีมติแต่งตั้ง-โยกย้ายข้าราชการระดับสูง สังกัดกระทรวงมหาดไทย ล็อตใหญ่ 23 ราย สลับเก้าอี้ผู้ว่าฯ-ผู้ตรวจราชการกระทรวง วันนี้ (10 พฤศจิกายน) ที่ทำเนียบรัฐบาล ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้ง โยกย้ายผู้บริหารระดับสูง สังกัดกระทรวงมหาดไทย จำนวน 23 ราย ดังนี้ 1. ให้ ปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 2. ให้ วรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 3. ให้ ปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร 4. ให้ สันติ รังษีจุ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดอุตรดิตถ์ และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดลำพูน 5. ให้ พชรเสฏฐ์ บุญศิริสาริศา พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดอุตรดิตถ์ 6. ให้ ชัชดาพร บุญพีระณัฐ รองอธิบดีกรมป้องกันและบรรเทาสาธารณภัย ด - Facebook",
+      "summary": "UPDATE: ครม. มีมติแต่งตั้ง-โยกย้ายข้าราชการระดับสูง สังกัดกระทรวงมหาดไทย ล็อตใหญ่ 23 ราย สลับเก้าอี้ผู้ว่าฯ-ผู้ตรวจราชการกระทรวง วันนี้ (10 พฤศจิกายน) ที่ทำเนียบรัฐบาล ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้ง โยกย้ายผู้บริหารระดับสูง สังกัดกระทรวงมหาดไทย จำนวน 23 ราย ดังนี้ 1. ให้ ปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 2. ให้ วรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 3. ให้ ปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระท",
+      "url": "https://news.google.com/rss/articles/CBMirwdBVV95cUxOSXJSUlhkRUpNbDczMmZTbWZScEp4c2doWkp2TzluaVc5bFQ4cWF0RF9yOFFRUGNnRUVGRHR0VWVFMHcyaTNEWGNDOV9KRG9kX1pKSzNURVdieHRkQk9jSTZXQzZYWS1zWFhsMGRhN0NmTGhnTF9BNkZvUC12OWoxZUphYkRNUzRwWVg0UHNrcmJCX2ZLNklCZE9pVkE3aHp0N3hxTXBNSXZiTzd0Nm1mX0VBbl9lSzM5LW5ReEZSZEZaM1VHbkV0NU1DemxnZlpFZGdvaTdJM1dXMlU4UXY2RGdLdWNld0IxZ3pzakMxWWR5dzhVWmppUGNrVlBmeWhmcUdOWldiR2N2NWw0QlIzeDFZdWpRTU5mNDNBZ3ZBdnY4T2JhZ2Q3MmZ4dkFIS1B6ZWZCZzRxZEpXa3VjWTN2NlRvY05pYjl3Z0t0cFR5QmdHUmdYUTFYX0ZxSkd1QS1MNTBsS05DSDBPanNqdTJxd3RiSGdnR0lOem9wZFM3Wl8zRzVRSFlMMlVhcHZrVURKaXVwcXEwZmx4dWl3OWhpM2xXNEJtaEItU3hZMXhrOUhNWjJrSmpPbFFDOGFKMXduRHc2ejNDUXE3b0Q2cTd3ZHBZOGpBMW4zNU1QWXhUODliZEZ0UDRHeHFXcEl4NTlfZ2Z6VjA1TU9MUzJKQTFxSGJxVkk3Y3dLOXJKbGFNVTZaRzlxUFJCTDk2eU1UZWI0OUg5b3ZiU1cxdnlSbVFEdU53OVNsRVI5VHhuMHdRVk9kclZ3SENRcW1XMjJacGhQZlkwNV82QTRQUGt5YV9OU2Z1SHZQSlEtdU5tZVJCT0EwMGIxekx3NWw4eFNxQXFQZTBOS0stUVBpRFd6djZIUlRDUTJvVnVEVVdXYUU3UEhhdmxxU0tORk1UdENkRUJFZDZqejFTNUFiTFp5R0tES2lBZ3dPclNVLTdsVzZ6S0YxbmstWWJXQjNCdC04c09OSjhVX21HS19DNjdFb0pYTDZCVnRybHVZT0R6cE1zZGNJQWxtVk9lbkVnUmtfYko3QjE1VTVxVlNPN3ZVc3dWVC1DYXpzU0lQMGJwZ285TUR5TzRKMGtNNnM0bFVEZS1zbUxlNGROYV9uTTc1a2NaMTBJN3hzRFZjb1o5MTNFdG5FT2R3M01RRjd2UnhIUVAzRGxTTW1tRTNpejB4VkZJVEdDUFhfcF9CZ0JIRjQ3VnB3ZkZURWl4VmkwR2lYUnBwdHlENWFTQU1HVDFRZEg4?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-09T08:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_70dd02894f67ba33c5a858e6",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "สั่งเชือด ขรก.ท้องถิ่นพิจิตร 55 ราย คดีโกงสอบ เปิดให้ยื่นอุทธรณ์ภายใน 30 วัน - Matichon Online",
+      "summary": "สั่งเชือด ขรก.ท้องถิ่นพิจิตร 55 ราย คดีโกงสอบ เปิดให้ยื่นอุทธรณ์ภายใน 30 วัน Matichon Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FUmpLbXEwRkhpa1htalBFcXd6Y1lDcVpRcER5cHhSbFdIWUxyLVR2Y2tHVTVpZ2g1dmxSa01DRWFjaldLQklWbm1EYlZSc0JsTFo3bFJBTWhxZw?oc=5",
+      "agency": "Matichon Online",
+      "published_at": "2026-08-31T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_2cb6dce52d7d4f80d3019bf5",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ผู้ว่าฯพิจิตร เผยผลการตรวจน้ำเน่าในนาข้าวข้างเหมืองทองอัครา - topnews.co.th",
+      "summary": "ผู้ว่าฯพิจิตร เผยผลการตรวจน้ำเน่าในนาข้าวข้างเหมืองทองอัครา topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2eUR2azkyVGM4VXU5dk53UG5XY1J5VGFiSkdTUHpnX3E5RjZEQWJNY0NUTjhlS29jclhvZTlQSmN0c3d2OElYeFlFbHlmc1E?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-13T08:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_75625b7d4461efa8e75c91f7",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ปทุมธานี ต้อนรับผู้ว่าราชการจังหวัดคนที่ 63 เข้าปฏิบัติหน้าที่ ณ ศาลากลางจังหวัดวันแรก - NBT CONNEXT",
+      "summary": "ปทุมธานี ต้อนรับผู้ว่าราชการจังหวัดคนที่ 63 เข้าปฏิบัติหน้าที่ ณ ศาลากลางจังหวัดวันแรก NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYXVXS1VUb3pxTnBvN1pib1U4MTIzMlM1SFZ5NFFDZ3F3Y2hCcXRjQW1vMTBnSjJ2RE5yOHoyQVhsd2FjOVRnSzB3ZkNLNzcxeHM1bkNUZG5ObTJCREd5Q2ZHTkVJZ1lFR2pJMA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-10-01T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_c147d7d215b330619cb46e0b",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "UPDATE: ครม.ไฟเขียว ดันผู้ว่าฯ บุรีรัมย์คุมอธิบดีท้องถิ่น สลับผู้ว่าฯ 11 จังหวัด ด้าน นิรัตน์ นั่งอธิบดี ปภ. ส่วน ฉัตรชัย พ้นเลขาฯ สมช. นั่งปลัด สปน. คนใหม่ วันนี้ (25 สิงหาคม) ลลิดา เพริศวิวัฒนา รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งโยกย้ายข้าราชการหลายตำแหน่ง สำหรับกระทรวงมหาดไทย จำนวน 20 ราย ครอบคลุมตำแหน่งรองปลัดกระทรวงมหาดไทย 4 ราย อธิบดี 4 ราย ผู้ตรวจราชการกระทรวง 1 ราย และผู้ว่าราชการจังหวัด 11 ราย ได้แก่ 1. จำเริญ แหวนเพ็ชร ผู้ว่าราชการจังหวัดสุรินทร์ เป็นรองปลัดกระทรวงมหาดไทย 2. รัฐพล นราดิศร ผู้ว่าราชการจังหวัดเชียงใหม่ เป็นรองปลัดกระทรวงมหาดไทย 3. อนุพงศ์ สุขสมนิตย์ ผู้ว่าราชการจังหวัดนครราชสีมา เป็นรองปลัดกระทรวงมหาดไทย 4. อโรชา นันทมนตรี ผู้ว่าราชการจังหวัดนครปฐม เป็นรองปลัดกระทรวงมหาดไทย 5. ธีรุตม์ ศุภวิบูลย์ผล อธิบดีกรมส่งเสริมการปกครองท้องถิ่น เป็นผู้ตรวจราชการกระทรวงมหาดไทย 6. สมชาย ลีหล้าน้อย ผู้ว่าราชการจังหวัดนครศรีธรรมราช เป็นอธิบดีกรมที่ดิน 7. นิรัตน์ พงษ์สิทธิถาวร รองปลัดกระทรวงมหาดไทย เป็นอธิบดีกรมป้องกันและบรรเทาสาธาร - Facebook",
+      "summary": "UPDATE: ครม.ไฟเขียว ดันผู้ว่าฯ บุรีรัมย์คุมอธิบดีท้องถิ่น สลับผู้ว่าฯ 11 จังหวัด ด้าน นิรัตน์ นั่งอธิบดี ปภ. ส่วน ฉัตรชัย พ้นเลขาฯ สมช. นั่งปลัด สปน. คนใหม่ วันนี้ (25 สิงหาคม) ลลิดา เพริศวิวัฒนา รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งโยกย้ายข้าราชการหลายตำแหน่ง สำหรับกระทรวงมหาดไทย จำนวน 20 ราย ครอบคลุมตำแหน่งรองปลัดกระทรวงมหาดไทย 4 ราย อธิบดี 4 ราย ผู้ตรวจราชการกระทรวง 1 ราย และผู้ว่าราชการจังหวัด 11 ราย ได้แก่ 1. จำเริญ แหวนเพ็ชร ผู้ว่าราชการจังหวัดสุรินทร์ เป็นรองปลัดกระทรวงมหาดไทย 2. รัฐพล นราดิศร ผู้ว่าราชการจังหวัดเชียงใหม่ เป็นรองปลัดกระทรวงมหาดไทย 3. ",
+      "url": "https://news.google.com/rss/articles/CBMikAdBVV95cUxQbXFWazNWQWdhTGFIOV9iR1F4cGstUkxfcER5ZEdlVTR6REdzT1ZfdGdHb3pLX3JVc0RUanlUekJscW40bVRRSFNvbE14Szd3R2xVa0JwTTBCMXNZNmctRFZfc3JNZ0liSmIybldzUG5SRHdxcU5rOUtkWlVTbTY5QUF0Z2RyX1ZHR1dERWtoVGJKTmVDQnZkMEhnUFMwOWFBem83MmJPTm83NjhGMWMxeXV1S0RfU2U1UUJVUnpzeko3cGJ3eEJOUHY1QmRObFZEQkFEbGZ1NkdDNkZTQll4TW9BNWJ3b0ZuYmZOSjRzczlvVVd6d2ZSazVkRkdfVi1JLXZwSmFpSUpxeTk0YkthdzBNeGdYbE1NU1hzXzhnZHplVm1tN05DMHFreEhZQmZRczlVSnZ2bDgxVlk1c3RHYWZYSlhJZ0taQktaWml3V2o0YW9yX0JRVmF5QlV6QlNjeXdhNEtaYXNZYWdpWmlybmVEbDEtaFBqVkJxd1hzMmpKUFZ6YWdmZ1hGRnFHZjlnLTlPS3ozc0xobGJFQzdDdGRqMWkwWmphWUdKblh2NzFqMWxBWnp4WVU5Ulp4MlY5TVJkVlNQZ3NPLWZUU3J6RlcydVZ0QW9OZV9faEdKalptenlwbF9JdDlEVkJlUUVtczVic2ZrdWt4cGx5WnRMRzUzNzJONC1uaXNGRVhGcHQ5bGZ2WndmcEZBdWJBVk5Lalo3OXdoV1RWeGRYZ2JhV05lNEpMVURyNXVob21ZQk1wejctNUlQQklWY19FRkl3SVktQXUzcTZsc0xqLUdNakZKbktyZm1CanlkWXc3R0FzakdnVnJBTE5TRkxBOGd4eVVsVVlqUmNIcjlHQTlYdzFEWGU5cF8yRUxYZGg3Ni1HbDY4dXBRQmRHbTVGNFJuT1dXUWY1dlFrcFc1MENuR0VkMkFqc2dQNmVFU1NEd2pLWGUtT3UyZFZValFZaFJWakJjOFdsVXNSTHNQWkMxSWNQc1BnUTdnOWNpcG4xLWVBbUdLSXZoN1NJN2NORlV1NmlDR1B3WmNDLTNpRXNrY0JWZEwzQkpmcWZMYXF6NU5qQ0lDWXlOb0k0S0VwS1ZIWnRBMmhGdDJQa0FPR2JnLTNmbzRsZzFFMFBadk1iNDV1X3FsaEppTXd3VDlJSF9ONmhkUWxaRlFvUWdKUktyeDB4aXRpRENpZXZwOHVENWM?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-25T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_8d784fd34bba87b00665e902",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "\"ผู้ตรวจราชการกระทรวงวัฒนธรรม\" เข้าร่วมพิธีเปิดการแข่งขันเรือยาว จังหวัดพิจิตร ประจำปี 2569 - topnews.co.th",
+      "summary": "\"ผู้ตรวจราชการกระทรวงวัฒนธรรม\" เข้าร่วมพิธีเปิดการแข่งขันเรือยาว จังหวัดพิจิตร ประจำปี 2569 topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tel9YR29NZGR4Vi1KcDJmZFhPZkZnaUlKQUdvZWI5WWptdWZpME5OVlFLNHEwWElRUlpZRU5aRTdtUGQzQk50M2VSeEZPM2s?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-09-06T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_1faee23dffb432c6e1316898",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "ป.ป.ช.ประจำจังหวัดพิจิตร แถลงผลการดำเนินงาน ประจำปีงบประมาณ พ ศ 2569 - NBT CONNEXT",
+      "summary": "ป.ป.ช.ประจำจังหวัดพิจิตร แถลงผลการดำเนินงาน ประจำปีงบประมาณ พ ศ 2569 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lcmFDMS1PcWJEeC15djdNSlpGTTlscC1fU1pnSWtEeUJmM2s4bkZ3ZDNobWZDQmVBTlp4V0d4U042ZEV4TEhkWFV2aTN4MGFTNmNWd0ZadkVzMmp5Q052elJnT2hybEp4UU52Tg?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-09-11T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    },
+    {
+      "id": "phichit_news_1bdf6ab371922eb2f303a415",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "“ซาบีดา” เปิดงานประเพณีแข่งขันเรือยาวจังหวัดพิจิตร ประจำปี 2569 ณ วัดท่าหลวง พระอารามหลวง อ เมืองพิจิตร จ พิจิตร ชู Soft Power ส่งเสริมการท่องเที่ยว กระตุ้นเศรษฐกิจท้องถิ่น - NBT CONNEXT",
+      "summary": "“ซาบีดา” เปิดงานประเพณีแข่งขันเรือยาวจังหวัดพิจิตร ประจำปี 2569 ณ วัดท่าหลวง พระอารามหลวง อ เมืองพิจิตร จ พิจิตร ชู Soft Power ส่งเสริมการท่องเที่ยว กระตุ้นเศรษฐกิจท้องถิ่น NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ILWFMRWZSdjZtZkJ1dGRkOUZTRGpKVmZ3a0RXNVpiM0ExTUREY2VJM2ZGLTdKcUJuZzlCcll5YkptSnF2YS1MUWkzRldlakhuZDVPeE9hN0tMTVowdEhYZXRnZXB6TTZ3OXJOUQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-09-04T07:00:00.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:57:43.252Z"
+    }
+  ]
+}

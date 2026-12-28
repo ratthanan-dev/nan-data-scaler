@@ -1,0 +1,2389 @@
+{
+  "province": "chiangrai",
+  "generated_at": "2026-12-28T15:51:06.572Z",
+  "stats": {
+    "checked": 445,
+    "inserted": 445,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "chiangrai_air4thai": {
+      "ok": true,
+      "count": 3
+    },
+    "chiangrai_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "chiangrai_thaiwater_level": {
+      "ok": true,
+      "count": 20
+    },
+    "chiangrai_thaiwater_rain": {
+      "ok": true,
+      "count": 15
+    },
+    "chiangrai_thaiwater_dam": {
+      "ok": true,
+      "count": 0
+    },
+    "chiangrai_tmd_weather": {
+      "ok": true,
+      "count": 2
+    },
+    "chiangrai_nasa_firms": {
+      "ok": true,
+      "count": 63
+    },
+    "chiangrai_gdcatalog": {
+      "ok": true,
+      "count": 378
+    },
+    "chiangrai_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "chiangrai_news_rss": {
+      "ok": true,
+      "count": 25
+    }
+  },
+  "datasets_count": 378,
+  "datasets_preview": [
+    {
+      "id": "chiangrai:ckan:e9c62b4e-ed5b-4552-93b5-e6a8ebd7648a",
+      "external_id": "e9c62b4e-ed5b-4552-93b5-e6a8ebd7648a",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:00.898Z",
+      "source_modified_at": "2026-12-27T17:11:12.316Z",
+      "content_hash": "b128b508191dc7224efdf9d2ed7a3ceb79e2f08e4e84f70733ea464892499abe",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:293716a2-2915-48d7-9668-f49b21cd0aba",
+      "external_id": "293716a2-2915-48d7-9668-f49b21cd0aba",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:15:08.452Z",
+      "source_modified_at": "2026-12-27T17:10:44.076Z",
+      "content_hash": "a7f1b791ac93ab3e9be9c94f60fa9dfcaf38eeb70d4c9bc1624c3dcfb8591d0b",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:57eda40c-eb89-45ad-8378-c0eef22dbf28",
+      "external_id": "57eda40c-eb89-45ad-8378-c0eef22dbf28",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:15:15.763Z",
+      "source_modified_at": "2026-12-27T17:09:25.920Z",
+      "content_hash": "044506216206ac47e8c82ecb001d9553202ef909adce3c7a610d7a3eea027bab",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:39:25.469Z",
+      "source_modified_at": "2026-12-27T17:08:02.543Z",
+      "content_hash": "b827aba59bbf44e359807960ee8fc9eb0800e8e242588b6edcee6122e7002a1b",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:15:11.324Z",
+      "source_modified_at": "2026-12-27T17:07:43.583Z",
+      "content_hash": "ee750d7bff9f7c1cc6439f135b05073d1805ae8d9c2aa5c69988f094c6d7b6c5",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:e9a0405a-c4dd-4d3b-94f8-d84b5f5c66cc",
+      "external_id": "e9a0405a-c4dd-4d3b-94f8-d84b5f5c66cc",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:15:11.649Z",
+      "source_modified_at": "2026-12-27T17:05:46.966Z",
+      "content_hash": "d42967661406eb113ceb8f8d008436080c48d55b2a2da7214f69defb91bd6c17",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:39:31.568Z",
+      "source_modified_at": "2026-12-26T17:12:01.690Z",
+      "content_hash": "7d232a59a55f72a017cd615e5354abc9ab4cf50f42efe03a629d4e1c560a2624",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:6f561285-b9e4-4589-a676-4067901013bb",
+      "external_id": "6f561285-b9e4-4589-a676-4067901013bb",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "จำนวนครัวเรือน",
+      "description": "จำนวนครัวเรือนจังหวัดเชียงราย ข้อมูลที่แสดงหน่วยการอยู่อาศัยของบุคคลหรือกลุ่มคนที่อาศัยในที่อยู่อาศัยเดียวกัน และจัดหา/ใช้สิ่งอุปโภคบริโภคที่จำเป็นต่อการครองชีพร่วมกัน",
+      "organization": "ที่ทำการปกครองจังหวัดเชียงราย",
+      "category": "environment",
+      "tags": [
+        "ครัวเรือน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_30_46",
+      "source_created_at": "2026-02-03T07:24:42.651Z",
+      "source_modified_at": "2026-12-23T02:19:58.678Z",
+      "content_hash": "6a432644b4c8fb852e8c98b9bec32506e7f4b66eec8ee460f86af14387eec518",
+      "search_text": "จำนวนครัวเรือน จำนวนครัวเรือนจังหวัดเชียงราย ข้อมูลที่แสดงหน่วยการอยู่อาศัยของบุคคลหรือกลุ่มคนที่อาศัยในที่อยู่อาศัยเดียวกัน และจัดหา/ใช้สิ่งอุปโภคบริโภคที่จำเป็นต่อการครองชีพร่วมกัน ที่ทำการปกครองจังหวัดเชียงราย environment ครัวเรือน CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_46",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ขยะ",
+          "ประเด็นการพัฒนาที่ 4 การจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมอย่างสร้างสรรค์ดำรงความสมบูรณ์และยั่งยืน",
+          "อุทกภัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:a128948b-2a3d-4cae-8293-0f487b1470b2",
+      "external_id": "a128948b-2a3d-4cae-8293-0f487b1470b2",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ค่าใช้จ่ายการบริหารจัดการขยะมูลฝอย",
+      "description": "จำนวนค่าใช้จ่ายการบริหารจัดการขยะมูลฝอยจังหวัดเชียงราย",
+      "organization": "สำนักงานท้องถิ่นจังหวัดเชียงราย",
+      "category": "environment",
+      "tags": [
+        "V(180403) การจัดการขยะ",
+        "ค่าใช้จ่าย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_30_36",
+      "source_created_at": "2025-01-30T13:47:06.161Z",
+      "source_modified_at": "2026-12-23T02:05:14.146Z",
+      "content_hash": "b7d112f5eb3f997b5e9ffee75bf64f2ea561e809df5c6998d4562852b665b752",
+      "search_text": "ค่าใช้จ่ายการบริหารจัดการขยะมูลฝอย จำนวนค่าใช้จ่ายการบริหารจัดการขยะมูลฝอยจังหวัดเชียงราย สำนักงานท้องถิ่นจังหวัดเชียงราย environment V(180403) การจัดการขยะ ค่าใช้จ่าย CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_36",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ขยะ",
+          "ประเด็นการพัฒนาที่ 4 การจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมอย่างสร้างสรรค์ดำรงความสมบูรณ์และยั่งยืน"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:6fb0e20d-9306-4e98-87c9-91f7220107ef",
+      "external_id": "6fb0e20d-9306-4e98-87c9-91f7220107ef",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "กิจกรรมให้ความรู้และความเข้าใจในการจัดการปัญหาขยะ",
+      "description": "จำนวนกิจกรรมให้ความรู้และความเข้าใจในการจัดการปัญหาขยะในพื้นที่จังหวัดเชียงราย",
+      "organization": "สำนักงานท้องถิ่นจังหวัดเชียงราย",
+      "category": "environment",
+      "tags": [
+        "V(180403) การจัดการขยะ",
+        "ขยะ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_30_35",
+      "source_created_at": "2025-01-30T13:42:16.874Z",
+      "source_modified_at": "2026-12-22T09:29:14.836Z",
+      "content_hash": "70beab4ee5783543a3dadcfb7ab8e2d6297004d51240ebf29e9622f5b07e5d73",
+      "search_text": "กิจกรรมให้ความรู้และความเข้าใจในการจัดการปัญหาขยะ จำนวนกิจกรรมให้ความรู้และความเข้าใจในการจัดการปัญหาขยะในพื้นที่จังหวัดเชียงราย สำนักงานท้องถิ่นจังหวัดเชียงราย environment V(180403) การจัดการขยะ ขยะ CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_35",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ขยะ",
+          "ประเด็นการพัฒนาที่ 4 การจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมอย่างสร้างสรรค์ดำรงความสมบูรณ์และยั่งยืน"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:ada54298-3109-4efd-baed-32ea75a59d69",
+      "external_id": "ada54298-3109-4efd-baed-32ea75a59d69",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ขยะมูลฝอย",
+      "description": "ข้อมูลขยะมูลฝอย จำแนกข้อมูลเป็นปริมาณ, กำจัดถูกต้อง, นำไปใช้ประโยชน์, จัดการถูกต้อง, และเปอร์เซ็น จังหวัดเชียงรายจำแนกรายปี",
+      "organization": "สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดเชียงราย",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_30_34",
+      "source_created_at": "2025-01-30T04:23:26.243Z",
+      "source_modified_at": "2026-12-22T08:46:03.339Z",
+      "content_hash": "e43997a7832be1371040a7b92a843c515b205cfd7178bdbdb9dd873d6b015bcc",
+      "search_text": "ขยะมูลฝอย ข้อมูลขยะมูลฝอย จำแนกข้อมูลเป็นปริมาณ, กำจัดถูกต้อง, นำไปใช้ประโยชน์, จัดการถูกต้อง, และเปอร์เซ็น จังหวัดเชียงรายจำแนกรายปี สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดเชียงราย environment ขยะ ขยะมูลฝอย CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_34",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ขยะ",
+          "ประเด็นการพัฒนาที่ 4 การจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมอย่างสร้างสรรค์ดำรงความสมบูรณ์และยั่งยืน"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:7f693493-6f30-4475-842c-b52b6dfdfa12",
+      "external_id": "7f693493-6f30-4475-842c-b52b6dfdfa12",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "จำนวนอาสาสมัครท้องถิ่นรักษ์โลก",
+      "description": "คือกลุ่มประชาชนที่มีจิตอาสาช่วยเหลืองานองค์กรปกครองส่วนท้องถิ่น (อปท.) ด้านการจัดการขยะ สิ่งปฏิกูล และอนุรักษ์ทรัพยากรธรรมชาติ สมาชิกต้องมีสัญชาติไทย อายุ 7 ปีขึ้นไป และมีภูมิลำเนาในพื้นที่จังหวัดเชียงราย",
+      "organization": "สำนักงานท้องถิ่นจังหวัดเชียงราย",
+      "category": "environment",
+      "tags": [
+        "ท้องถิ่น",
+        "รักษ์โลก",
+        "สิ่งแวดล้อม",
+        "อาสาสมัคร"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_30_89",
+      "source_created_at": "2025-10-06T03:38:19.641Z",
+      "source_modified_at": "2026-12-22T08:31:38.696Z",
+      "content_hash": "8c5b0829ffca0df6baf07d175143e3eefbc1f549e9002bbf9d219db182b90df7",
+      "search_text": "จำนวนอาสาสมัครท้องถิ่นรักษ์โลก คือกลุ่มประชาชนที่มีจิตอาสาช่วยเหลืองานองค์กรปกครองส่วนท้องถิ่น (อปท.) ด้านการจัดการขยะ สิ่งปฏิกูล และอนุรักษ์ทรัพยากรธรรมชาติ สมาชิกต้องมีสัญชาติไทย อายุ 7 ปีขึ้นไป และมีภูมิลำเนาในพื้นที่จังหวัดเชียงราย สำนักงานท้องถิ่นจังหวัดเชียงราย environment ท้องถิ่น รักษ์โลก สิ่งแวดล้อม อาสาสมัคร CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_89",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ขยะ",
+          "ประเด็นการพัฒนาที่ 4 การจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมอย่างสร้างสรรค์ดำรงความสมบูรณ์และยั่งยืน"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:04506c14-e726-43b6-b5b7-6c041d41c244",
+      "external_id": "04506c14-e726-43b6-b5b7-6c041d41c244",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "จำนวนองค์กรปกครองส่วนท้องถิ่น",
+      "description": "องค์กรปกครองส่วนท้องถิ่นทำหน้าที่จัดทำบริการสาธารณะและกิจกรรมสาธารณะในท้องถิ่น เพื่อประโยชน์ของประชาชนในเขตพื้นที่นั้นๆ",
+      "organization": "ที่ทำการปกครองจังหวัดเชียงราย",
+      "category": "general",
+      "tags": [
+        "องค์กรปกครองส่วนท้องถิ่น"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_50_82",
+      "source_created_at": "2026-02-20T08:02:07.463Z",
+      "source_modified_at": "2026-12-22T08:23:52.443Z",
+      "content_hash": "410190c3d60db1ecc41a721d8435717fa6178d2a979b789fb2aed10b91691d5d",
+      "search_text": "จำนวนองค์กรปกครองส่วนท้องถิ่น องค์กรปกครองส่วนท้องถิ่นทำหน้าที่จัดทำบริการสาธารณะและกิจกรรมสาธารณะในท้องถิ่น เพื่อประโยชน์ของประชาชนในเขตพื้นที่นั้นๆ ที่ทำการปกครองจังหวัดเชียงราย general องค์กรปกครองส่วนท้องถิ่น CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_50_82",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ประเด็นการพัฒนาที่ 5  การพัฒนาคุณภาพชีวิต ทรัพยากรมนุษย์และความมั่นคงเพื่อส่งเสริมสังคมสร้างสรรค์"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:f5cfb097-8a3e-4b94-b6a5-4478f8bdf3c6",
+      "external_id": "f5cfb097-8a3e-4b94-b6a5-4478f8bdf3c6",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ประชากรทั้งหมด",
+      "description": "จำนวนประชากรทั้งหมดในพื้นที่จังหวัดเชียงราย",
+      "organization": "สำนักบริหารการทะเบียน กรมการปกครอง",
+      "category": "tourism",
+      "tags": [
+        "ประชากร"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_50_01",
+      "source_created_at": "2024-04-17T03:56:36.043Z",
+      "source_modified_at": "2026-12-22T07:31:53.152Z",
+      "content_hash": "40d0a8f48a9455efc3b35ddec77b9a9529481261e34d8c8c6628a50544809af1",
+      "search_text": "ประชากรทั้งหมด จำนวนประชากรทั้งหมดในพื้นที่จังหวัดเชียงราย สำนักบริหารการทะเบียน กรมการปกครอง tourism ประชากร CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_50_01",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ประเด็นการพัฒนาที่ 5  การพัฒนาคุณภาพชีวิต ทรัพยากรมนุษย์และความมั่นคงเพื่อส่งเสริมสังคมสร้างสรรค์"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:9af1e8e0-2af0-4326-a33b-b243772a7689",
+      "external_id": "9af1e8e0-2af0-4326-a33b-b243772a7689",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "มูลค่าการค้าชายแดน",
+      "description": "มูลค่าสินค้านำเข้า-ส่งออก มูลค่าการค้าชายแดน (รวมข้ามแดน) เป็นประตูเศรษฐกิจสำคัญภาคเหนือที่ส่งออกไปจีนตอนใต้ เมียนมา และ สปป.ลาว โดยมีด่านเชียงของเป็นจุดส่งออกหลัก (ประมาณ 69%) ตามด้วยด่านแม่สายและเชียงแสนของจังหวัดเชียงราย",
+      "organization": "สำนักงานพาณิชย์จังหวัดเชียงราย",
+      "category": "tourism",
+      "tags": [
+        "มูลค่านำเข้า"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset40_08",
+      "source_created_at": "2025-01-31T02:55:04.305Z",
+      "source_modified_at": "2026-12-17T04:29:54.082Z",
+      "content_hash": "d2b4696744839a435c753e171e8d4ac733dcf52b871f09e018a010bad8f52e63",
+      "search_text": "มูลค่าการค้าชายแดน มูลค่าสินค้านำเข้า-ส่งออก มูลค่าการค้าชายแดน (รวมข้ามแดน) เป็นประตูเศรษฐกิจสำคัญภาคเหนือที่ส่งออกไปจีนตอนใต้ เมียนมา และ สปป.ลาว โดยมีด่านเชียงของเป็นจุดส่งออกหลัก (ประมาณ 69%) ตามด้วยด่านแม่สายและเชียงแสนของจังหวัดเชียงราย สำนักงานพาณิชย์จังหวัดเชียงราย tourism มูลค่านำเข้า CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset40_08",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ข้อมูลประกอบการจัดทำ Dashboard นำเสนอผู้บริหาร",
+          "ประเด็นการพัฒนาที่ 3 การพัฒนาเศรษฐกิจสร้างสรรค์ด้านการค้า การลงทุน การบริการ และ โลจิสติกส์"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:d47beff2-7c46-44f8-beef-9982891a1366",
+      "external_id": "d47beff2-7c46-44f8-beef-9982891a1366",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "คลินิกทุกประเภท",
+      "description": "คลินิกทุกประเภท คือสถานพยาบาลประเภทไม่รับผู้ป่วยไว้ค้างคืน ตามกฎกระทรวง พ.ศ. 2558 ที่ให้บริการตรวจ วินิจฉัย รักษา ป้องกันโรค หรือฟื้นฟูร่างกาย ในจังหวัดเชียงราย",
+      "organization": "สำนักงานสาธารณสุขจังหวัดเชียงราย",
+      "category": "health",
+      "tags": [
+        "คลินิก"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_50_77",
+      "source_created_at": "2025-01-31T10:52:39.104Z",
+      "source_modified_at": "2026-10-20T08:30:42.646Z",
+      "content_hash": "0ab6e52d3b50ac99db72c156cb12cca9c6d448e433d5f0b1fa9fee0f10254000",
+      "search_text": "คลินิกทุกประเภท คลินิกทุกประเภท คือสถานพยาบาลประเภทไม่รับผู้ป่วยไว้ค้างคืน ตามกฎกระทรวง พ.ศ. 2558 ที่ให้บริการตรวจ วินิจฉัย รักษา ป้องกันโรค หรือฟื้นฟูร่างกาย ในจังหวัดเชียงราย สำนักงานสาธารณสุขจังหวัดเชียงราย health คลินิก CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_50_77",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ประเด็นการพัฒนาที่ 5  การพัฒนาคุณภาพชีวิต ทรัพยากรมนุษย์และความมั่นคงเพื่อส่งเสริมสังคมสร้างสรรค์"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:85b8f54e-e1e4-4032-96ce-f352dc4dce69",
+      "external_id": "85b8f54e-e1e4-4032-96ce-f352dc4dce69",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "จำนวนโรงพยาบาลและเตียงผู้ป่วยรองรับสถานการณ์ด้านสาธารณภัย",
+      "description": "จำนวนโรงพยาบาลและเตียงผู้ป่วยรองรับสถานการณ์ด้านสาธารณภัยในพื้นที่จังหวัดเชียงราย",
+      "organization": "สำนักงานสาธารณสุขจังหวัดเชียงราย",
+      "category": "health",
+      "tags": [
+        "สาธารณภัย",
+        "เตียง",
+        "โรงพยาบาล"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_30_59",
+      "source_created_at": "2026-02-03T08:10:25.955Z",
+      "source_modified_at": "2026-10-01T07:19:39.213Z",
+      "content_hash": "2c7fc87942536f6e8e0fc347c4d4bbe876f51297653e8f8b10693c3c661596aa",
+      "search_text": "จำนวนโรงพยาบาลและเตียงผู้ป่วยรองรับสถานการณ์ด้านสาธารณภัย จำนวนโรงพยาบาลและเตียงผู้ป่วยรองรับสถานการณ์ด้านสาธารณภัยในพื้นที่จังหวัดเชียงราย สำนักงานสาธารณสุขจังหวัดเชียงราย health สาธารณภัย เตียง โรงพยาบาล CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_30_59",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ประเด็นการพัฒนาที่ 4 การจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมอย่างสร้างสรรค์ดำรงความสมบูรณ์และยั่งยืน",
+          "อุทกภัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
+      "external_id": "c10379a2-791b-44ae-87a0-53355a99be1b",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ปริมาณการผลิตปาล์มน้ำมัน",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ปาล์มน้ำมัน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/oae-dataoae1504",
+      "source_created_at": "2025-01-09T09:37:58.723Z",
+      "source_modified_at": "2026-08-23T17:07:19.960Z",
+      "content_hash": "87c2d1dd0518feffe27ed6d3552f79b1d6328788ac1b8c1ebf88c8894b99a0ad",
+      "search_text": "ปริมาณการผลิตปาล์มน้ำมัน ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ปาล์มน้ำมัน PDF CSV XLSX เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1504",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "external_id": "a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ปริมาณการผลิตยางพารา",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ยางพารา"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/oae-dataoae1404",
+      "source_created_at": "2025-01-09T09:38:03.214Z",
+      "source_modified_at": "2026-08-23T17:03:59.358Z",
+      "content_hash": "b2a63f85f9cc99dbf5dfdaae20bddcbacea84954456d349b2f1bc5e2a3646dd0",
+      "search_text": "ปริมาณการผลิตยางพารา ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ยางพารา PDF CSV XLSX เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1404",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "external_id": "5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ปริมาณการผลิตมันสำปะหลัง",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิตมันสำปะหลัง",
+        "มันสำปะหลังโรงงาน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/oae-dataoae1304",
+      "source_created_at": "2025-01-09T09:38:04.797Z",
+      "source_modified_at": "2026-08-18T17:12:53.823Z",
+      "content_hash": "6a1907b2d749208f039f4e0cabe4c4b6ec752ff094c5cbb0d303bdef814d2dd9",
+      "search_text": "ปริมาณการผลิตมันสำปะหลัง ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิตมันสำปะหลัง มันสำปะหลังโรงงาน PDF CSV XLSX เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1304",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "external_id": "a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าวโพดเลี้ยงสัตว์",
+        "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/oae-dataoae1204",
+      "source_created_at": "2025-01-09T09:38:07.120Z",
+      "source_modified_at": "2026-08-18T17:12:21.084Z",
+      "content_hash": "6e6f93f174852e5effc7105584a1e71554a36e36793a250e46932db3c69e99d2",
+      "search_text": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าวโพดเลี้ยงสัตว์ ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ PDF CSV XLSX เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1204",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:83bb393a-fedd-48df-a413-45f7e2465ca0",
+      "external_id": "83bb393a-fedd-48df-a413-45f7e2465ca0",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "สารสนเทศในรูปแบบแผนภาพ ศูนย์ข้อมูลสำหรับการบริหารงานเชิงพื้นที่",
+      "description": "สารสนเทศในรูปแบบแผนภาพ (Visualization) ศูนย์ข้อมูลสำหรับการบริหารงานเชิงพื้นที่ สนับสนุนการตัดสินใจของผู้บริหารในจังหวัดเชียงราย",
+      "organization": "สำนักงานสถิติจังหวัดเชียงราย",
+      "category": "tourism",
+      "tags": [
+        "visualization",
+        "ข้อมูล",
+        "ศูนย์ข้อมูล",
+        "สารสนเทศ",
+        "สารสนเทศในรูปแบบแผนภาพ"
+      ],
+      "formats": [
+        "HTML"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/visualization-information-center",
+      "source_created_at": "2026-08-05T01:45:32.220Z",
+      "source_modified_at": "2026-08-05T01:56:17.480Z",
+      "content_hash": "e7e82ff44ed6ee1db4e58db21ab6f00b327aa5759c34887df3888837e16cdee8",
+      "search_text": "สารสนเทศในรูปแบบแผนภาพ ศูนย์ข้อมูลสำหรับการบริหารงานเชิงพื้นที่ สารสนเทศในรูปแบบแผนภาพ (Visualization) ศูนย์ข้อมูลสำหรับการบริหารงานเชิงพื้นที่ สนับสนุนการตัดสินใจของผู้บริหารในจังหวัดเชียงราย สำนักงานสถิติจังหวัดเชียงราย tourism visualization ข้อมูล ศูนย์ข้อมูล สารสนเทศ สารสนเทศในรูปแบบแผนภาพ HTML เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "visualization-information-center",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:fc0bffb6-8bce-4020-ac16-1360dd0a56d7",
+      "external_id": "fc0bffb6-8bce-4020-ac16-1360dd0a56d7",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "สารสนเทศในรูปแบบแผนภาพประเด็นสาธารณภัย",
+      "description": "สารสนเทศในรูปแบบแผนภาพ (Visualization) สนับสนุนการตัดสินใจในการบริหารจัดการภัยพิบัติของจังหวัดเชียงราย ที่สอดคล้องกับประเด็นด้านสาธารณภัย (อุทกภัยและไฟป่าและหมอกควัน) ของจังหวัดเชียงราย",
+      "organization": "สำนักงานสถิติจังหวัดเชียงราย",
+      "category": "environment",
+      "tags": [
+        "น้ำท่วม",
+        "ภัย",
+        "สาธารณภัย",
+        "หมอกควัน",
+        "อุทกภัย",
+        "ไฟป่า",
+        "ไฟป่าหมอกควัน",
+        "ไฟป่าและหมอกควัน"
+      ],
+      "formats": [
+        "HTML"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/visualization-disaster",
+      "source_created_at": "2026-07-15T08:37:37.300Z",
+      "source_modified_at": "2026-08-05T01:47:39.739Z",
+      "content_hash": "4e64fca4486acfe386f6c1ed921fad9e5ca25e37850ab78aa6ea90f6bf5cd5a0",
+      "search_text": "สารสนเทศในรูปแบบแผนภาพประเด็นสาธารณภัย สารสนเทศในรูปแบบแผนภาพ (Visualization) สนับสนุนการตัดสินใจในการบริหารจัดการภัยพิบัติของจังหวัดเชียงราย ที่สอดคล้องกับประเด็นด้านสาธารณภัย (อุทกภัยและไฟป่าและหมอกควัน) ของจังหวัดเชียงราย สำนักงานสถิติจังหวัดเชียงราย environment น้ำท่วม ภัย สาธารณภัย หมอกควัน อุทกภัย ไฟป่า ไฟป่าหมอกควัน ไฟป่าและหมอกควัน HTML เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "visualization-disaster",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:bf08dcf0-01ba-4edf-b0e0-bb7c0d949354",
+      "external_id": "bf08dcf0-01ba-4edf-b0e0-bb7c0d949354",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "ที่พัก",
+      "description": "จำนวนที่พักในเขตจังหวัดเชียงราย การแบ่งประเภทตามกฎหมายประเภทโรงแรมและประเภทอื่น ๆ",
+      "organization": "ที่ทำการปกครองจังหวัดเชียงราย",
+      "category": "tourism",
+      "tags": [
+        "ที่พัก",
+        "บังกะโล",
+        "บ้านพักรับรอง",
+        "บ้านพักอุทยาน",
+        "รีสอร์ท",
+        "เกสต์เฮ้าส์",
+        "โฮมสเตย์",
+        "โฮสเทล"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_20_08",
+      "source_created_at": "2023-02-27T10:05:14.206Z",
+      "source_modified_at": "2026-07-17T02:14:11.127Z",
+      "content_hash": "2fe3ffa7c5f883f23482cf769dedfdbc0fb09a028fc05601914406fda77e4d7d",
+      "search_text": "ที่พัก จำนวนที่พักในเขตจังหวัดเชียงราย การแบ่งประเภทตามกฎหมายประเภทโรงแรมและประเภทอื่น ๆ ที่ทำการปกครองจังหวัดเชียงราย tourism ที่พัก บังกะโล บ้านพักรับรอง บ้านพักอุทยาน รีสอร์ท เกสต์เฮ้าส์ โฮมสเตย์ โฮสเทล CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_20_08",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การท่องเที่ยว",
+          "การท่องเที่ยวเชิงศิลปวัฒนธรรมฯ",
+          "ประเด็นการพัฒนาที่ 1 การสร้างมูลค่าเพิ่มด้านการท่องเที่ยวเชิงสร้างสรรค์ โดยดำรงฐานวัฒนธรรมล้านนา",
+          "สาขาการท่องเที่ยวและกีฬา"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    },
+    {
+      "id": "chiangrai:ckan:a083f52f-185d-4edc-8181-9d03446ce08d",
+      "external_id": "a083f52f-185d-4edc-8181-9d03446ce08d",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_gdcatalog",
+      "title": "รายงานอุบัติเหตุจราจรช่วงเทศกาล",
+      "description": "จำนวนรายงานอุบัติเหตุจราจรช่วงเทศกาล(บาดเจ็บ) ในจังหวัดเชียงราย",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดเชียงราย",
+      "category": "tourism",
+      "tags": [
+        "จราจร",
+        "อุบัติเหตุ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://chiangrai.gdcatalog.go.th/dataset/dataset_50_97",
+      "source_created_at": "2025-01-30T12:19:25.695Z",
+      "source_modified_at": "2026-07-16T09:17:40.763Z",
+      "content_hash": "880f5995df5c477ed8281e8e02b91c95ece9be90edd379a1b89bc841a8bd57d2",
+      "search_text": "รายงานอุบัติเหตุจราจรช่วงเทศกาล จำนวนรายงานอุบัติเหตุจราจรช่วงเทศกาล(บาดเจ็บ) ในจังหวัดเชียงราย สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดเชียงราย tourism จราจร อุบัติเหตุ CSV เชียงราย",
+      "raw_metadata": {
+        "ckan_name": "dataset_50_97",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ประเด็นการพัฒนาที่ 5  การพัฒนาคุณภาพชีวิต ทรัพยากรมนุษย์และความมั่นคงเพื่อส่งเสริมสังคมสร้างสรรค์"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:50:36.596Z",
+      "updated_at": "2026-12-28T15:50:36.596Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "chiangrai:air_quality:air4thai:73t",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "73t",
+      "station_name": "สำนักงานสาธารณสุขแม่สาย",
+      "district": "ต.เวียงพางคำ อ.แม่สาย",
+      "latitude": 20.427325,
+      "longitude": 99.883842,
+      "primary_value": 28.7,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 28.7,
+        "pm10": null,
+        "aqi": 65,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.เวียงพางคำ อ.แม่สาย, เชียงราย"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:air_quality:air4thai:57t",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "57t",
+      "station_name": "สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดเชียงราย",
+      "district": "ต.เวียง อ.เมือง",
+      "latitude": 19.909217,
+      "longitude": 99.823467,
+      "primary_value": 21.8,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ดี",
+      "metrics": {
+        "pm25": 21.8,
+        "pm10": 27,
+        "aqi": 42,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.เวียง อ.เมือง, เชียงราย"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:air_quality:air4thai:o68",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "o68",
+      "station_name": "ศูนย์ป้องกันและบรรเทาสาธารณภัยเทศบาลตำบลเวียง",
+      "district": "ต.เวียง อ.เชียงของ",
+      "latitude": 20.2575,
+      "longitude": 100.4025,
+      "primary_value": 18.4,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ดี",
+      "metrics": {
+        "pm25": 18.4,
+        "pm10": 27,
+        "aqi": 34,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.เวียง อ.เชียงของ, เชียงราย"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:air_quality:open_meteo:chiangrai_center",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_57",
+      "station_name": "จุดศูนย์กลางจังหวัดเชียงราย (Open-Meteo)",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.900002,
+      "longitude": 99.80002,
+      "primary_value": 27.9,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 27.9,
+        "pm10": 28.2,
+        "us_aqi": 70,
+        "ozone": 57,
+        "no2": 23.2,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:1116840",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP066",
+      "station_name": "สะพานช้ามแม่น้ำลาว - บ้านโฮ่ง ",
+      "district": "อ.เวียงป่าเป้า",
+      "latitude": 19.173138,
+      "longitude": 99.50559,
+      "primary_value": 587.22,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 587.22,
+        "waterlevel_m": null,
+        "storage_percent": 9.8,
+        "situation_level": 1,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 2.02,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่เจดีย์ใหม่",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:550",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CHR004",
+      "station_name": "แม่สรวย",
+      "district": "อ.แม่สรวย",
+      "latitude": 19.65265,
+      "longitude": 99.5379,
+      "primary_value": 450.66,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 450.66,
+        "waterlevel_m": null,
+        "storage_percent": 9.57,
+        "situation_level": 1,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 3.3,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่สรวย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:8269802",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU168",
+      "station_name": "สะพานน้ำแม่จัน",
+      "district": "อ.แม่จัน",
+      "latitude": 20.10879,
+      "longitude": 99.68474,
+      "primary_value": 510.75,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 510.75,
+        "waterlevel_m": null,
+        "storage_percent": 8.61,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 2.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่าตึง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:537",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CHR001",
+      "station_name": "เมืองเชียงราย",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.82637,
+      "longitude": 99.77892,
+      "primary_value": 400.31,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 400.31,
+        "waterlevel_m": null,
+        "storage_percent": 7.52,
+        "situation_level": 1,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 5.25,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่าอ้อดอนชัย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:547",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CHR005",
+      "station_name": "เชียงแสน",
+      "district": "อ.เชียงแสน",
+      "latitude": 20.2197,
+      "longitude": 100.12121,
+      "primary_value": 355.6,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 355.6,
+        "waterlevel_m": null,
+        "storage_percent": 3.99,
+        "situation_level": 1,
+        "river": "แม่น้ำกก",
+        "diff_wl_bank": 9.15,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "โยนก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:8269807",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU173",
+      "station_name": "สะพานคลองแม่สะลอง",
+      "district": "อ.แม่ฟ้าหลวง",
+      "latitude": 20.16472,
+      "longitude": 99.66843,
+      "primary_value": 684.46,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 684.46,
+        "waterlevel_m": null,
+        "storage_percent": 2.7,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 6.12,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่สลองนอก",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:1101565",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP054",
+      "station_name": "สะพานแม่น้ำลาว",
+      "district": "อ.เวียงป่าเป้า",
+      "latitude": 19.108244,
+      "longitude": 99.45519,
+      "primary_value": 663.02,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 663.02,
+        "waterlevel_m": null,
+        "storage_percent": 0.5,
+        "situation_level": 1,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 4,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่เจดีย์ใหม่",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:8269800",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU166",
+      "station_name": "สะพานคลองแม่ต๋ำหลวง",
+      "district": "อ.เวียงป่าเป้า",
+      "latitude": 19.49368,
+      "longitude": 99.45586,
+      "primary_value": 492.43,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 492.43,
+        "waterlevel_m": null,
+        "storage_percent": 0.41,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 3.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "สันสลี",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:479232",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TBW024",
+      "station_name": "สะพานอิงอุดม",
+      "district": "อ.เชียงของ",
+      "latitude": 20.19635,
+      "longitude": 100.44173,
+      "primary_value": 333.03,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 333.03,
+        "waterlevel_m": null,
+        "storage_percent": -4.32,
+        "situation_level": 1,
+        "river": "แม่น้ำอิง",
+        "diff_wl_bank": 16.25,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ศรีดอนชัย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:3303",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Kh.89",
+      "station_name": "บ้านหัวสะพาน",
+      "district": "อ.แม่จัน",
+      "latitude": 16.44799,
+      "longitude": 101.17029,
+      "primary_value": 406.92,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 406.92,
+        "waterlevel_m": null,
+        "storage_percent": 99.44,
+        "situation_level": 4,
+        "river": "น้ำแม่จัน",
+        "diff_wl_bank": 1.67,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่าซาง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T09:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:3304",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Kh.72",
+      "station_name": "บ้านแม่คำหลักเจ็ด",
+      "district": "อ.แม่จัน",
+      "latitude": 16.83051,
+      "longitude": 101.30782,
+      "primary_value": 394.32,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 394.32,
+        "waterlevel_m": null,
+        "storage_percent": 98.35,
+        "situation_level": 4,
+        "river": "แม่น้ำคำ",
+        "diff_wl_bank": 4.08,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ศรีค้ำ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T09:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:8584813",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "G.8A",
+      "station_name": "บ้านต้นยาง",
+      "district": "อ.แม่ลาว",
+      "latitude": 16.89071,
+      "longitude": 101.33139,
+      "primary_value": 401.69,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 401.69,
+        "waterlevel_m": null,
+        "storage_percent": 98.29,
+        "situation_level": 4,
+        "river": null,
+        "diff_wl_bank": 4.21,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บัวสลี",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T09:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:1556820",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU167",
+      "station_name": "สะพานน้ำแม่สรวย",
+      "district": "อ.แม่สรวย",
+      "latitude": 19.72628,
+      "longitude": 99.50745,
+      "primary_value": 511.79,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 511.79,
+        "waterlevel_m": null,
+        "storage_percent": 82.66,
+        "situation_level": 4,
+        "river": null,
+        "diff_wl_bank": 2.7,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วาวี",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:9822342",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MYA005",
+      "station_name": "โรงสูบน้ำแรงต่ำแม่ข่าย (แม่สาย)",
+      "district": "อ.แม่สาย",
+      "latitude": 20.444576,
+      "longitude": 99.87177,
+      "primary_value": 395.73,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 395.73,
+        "waterlevel_m": null,
+        "storage_percent": 29.92,
+        "situation_level": 2,
+        "river": null,
+        "diff_wl_bank": 5.27,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เวียงพางคำ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T09:20:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:1121199",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU171",
+      "station_name": "สะพานแม่น้ำงาว",
+      "district": "อ.เวียงแก่น",
+      "latitude": 20.030533,
+      "longitude": 100.48944,
+      "primary_value": 381.26,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 381.26,
+        "waterlevel_m": null,
+        "storage_percent": 20.84,
+        "situation_level": 2,
+        "river": "แม่น้ำงาว",
+        "diff_wl_bank": 2.49,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ท่าข้าม",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:2580",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "G.10",
+      "station_name": "บ้านหนองผำ",
+      "district": "อ.แม่สรวย",
+      "latitude": 19.71257,
+      "longitude": 99.62085,
+      "primary_value": 433.22,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 433.22,
+        "waterlevel_m": null,
+        "storage_percent": 19.7,
+        "situation_level": 2,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 3.75,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่สรวย",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T09:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:1116839",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP065",
+      "station_name": "สะพานข้ามแม่น้ำลาว-บ้านป่าสัก",
+      "district": "อ.เวียงป่าเป้า",
+      "latitude": 19.301765,
+      "longitude": 99.51751,
+      "primary_value": 543.86,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 543.86,
+        "waterlevel_m": null,
+        "storage_percent": 19.39,
+        "situation_level": 2,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 3.64,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่างิ้ว",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:1197836",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CHR007",
+      "station_name": "ห้วยผาตั้ง",
+      "district": "อ.เวียงแก่น",
+      "latitude": 19.97528,
+      "longitude": 100.483665,
+      "primary_value": 458.32,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 458.32,
+        "waterlevel_m": null,
+        "storage_percent": 17.69,
+        "situation_level": 2,
+        "river": "ห้วยผาดัง",
+        "diff_wl_bank": 1.49,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ปอ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:8269796",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU162",
+      "station_name": "สะพานคลองแม่คำ",
+      "district": "อ.แม่ฟ้าหลวง",
+      "latitude": 20.22592,
+      "longitude": 99.69304,
+      "primary_value": 486.33,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 486.33,
+        "waterlevel_m": null,
+        "storage_percent": 16.71,
+        "situation_level": 2,
+        "river": null,
+        "diff_wl_bank": 3.35,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่สลองใน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:water_level:thaiwater:3298",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "G.11",
+      "station_name": "บ้านดอนสลี",
+      "district": "อ.แม่สรวย",
+      "latitude": 19.622379,
+      "longitude": 99.476936,
+      "primary_value": 461.78,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 461.78,
+        "waterlevel_m": null,
+        "storage_percent": 12.67,
+        "situation_level": 2,
+        "river": "น้ำแม่ลาว",
+        "diff_wl_bank": 5.55,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่าแดด",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T09:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1123684",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1845",
+      "station_name": "บ้านโป่งหนอง",
+      "district": "อ.เวียงป่าเป้า",
+      "latitude": 19.365567,
+      "longitude": 99.536156,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.5,
+        "rain_1h": 0,
+        "tambon": "เวียง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1121210",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU202",
+      "station_name": "ที่ทำการเขตห้ามล่าสัตว์ป่าหนองบงคาย",
+      "district": "อ.เชียงแสน",
+      "latitude": 20.261282,
+      "longitude": 100.046135,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "โยนก",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:537",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "CHR001",
+      "station_name": "เมืองเชียงราย",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.82637,
+      "longitude": 99.77892,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "ป่าอ้อดอนชัย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1101159",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB17",
+      "station_name": "ศาลาเอนกประสงค์บ้านธาตุ หมู่ 18",
+      "district": "อ.เทิง",
+      "latitude": 19.77818,
+      "longitude": 100.32883,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "ตับเต่า",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1118549",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FD02",
+      "station_name": "ที่ทำการ อบต.แม่เจดีย์",
+      "district": "อ.เวียงป่าเป้า",
+      "latitude": 19.193641,
+      "longitude": 99.534261,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "แม่เจดีย์",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1239",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0012",
+      "station_name": "บ้านดอยช้าง",
+      "district": "อ.แม่สรวย",
+      "latitude": 19.819573,
+      "longitude": 99.558204,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วาวี",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1481",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0615",
+      "station_name": "บ้านนางแลใน (บ้านลิไข่)",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 20.049882,
+      "longitude": 99.822625,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านดู่",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1482",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0313",
+      "station_name": "บ้านหัวฝาย",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 20.006996,
+      "longitude": 99.813081,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านดู่",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1483",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0402",
+      "station_name": "บ้านก๊อดยาว",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 20.102466,
+      "longitude": 99.957901,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่ข้าวต้ม",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1484",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0197",
+      "station_name": "บ้านห้วยขมนอก",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.987143,
+      "longitude": 99.762426,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่ยาว",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1485",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0008",
+      "station_name": "บ้านจะนู",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.957778,
+      "longitude": 99.639167,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยชมภู",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1486",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0865",
+      "station_name": "บ้านพนาสวรรค์",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 20.035888,
+      "longitude": 99.601847,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่ยาว",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1487",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0612",
+      "station_name": "บ้านหนองเขียว",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.870468,
+      "longitude": 99.725705,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่กรณ์",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1489",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0614",
+      "station_name": "บ้านห้วยแม่เลี่ยม",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.919978,
+      "longitude": 99.623278,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยชมภู",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:rainfall:thaiwater:1490",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0196",
+      "station_name": "บ้านแม่มอญ",
+      "district": "อ.เมืองเชียงราย",
+      "latitude": 19.852359,
+      "longitude": 99.610264,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยชมภู",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:weather:tmd:48303",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48303",
+      "station_name": "สถานีอุตุนิยมวิทยา เชียงราย",
+      "district": "สถานีเชียงราย",
+      "latitude": 19.96139,
+      "longitude": 99.88139,
+      "primary_value": 15.2,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 15.2,
+        "max_temp_c": 28,
+        "min_temp_c": 14,
+        "relative_humidity_pct": 97,
+        "pressure_hpa": 1019.9,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:weather:tmd:48304",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48304",
+      "station_name": "สถานีอุตุนิยมวิทยา เชียงราย สกษ.",
+      "district": "สถานีเชียงราย สกษ.",
+      "latitude": 19.87083,
+      "longitude": 99.78278,
+      "primary_value": 13,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 13,
+        "max_temp_c": 27.6,
+        "min_temp_c": 12.8,
+        "relative_humidity_pct": 98,
+        "pressure_hpa": 1020.31,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "chiangrai:hotspot:firms_viirs:chiangrai",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_nasa_firms",
+      "metric_type": "hotspot",
+      "station_id": "VIIRS_57",
+      "station_name": "จุดความร้อนดาวเทียม 24 ชม. พื้นที่จังหวัดเชียงรายและแนวชายแดน",
+      "district": "ครอบคลุมพื้นที่จังหวัดเชียงราย",
+      "latitude": 19.9105,
+      "longitude": 99.8406,
+      "primary_value": 63,
+      "primary_unit": "จุด/24ชม.",
+      "status_label": "หนาแน่นสูง",
+      "metrics": {
+        "hotspot_count_24h": 63,
+        "high_confidence_count": 0,
+        "max_frp_mw": 26.74,
+        "satellite": "NOAA-20 VIIRS (375m)",
+        "matching_method": "province_bbox",
+        "bbox": [
+          19,
+          20.47,
+          99.25,
+          100.58
+        ],
+        "sample_hotspots": [
+          {
+            "lat": 20.43621,
+            "lon": 99.80281,
+            "frp": 26.74,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 20.44024,
+            "lon": 99.80228,
+            "frp": 26.74,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 19.97496,
+            "lon": 100.41965,
+            "frp": 25.83,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 20.1002,
+            "lon": 99.93556,
+            "frp": 20.27,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 19.83373,
+            "lon": 100.35946,
+            "frp": 13.15,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0637"
+          },
+          {
+            "lat": 20.09952,
+            "lon": 99.93189,
+            "frp": 12.95,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 19.8577,
+            "lon": 100.37615,
+            "frp": 12.44,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 20.43275,
+            "lon": 100.53478,
+            "frp": 10,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 20.43183,
+            "lon": 100.52969,
+            "frp": 10,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0620"
+          },
+          {
+            "lat": 19.91301,
+            "lon": 100.25579,
+            "frp": 9.64,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0637"
+          }
+        ],
+        "provider": "NASA FIRMS"
+      },
+      "observed_at": "2026-12-28T06:20:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "chiangrai_news_fb0b6eda874032916e06f0c2",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "UPDATE: ผู้ว่าฯ เชียงรายเรียกประชุมด่วน เร่งรัดการสื่อสารข้อมูลสถานการณ์แม่น้ำสาย พร้อมเตรียมเฝ้าระวังปัญหาไฟป่าและหมอกควัน มุ่งให้ประชาชนรับทราบข้อมูลอย่างรวดเร็วและทั่วถึง วันนี้ (10 พ.ย. 69) นายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงรายเรียกประชุมด่วนร่วมกับรองผู้ว่าราชการจังหวัดเชียงราย หัวหน้าสำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดเชียงราย และประชาสัมพันธ์จังหวัดเชียงรายเพื่อเร่งรัดการประชาสัมพันธ์และเผยแพร่ข้อมูลข่าวสารที่เกี่ยวข้องกับสถานการณ์แม่น้ำสาย รวมถึงเตรียมความพร้อมด้านการสื่อสารเพื่อเฝ้าระวังปัญหาไฟป่าและหมอกควันในช่วงฤดูกาลที่จะมาถึง ผู้ว่าราชการจังหวัดเชียงรายเน้นย้ำให้หน่วยงานที่เกี่ยวข้องบูรณาการข้อมูลและประสานการทำงานอย่างใกล้ชิดเพื่อให้การเผยแพร่ข้อมูลสถานการณ์เป็นไปอย่างถูกต้อง รวดเร็ว และต่อเนื่อง โดยเฉพาะข้อมูลที่จำเป็นต่อการรับรู้และการเตรียมความพร้อมของประชาชนในพื้นที่เสี่ยง ตลอดจนการแจ้งเตือนสถานการณ์ที่อาจส่งผลกระทบต่อชีวิตและทรัพย์สินของประชาชน ทั้งนี้ให้ความสำคัญกับการสื่อสารเชิงรุกและการเฝ้าระวังสถานการณ์อย่างทันท่วงทีไม่ว่าจะเป็นสถานการณ์แม่น้ำสายที่ - Facebook",
+      "summary": "UPDATE: ผู้ว่าฯ เชียงรายเรียกประชุมด่วน เร่งรัดการสื่อสารข้อมูลสถานการณ์แม่น้ำสาย พร้อมเตรียมเฝ้าระวังปัญหาไฟป่าและหมอกควัน มุ่งให้ประชาชนรับทราบข้อมูลอย่างรวดเร็วและทั่วถึง วันนี้ (10 พ.ย. 69) นายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงรายเรียกประชุมด่วนร่วมกับรองผู้ว่าราชการจังหวัดเชียงราย หัวหน้าสำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดเชียงราย และประชาสัมพันธ์จังหวัดเชียงรายเพื่อเร่งรัดการประชาสัมพันธ์และเผยแพร่ข้อมูลข่าวสารที่เกี่ยวข้องกับสถานการณ์แม่น้ำสาย รวมถึงเตรียมความพร้อมด้านการสื่อสารเพื่อเฝ้าระวังปัญหาไฟป่าและหมอกควันในช่วงฤดูกาลที่จะมาถึง ผู้ว่าราชการจังหวัดเชียงรายเน้นย้ำให้หน่วยง",
+      "url": "https://news.google.com/rss/articles/CBMi0gdBVV95cUxQNm9IbE5VWW51NFpZbDRrTlBWbUZmd1hwYjZPaEJBeTc4SXBxTVJYX1lWRnJobGtHb3FlcU05VkF3VjdaSGNCaTJ4MGVTb3lBTjB4Qnd2TmpvUmlxZEx1TWRneGJJMWpRRERZMkxmcGpKWTQzN1ZiUWt1T1BBVjRtSkE5S3dsMVAwajhtSnY2SVZfeEhpZU5xZUJDTUV1ZUU0Nl9OQ3BITHVxRnJBVXVlbHBGSXBFU2YxZnNObWV6dHM5czY3TnlPU0djc2F3aWtCRTNKM1p4X0ZrQTEtcnRFVUt3UHFVMkMxWGNtcWJYNlgwQm1nRkdzMlpJUEFnSlFlNlRyTEtudFMydmJaUWNPRkphSmx6RHIxSGZSN3hyaHJldHIwMDdzcGpTRnpEbnlmQk5EYXhDUVBycEkyVjBkZ3JsY0ROcWQ4N0JMaTNLcFZKZW80MmZIMnEwYkF4WlVKYzdvdkNJNkhxdUFKRDVjNUE4dVYxRzVwRHdIMDBOckw0VkRyNUpkdWZfc19mbTZDd3k1TXVxWHItd3Znc01XQ2VWWEMzQ3R6cHd6Ml81ZnVDd05reWM0MHBVUjdVUG5fVmVCYzNFZkkybUJ3Zm9BNUFoZDFaWWQ0RmtGVG80VGxWTklNdkxKbm9XejJBXzdtUExMTFprdUdhTWh4LWVSNmhHb2RGUlNDSHUzTWtvdG1mS1puNUVtUHNtS3MxYkdQWWp4QVR1b3Z5NDNVeXVCNXdpQXhGX3pReVFsZm1fVmY4N09wdTk5OTc2OGtDVkNJVHhlYW9pVkg2SFhXRXo1cFd0UGd2WXlfTzhCX3l0NnNBdVpLWmUwVmpONnBDS0NpLTFtaVN6WGgtcHZwdzNSSnZJbG5QOEt4c1BiUUFMWi1pOWc5cklfVE96QklHSFdUMFBzOEMyUUxIclZxVW9oVmxQMmNtZy1yUUpnOS1HSnhwc09LelZYSG1wVlFTaTNieV9wRXFKeTA2Z004Y29iWDVxY21GM0JzZm80aklxMFNSaFhvQWJMUGNpTUdJbnRIRURLd2lYNWp2T3RCd2tqM09famxVclFkTndKZVhqV1hhUUZ1azV3RkVCNEZlb0swRVZPb2RVenM5RVJBSEJXTTBPUUd2Ukl5ZV9sdWtDUTIydXpkQzIzZXJEdmlBaHJreWhFVi1McTVadG1sbWNCcGVhM1ZYQkNtNWtZMkZMSmMyZ05VRnB1RzBHN2FzUW5OM3FyVFZPbkRMQWYwbmhEOHRTOUh5TFRVdmxfX0dpdWJ5WDgyU3RHYWR1WkF0ZDVTMnc?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-10T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_638edee2a787ea3e0f64282d",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "ผู้ว่าฯ เชียงราย นำหัวหน้าส่วนราชการและประชาชนทุกหมู่เหล่า ถวายดอกไม้จันทน์ น้อมรำลึกพระมหากรุณาธิคุณสมเด็จพระบรมราชชนนีพันปีหลวง - topnews.co.th",
+      "summary": "ผู้ว่าฯ เชียงราย นำหัวหน้าส่วนราชการและประชาชนทุกหมู่เหล่า ถวายดอกไม้จันทน์ น้อมรำลึกพระมหากรุณาธิคุณสมเด็จพระบรมราชชนนีพันปีหลวง topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9USHd0Z0lhT0tqeGJPMEZ2ZWJoTC1RU29nVHNaN2lLOUY4NTRIMlU0S1kwbGxiaTZEczNsVUZTaldQY2hGWE91NUw0VEFKS3M?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-16T13:25:37.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_a4bbb7bacec37421081c0bb9",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "กกต.เชียงราย ร่วมพิธีถวายพระราชกุศลและวางพานพุ่มดอกไม้ถวายบังคม เนื่องในวันชาติและวันพ่อแห่งชาติ 5 ธันวาคม 2569 ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กกต.เชียงราย ร่วมพิธีถวายพระราชกุศลและวางพานพุ่มดอกไม้ถวายบังคม เนื่องในวันชาติและวันพ่อแห่งชาติ 5 ธันวาคม 2569 ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCaW9ITDB3b181cnZoUjJFMVd4eW5XTkgwV1dqejhhME02cXRwSFdNUHN3S242WFh6ZzNMQ0FkZEx3YjhyWnNlc18zNWJMaXdycUpxWFRvVWhUWHNxUmRkQjRFU1NGcWhLa0tJZEMwS1BpQQ?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_539b84fc6e6d977b95d2e359",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "สธ. ลงพื้นที่เชียงราย เผยคัดกรองสารหนูทั่วประเทศ พบเกินค่าอ้างอิง 7.4% เร่งติดตามสุขภาพ 5 ปี - Hfocus.org",
+      "summary": "สธ. ลงพื้นที่เชียงราย เผยคัดกรองสารหนูทั่วประเทศ พบเกินค่าอ้างอิง 7.4% เร่งติดตามสุขภาพ 5 ปี Hfocus.org",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91WnVSSnFwQWhVSElfcFB1OEI0NDBLUGhMLUlhN3MtOG9oLVJ5eUpBSEhlTkJwTGVNZWVvSnJ5SWdMM0JwM0RndHAtQWpJQ0RDcnJqSVFDZw?oc=5",
+      "agency": "Hfocus.org",
+      "published_at": "2026-11-19T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_8e0cb7e1cf31905d3c416c3d",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "ผู้ว่าฯ ทั่วประเทศ นำข้าราชการและประชาชนทุกหมู่เหล่าทั่ว วางพวงมาลาถวายราชสักการะ พระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร เนื่องใน \"วันนวมินทรมหาราช\" 13 ตุลาคม 2569 น้อมรำลึกในพระมหากรุณาธิคุณอันหาที่สุดมิได้ - Thaigov",
+      "summary": "ผู้ว่าฯ ทั่วประเทศ นำข้าราชการและประชาชนทุกหมู่เหล่าทั่ว วางพวงมาลาถวายราชสักการะ พระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร เนื่องใน \"วันนวมินทรมหาราช\" 13 ตุลาคม 2569 น้อมรำลึกในพระมหากรุณาธิคุณอันหาที่สุดมิได้ Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0MThHOHB6Sk1CTk9QSElSWUhTUUZCTlFDUzZYWlpLZ1VzREp3aXg4Vi04N1VVSGR1cVp1ZzZGdnBsMlA0Z3lKNjluTkh4QkpaTkE?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-10-13T07:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_05df40eeb92567a21c54e496",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "เชียงราย เตรียมเปิดช่องทางจราจรแยกศูนย์ราชการชั่วคราว 21 ธ.ค.นี้ - เชียงไหม่นิวส์",
+      "summary": "เชียงราย เตรียมเปิดช่องทางจราจรแยกศูนย์ราชการชั่วคราว 21 ธ.ค.นี้ เชียงไหม่นิวส์",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vbVVRTGxyaHpDQXFUYTVNOXNIdTFqZ2FOb1FrM2VBZEVQRFlyMllQQzdkUmhmalFtVWpqYUNURHA1RTNYYThPM3dNUGNBTUExbnJFeVc2MUZIODA?oc=5",
+      "agency": "เชียงไหม่นิวส์",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_a120cb7ddcc87707073cc527",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "ทางลอดแยกศูนย์ราชการ สาย ชร.1023 เชียงราย แก้ปัญหารถติด คืบหน้าร้อยละ 76 คาดเสร็จปี 2570 - ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "summary": "ทางลอดแยกศูนย์ราชการ สาย ชร.1023 เชียงราย แก้ปัญหารถติด คืบหน้าร้อยละ 76 คาดเสร็จปี 2570 ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOYWlQTGh5czhocXRQMmhOSE9FNmp6NUZLYktGdVFLanV6RE9McGQ5cnF3QnhlZ2ktdmUxQWJBbnR4ZENSS2lpY3RKN080Z2MtejloSzdLTGQzVFl1VVhrQmlIZjdFbHR5bHRYVTg5UFR3V2RTMHZtMzJHSWhYcTRYRkRuYUZjM05qdXQ3YXlaU0hDODFCa3hGY2tIekhzQXFFRVVJdDNLbzRFTU1aSVBOUWxhYkkyZFQ3NjI5Qkk4MDlUSVBzNHFBMGFJYlFEOHpvLUV2UDJXbHVKaTBIY2ktWEFSLXNzSWs4V0tmUnFHN3RGTmszc2Q2Y0tFQ0JoWlEzM3NQWENqaHVwV19DeFlNZFh3MVFkdGlWUDdJcmNzRWdJeEllMHJEYVdlbDhVSlJvcWxBcUJja1QtQk9Ma2tzci1DZjU4bi1zVlVOX3RzMGR0SnA0aFphRXd5VWM1dkt2cVc2ZFFOcFZ0dw?oc=5",
+      "agency": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "published_at": "2026-11-22T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_77cd481d34716934433e624f",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "เร่งหาสาเหตุ ไฟไหม้ ศูนย์ราชการกระทรวงการคลัง เชียงราย กลางดึก -สำรวจความเสียหาย - Matichon Online",
+      "summary": "เร่งหาสาเหตุ ไฟไหม้ ศูนย์ราชการกระทรวงการคลัง เชียงราย กลางดึก -สำรวจความเสียหาย Matichon Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zTVpOZHR5RFNaZG84TTJhYnB6TUxsVk9SYnlVWGZjNUVxR1BQWS0zUjYtQzZsVWtqZlNOYkZyLVF0VGVabjR6ZGF1R3dfektPbUNnN1UzLV9NUQ?oc=5",
+      "agency": "Matichon Online",
+      "published_at": "2026-10-15T07:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_c76f70491a56fc06d383f756",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "UPDATE: ผู้ว่าฯ เชียงรายยันแก้ปัญหาน้ำประปาแม่สายแล้ว เผย ประสานผู้ว่าฯ ท่าขี้เหล็ก-เมียนมาขอข้อมูลกิจกรรมเหมืองพื้นที่ต้นน้ำ และระบบแจ้งเตือนฝนตกหนัก เร่งติดตั้งระบบวัดค่าสารพิษเรียลไทม์ แจ้งเตือนประชาชนงดใช้น้ำพื้นที่สารพิษเกินเกณฑ์ วันนี้ (11 พ.ย. 69) นายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงรายให้สัมภาษณ์ The Reporters ถึงสถานการณ์การแก้ไขปัญหาสารปนเปื้อนข้ามพรมแดนในแม่น้ำกก สาย รวก และโขง รวมถึงกรณีแม่น้ำสายมีค่าความขุ่นสูงจนการประปาส่วนภูมิภาคสาขาแม่สายต้องหยุดผลิตน้ำประปาชั่วคราวไปก่อนหน้านี้นั้น นายชูชีพกล่าวว่าขณะนี้จังหวัดกำลังประสานผ่านกลไกทางทหารเพื่อเข้าพบผู้ว่าราชการจังหวัดท่าขี้เหล็ก ประเทศเมียนมา ขอข้อมูลเกี่ยวกับกิจกรรมเหมืองแร่ในพื้นที่ต้นน้ำและขอให้มีระบบแจ้งเตือนล่วงหน้าเมื่อเกิดฝนตกหนักซึ่งอาจทำให้ตะกอนไหลลงแม่น้ำจนส่งผลกระทบต่อการผลิตน้ำประปาของไทย ผู้ว่าราชการจังหวัดเชียงรายเปิดเผยว่านายกรัฐมนตรีได้มอบหมายให้รองนายกรัฐมนตรีและหน่วยงานที่เกี่ยวข้องทั้งกระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม กรมควบคุมมลพิษ และกระทรวงสาธารณสุขเข้ามาติดตามและแก้ไขปัญหาตามหลักวิชาการ - Facebook",
+      "summary": "UPDATE: ผู้ว่าฯ เชียงรายยันแก้ปัญหาน้ำประปาแม่สายแล้ว เผย ประสานผู้ว่าฯ ท่าขี้เหล็ก-เมียนมาขอข้อมูลกิจกรรมเหมืองพื้นที่ต้นน้ำ และระบบแจ้งเตือนฝนตกหนัก เร่งติดตั้งระบบวัดค่าสารพิษเรียลไทม์ แจ้งเตือนประชาชนงดใช้น้ำพื้นที่สารพิษเกินเกณฑ์ วันนี้ (11 พ.ย. 69) นายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงรายให้สัมภาษณ์ The Reporters ถึงสถานการณ์การแก้ไขปัญหาสารปนเปื้อนข้ามพรมแดนในแม่น้ำกก สาย รวก และโขง รวมถึงกรณีแม่น้ำสายมีค่าความขุ่นสูงจนการประปาส่วนภูมิภาคสาขาแม่สายต้องหยุดผลิตน้ำประปาชั่วคราวไปก่อนหน้านี้นั้น นายชูชีพกล่าวว่าขณะนี้จังหวัดกำลังประสานผ่านกลไกทางทหารเพื่อเข้าพบผู้ว่าราชการจังหวัดท่าขี้",
+      "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxNa3dSaUVaV3lXeEhPLVRXMGJfR2MxTmkzaHhoVTllSjlSRWVFaFRUS1V0M3Y0a1Z2N0pRNVBHVWEwWmIybjl0NnJUMXp2QTg5ajNMMGlONnRpYjgxUUFEckVKYjZEbTA0RjNfb2VSY2M2VlZyRmRmZ1RaZDZfa1N0VjRRMGJNN1d0MGJibDZUN1U0YTM4SGs3ankzTjBzRmVUSlhKd0JUQkg4MlBWQnZkaHVHVFJvcUZPTG9YWjdSX0tteXY5UVlxT21RNHVrSVo2Vk5aNVE4XzhsZmo1bllxWWZlTHFMQ3FzczlLcl83VkF6bEd4TURBWVU1MHhMckh4R0RaQ3hDVS1XVmxIMlVjRVpVR05IeE54T3VLaFloNF82alp0ZGRLa0tZdEY5WTlqaklGcTRUUXdOVTVjUS14Y2hYaUh2dE82ZHpRU3FnRXVnVWx2cEg0R3VfV0E5aUJiejF3Y3ZTVkNvZElydkVUVXdzTE1ocDY2QzdIalg2d0pJZlVsSnQxN1BCaFl5WFVrTHdHM1hkREItLS1MeXkwSUhfVVp4VUFiQTFtUnpUTTN2U3NKRFlNTmcwbElaQ3BQWEdVSC04UVZNRUNOV2RzMEliNW5CX3B5VjFJc1FISE5wZDlSem1fT1gxbUlJNXh1MHhQMWVlQ1NHb2NlcEF1SHA4LUFrSnJNOTBWdXVfa2lNQ3pDVmhOa0V0UmhPT3h1bUxRbk03eVY3SnhsSmxVYVdqRkcxdVF4dXBMWDhYMnEtTm44TlhPRW9ST3RKRF9YYm5RbHhlZHBFbDJfOGFScElDbnF1MFV5ZXJQU0FwN2k0NDZmM1RWWGZfSlFHNXNuWExfU0hvWmxDdE9xOVl1UkRhOUhnWVdqbDJlWGNQYTdlMlIwT2JhaU5sd2Q5U2hPbXZjbThnTU85NlMyWnE2X0lVbWRONmVvS25BQmZmOVNsd2h5MzFUcHVyLVlpaXJfdmJlVnM1MVBWOUh2bkJPd1JzYkVrMGtteHVHNncwSDhmN0JYakc3b2FtcHlKSk5FRHA1VGVOUERMMXpTZ0tRcDdrWnhJV3VRSE92eDRBNHpYYmN3eFpNd1lMUU9JSWd1c3hXMHpCMWZEOWZnYjMxS09icU5XV0JzZFVFRGtnMUdCdXM2QkVFZXZ1S2R6Q1F1N2N3MFY5WFMyT0x0SjhZTXNPbXJTMmw1U3J3WmdMYUF1emYyWEtsRXRhSXZQeGxiZW1xSDhPTVhTaHUzc1ZCSV90Sm10LWlfVVp1Rg?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-11T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_854ba32a94a74e35503b14ca",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "ป.ป.ช.เชียงราย ผนึก 34 หน่วยงานส่วนภูมิภาค ลงนาม MOU ข้อตกลงคุณธรรม จับตาจัดซื้อจัดจ้างภาครัฐ ป้องกันทุจริต - www.topnews.co.th",
+      "summary": "ป.ป.ช.เชียงราย ผนึก 34 หน่วยงานส่วนภูมิภาค ลงนาม MOU ข้อตกลงคุณธรรม จับตาจัดซื้อจัดจ้างภาครัฐ ป้องกันทุจริต www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BdEZDZC1EV005R0hURm1LYkFEYWo4Z0RWMUVKck5XRlhrWUFpTTlveXlWOGwzWDVpVENyX3l2Tzk2d2s4TE00a1lxRUcwWE0?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-19T04:54:28.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_6e65e7e2093af334eb2d9acd",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "กกต.เชียงราย ประชุมพนักงานและลูกจ้าง ครั้งที่ 10/2569 ประจำเดือนพฤศจิกายน 2569 ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กกต.เชียงราย ประชุมพนักงานและลูกจ้าง ครั้งที่ 10/2569 ประจำเดือนพฤศจิกายน 2569 ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uTUk5TjlUeWNONVBEa3RxZGF1M3RoenI0b3g2SlRUSnNlSEJrNWJ1a0R4d0VTU2NoVlg3RW9yanA4YjcwUUpsb3BSeXNoOV9FaVlmUFdDdWlWZ3FqN3ljeUNtSjVQY1dxM1V1dFpqM3BZZw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-11-16T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_e4377fd0b5e63bbc6c013cf4",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "UPDATE: ผู้ว่าฯ เชียงราย สั่งยกระดับแก้วิกฤตน้ำสาย - กปภ. เผย นาทีฉุกเฉินสารหนูพุ่ง 30 เท่า จนต้องหยุดผลิตประปา - เผยผลตรวจน้ำ ดิน พืชในแปลงเกษตรระบบชลประทานพบสารพิษอื้อ วันนี้ (9 พ.ย. 69) ที่ห้องประชุมสำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัด (ทสจ.) อ.เมือง จ.เชียงราย ได้มีการประชุมคณะกรรมการติดตามและตรวจสอบคุณภาพน้ำแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง โดยมีนายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงราย เป็นประธาน พร้อมด้วยหัวหน้าส่วนราชการ นักวิชาการ ประชาสังคม และสื่อมวลชน เข้าร่วมประมาณ 50 คน นายชูชีพกล่าวว่า วิกฤตน้ำประปาแม่น้ำสายที่กำลังเผชิญปัญหาการปนเปื้อนของสารโลหะหนัก ได้ถูกยกระดับขึ้นเป็นปัญหาสำคัญระดับชาติที่รัฐบาลและกระทรวงมหาดไทยสั่งติดตามอย่างใกล้ชิด ทั้งนี้ จังหวัดมองว่าแผนงานเดิมทั้งระยะกลางและระยะยาว ไม่ว่าจะเป็นข้อเสนอการย้ายแหล่งน้ำดิบประปาแม่สาย มาตรการแก้ไขปัญหา 5 จุด ที่ใช้งบประมาณผูกพันซึ่งจะแล้วเสร็จปลายปี 2570 โครงการโรงกรองน้ำเชียงแสน งบประมาณปี 2570 ที่เพิ่งคืบหน้าไป 50% หรือโครงการดอยแม่คำที่เพิ่งเสนอผ่านกระทรวง ล้วนไม่สามารถรองรับสถานการณ์วิกฤตเฉพ - Facebook",
+      "summary": "UPDATE: ผู้ว่าฯ เชียงราย สั่งยกระดับแก้วิกฤตน้ำสาย - กปภ. เผย นาทีฉุกเฉินสารหนูพุ่ง 30 เท่า จนต้องหยุดผลิตประปา - เผยผลตรวจน้ำ ดิน พืชในแปลงเกษตรระบบชลประทานพบสารพิษอื้อ วันนี้ (9 พ.ย. 69) ที่ห้องประชุมสำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัด (ทสจ.) อ.เมือง จ.เชียงราย ได้มีการประชุมคณะกรรมการติดตามและตรวจสอบคุณภาพน้ำแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง โดยมีนายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงราย เป็นประธาน พร้อมด้วยหัวหน้าส่วนราชการ นักวิชาการ ประชาสังคม และสื่อมวลชน เข้าร่วมประมาณ 50 คน นายชูชีพกล่าวว่า วิกฤตน้ำประปาแม่น้ำสายที่กำลังเผชิญปัญหาการปนเปื้อนของสารโลหะหนัก ได้ถูกยก",
+      "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxPdmc1ZmlXcFRha2tqZnhzbWNJZG1DMHVCNkFBMi1WcDF5eTRhS0JyVVhhbDlpTjFvTEI1RkxrWHRtTUJBR0lrRW9JTld2Y0JDTU9KQXlPcjdiY2JvdFZNU3JxakJpWWhmeEtsc2ZVLVZOMzB1TjRza1NhS0g1OVRzRmh3NVRiVnFjcUdwQUlIMFFpWUs4akdsbnJKY2hOY2hkTlFMUHZWalNyVmVKZ1dRLVlaNk9VQWZrMkE1NmpMYV90c0hrd2VNRmdsaG5LT0tkb3NhNDlUN1B4akxLS0x1YkltTkVTV1VuTmFHSkNuZVdnNVFPejhVVENoWWl0U3BwTTJKQnIxV08yMGlxNFBYTDRBblRPNDlEQlFCbHR0ZmZqU2pNeWZRWTJmMjA4R2dJQ3dSc0NqaGlJd01CT1Z2MzM0WnpzZmY1c2dzT3pnZHpac2lYeHdtWUxNMWhIT0pxNUxfVHM5ZzYxN0hjdTNnczFJVElxOVlrcEpLN1JUOHpIZXowRUxTSUJ0aUpyd2c4Vkg4cGVQdXhmb3FvWkZmYkFfRXEtcDBRYjlTU1RWdGRCaVJVSlhhWkZKbDJuTFR0bnlJV1FzR1ExNjNqa3Y2c1pCb1ZDakVObldtYmlrTVdXZ09Dd3pFeHpvaG1pRnFabzJ3Ql9tOXBHV3BTekdQdjZiUWh2bTU0YlRjdGNINXd4QjFWZWNXczRraGs0eURSTGRpSWQyZEV5NVRsQThiYzR5MWtCUjFiYnFzdDRyZnVKdEpWeHpSeXg4OGRzVDhndEpIcUNlZzJLZTVzYnRpeEdsRHhSZlZUTGNYNFVTZDdTUFVwZnQ5NmQyUVJtTnNQdmVCU1pUZHFncmk0Ui1EaXNTdjBmX3R5UGpwU3NMbFJPQjBtRXEyVjlvM3BuSmdJTERjT01iZlEtYjJwaHk5a2x5MkxSY1VSMFNJeHpsYklxVXBNakFfSzM4S3FpNWlleGVzdWlnZWdETGlBOE9nYXhlMDFOMUFDdWtuS0M1QTE1WFlqX3ZoWTBWU1hxRFFVTU1IakNBZ3VLak0wUXZiVktBV25GRldvV0dQM2FPTjBzakx1NVE3TWZESTJ3dVhtbWFxQjFLWndWd3YzdUFhd2ZtY0Z2STQwd3dTNDdEdWNLdDl0WVM4ZXlLdGd1NXFQZ1FNUlRmNnVzUFJLNnNwWUoyaGFwX2Zqa0dReUFLazM0ekpxRldpTTBQWUlNd01HSTRuaThtS25Ndnp2MnB1dWNR?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-09T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_2f3b4f15c0b37646148e8bd8",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "สร้างแล้ว76% ทางลอดหน้าสนามบินเชียงราย 849 ล. *มิ.ย.ปีหน้าเสร็จ วิ่งฉิว 4-8เลนเชื่อมสะพานแม่น้ำกก *เพิ่มความสะดวกเดินทางแยกศูนย์ราชการเชียงราย __________________ “ทีมข่าวนวัตกรรมขนส่งเดลินิวส์” รายงานว่า โครงการก่อสร้างทางลอดและปรับปรุงถนนบริเวณทางแยกศูนย์ราชการ บนทางหลวงชนบทสาย ชร.1023 อ.เมือง จ.เชียงราย ระยะทางรวม 1.635 กม. งบประมาณ 849.800 ล้านบาท ได้ผลงาน 76% เร็วกว่าแผนที่กำหนดไว้ อยู่ระหว่างขั้นตอนงานโครงสร้างพื้นและหลังคาทางลอด มีบริษัท เชียงรายแลนด์ แอสโซซิเอทส์ จำกัด เป็นผู้รับจ้าง เริ่มสัญญาวันที่ 16 ธ.ค. 2567 สิ้นสุดสัญญา 3 มิ.ย. 2570 ระยะเวลาก่อสร้าง 900 วัน ก่อสร้างทางลอด 4 ช่องจราจรไป - กลับ ความยาว 425.50 เมตร พร้อมงานปรับปรุงขยายสะพานข้ามแม่น้ำกก ให้มีช่องจราจรกว้างขึ้นตลอดความยาว 410 เมตร รวมปรับปรุงถนนบริเวณแยกศูนย์ราชการ ติดตั้งระบบไฟฟ้าแสงสว่าง และสาธารณูปโภคอื่น ๆ เพื่อแก้ไขปัญหาการจราจรหน้าสนามบินนานาชาติแม่ฟ้าหลวงเชียงรายรวมทั้งสถานที่ราชการบริเวณใกล้เคียง _____________ #ทีมข่าวนวัตกรรมขนส่งเดลินิวส์ #ทาง - Facebook",
+      "summary": "สร้างแล้ว76% ทางลอดหน้าสนามบินเชียงราย 849 ล. *มิ.ย.ปีหน้าเสร็จ วิ่งฉิว 4-8เลนเชื่อมสะพานแม่น้ำกก *เพิ่มความสะดวกเดินทางแยกศูนย์ราชการเชียงราย __________________ “ทีมข่าวนวัตกรรมขนส่งเดลินิวส์” รายงานว่า โครงการก่อสร้างทางลอดและปรับปรุงถนนบริเวณทางแยกศูนย์ราชการ บนทางหลวงชนบทสาย ชร.1023 อ.เมือง จ.เชียงราย ระยะทางรวม 1.635 กม. งบประมาณ 849.800 ล้านบาท ได้ผลงาน 76% เร็วกว่าแผนที่กำหนดไว้ อยู่ระหว่างขั้นตอนงานโครงสร้างพื้นและหลังคาทางลอด มีบริษัท เชียงรายแลนด์ แอสโซซิเอทส์ จำกัด เป็นผู้รับจ้าง เริ่มสัญญาวันที่ 16 ธ.ค. 2567 สิ้นสุดสัญญา 3 มิ.ย. 2570 ระยะเวลาก่อสร้าง 900 วัน ก่อสร้างทางลอด 4 ช่องจร",
+      "url": "https://news.google.com/rss/articles/CBMiogdBVV95cUxNZjNSRGM2MnlFenExV2NHSWF6NHR4M2NEaENpMkZSb2VDQmk0alR1X3RoRUlsMFVlTkFIdU1yQmQ5XzJtNnI1S2VraFE5Y3gtR1FmaE5JVjFoMmZNWGl2WHk1SVZFRWd0OGdpTGp4X015UVYwX19VNjFDWGgwcnpJT193dURxOEFDNWJZTmt6aEotc1RudC1wRnVqb0xfb1duWW1laVlOS2t0MXFrb3lnZ1c0LUo0bUo0Z3ZaNXEyYXZvZU1NRElNSmxhazlkc1JXMDJITHlXWmpRc25rREtPdnJWRHZkV0VscDcwSmNfNFRmZVFYTzl1YU1tdjZZRVkzZnlBRElfWXFDc0FNREdqUDItRm9WUHlYUGNaWGxVWUtRQTNkMTU2MWE1N2YxTHNMbkE1dGFQMTZXN0pXblRJQmF0VDFUSGdaclJ2cWpzNm50aWFUaHFpbG9wZWR3MVhPN09NUUVvODh4bjBxVkY1bHE0M3NXSTNDcl9zMXY0QzNxYlBIRnlCX1BaT3VJQ1BtRXR4UXpoLUJBQTFyYzktTUhDWldwYTZjRVBKWlZQOEdMN2NVdjlIampvcHVIeF9UTUNGNDlXdVBpSkVPYzViMUxBVnU5YkpuZG5YdFZrZWJDZ1N0UjhROTVUZ3VhWFNjaXpodlR3cGZaZkFuWjZmYTdQY2V4ZzBpdWZwVXJhay1LcEV6SjhTbFJMTFFzRktIOHBaM3hXeG1kUXR6OEpoMXo1MWp1emJHMy12M1dBVjJjbDY0UjNLa3dpRlpLNU1kU0s1b2V6MHRYZVIwTFhnNjlranhtOG01aTZxTnZpZDR6U09WQVJoYWVQcFA4S1JYcktwdURmZDIzbDNobXppYnpaeVNRakc4TTdBR2oxMkU5UWtIbGN5cFdZeUZtUEdBREtlQTNDWUxjM3FOTkphYTBVMElnSHh0aFRvc3U4T1NTV1dhZjhvYnJsMjdGNnZNa2g4TTJoMnRlN3VWY20zQlE4dGJ2aVNVX3pRTXZIdnpuQS0ycndNWDhHeWhrMTg3SVBHbXNkcXBtVVZoMFVvc0JEeGllQnM0bmxpUmZMR3g2cnBBVDgyajBaMjljX2lXaDlnUENaTzFfRGNiNDJlMmRSb1VzOExTdWV2V09hQjE0M3JMVDdkV3VlemI3RlVZZ2JDb2FGM0JPeFRObjk1STVpQUVmemo0RWFVYm1ONnBEZU5rSlZPZGM1bnRRdjRHY2c?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-17T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_235f643b475a021f5d2247d5",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "UPDATE:​ เชียงรายเร่งสุ่มตรวจ ‘สารหนู’ ในข้าวแม่สาย คาดรู้ผล 20 พ.ย. นี้ หวังฟื้นความเชื่อมั่น-ดึงโรงสีกลับมารับซื้อ วันนี้(18 พฤศจิกายน) นรศักดิ์ สุขสมบูรณ์ รองผู้ว่าราชการจังหวัดเชียงราย พร้อมด้วยนายอำเภอแม่สาย พาณิชย์จังหวัด เกษตรจังหวัด ประธานชมรมโรงสีข้าวจังหวัดเชียงราย และคณะนักวิจัยจากมหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา เชียงราย ลงพื้นที่สหกรณ์การเกษตรแม่สาย จำกัด สาขาศรีเมืองชุม อำเภอแม่สาย เพื่อสุ่มเก็บตัวอย่างข้าวส่งตรวจวิเคราะห์ปริมาณสารหนู โดยมีเกษตรกรและสมาชิกสหกรณ์ร่วมสังเกตการณ์ การตรวจสอบครั้งนี้ถือเป็นการผนึกกำลังระหว่างภาครัฐ ภาคเอกชน และสถาบันการศึกษา เพื่อหาข้อเท็จจริงหลังมีกระแสข่าวเชื่อมโยงปัญหาสารหนูในแม่น้ำสายกับความปลอดภัยของผลผลิตข้าวในพื้นที่ ซึ่งประเด็นดังกล่าวส่งผลกระทบโดยตรงต่อความเชื่อมั่นของตลาด ทำให้โรงสีและผู้ส่งออกบางส่วนตัดสินใจชะลอการรับซื้อเพื่อรอความชัดเจน นรศักดิ์ระบุว่า จังหวัดต้องการข้อมูลทางวิทยาศาสตร์ที่ชัดเจนและเป็นที่ยอมรับ เพื่อสร้างความมั่นใจให้กับเกษตรกร ผู้ประกอบการ และผู้บริโภค แม้ผลการตรวจตัวอย่างข้าวจากห้องปฏิบัติการเอกชนที่ประธานช - Facebook",
+      "summary": "UPDATE:​ เชียงรายเร่งสุ่มตรวจ ‘สารหนู’ ในข้าวแม่สาย คาดรู้ผล 20 พ.ย. นี้ หวังฟื้นความเชื่อมั่น-ดึงโรงสีกลับมารับซื้อ วันนี้(18 พฤศจิกายน) นรศักดิ์ สุขสมบูรณ์ รองผู้ว่าราชการจังหวัดเชียงราย พร้อมด้วยนายอำเภอแม่สาย พาณิชย์จังหวัด เกษตรจังหวัด ประธานชมรมโรงสีข้าวจังหวัดเชียงราย และคณะนักวิจัยจากมหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา เชียงราย ลงพื้นที่สหกรณ์การเกษตรแม่สาย จำกัด สาขาศรีเมืองชุม อำเภอแม่สาย เพื่อสุ่มเก็บตัวอย่างข้าวส่งตรวจวิเคราะห์ปริมาณสารหนู โดยมีเกษตรกรและสมาชิกสหกรณ์ร่วมสังเกตการณ์ การตรวจสอบครั้งนี้ถือเป็นการผนึกกำลังระหว่างภาครัฐ ภาคเอกชน และสถาบันการศึกษา เพื่อหาข้อเท็จจริงหลังมีก",
+      "url": "https://news.google.com/rss/articles/CBMihgdBVV95cUxPU0xleXpaSXhGUWNodmdabldweUV2RGVJT2k5WEVFdTFYX3JKT2J5VmxyWFJPSEk5RFNWalFKRzJERDE3MUJiaE9ZcFViV3hYMVl3c2wxR281UDFfOTUwNXV0R2dZaFpDeTRxam1ZbmVMcnBvY3RvZ24xUnduTV9zeVExSVNQX25tSnEtRVh0VEhVNEJxY1g2V295VUpwSGRBdHFhUkVQSkZoUG1Nb2ZlRnR2Q1E5TFl5THNuVkxGSEpNdUt3X0lvWEF1MEluSGplVWtfMTgzWlZRcEM2LWVrMzZXVkZvcmFJUExZN000YmlBa0hiVUoySEV3NHhXZi1wYTl6aTNSQ3k4VlIxaUNxSm8zdFJtd1hUQnM2enBYMzBOWHZ1Q2RpY3pLOE52MGJ0SktobEpmYmZHYjdscFdsbmx1STk0aFZNaHBoQllzVTdJVmRNTWxqQU1VUUpwUy03d2VKVU5IbkhUUzF2SG93MjFTS2lxTDVRazFmdFVoSlpGYXFfai1xR2tNTTJQMF9WbTh5N1A4cTYtWjVadEpaMHlJWllfdWFnSjBzbFBDUmsyZW55QVVDX05DNWNQLTBhcmQ1dGtGX2ozVW56YUhSWWdBc1NtNzN1VnZIVjdfWVNlNkEwQ3ZqZGp0ZTFDSVI4dkp4YzM3c0N0bE5jeEZuZTlaYVZKNVgyR3NIOVZOZkRLd0tvQnlPZVo1TThzTHVZaHp5U1lUaF9BR3hDbTJwYk1wMFNOekMyZUl5NkFraTNNZHN1ZnBGbjVkSDcyajlpZENYb2NxTDQ3QmxvbDYyVFUyNE8wU1lVNnAyUW15Tks0SG5GNF9JbGtDSXg0eWZmLUpiNGd5WklmdTA2WGZCQjI5Tk5sdlRpWXNXRlFCU2kzYzVwTDVzTnhvTkc5ZUdha0RfUzAwU25kOV9OWjR6ZloyNVg2c3hCR2wtYm0xRlFvcnNzOG5velNtMnZvNS1pUUZZX2tpS1E0S2ZVNDdzNHdOOU11YTY3aWY0bGZaZkhFUFdCZEh5cnJ3UjdaWGRYa0pocEdfU0ZaX3BQX3lFY3NWSTBwZEEydWlMeWk5VGsxOVBQTlE0R09yOHZ5eWd0dXJrUk45TUVXLVBoZE45ejNZVjVDQTFQNUNXYkdGMWh6MVFsSThsMHR6Uk1WdUE5RXF0YzNndGZRckw5a05KN1lPRlhoUQ?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_952c1f9b02e17653fb93c7bb",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "UPDATE: รมว.สธ.ลงพื้นที่เชียงราย เยี่ยมบ้านประชาชนได้รับผลกระทบสารปนเปื้อน เปิดศูนย์ปฏิบัติการส่วนหน้าฯ ยกระดับการเฝ้าระวังด้านสิ่งแวดล้อมและสุขภาพ มุ่งลดความเสี่ยงต่อสุขภาพ ดูแลต่อเนื่องจนกว่าประชาชนจะมั่นใจใช้ชีวิตได้อย่างปลอดภัย วันนี้ (25 พ.ย. 69) ที่ จังหวัดเชียงราย นายพัฒนา พร้อมพัฒน์ รัฐมนตรีว่าการกระทรวงสาธารณสุข ลงพื้นที่ เยี่ยมบ้านประชาชนที่ได้รับผลกระทบจากสถานการณ์ฯ พร้อมเปิดศูนย์ปฏิบัติการส่วนหน้ากระทรวงสาธารณสุข กรณีเฝ้าระวังผลกระทบต่อสุขภาพจากการปนเปื้อนสารโลหะหนักในแหล่งน้ำ จังหวัดเชียงราย โดยมี นพ.สมฤกษ์ จึงสมาน ปลัดกระทรวงสาธารณสุข นายประเสริฐ จิตต์พลีชีพ รองผู้ว่าราชการจังหวัดเชียงราย นพ.ธิติ แสวงธรรม อธิบดีกรมอนามัย นพ.วีรวุฒิ อิ่มสำราญ อธิบดีกรมการแพทย์ ดร.นพ.อดิสรณ์ วรรธนะศักดิ์ อธิบดีกรมวิทยาศาสตร์การแพทย์ นพ.เอนก มุ่งอ้อมกลาง รองอธิบดีกรมควบคุมโรค นพ.ปิยะ ศิริลักษณ์ ผู้ตรวจราชการกระทรวงสาธารณสุข เขตสุขภาพที่ 1 ร่วมคณะ นายพัฒนา กล่าวว่า รัฐบาลให้ความสำคัญกับการคุ้มครองสุขภาพของประชาชน จากปัญหาสารปนเปื้อนในแหล่งน้ำของจังหวัดเชียงราย ได้มอบหมายให้กระทรวงสาธารณสุข - Facebook",
+      "summary": "UPDATE: รมว.สธ.ลงพื้นที่เชียงราย เยี่ยมบ้านประชาชนได้รับผลกระทบสารปนเปื้อน เปิดศูนย์ปฏิบัติการส่วนหน้าฯ ยกระดับการเฝ้าระวังด้านสิ่งแวดล้อมและสุขภาพ มุ่งลดความเสี่ยงต่อสุขภาพ ดูแลต่อเนื่องจนกว่าประชาชนจะมั่นใจใช้ชีวิตได้อย่างปลอดภัย วันนี้ (25 พ.ย. 69) ที่ จังหวัดเชียงราย นายพัฒนา พร้อมพัฒน์ รัฐมนตรีว่าการกระทรวงสาธารณสุข ลงพื้นที่ เยี่ยมบ้านประชาชนที่ได้รับผลกระทบจากสถานการณ์ฯ พร้อมเปิดศูนย์ปฏิบัติการส่วนหน้ากระทรวงสาธารณสุข กรณีเฝ้าระวังผลกระทบต่อสุขภาพจากการปนเปื้อนสารโลหะหนักในแหล่งน้ำ จังหวัดเชียงราย โดยมี นพ.สมฤกษ์ จึงสมาน ปลัดกระทรวงสาธารณสุข นายประเสริฐ จิตต์พลีชีพ รองผู้ว่าราชการจังหวั",
+      "url": "https://news.google.com/rss/articles/CBMi0gdBVV95cUxPaF9JTjFWRDl1ZVZkYjZ2eDlITUNNYzlnREFmYVA4UFpDWTd3TG1HTEllLWJ0LUpPVlNETklnUmZhcUJnaXJ4WmJtT2l4cUVlSWhlV2pXVlRPSXo1VzNEb0lpemtQdjB1OWd5dE5fdHZxVUpRcDJRQ1R0NXVaNEhFeGpqYVBJZDhrT1pEcnJFREZxQUZfdXVkcVBkb2lCMTl3YzFVek5LZWxmQWJnMVU4S3lkOWZsR25CQTYxRWdSN18tdC1oZUJrSG42ZFM2Q2NaaUtiYV9KNVQ4VWF3dVQ2QVJsNzl6MDNqMGFsSEw2TjJLS0drZkZyYVJzOHRWV1NrR1BuZnVZdlZTV28xcXQxOHpybkZXd0Q2d2N0SndNVFBiYWpzWXcteEZWU2FCdG4ydzZiUndqdDNFNGhoLUdHdUVoenlZcDVqTkhhbkljaWg0a1JhbDBzTjgtY25zUTB3bVdPbEwwNk0wSUJRdEZ2N3FZdi1qanJMZ2x3QlBJWW11Z0dSNFgzVWtXMXdtV1ZVYmlOWWVzUGJGR3lhM3ZjVl94ZGpCZWpQWlppX1RWR3UzTkYxX2tHWGM2TnliVVduLXFlWGVsZFJHZTFZVExaN0lmOVlxUnFKUUs4RDZ1NGVFS3dPNEV3aGtGRllVSkM0RUt0ZGduYlpzZHdfSlZVc0w3Qmlvd2NfVzdyVnZfYnI3ZVhPSzFQVGtYN2VDM2pKY3lTOFZPNHV5LTdsNGoyTlpzTTNCT1FXbXF0NTk3S0JOSk91TVc1NV9IUURLVHU3SFlQbEoxT2VOa25zSEViOWFfanMtY3BhcTBkanZPcXR3QzNDdkNrU2xoMHlLaFVzUTRxVkgwODJ4c09tMTJWZFhTZHBCbTFrVlpRT0dSbUk1SE9IQTcyU1IyZXloVjhwejVGUy0xdjlkMUtidGowci15ZDlERTAyY1NqMFNaZzRGUkRYWi13WGJnQkREbXloNWV3NjIyYVlyYzAwTmRfMDl0VUtidVNFZlFtX0VZU0liSlpQUzFiUVhtU2czd21nckJEOVpyNU5KQWViUUdsVWliWXVtb1ZPb05VZUVoT3ZPUk1nNjdiUlQ0NkNBcGx1RDBUWmV0ZXQ1ak1obTJVODRwZTg5X295c1NtUUt2dWxtODJDYWtfbmdFbTVxbEtybEpocl9vdm82VnVvN2FVSlZseXdKQ3VYUjF3SGRLZDNNOFVlNlhFUDBDWFdzMkVjX08yd0tXeWljQXBNeE50OVF6V2dLa01CdjdPVUZiNkZ4amJPMk0wTVpBWU9uTnRCUXc?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-25T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_799347a3413d86ae5bb17f66",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "UPDATE: เชียงรายสั่งด่วนงดใช้น้ำ 'แม่น้ำสาย' หลังพบสารหนู-ตะกั่วพุ่ง 28 เท่า จี้เฝ้าระวังห่วงโซ่อาหาร เร่งตั้งสถานีเตือนภัยเรียลไทม์รับมือมลพิษ วันนี้ (1 ต.ค. 69) ผู้สื่อข่าวรายงานว่า จังหวัดเชียงรายออกประกาศยกระดับเฝ้าระวังคุณภาพน้ำแม่น้ำสาย กรณีตรวจพบสารปนเปื้อนระดับสูง โดยนายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงราย ลงนามในประกาศดังกล่าวหลังกรมควบคุมมลพิษรายงานผลตรวจคุณภาพน้ำพบสารหนูสูงกว่ามาตรฐาน 28 เท่า และสารตะกั่วสูงกว่ามาตรฐาน 5 เท่า ประกาศดังกล่าวระบุว่าผลตรวจวิเคราะห์คุณภาพน้ำพบการปนเปื้อนสารหนูและตะกั่วสูงกว่าค่ามาตรฐาน จึงจำเป็นต้องดำเนินมาตรการป้องกันและลดความเสี่ยงต่อสุขภาพประชาชน จังหวัดเชียงรายจึงประกาศให้หน่วยงานภาครัฐ สถานประกอบกิจการ และประชาชนในพื้นที่เฝ้าระวัง 5 ตำบลของอำเภอแม่สาย ประกอบด้วย ตำบลแม่สาย ตำบลโป่งผา ตำบลศรีเมืองชุม ตำบลเวียงพางคำ และตำบลเกาะช้าง ปฏิบัติดังนี้ 1.หลีกเลี่ยงการนำน้ำจากแม่น้ำสายมาใช้โดยตรง โดยเฉพาะผลิตน้ำดื่ม ประกอบอาหาร ทำน้ำแข็ง แปรรูปอาหาร ล้างภาชนะ ยกเว้นกรณีปรับปรุงคุณภาพน้ำเพื่อลดการปนเปื้อนโลหะหนักก่อนนำมาใช้อุปโภคบริโภค 2.หน่ว - Facebook",
+      "summary": "UPDATE: เชียงรายสั่งด่วนงดใช้น้ำ 'แม่น้ำสาย' หลังพบสารหนู-ตะกั่วพุ่ง 28 เท่า จี้เฝ้าระวังห่วงโซ่อาหาร เร่งตั้งสถานีเตือนภัยเรียลไทม์รับมือมลพิษ วันนี้ (1 ต.ค. 69) ผู้สื่อข่าวรายงานว่า จังหวัดเชียงรายออกประกาศยกระดับเฝ้าระวังคุณภาพน้ำแม่น้ำสาย กรณีตรวจพบสารปนเปื้อนระดับสูง โดยนายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงราย ลงนามในประกาศดังกล่าวหลังกรมควบคุมมลพิษรายงานผลตรวจคุณภาพน้ำพบสารหนูสูงกว่ามาตรฐาน 28 เท่า และสารตะกั่วสูงกว่ามาตรฐาน 5 เท่า ประกาศดังกล่าวระบุว่าผลตรวจวิเคราะห์คุณภาพน้ำพบการปนเปื้อนสารหนูและตะกั่วสูงกว่าค่ามาตรฐาน จึงจำเป็นต้องดำเนินมาตรการป้องกันและลดความเสี่ยงต่อสุขภาพประชาช",
+      "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxNSk4zT1B2RndURm9Tc3UtUHljTEdtUlQ4RFVMNUVwQnNFRGx4X3g4XzRxbUxNWEMyeDlMRy11SWNFUWxCYmE2MkxId1cyOVJzbzFEU2F1bWVsdzhTVjkyTjJjMUI5YzY1Mmx4NmJURzdYek9WaXR1bE5ZU0NtWkZuQ2RCT3FhQjBhdnJFejF3R2RSeVhFQUNfY2lPUWplRXZna0xneFVGVjh0eUZDdG9QbTlnSHJub1JhVXYyYWQ2LTdVbVF0a0NvQzNOTFNacHRGTDd4TWdWYzhuOW9Tbm1zM3E2eUlYamxPc2cwQWRoM2xZNEZWM1FHVFJCSmNkQm1UWVlrTy1LX1h3NU9rZEJDeWRQQWFaQmtMdnNyd2hWVXNrcWNvTU1DLXlxRGx4Nk1TTmtkY28xQmV2NnBnOXFfbHhCTWhuZ0VaOG5IbkN4Q0pvVmI0SHJCZjZHWEhpUVVOcFZnejc1UmN3aWJnNDFCNmNoUHQzS2dDRldlM0dWaGJBTXFpQk1JSXZUclB1cEFRV1N5U0loNVdMT0xBM2ppMFlVSXMxLUh0RFFHX2ZQWlhNR25IdHcydzdxU1FRN0pNM3RfQjRzQ0N4OV9lQmlfNnphMkVnX3hoVEpqMG9YVHAtSk92N3FrUWJfRlNsUDh0U01OUndDWG9EcFltMXFwVVZtSXhuN2trUkVrZkF0aXFNTUpfUmYwRi0wZFFKWGdKQzBCVEJQaHQzLXg5bVdKX254N3JFNWFkd0FIcUtVVFR2V240MzZKS0d4YTctMmc0V2wya2hKaFptLUpRT1loT3dVZGN0MmZ3YkNGU2ZiZ0dNRFU4cTNyNGpJXy1FSkdXTUEyOGEyVWoxRGtqOVVuNmE4MTV3SE9RUTh3NVgyQkgxNHAyampPR3d0aHJIY0doVFN3OUFjd0ZudXNBQkNGbENZSGhRYzFTa1A0a1pQa1NKb2JaeHhwR2dTdGlvT09vWk14UG5yR3BTX1hHakZkRW1pcTBsMUwtdDlNeDhzWjB4ZGhDZkREZlhWVFFQYzNndDVyeW8xVDBMaGczR3hZbG1XcVg2VURScGZnMWNqRzl2QUVRZ2tKeGN3d2Vzd2RCbFRjMUhJS2NIUWdsOXlPWVFnWWViUkhYd3VLQy1BY2d1ekVtaUtvb01EeDg3Z1ROYlRFWm5vQ05SYjFwZnhrYksyaXhCVk5yVVpYVFJ3VkxiZw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-09-30T07:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_4e6d993196bc6da05a759d81",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "INVESTIGATIVE:อธิบดีกรมการปกครอง ให้ 'อดีตปลัดอำเภอเวียงแก่น' ทุจริตสวมสิทธิอักษร G ออกจากราชการไว้ก่อน ขณะที่พล.ต.อ.สำราญ เผยปลัดอำเภอรับสารภาพ ทุจริตสวมสิทธิอักษร G รับเงินสูงสุดรายละ 1 แสนบาท ด้านDSI เตรียมนำคดีสวมสิทธิอักษร G เป็นคดีพิเศษ พบอดีตปลัดอำเภอเวียงแก่น ทุจริต 309 ราย วันที่ 18 มิ.ย.69 นายนฤชา โฆษาศิวิไลซ์​ อธิบดีกรมการปกครอง ร่วมกับ พล.ต.อ.สำราญ นวลมา รองผู้บัญชาการตำรวจแห่งชาติ นายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงราย พล.ต.ท.นพศิลป์ พูลสวัสดิ์​ ผู้บัญชาการประจำสำนักงาน ผบ.ตร. พ.ต.ต.เกรียงไกร สืบสัมพันธ์ ผู้อำนวยการกองปฏิบัติการคดีพิเศษภาค กรมสอบสวนคดีพิเศษ นายสุภาพ ศิริ ผู้อำนวยการกองปราบปรามการทุจริตในภาครัฐ 1 สำนักงานป.ป.ท. แถลงข่าวผลปฏิบัติการกวาดล้าง G เทา ปราบปรามขบวนการทุจริตนำคนต่างด้าวสวมตัวเด็กอักษร G เพื่อจัดทำบัตรประจำตัวบุคคลที่ไม่มีสถานะทางทะเบียน ที่กองบังคับการตำรวจภูธร จ.เชียงราย -อธิบดีกรมการปกครอง ดำเนินการเด็ดขาด 'ปลัดอำเภอ' ทุจริตสวมสิทธิอักษร G นายนฤชา โฆษาศิวิไลซ์ อธิบดีกรมการปกครอง กล่าวว่า คดีนี้เป็นการทุจริต สวมสิทธิเด็กอักษร G ที่ให้สิ - Facebook",
+      "summary": "INVESTIGATIVE:อธิบดีกรมการปกครอง ให้ 'อดีตปลัดอำเภอเวียงแก่น' ทุจริตสวมสิทธิอักษร G ออกจากราชการไว้ก่อน ขณะที่พล.ต.อ.สำราญ เผยปลัดอำเภอรับสารภาพ ทุจริตสวมสิทธิอักษร G รับเงินสูงสุดรายละ 1 แสนบาท ด้านDSI เตรียมนำคดีสวมสิทธิอักษร G เป็นคดีพิเศษ พบอดีตปลัดอำเภอเวียงแก่น ทุจริต 309 ราย วันที่ 18 มิ.ย.69 นายนฤชา โฆษาศิวิไลซ์​ อธิบดีกรมการปกครอง ร่วมกับ พล.ต.อ.สำราญ นวลมา รองผู้บัญชาการตำรวจแห่งชาติ นายชูชีพ พงษ์ไชย ผู้ว่าราชการจังหวัดเชียงราย พล.ต.ท.นพศิลป์ พูลสวัสดิ์​ ผู้บัญชาการประจำสำนักงาน ผบ.ตร. พ.ต.ต.เกรียงไกร สืบสัมพันธ์ ผู้อำนวยการกองปฏิบัติการคดีพิเศษภาค กรมสอบสวนคดีพิเศษ นายสุภาพ ศิริ ผู้",
+      "url": "https://news.google.com/rss/articles/CBMi-wZBVV95cUxQSkZWWjBOclA1Z0ZaTFRGLWNIb1I1NXVVS2hEeC16c1RMX3dZOEhYUUdVMk92TE1mLWpHRnhoSFFGUmkweW1jeVNWUjRqcGc1OXJJNnlGLXp5dG8xdG9nenVIWHZROFROaHNNbGphUjNHM3ZmX0txcHJPZGhNYUNfVGRxOG5IMlg3RkdOeHM2QTh0VHl6VHlaRFRwZkozZW55b2JwVm8yMDJJUkRTNGdFTEhPRWRfMW9qNW5ydGx6SFNhb1o0eDFmT09jNG1OMWxDSDBlWmc5WXE5YXBYV0N4NjRzLVRFMU1ONUlWOG9FZ2RIdlFCbVRzNDlUZ0o5NS14RGFubkxJM21mNjZVbkNwTFV6RjJNdndybHRKVVZMNW9oN2dENGM0aTlsVGFiZTktMXpkQ0lVUEZIdkpQNjFrc1UyRG5iNS1memdfMzZrR0Y5bGxxSHg4YU8tRkRON0lKMGhBdlB3LXU1dzMxckVMY1FnQTBoeWNEVWx4LVAzRHZuaER3bEZtTVQwUDFnd3Y3UmpPWmZUdXNCNk9oMzNlTTUxcExPQU4tcXFzVzRYdjFPWjNrR2thMW1JTnkwT24yNjlpWDBoY0RMbzFxRTduaUlnZWI4Wk50cXJvSUJjek9LclFfZDk5R0VZczZIakdaYS1SZFJXNzVFemhyclR2MHB5VF8yUS1oNmRYVV92dy15T2tBUmlfU1cta1l5ZEVvV0JEOTNyTl9VbmYzVWVTUWpseW53a1VEWTBtN3oxVl8zVUhSS08wM2t6UXJteUxtVThqU2xDRXh6N1BJYXZYM01XTXNSOFpQZTN2OWR4ZFNpSGo5SDhMV3gtV29zTDRKeG83VUVZNFhGZ213cWJJUUJvZHhCcm9IQnJITkZMLTV3VHZzZTVELWVSSzdZTHBKMjRsbS02VnVsRnlFdGRqcW9pTm51Nm9IVjR2OW4yUlYtNjFpWlN6ZkRPUFpHdVU0N0xhZGc5S3VBMUd6MHRvLWZDRzBGZG96a3RQc3I3T0QxTWFMTkVfRG5iR1VNUnlzTUVrTkVFZV9NWjg2ZWs5RlN4d2F1WjRnN2tfVURzSTdfdS1yVUhGSG9NT2ozNk03LVlTWHVMbzlRM1hscGotUmx4TUFOUnNkalo3V1luX0EySzJpdjU4STJQRzZ3S3NEVENrVlp6NHdZU1E?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-06-18T07:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_70c72312faf11113d4fb0017",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "The Reporters - Facebook",
+      "summary": "The Reporters Facebook",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIRGE0RkhfNDIzMEIxaVdPQmRpWUprLTlFRk14T2Z1dzVQS3dLeURiX0xLLUlGREtIbF9TQVVYcDg2RnNmeTU3TjY0VUFaRHhTeWw1XzB4am0tMDhTRm8waXlwZTNaOEtxXzZtTkZ6SHVFZw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-25T08:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_07ae6c8a78c19d9066d2ff2c",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "น้ำป่าไหลหลาก! ท่วม อ.ดอยหลวง จ.เชียงราย ชาวบ้านได้รับผลกระทบจำนวนมาก เจ้าหน้าที่เร่งติดตามสถานการณ์ อ่านข่าวต่อในคอมเมนต์ #น้ำป่าไหลหลาก #เชียงราย #FM91 - Facebook",
+      "summary": "น้ำป่าไหลหลาก! ท่วม อ.ดอยหลวง จ.เชียงราย ชาวบ้านได้รับผลกระทบจำนวนมาก เจ้าหน้าที่เร่งติดตามสถานการณ์ อ่านข่าวต่อในคอมเมนต์ #น้ำป่าไหลหลาก #เชียงราย #FM91 Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi_AdBVV95cUxPaDlNQ2JCbFlNWWtzenhCcHB0UWt3YTFuWG9UVzM4ZDMwelhkSmZDLVFuOUxKV0tlbjB4Q0NpTXN0eWMyOUltLTNYNHNVYlVhWmFzZHF3NE5vZTNNNUVtU0ZxdHlMODIxbzJDMWp5QkJSLXFYNWwtVFpDbEdNaE43bEN6ZTVxcmRSSUhzWXFHQWlwQ0hFdGRaS3gwSDBNc1hUY0wyYTV3QWsxRDlXR2tvU2E4T2xOM1l0alNrUTJ5ZHNKUVRjTkItT0ZEbjJ1d2VQdkhMeVU5bkIyTGw2eEFuVmRXWDRVZE9aOUhYMGVqbWpTR3lrcXllM3lJcndNRGVCQ2pNMnBEZVB3VHhBOUxFUEkwMlNiTktvLU9DZEpYUm5RNVktbGVwRkFuUUVuYjFKV1g3NFBCdGpGeW1DY01aV0p2eGptWENSX3ZuSEFUcWRJWGRHNWs1M1NENUU5STJMN0lRUlJFV3JOak50am5MU1pzeVJCbDJoakxIX1dwMTk5X2hGdXVtZWZkRW5oQlpnNHY4TTRUX3RHazc1ajRWR1cyUmZqQjMwanViT0dyOFNjTGdpLWJTTEFxbUw3LWNnc3NRd1ZzaG54VmtfaHphWXIzQkh5QmpiWmhob1NRZWNPWWRqQUhsR2tqM0xpME9icEYxRWQwaTBESkR6YWg1MUt2eUdvZ1A0ellZdVhrZlRxMVlPV1UxZW1JN3dHVUZmeVd2cHNmcy10T2Z3OTUxcTBtZWd2TllCWXBzaTVZdFd6Q2VNX25rVmZaS3hpelU4QTFONDlXRDlMSWdtd3lNVkE3ODJ1UnFjTUc5djUyUWtjQy1iTHpuVnYwRVAtN0RSbVNydWV6SE84QW9INWotRFg4Z1BVazFGdjNqV3Z4VExhNmJZRDVMVVROeDdtVlMxMTZuSDdSZmxvT01yeTlSd2RDWE1Db0dFdWJGQ05UdzV4dHAzRkdZLVNQaWU5LVQ0WnVRRW9IVWpiUWgyRjRtZERDN0NHT2pJMkMyZnRtLU1USjV6OC1CajZLMllSVlVKQ0J3ekdkc0xQVWRTTzhFU3RWZzM2akRkNy1wUDRrbDdVVExNdFlBQy1SQjdsRU9tenAwdUZpc2ZtVTc4Z0ppVHQ5LWtteHNUNXp4Z1VtM0UtemtUdG1RSVBxcnFEQlJxYUNXT1owUkNjVW5NNTZZdUFmYmJDVzkzWk9NQ2h6VXU3TmE3ZDN3UnpOLW1TTjE5LU1GTmZ2Wkd2SnZzUExrWloxQ2Y3MGg3VUFJc3Z2aDFWd3lYYXBkWTdfa1dvSGlHYWRBbDJEd2FBbWFXTE16UEhxdnhlWnRKcWREQXdJLUptb2x2ZXpXZ05TSmw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-03T07:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    },
+    {
+      "id": "chiangrai_news_963d7de8be08c68ffa68a83e",
+      "province_slug": "chiangrai",
+      "source_id": "chiangrai_news_rss",
+      "title": "FM91 Trafficpro. . เกาะติดสถานการณ์น้ำแม่สาย! น้ำลดต่อเนื่อง ย้ำยังไม่ล้นตลิ่ง เจ้าหน้าที่ลุยกำจัดสิ่งกีดขวางเต็มกำลัง สถานการณ์น้ำในพื้นที่ อ.แม่สาย จ.เชียงราย ล่าสุดมีแนวโน้มดีขึ้นอย่างต่อเนื่อง! วันนี้ (31 ก.ค. 69) เวลา 11.45 น. กองอำนวยการรรักษาความมั่นคงภายในจังหวัดเชียงราย โดย พันเอก สิงหนาท โลสุยะ รองผู้อำนวยการรักษาความมั่นคงภายในจังหวัดเชียงราย ฝ่ายทหาร ติดตามสถานการณ์น้ำพื้นที่ อ.แม่สาย จว.ช.ร. ร่วมกับ นางสาวชมชน ฉัตรไชยภาพ รองหัวหน้าผู้ตรวจราชการ กรมส่งเสริมการปกครองท้องถิ่น นายเจตณรงค์ อินกัน ท้องถิ่น จว.ช.ร. ,นายอนุชา ยอดเชียงคำ นายก ทต.แม่สาย, นายวรรณศิลป์ จีระกาศ ปลัด ทต.แม่สาย ณ สะพานมิตรภาพไทย–เมียนมา แห่งที่ 1 เพื่อตรวจสอบระดับน้ำ การระบายน้ำ และประเมินผลกระทบที่อาจเกิดขึ้นกับพื้นที่เศรษฐกิจและประชาชนในพื้นที่ จุดเสี่ยงสำคัญอย่างตลาดสายลมจอย ชุมชนเกาะทราย และชุมชนหัวฝาย ความคืบหน้าล่าสุด ระดับน้ำ แม่น้ำสาย \"ยังไม่ล้นตลิ่ง\" ไม่กระทบพื้นที่เศรษฐกิจ และระดับน้ำเริ่มลดลงเรื่อย ๆ เนื่องจากไม่มีฝนตกในพื้นที่แล้ว เทศบาลตำบลแม่สายส่งเครื่องจักรเข้าเคลียร์สิ่งกีดขวางทางน้ำใ - Facebook",
+      "summary": "FM91 Trafficpro. . เกาะติดสถานการณ์น้ำแม่สาย! น้ำลดต่อเนื่อง ย้ำยังไม่ล้นตลิ่ง เจ้าหน้าที่ลุยกำจัดสิ่งกีดขวางเต็มกำลัง สถานการณ์น้ำในพื้นที่ อ.แม่สาย จ.เชียงราย ล่าสุดมีแนวโน้มดีขึ้นอย่างต่อเนื่อง! วันนี้ (31 ก.ค. 69) เวลา 11.45 น. กองอำนวยการรรักษาความมั่นคงภายในจังหวัดเชียงราย โดย พันเอก สิงหนาท โลสุยะ รองผู้อำนวยการรักษาความมั่นคงภายในจังหวัดเชียงราย ฝ่ายทหาร ติดตามสถานการณ์น้ำพื้นที่ อ.แม่สาย จว.ช.ร. ร่วมกับ นางสาวชมชน ฉัตรไชยภาพ รองหัวหน้าผู้ตรวจราชการ กรมส่งเสริมการปกครองท้องถิ่น นายเจตณรงค์ อินกัน ท้องถิ่น จว.ช.ร. ,นายอนุชา ยอดเชียงคำ นายก ทต.แม่สาย, นายวรรณศิลป์ จีระกาศ ปลัด ทต.แม่สาย ",
+      "url": "https://news.google.com/rss/articles/CBMikwhBVV95cUxQZENGRmozeFFEanU1S0Ntajh6NDAtYm1iZzdOQ19uekVKQ1VkUk1nYVZFWW9SWl9naGxlUmZHaVBHMlJpU3hqUkRyZ0s5X2dSTlJ3UXYyUzR1NG13U2piZzNGWERqZFVJZE9CZ0xVWDhKaVhXaDBzTFVfVDJqM2F5VmVZTzVCRHMwYkVkOV81SlJhd2R5cXJnRHJsTkFOTTBzMmZIUzRHaDRJZGRCTDBHZ1F4OW5TZDFZVjBieFhqQXBLWExFdGY4ZEpOYkZCRkctY2pxbFBxRG8wWlI2ZWFQWU8tOFhKcWNaMzd5RldmN0JzVExQN2RWWWdGZFdDeVN3X2dHN2g5dTFqSFhGZ3hYSUhvRzEyNnNUTG1iMzJIOGpsVTgwVmcxWkZFZWJPUk9WREZSR0EtOGE0Mk1sWDluMnNGMHdDYUFXRTJPQndJRlQxVjFleHBZdGtNc3pLbzVPck1wTlV2aTlTNWs0SV85S2RPdE81Q0tpanRsa2N0al94a1VFSnRFdTRWQ3A1Z0pibEpQWjkweEh3cmxVajVSYzNoRm5xLUc4U1dySVQ2b3d6T2dob2dEd09fREZwNjVHTDRmR2JDMDBFMEhrWU1HdEF0dG5wOWs5TjVRNnRQU0pIVVJEaVN2R3I5NGh5VWdzbElVcGY1VXlKQml3ODBxRkROSS1Wak56YThpWlZHdmh4LUJkeHpZUlBzS3NRRFVfamN0NEJ4X1hOc2Rnc2VSYmo0aHZtd21pNE1IdzhPODNmdktiTVg3Q0ZvU2x4MktjVVU2eGtUa01qYnNpVlgzd3lKVWFjaFpyY0cwd0Npbk81UkZQVm1jUXhjZ0YzY3kwbUF2UkNuVTRWM2FJOGNVUHZ0YjRvcU5RcXNvOVdWX1RGTXI2Y204Wm81VTBTcUxYTTNfX0pXRE5kU00yNjFHRkVwZ0RQdWUxb0Ric1hXemVZRmxUMjZFWTdYUmNvS19mX0hQeUxjWkV5dFoyVTctOWR5dEJmYXAxZmQ1clhUQjJVOUtqWkoydUhHbk16Q1ZPVmNrdDB6bmhMb1lucjJIMV9UMHp1Zi1UdTNiT29oY20xRlhiSHEySGxVSUdDM0xPMU5qR3FUUlpGV2tzdFN3eUxjeGxUbXRXb015NVhybmFMcXlkaVlkdl91VkdmY2x6Nk85WVBzSUFMb2VCb3hrQm1ublBjM01nYnRZVm11enU1a2tvaWpIeHZxN0wyV0N5RHFVTERJSzY2WDJZY2ZkMFJwU2tZOEZDZWxfclVGTnV6QlRKbzRUUm5panBRcnBjNzQ5NlVxRHlTYzI3eHV4ZkFoSWx3cnVwWFI2ZTR5VGhkOURHVFNCWFgyRnhpTHhvRjhZa29ob0ZmQ2NMSWh0MWVsRQ?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-07-31T07:00:00.000Z",
+      "tags": [
+        "เชียงราย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:51:06.157Z"
+    }
+  ]
+}

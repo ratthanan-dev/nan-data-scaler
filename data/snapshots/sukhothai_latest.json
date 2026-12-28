@@ -1,0 +1,2298 @@
+{
+  "province": "sukhothai",
+  "generated_at": "2026-12-28T15:55:16.240Z",
+  "stats": {
+    "checked": 473,
+    "inserted": 473,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "sukhothai_air4thai": {
+      "ok": true,
+      "count": 1
+    },
+    "sukhothai_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "sukhothai_thaiwater_level": {
+      "ok": true,
+      "count": 20
+    },
+    "sukhothai_thaiwater_rain": {
+      "ok": true,
+      "count": 15
+    },
+    "sukhothai_thaiwater_dam": {
+      "ok": true,
+      "count": 0
+    },
+    "sukhothai_tmd_weather": {
+      "ok": true,
+      "count": 2
+    },
+    "sukhothai_nasa_firms": {
+      "ok": true,
+      "count": 23
+    },
+    "sukhothai_gdcatalog": {
+      "ok": true,
+      "count": 408
+    },
+    "sukhothai_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "sukhothai_news_rss": {
+      "ok": true,
+      "count": 25
+    }
+  },
+  "datasets_count": 408,
+  "datasets_preview": [
+    {
+      "id": "sukhothai:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:33:55.733Z",
+      "source_modified_at": "2026-12-27T18:47:47.284Z",
+      "content_hash": "f36a76c7844feebff73298f4df2e9b831e1fc53f2c5b9dac71671d0b22b4bc5c",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:f6f185a6-582a-4b85-af1a-13d7e1bc7a69",
+      "external_id": "f6f185a6-582a-4b85-af1a-13d7e1bc7a69",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:18:55.388Z",
+      "source_modified_at": "2026-12-27T18:47:41.487Z",
+      "content_hash": "af67ea19914492eaa7428f0e1409884c03e918a4e10d9ad9c36671c7f0633911",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:e1e2322b-f3f5-450c-b91c-5317de3ddeaa",
+      "external_id": "e1e2322b-f3f5-450c-b91c-5317de3ddeaa",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:07:22.416Z",
+      "source_modified_at": "2026-12-27T18:47:33.343Z",
+      "content_hash": "6b403bbc1ccfe6c0997d21b1336ce72a03950374ea41c901fa1f3f8202778fe7",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:cb0bdd30-566a-4939-8772-0d98f95c5334",
+      "external_id": "cb0bdd30-566a-4939-8772-0d98f95c5334",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:07:18.656Z",
+      "source_modified_at": "2026-12-27T18:47:13.734Z",
+      "content_hash": "7378bf65343a2858050d9de0962acb470391955d7b4115fac191f1efaeddde7a",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:14:13.818Z",
+      "source_modified_at": "2026-12-27T18:46:52.174Z",
+      "content_hash": "c80631abe8559241f8e62190b5fba1dc551d0cc457e86edc557489f035e63b81",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:d25c0eef-5d03-460b-bb64-adb5af5c62a9",
+      "external_id": "d25c0eef-5d03-460b-bb64-adb5af5c62a9",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:07:26.629Z",
+      "source_modified_at": "2026-12-27T18:46:31.764Z",
+      "content_hash": "c9f8ddc75f098554785293890b9e9e34d567531e9e227c0898d49b72cb9f6a91",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:34:01.763Z",
+      "source_modified_at": "2026-12-27T18:46:10.022Z",
+      "content_hash": "61db46ed5964a31399000edfe80f479f9bb1127647e964fd936a469a6aca4c73",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:fb3484e1-5be7-40ec-8082-76e320c698b6",
+      "external_id": "fb3484e1-5be7-40ec-8082-76e320c698b6",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ที่พัก",
+      "description": "รายชื่อที่พักภายในจังหวัดสุโขทัย จำแนกตามประเภท โรงแรม Home Stay Home Lodge",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "Home Lodge",
+        "Home Stay",
+        "โรงแรม"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_08",
+      "source_created_at": "2026-09-10T07:12:16.331Z",
+      "source_modified_at": "2026-09-11T11:07:22.954Z",
+      "content_hash": "1e9aee2bbaab6747f230ab05f10e723fcdf8f6a4ad7cbc619ffe2fe19631ab09",
+      "search_text": "ที่พัก รายชื่อที่พักภายในจังหวัดสุโขทัย จำแนกตามประเภท โรงแรม Home Stay Home Lodge สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย tourism Home Lodge Home Stay โรงแรม CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_08",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:10384ce3-332d-4ebe-ae1d-a9ab605ad790",
+      "external_id": "10384ce3-332d-4ebe-ae1d-a9ab605ad790",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "มูลค่าทางเศรษฐกิจการท่องเที่ยว",
+      "description": "มูลค่าทางเศรษฐกิจการท่องเที่ยว จากการจัดงานอีเวนต์ภายในจังหวัดสุโขทัย",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "การท่องเที่ยว",
+        "กิจกรรม",
+        "งานอีเวนต์",
+        "มูลค่าทางเศรษฐกิจ",
+        "รายได้จากการจัดงาน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_12",
+      "source_created_at": "2026-09-11T03:05:21.865Z",
+      "source_modified_at": "2026-09-11T03:22:12.454Z",
+      "content_hash": "6a9796672b13e75c52945949ac1f93559e03110eddabdbe3e7f6129b3b4cf409",
+      "search_text": "มูลค่าทางเศรษฐกิจการท่องเที่ยว มูลค่าทางเศรษฐกิจการท่องเที่ยว จากการจัดงานอีเวนต์ภายในจังหวัดสุโขทัย สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย tourism การท่องเที่ยว กิจกรรม งานอีเวนต์ มูลค่าทางเศรษฐกิจ รายได้จากการจัดงาน CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_12",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:7edce0ba-c945-4554-967a-042e6b04aeba",
+      "external_id": "7edce0ba-c945-4554-967a-042e6b04aeba",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "สินค้าของจังหวัดสุโขทัยที่ขึ้นทะเบียน OTOP",
+      "description": "ชนิดของสินค้าของจังหวัดสุโขทัยที่ขึ้นทะเบียน OTOP ของจังหวัดสุโขทัย",
+      "organization": "สำนักงานพัฒนาชุมชนจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "OTOP",
+        "ขึ้นทะเบียน",
+        "สินค้า"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt66_01_1045",
+      "source_created_at": "2023-03-19T18:48:22.910Z",
+      "source_modified_at": "2026-09-11T02:39:20.821Z",
+      "content_hash": "4a33ba2047fb13e34391c2fc6485bac51e0ce7287e6f5192088f997064d06531",
+      "search_text": "สินค้าของจังหวัดสุโขทัยที่ขึ้นทะเบียน OTOP ชนิดของสินค้าของจังหวัดสุโขทัยที่ขึ้นทะเบียน OTOP ของจังหวัดสุโขทัย สำนักงานพัฒนาชุมชนจังหวัดสุโขทัย tourism OTOP ขึ้นทะเบียน สินค้า CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt66_01_1045",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การท่องเที่ยวจังหวัดสุโขทัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:e592041c-41ef-46e8-840c-8e166afe9ea5",
+      "external_id": "e592041c-41ef-46e8-840c-8e166afe9ea5",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "รายได้จากการจำหน่ายสินค้า OTOP",
+      "description": "จำนวนรายได้จากการจำหน่ายสินค้า OTOP ของจังหวัดสุโขทัย",
+      "organization": "สำนักงานพัฒนาชุมชนจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "OTOP",
+        "จำหน่ายสินค้า",
+        "รายได้"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/dataset_14_14",
+      "source_created_at": "2023-03-19T18:34:03.206Z",
+      "source_modified_at": "2026-09-11T02:23:09.804Z",
+      "content_hash": "5963c1d87070ec7d2d0bd8f7b7edfe62ebf89d2a1a3cd4d4ceca2885a303c4a0",
+      "search_text": "รายได้จากการจำหน่ายสินค้า OTOP จำนวนรายได้จากการจำหน่ายสินค้า OTOP ของจังหวัดสุโขทัย สำนักงานพัฒนาชุมชนจังหวัดสุโขทัย tourism OTOP จำหน่ายสินค้า รายได้ CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "dataset_14_14",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การท่องเที่ยวจังหวัดสุโขทัย",
+          "แผนพัฒนาสถิติระดับจังหวัดสุโขทัย พ.ศ.2566-2570 ",
+          "แผนพัฒนาสถิติระดับจังหวัดสุโขทัย พ.ศ.2566-2570 ประเด็นการพัฒนาที่ 1 "
+        ]
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:fc8bdb21-dc17-4c11-8f9f-cd5bdf7690f4",
+      "external_id": "fc8bdb21-dc17-4c11-8f9f-cd5bdf7690f4",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "รายรับจากการจัดทำธนาคารขยะ",
+      "description": "รายรับทั้งหมดและรายรับคงเหลือ (หักรายจ่าย สวัสดิการแล้ว) ของธนาคารขยะ ปี 2569 ณ วันที่ 10 กันยายน 2569",
+      "organization": "สำนักงานท้องถิ่นจังหวัดสุโขทัย",
+      "category": "environment",
+      "tags": [
+        "ธนาคารขยะ",
+        "รายรับ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt69_waste_21",
+      "source_created_at": "2026-07-06T14:17:12.547Z",
+      "source_modified_at": "2026-09-10T09:28:22.742Z",
+      "content_hash": "a32e0c93f2c0271641a2dc479bbae5d0ab61df6d222333a5c032103bd18cd2bb",
+      "search_text": "รายรับจากการจัดทำธนาคารขยะ รายรับทั้งหมดและรายรับคงเหลือ (หักรายจ่าย สวัสดิการแล้ว) ของธนาคารขยะ ปี 2569 ณ วันที่ 10 กันยายน 2569 สำนักงานท้องถิ่นจังหวัดสุโขทัย environment ธนาคารขยะ รายรับ CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt69_waste_21",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:630855ca-0b34-4d2c-a785-cfb1d8d58fb6",
+      "external_id": "630855ca-0b34-4d2c-a785-cfb1d8d58fb6",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "แหล่งท่องเที่ยวชุมชน OTOP นวัตวิถี",
+      "description": "จำนวนแหล่งท่องเที่ยวชุมชน OTOP นวัตวิถี ของจังหวัดสุโขทัย",
+      "organization": "สำนักงานพัฒนาชุมชนจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "OTOP",
+        "นวัตวิถี",
+        "แหล่งท่องเที่ยวชุมชน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt66_01_1042",
+      "source_created_at": "2023-03-19T18:34:01.069Z",
+      "source_modified_at": "2026-09-10T08:27:12.153Z",
+      "content_hash": "b495566c0f8c8a621b9d45e136b34becd68aa0b5046e598bd2dc5744017fe43b",
+      "search_text": "แหล่งท่องเที่ยวชุมชน OTOP นวัตวิถี จำนวนแหล่งท่องเที่ยวชุมชน OTOP นวัตวิถี ของจังหวัดสุโขทัย สำนักงานพัฒนาชุมชนจังหวัดสุโขทัย tourism OTOP นวัตวิถี แหล่งท่องเที่ยวชุมชน CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt66_01_1042",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การท่องเที่ยวจังหวัดสุโขทัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:07169ca0-e4c0-444f-9600-73929db1e0e5",
+      "external_id": "07169ca0-e4c0-444f-9600-73929db1e0e5",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "มัคคุเทศก์",
+      "description": "รายชื่อมัคคุเทศก์จังหวัดสุโขทัย",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "มัคคุเทศก์",
+        "ไกด์นำเที่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_07",
+      "source_created_at": "2026-09-10T06:54:13.858Z",
+      "source_modified_at": "2026-09-10T06:54:53.064Z",
+      "content_hash": "deeac8cb37c9757a7ef5d1ddb1038fc0e8147535bed1bd098c5fbc9e4e6d43b9",
+      "search_text": "มัคคุเทศก์ รายชื่อมัคคุเทศก์จังหวัดสุโขทัย สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย tourism มัคคุเทศก์ ไกด์นำเที่ยว CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:f08116db-e63f-4b82-bf99-6bbae269d9cf",
+      "external_id": "f08116db-e63f-4b82-bf99-6bbae269d9cf",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ธุรกิจนำเที่ยว",
+      "description": "รายชื่อธุรกิจนำเที่ยวภายในจังหวัดสุโขทัย",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "ทัวร์",
+        "ธุรกิจนำเที่ยว",
+        "บริษัทนำเที่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_06",
+      "source_created_at": "2026-09-10T05:13:36.618Z",
+      "source_modified_at": "2026-09-10T05:14:23.720Z",
+      "content_hash": "037d03c21be558a444f80e3d085d18613fc9a10136ac8737ccaf163e81a47e0a",
+      "search_text": "ธุรกิจนำเที่ยว รายชื่อธุรกิจนำเที่ยวภายในจังหวัดสุโขทัย สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย tourism ทัวร์ ธุรกิจนำเที่ยว บริษัทนำเที่ยว CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_06",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:924713cc-60a5-491e-a1e9-0b2d22a88a72",
+      "external_id": "924713cc-60a5-491e-a1e9-0b2d22a88a72",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "แหล่งท่องเที่ยวมรดกโลก",
+      "description": "ข้อมูลแหล่งท่องเที่ยวมรดกโลก",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "มรดกโลก",
+        "แหล่งท่องเที่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_05",
+      "source_created_at": "2026-09-10T04:43:49.583Z",
+      "source_modified_at": "2026-09-10T04:45:23.001Z",
+      "content_hash": "2c8408e81fb487e981b5736422658a0c48dbbc36fa3cfb28858d8eb19b87e4c0",
+      "search_text": "แหล่งท่องเที่ยวมรดกโลก ข้อมูลแหล่งท่องเที่ยวมรดกโลก สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย tourism มรดกโลก แหล่งท่องเที่ยว CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:5f52665c-ce6f-4887-98e6-305770979a0f",
+      "external_id": "5f52665c-ce6f-4887-98e6-305770979a0f",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "แหล่งท่องเที่ยว",
+      "description": "ข้อมูลแหล่งท่องเที่ยวภายในจังหวัดสุโขทัย จำแนกตามประเภท 1) เชิงประวัติศาสตร์ 2) เชิงวัฒนธรรม 3) เชิงศิลปะวิทยาการ 4) เชิงธรรมชาติ 5) เชิงนิเวศ 6) เชิงนันทนาการ 7) ถ้ำ 8) น้ำตก",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "environment",
+      "tags": [
+        "สถานที่ท่อเที่ยว",
+        "แหล่งท่องเที่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_04",
+      "source_created_at": "2026-09-10T04:29:11.551Z",
+      "source_modified_at": "2026-09-10T04:29:59.326Z",
+      "content_hash": "4accc622695b460c7b5b41aade29d8251d4c5ff066da16b1546f6a91f010dab6",
+      "search_text": "แหล่งท่องเที่ยว ข้อมูลแหล่งท่องเที่ยวภายในจังหวัดสุโขทัย จำแนกตามประเภท 1) เชิงประวัติศาสตร์ 2) เชิงวัฒนธรรม 3) เชิงศิลปะวิทยาการ 4) เชิงธรรมชาติ 5) เชิงนิเวศ 6) เชิงนันทนาการ 7) ถ้ำ 8) น้ำตก สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย environment สถานที่ท่อเที่ยว แหล่งท่องเที่ยว CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_04",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:ba86420a-ac57-4235-9d87-66385a7eb618",
+      "external_id": "ba86420a-ac57-4235-9d87-66385a7eb618",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ร้านอาหารและของฝาก",
+      "description": "ข้อมูลร้านอาหารและร้านของฝากในจังหวัดสุโขทัย",
+      "organization": "การท่องเที่ยวแห่งประเทศไทย สำนักงานสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "ร้านของฝาก",
+        "ร้านอาหาร"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_03",
+      "source_created_at": "2026-09-10T04:11:18.617Z",
+      "source_modified_at": "2026-09-10T04:13:02.471Z",
+      "content_hash": "3f5c47e22e7461da83063b2a6652cb27a32148094036c93bf9a30e223cf91f44",
+      "search_text": "ร้านอาหารและของฝาก ข้อมูลร้านอาหารและร้านของฝากในจังหวัดสุโขทัย การท่องเที่ยวแห่งประเทศไทย สำนักงานสุโขทัย tourism ร้านของฝาก ร้านอาหาร CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_03",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:bc06bb0f-ff0e-43e9-9157-485e2cf66094",
+      "external_id": "bc06bb0f-ff0e-43e9-9157-485e2cf66094",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "รายได้จากการท่องเที่ยว",
+      "description": "จำนวนรายได้จากการท่องเที่ยวจังหวัดสุโขทัย",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "การท่องเที่ยว",
+        "รายได้"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/dataset_14_05",
+      "source_created_at": "2023-03-15T10:27:58.657Z",
+      "source_modified_at": "2026-09-10T03:57:35.441Z",
+      "content_hash": "b68f2b46e9a3379be39757bedc8bc72f892e5857187282e48bfba116f8a67e50",
+      "search_text": "รายได้จากการท่องเที่ยว จำนวนรายได้จากการท่องเที่ยวจังหวัดสุโขทัย สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย tourism การท่องเที่ยว รายได้ CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "dataset_14_05",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การท่องเที่ยวจังหวัดสุโขทัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:2f99bbc4-53c1-4ccc-967b-f47e9d40e405",
+      "external_id": "2f99bbc4-53c1-4ccc-967b-f47e9d40e405",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "นักท่องเที่ยว",
+      "description": "จำนวนนักท่องเที่ยวชาวไทยและชาวต่างชาติที่เดินทางเข้ามาท่องเที่ยวในจังหวัดสุโขทัย",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย",
+      "category": "agriculture",
+      "tags": [
+        "จำนวนนักท่องเที่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt_travel_01",
+      "source_created_at": "2026-09-10T03:45:04.188Z",
+      "source_modified_at": "2026-09-10T03:47:15.058Z",
+      "content_hash": "0f62df0d808d14aa7c02efc2e2e5039a58d7ee79095b9771794041731bab750d",
+      "search_text": "นักท่องเที่ยว จำนวนนักท่องเที่ยวชาวไทยและชาวต่างชาติที่เดินทางเข้ามาท่องเที่ยวในจังหวัดสุโขทัย สำนักงานการท่องเที่ยวและกีฬาจังหวัดสุโขทัย agriculture จำนวนนักท่องเที่ยว CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt_travel_01",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:91dca92a-870c-458f-b3e0-b772dcb38fc7",
+      "external_id": "91dca92a-870c-458f-b3e0-b772dcb38fc7",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ธนาคารขยะต้นแบบของจังหวัดสุโขทัย",
+      "description": "ธนาคารขยะต้นแบบของจังหวัดสุโขทัย จำแนกตามประเภทรางวัล",
+      "organization": "สำนักงานท้องถิ่นจังหวัดสุโขทัย",
+      "category": "environment",
+      "tags": [
+        "ต้นแบบ",
+        "ธนาคารขยะ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt69_waste_20",
+      "source_created_at": "2026-07-06T13:19:34.303Z",
+      "source_modified_at": "2026-09-09T08:55:11.836Z",
+      "content_hash": "c008f5ef35f1d147eb8fd3802a8795ffddc732e89d79b56db9600ee91b5d4536",
+      "search_text": "ธนาคารขยะต้นแบบของจังหวัดสุโขทัย ธนาคารขยะต้นแบบของจังหวัดสุโขทัย จำแนกตามประเภทรางวัล สำนักงานท้องถิ่นจังหวัดสุโขทัย environment ต้นแบบ ธนาคารขยะ CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt69_waste_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:25ae7b50-37a6-491b-bda5-7c6ca3358093",
+      "external_id": "25ae7b50-37a6-491b-bda5-7c6ca3358093",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ผู้ประกอบการค้าของเก่า",
+      "description": "บัญชีรายชื่อผู้รับซื้อขยะ จากระบบ DLA WASTE",
+      "organization": "สำนักงานท้องถิ่นจังหวัดสุโขทัย",
+      "category": "environment",
+      "tags": [
+        "ของเก่า",
+        "รับซื้อของเก่า"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt69_waste_13",
+      "source_created_at": "2026-05-25T18:12:27.230Z",
+      "source_modified_at": "2026-09-08T07:09:49.663Z",
+      "content_hash": "7e630e3d8785436f22c3f350a3e3825957a09fbd993ec1447028857e3887f89d",
+      "search_text": "ผู้ประกอบการค้าของเก่า บัญชีรายชื่อผู้รับซื้อขยะ จากระบบ DLA WASTE สำนักงานท้องถิ่นจังหวัดสุโขทัย environment ของเก่า รับซื้อของเก่า CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt69_waste_13",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:64413e22-7811-4de7-a0b1-c4b7cb17b059",
+      "external_id": "64413e22-7811-4de7-a0b1-c4b7cb17b059",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "ถุงยังชีพเพื่อช่วยเหลือผู้ประสบอุทกภัย",
+      "description": "จำนวนการบริจาคถุงยังชีพและการแจกจ่ายถุงยังชีพ เพื่อช่วยเหลือผู้ประสบอุทกภัยในจังหวัดสุโขทัย",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดสุโขทัย",
+      "category": "tourism",
+      "tags": [
+        "ช่วยเหลือ",
+        "ถุงยังชีพ",
+        "ผู้ประสบอุทกภัย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt69_drr_0026",
+      "source_created_at": "2026-07-07T06:31:19.369Z",
+      "source_modified_at": "2026-08-30T19:07:34.914Z",
+      "content_hash": "1acf2b20010cde37b8938acf684e96a9804a380aaf0aa83693131f2bed662ef7",
+      "search_text": "ถุงยังชีพเพื่อช่วยเหลือผู้ประสบอุทกภัย จำนวนการบริจาคถุงยังชีพและการแจกจ่ายถุงยังชีพ เพื่อช่วยเหลือผู้ประสบอุทกภัยในจังหวัดสุโขทัย สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดสุโขทัย tourism ช่วยเหลือ ถุงยังชีพ ผู้ประสบอุทกภัย CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt69_drr_0026",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:b22001cb-afc0-4f34-88a5-c9ae50ae1e49",
+      "external_id": "b22001cb-afc0-4f34-88a5-c9ae50ae1e49",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "การจัดการขยะในงานอีเวนต์และกิจกรรมของส่วนราชการ",
+      "description": "การจัดการขยะในงานอีเวนต์และกิจกรรมของส่วนราชการ จำแนกตามประเภท ขยะทั่วไป ขยะเปียก (เศษอาหาร) และขยะรีไซเคิล",
+      "organization": "สำนักงานท้องถิ่นจังหวัดสุโขทัย",
+      "category": "environment",
+      "tags": [
+        "การจัดการขยะ",
+        "กิจกรรม",
+        "งานอีเวนต์"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt69_waste_22",
+      "source_created_at": "2026-08-27T07:31:43.535Z",
+      "source_modified_at": "2026-08-27T07:51:14.544Z",
+      "content_hash": "118abd764d18d30b42bf9ee790fda86ba0be4cc3581e9d1daa2c55891a2cce56",
+      "search_text": "การจัดการขยะในงานอีเวนต์และกิจกรรมของส่วนราชการ การจัดการขยะในงานอีเวนต์และกิจกรรมของส่วนราชการ จำแนกตามประเภท ขยะทั่วไป ขยะเปียก (เศษอาหาร) และขยะรีไซเคิล สำนักงานท้องถิ่นจังหวัดสุโขทัย environment การจัดการขยะ กิจกรรม งานอีเวนต์ CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt69_waste_22",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    },
+    {
+      "id": "sukhothai:ckan:f77c1844-7a75-4715-81e2-b4d44cf2468d",
+      "external_id": "f77c1844-7a75-4715-81e2-b4d44cf2468d",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_gdcatalog",
+      "title": "สมาชิกธนาคารขยะ",
+      "description": "ครัวเรือนที่เป็นสมาชิกธนาคารขยะ ณ วันที่ 13 สิงหาคม 2569",
+      "organization": "สำนักงานท้องถิ่นจังหวัดสุโขทัย",
+      "category": "environment",
+      "tags": [
+        "ธนาคารขยะ",
+        "สมาชิกธนาคารขยะ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://sukhothai.gdcatalog.go.th/dataset/skt69_waste_12",
+      "source_created_at": "2026-06-05T06:42:04.819Z",
+      "source_modified_at": "2026-08-25T07:44:16.445Z",
+      "content_hash": "4d37ee9af2f6003f67338aaa7fbf70d54f061c3cb1e92fb33a20b2898523c621",
+      "search_text": "สมาชิกธนาคารขยะ ครัวเรือนที่เป็นสมาชิกธนาคารขยะ ณ วันที่ 13 สิงหาคม 2569 สำนักงานท้องถิ่นจังหวัดสุโขทัย environment ธนาคารขยะ สมาชิกธนาคารขยะ CSV สุโขทัย",
+      "raw_metadata": {
+        "ckan_name": "skt69_waste_12",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:54:50.340Z",
+      "updated_at": "2026-12-28T15:54:50.340Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "sukhothai:air_quality:air4thai:96t",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "96t",
+      "station_name": "สวนสาธารณะ ชุมชนเลอไทย",
+      "district": "ต.ธานี อ.เมือง",
+      "latitude": 17.006059,
+      "longitude": 99.81927,
+      "primary_value": 47.9,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "metrics": {
+        "pm25": 47.9,
+        "pm10": null,
+        "aqi": 128,
+        "o3": null,
+        "co": null,
+        "no2": 10,
+        "so2": 1,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ธานี อ.เมือง, สุโขทัย"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:air_quality:open_meteo:sukhothai_center",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_64",
+      "station_name": "จุดศูนย์กลางจังหวัดสุโขทัย (Open-Meteo)",
+      "district": "อ.เมืองสุโขทัย",
+      "latitude": 17,
+      "longitude": 99.80002,
+      "primary_value": 44.5,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "metrics": {
+        "pm25": 44.5,
+        "pm10": 44.7,
+        "us_aqi": 67,
+        "ozone": 43,
+        "no2": 56.6,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:647",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "YOM005",
+      "station_name": "ศรีสัชนาลัย",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.51715,
+      "longitude": 99.75877,
+      "primary_value": 59.57,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 59.57,
+        "waterlevel_m": null,
+        "storage_percent": 8.56,
+        "situation_level": 1,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 12.36,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หาดเสี้ยว",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1357744",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.14B",
+      "station_name": "บ้านป่างิ้ว",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.55127,
+      "longitude": 99.77086,
+      "primary_value": 62.62,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 62.62,
+        "waterlevel_m": null,
+        "storage_percent": 8.48,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 10.69,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่างิ้ว",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:11648255",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKT001",
+      "station_name": "ห้วยแม่ท่าแพ",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.43854,
+      "longitude": 99.6882,
+      "primary_value": 70.51,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 70.51,
+        "waterlevel_m": null,
+        "storage_percent": 5.28,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 4.08,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ้านแก่ง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1109530",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "ONE041",
+      "station_name": "สะพานข้ามแม่น้ำยมสายเก่า-วัดปากน้ำ",
+      "district": "อ.สวรรคโลก",
+      "latitude": 17.219545,
+      "longitude": 99.8896,
+      "primary_value": 52.72,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 52.72,
+        "waterlevel_m": null,
+        "storage_percent": 0.12,
+        "situation_level": 1,
+        "river": "คลองแม่น้ำเก่า",
+        "diff_wl_bank": 2.6,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ปากน้ำ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:638734",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU074",
+      "station_name": "คลองแม่รำพัน 1",
+      "district": "อ.เมืองสุโขทัย",
+      "latitude": 17.050436,
+      "longitude": 99.664345,
+      "primary_value": 59.46,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 59.46,
+        "waterlevel_m": null,
+        "storage_percent": -6.38,
+        "situation_level": 1,
+        "river": "คลองแม่รำพัน",
+        "diff_wl_bank": 3.38,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เมืองเก่า",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-27T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1161341",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.6A",
+      "station_name": "บ้านป่ากล้วย",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.43114,
+      "longitude": 99.80126,
+      "primary_value": 59.16,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 59.16,
+        "waterlevel_m": null,
+        "storage_percent": 26.08,
+        "situation_level": 2,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 8.93,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ศรีสัชนาลัย",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1109529",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "ONE040",
+      "station_name": "สะพานข้ามแม่น้ำยมสายเก่า-ตำบลไกรใน",
+      "district": "อ.กงไกรลาศ",
+      "latitude": 17.074213,
+      "longitude": 100.00566,
+      "primary_value": 41.72,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 41.72,
+        "waterlevel_m": null,
+        "storage_percent": 25.86,
+        "situation_level": 2,
+        "river": "คลองวังทอง",
+        "diff_wl_bank": 5.88,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ไกรใน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:653",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "YOM006",
+      "station_name": "สวรรคโลก",
+      "district": "อ.สวรรคโลก",
+      "latitude": 17.2019,
+      "longitude": 99.86388,
+      "primary_value": 48.36,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 48.36,
+        "waterlevel_m": null,
+        "storage_percent": 13.31,
+        "situation_level": 2,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 10.05,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ท่าทอง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:3041",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.3A",
+      "station_name": "บ้านวังไม้ขอน",
+      "district": "อ.สวรรคโลก",
+      "latitude": 17.31288,
+      "longitude": 99.82681,
+      "primary_value": 51.33,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 51.33,
+        "waterlevel_m": null,
+        "storage_percent": 11.75,
+        "situation_level": 2,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 10.67,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เมืองสวรรคโลก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:3113",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.21",
+      "station_name": "บ้านนาปลากลั้ง",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.79234,
+      "longitude": 99.78703,
+      "primary_value": 114.85,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 114.85,
+        "waterlevel_m": null,
+        "storage_percent": 10.79,
+        "situation_level": 2,
+        "river": "ห้วยแม่สิน",
+        "diff_wl_bank": 6.53,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่สิน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:645",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "YOM007",
+      "station_name": "กงไกรลาศ",
+      "district": "อ.กงไกรลาศ",
+      "latitude": 16.92732,
+      "longitude": 99.95933,
+      "primary_value": 39.78,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 39.78,
+        "waterlevel_m": null,
+        "storage_percent": 55.75,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 5.09,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "กง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:2972",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.15",
+      "station_name": "บ้านกง",
+      "district": "อ.กงไกรลาศ",
+      "latitude": 16.92744,
+      "longitude": 99.95944,
+      "primary_value": 40.08,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 40.08,
+        "waterlevel_m": null,
+        "storage_percent": 55.63,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 5.56,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "กง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:11648258",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKT004",
+      "station_name": "สะพานบ้านคันแม่น้ำบน",
+      "district": "อ.คีรีมาศ",
+      "latitude": 16.81476,
+      "longitude": 99.80374,
+      "primary_value": 45.72,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 45.72,
+        "waterlevel_m": null,
+        "storage_percent": 39.08,
+        "situation_level": 3,
+        "river": null,
+        "diff_wl_bank": 2.48,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หนองกระดิ่ง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1109531",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "ONE042",
+      "station_name": "สะพานคลองแม่น้ำเก่า",
+      "district": "อ.สวรรคโลก",
+      "latitude": 17.341522,
+      "longitude": 99.85578,
+      "primary_value": 56.42,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 56.42,
+        "waterlevel_m": null,
+        "storage_percent": 36.64,
+        "situation_level": 3,
+        "river": "คลองแม่น้ำเก่า",
+        "diff_wl_bank": 5.49,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ในเมือง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:3017",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.33",
+      "station_name": "บ้านคลองตาล",
+      "district": "อ.ศรีสำโรง",
+      "latitude": 17.16888,
+      "longitude": 99.86099,
+      "primary_value": 48.56,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 48.56,
+        "waterlevel_m": null,
+        "storage_percent": 35.5,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 8.43,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "คลองตาล",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:2986",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Y.4",
+      "station_name": "ในเมือง",
+      "district": "อ.เมืองสุโขทัย",
+      "latitude": 17.00636,
+      "longitude": 99.82211,
+      "primary_value": 45.63,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 45.63,
+        "waterlevel_m": null,
+        "storage_percent": 35.08,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 5.96,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ธานี",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:640",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "YOM012",
+      "station_name": "เมืองสุโขทัย",
+      "district": "อ.เมืองสุโขทัย",
+      "latitude": 17.02127,
+      "longitude": 99.81973,
+      "primary_value": 45.48,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 45.48,
+        "waterlevel_m": null,
+        "storage_percent": 33.67,
+        "situation_level": 3,
+        "river": "แม่น้ำยม",
+        "diff_wl_bank": 6.49,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ธานี",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T13:40:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1481128",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU346",
+      "station_name": "สะพานบ้านตึก",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.586782,
+      "longitude": 99.81109,
+      "primary_value": 82.67,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 82.67,
+        "waterlevel_m": null,
+        "storage_percent": 31.85,
+        "situation_level": 3,
+        "river": null,
+        "diff_wl_bank": 3.2,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ้านตึก",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:11648256",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKT002",
+      "station_name": "คลองแม่มอก",
+      "district": "อ.สวรรคโลก",
+      "latitude": 17.22242,
+      "longitude": 99.70545,
+      "primary_value": 57.52,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 57.52,
+        "waterlevel_m": null,
+        "storage_percent": 31.81,
+        "situation_level": 3,
+        "river": null,
+        "diff_wl_bank": 3.27,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เมืองบางขลัง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:1316577",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TY.56",
+      "station_name": "สะพานเขาโค้ง",
+      "district": "อ.กงไกรลาศ",
+      "latitude": 16.925978,
+      "longitude": 99.890301,
+      "primary_value": 41.26,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 41.26,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 41.26,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่าฉนวน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1101130",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TF14",
+      "station_name": "โรงเรียนบ้านผาเวียง หมู่ 3",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.67497,
+      "longitude": 99.64759,
+      "primary_value": 2.3,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 2.3,
+        "rain_1h": null,
+        "tambon": "แม่สิน",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:654",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "SNKO",
+      "station_name": "ทต.ศรีนคร",
+      "district": "อ.ศรีนคร",
+      "latitude": 17.3551,
+      "longitude": 99.99223,
+      "primary_value": 2.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 2.2,
+        "rain_1h": 0,
+        "tambon": "ศรีนคร",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:638732",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU067",
+      "station_name": "หน่วยศึกษาการพัฒนาการอนุรักษ์ต้นน้ำแม่สาน (หน่วยย่อย)",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.653162,
+      "longitude": 99.604034,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "แม่สิน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1101128",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TF11",
+      "station_name": "โรงเรียนบ้านดงย่าปา หมู่ 6",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.66396,
+      "longitude": 99.88917,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "บ้านตึก",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1101129",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TH12",
+      "station_name": "อบต.บ้านตึก ม.14",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.59026,
+      "longitude": 99.80991,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "บ้านตึก",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1101122",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TE92",
+      "station_name": "บ้านเลขที่ 29/2 หมู่ 1",
+      "district": "อ.กงไกรลาศ",
+      "latitude": 16.907274,
+      "longitude": 99.880561,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "ท่าฉนวน",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1712",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0720",
+      "station_name": "บ้านวังหาด",
+      "district": "อ.บ้านด่านลานหอย",
+      "latitude": 17.197262,
+      "longitude": 99.384964,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ตลิ่งชัน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1713",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0721",
+      "station_name": "บ้านตลิ่งชัน",
+      "district": "อ.บ้านด่านลานหอย",
+      "latitude": 17.144002,
+      "longitude": 99.394548,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ตลิ่งชัน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1714",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1038",
+      "station_name": "บ้านฟากท่า",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.571233,
+      "longitude": 99.73619,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่สำ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1715",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0904",
+      "station_name": "บ้านแม่เทินเหนือ",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.758944,
+      "longitude": 99.786703,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่สิน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1716",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0030",
+      "station_name": "บ้านห้วยตม",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.669157,
+      "longitude": 99.929983,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านตึก",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1717",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0229",
+      "station_name": "บ้านนาต้นจั่น",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.619717,
+      "longitude": 99.829077,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านตึก",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1718",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0359",
+      "station_name": "บ้านห้วยไคร้",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.557045,
+      "longitude": 99.879548,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ดงคู่",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1719",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0110",
+      "station_name": "บ้านห้วยหยวก",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.59264,
+      "longitude": 99.515041,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านแก่ง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1720",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0099",
+      "station_name": "บ้านเชิงผา",
+      "district": "อ.ทุ่งเสลี่ยม",
+      "latitude": 17.318611,
+      "longitude": 99.511072,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "กลางดง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:weather:tmd:48372",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48372",
+      "station_name": "สถานีอุตุนิยมวิทยา สุโขทัย",
+      "district": "สถานีสุโขทัย",
+      "latitude": 17.10611,
+      "longitude": 99.8,
+      "primary_value": 16.8,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 16.8,
+        "max_temp_c": 28.8,
+        "min_temp_c": 16.7,
+        "relative_humidity_pct": 92,
+        "pressure_hpa": 1019.7,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:weather:tmd:48373",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48373",
+      "station_name": "สถานีอุตุนิยมวิทยา ศรีสำโรง สกษ.",
+      "district": "สถานีศรีสำโรง สกษ.",
+      "latitude": 17.16136,
+      "longitude": 99.86167,
+      "primary_value": 15.9,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 15.9,
+        "max_temp_c": 28.6,
+        "min_temp_c": 15.7,
+        "relative_humidity_pct": 87,
+        "pressure_hpa": 1018.99,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "sukhothai:hotspot:firms_viirs:sukhothai",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_nasa_firms",
+      "metric_type": "hotspot",
+      "station_id": "VIIRS_64",
+      "station_name": "จุดความร้อนดาวเทียม 24 ชม. พื้นที่จังหวัดสุโขทัยและแนวชายแดน",
+      "district": "ครอบคลุมพื้นที่จังหวัดสุโขทัย",
+      "latitude": 17.0056,
+      "longitude": 99.8264,
+      "primary_value": 23,
+      "primary_unit": "จุด/24ชม.",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "hotspot_count_24h": 23,
+        "high_confidence_count": 0,
+        "max_frp_mw": 6.06,
+        "satellite": "NOAA-20 VIIRS (375m)",
+        "matching_method": "province_bbox",
+        "bbox": [
+          16.75,
+          17.85,
+          99.35,
+          100.1
+        ],
+        "sample_hotspots": [
+          {
+            "lat": 17.63574,
+            "lon": 99.69364,
+            "frp": 6.06,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 17.6358,
+            "lon": 99.69489,
+            "frp": 5.13,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 17.29138,
+            "lon": 99.76501,
+            "frp": 4.28,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 16.83032,
+            "lon": 99.77158,
+            "frp": 4.27,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 16.82955,
+            "lon": 99.7674,
+            "frp": 4.23,
+            "confidence": "low",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 17.23899,
+            "lon": 99.8927,
+            "frp": 4,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0637"
+          },
+          {
+            "lat": 17.24988,
+            "lon": 99.58696,
+            "frp": 3.8,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 17.28716,
+            "lon": 99.76586,
+            "frp": 3.8,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 17.45616,
+            "lon": 99.69013,
+            "frp": 3.65,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 17.25078,
+            "lon": 99.74998,
+            "frp": 3.51,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0637"
+          }
+        ],
+        "provider": "NASA FIRMS"
+      },
+      "observed_at": "2026-12-28T06:18:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "sukhothai_news_73d8fa5ed3cb0105b337500b",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "รองผู้ว่าฯ สุโขทัย เปิดศูนย์ฯ ป้องกันและลดอุบัติเหตุทางถนน ช่วงเทศกาลปีใหม่ 2570 มุ่งเป้า “ขับขี่ปลอดภัย สุโขทัย ไร้อุบัติเหตุ” - topnews.co.th",
+      "summary": "รองผู้ว่าฯ สุโขทัย เปิดศูนย์ฯ ป้องกันและลดอุบัติเหตุทางถนน ช่วงเทศกาลปีใหม่ 2570 มุ่งเป้า “ขับขี่ปลอดภัย สุโขทัย ไร้อุบัติเหตุ” topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NU0xJWnQ0T0kxV1UwR2NwdW1XUGxiODhBRW9FcmgteU0zZVJHeXZJWmN5clp4QUtyNC1LLXI0dUhHM2tpd2hKTFBsTWhsTlE?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-28T14:47:57.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_5209897e3e65eb2719dcda4a",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ผู้ว่าฯ สุโขทัยแจง! ฟ้องหมิ่น “จีนเทา-เปิดประตูให้โจร” ไม่ใช่ปิดปากคนค้าน MOU - 77 ข่าวเด็ด",
+      "summary": "ผู้ว่าฯ สุโขทัยแจง! ฟ้องหมิ่น “จีนเทา-เปิดประตูให้โจร” ไม่ใช่ปิดปากคนค้าน MOU 77 ข่าวเด็ด",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EZGE1Mk5FM0JXakhuQ0pXWDVrUHhwQTZlQy1LUW5oTFNXaEhoWGl3RWx1ZzZEcjhKWU9uRjF1Sm5nUXpGVEg1d1M1MDF1ZFA5LW03eVZyWHg0aHY3Sk1LbG91VVg?oc=5",
+      "agency": "77 ข่าวเด็ด",
+      "published_at": "2026-12-27T07:27:32.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_1ec0f6b7dea85dde8c8662a3",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ศธจ.สุโขทัย ให้การต้อนรับ รองหัวหน้าผู้ตรวจราชการกระทรวงศึกษาธิการ ลงพื้นที่ตรวจติดตามและประเมินผลการจัดการศึกษา รอบที่ 2/2569 พร้อมเน้นย้ำนโยบายสำคัญ รมว.ศธ. - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "ศธจ.สุโขทัย ให้การต้อนรับ รองหัวหน้าผู้ตรวจราชการกระทรวงศึกษาธิการ ลงพื้นที่ตรวจติดตามและประเมินผลการจัดการศึกษา รอบที่ 2/2569 พร้อมเน้นย้ำนโยบายสำคัญ รมว.ศธ. สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNYVViRXhKdm1DT2twRFB3N0JfYkpsOW53ay05RVNPeFVDVGJQRm05NG9ERXpWamJzYW13SWMwWFZZbENHbmVZU0pwZi1wRWwwUWdDM3VTWTdZbjBKTGJHLUpxRUxhc2JRWi01Yjk2bzVLRE1iUjFDN0tsWHlSTUN6OTRKanY0R2xEOVg4SlV0V0hGWGlOWW5CTjUwbXdCYnhBdEw2UExFTmtWQlpkZ2tTclhPdWt5bS1aMWxCWWZKMnJ2cWlmUEduNUVKMFR0VnFQejNLQUFiM1Z3UWZTeTBWc1RobUtZaGRpclN2TmFpSkRsMS1hMWdKU3JFc2FxOGhuRjFmeU5CU0dZT0JwX2pjek96cDdES2Q3R0h6ZlpRd3pLeVpNU2ZGMXptbVMxY29YSEh1d0doaFkyVTFObzdXTWNjS3VKQQ?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-09-02T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_c60e6b55e45b682c7c15b7cf",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "สะเทือนใจ!มือมืดวางยาเบื่อสุนัขจรจัดตายคาอุทยานประวัติศาสตร์สุโขทัยกว่า 10 ตัว - News1Live",
+      "summary": "สะเทือนใจ!มือมืดวางยาเบื่อสุนัขจรจัดตายคาอุทยานประวัติศาสตร์สุโขทัยกว่า 10 ตัว News1Live",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqYWxkWEdRdU5aQzdnYm1GM0RGdDZ5bkk5UExUbDlOTXBmREs1RnZGQ2JLVkJSMHFnY3lZekJLOEJ4NXRzbDJBczR2MGJYQXhneEdKMA?oc=5",
+      "agency": "News1Live",
+      "published_at": "2026-12-27T12:23:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_78777e308b250fa67722bcc7",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "จังหวัดสุโขทัยประกอบพิธีสวดพระพุทธมนต์ และพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - NBT CONNEXT",
+      "summary": "จังหวัดสุโขทัยประกอบพิธีสวดพระพุทธมนต์ และพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pN0NkamxGTWFxZTg0Y2hJOXR6NlFmXzZoNFo0TVl1N29vcG5BeEx6SFlKZXV5eERmMlgtU3Z2Q1hoS2dvWnNYbzdxbGUwYmpsb2EtdG9kdTJ2NHZ0XzlId0RHVTF4elNhQlA5dQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_2ad80cfd15d1cef1ece63a2b",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "โรงพยาบาลสุโขทัย ร่วมภาคภูมิใจ “ชุดไทย” ได้รับการขึ้นทะเบียน เป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ โดย UNESCO - สำนัก สารนิเทศ",
+      "summary": "โรงพยาบาลสุโขทัย ร่วมภาคภูมิใจ “ชุดไทย” ได้รับการขึ้นทะเบียน เป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ โดย UNESCO สำนัก สารนิเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1od1ZlbzVUMjVpSnR4S3RSYXV3R1J4LWV6cU9KZXZkUVhHQXloWlowLU5nMmdfMWFzaTZCSDRINW5NclBZU2FDQm5OT3N6Q28zejZGal95UHJIdw?oc=5",
+      "agency": "สำนัก สารนิเทศ",
+      "published_at": "2026-12-02T15:43:53.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_45519ed480c499ee9556ab0f",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "สุริยะ - ปิยะรัฐชย์” ติดตามสถานการณ์น้ำสุโขทัย เดินหน้าขับเคลื่อนแผนบริหารจัดการน้ำลุ่มน้ำยม แก้น้ำท่วม–ภัยแล้ง หนุนเลี้ยงโคเนื้อเพิ่มรายได้ มุ่งยกระดับคุณภาพชีวิตเกษตรกรอย่างยั่งยืน - Thaigov",
+      "summary": "สุริยะ - ปิยะรัฐชย์” ติดตามสถานการณ์น้ำสุโขทัย เดินหน้าขับเคลื่อนแผนบริหารจัดการน้ำลุ่มน้ำยม แก้น้ำท่วม–ภัยแล้ง หนุนเลี้ยงโคเนื้อเพิ่มรายได้ มุ่งยกระดับคุณภาพชีวิตเกษตรกรอย่างยั่งยืน Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZFJBUF9lODByU295VURnNlQtU1dRTzJDWEFaYk45eC13QkVqNER3Wl9KYVZEc1EzYkk0NUpaVlM1cjFwM2tOUlk2UFVEUQ?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-10-09T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_cf5a54bffbf3e4755c738327",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "“กองทัพบก ช่วยเหลือประชาชนประสบอุทกภัย พื้นที่จังหวัดสุโขทัย” วันที่ 19 ส.ค. 69 ได้เกิดฝนตกต่อเนื่องถึงช่วงเช้าวันที่ 20 ส.ค. 69 ในพื้นที่ จ.สุโขทัย โดยเฉพาะในพื้นที่ อ.ศรีสัชนาลัย วัดปริมาณน้ำฝนสูงสุดได้ที่สถานีบ้านทุ่งพล้อ ต.ป่างิ้ว ปริมาณฝน 249.5 มม. (24 ชม.) ทำให้เกิดน้ำป่าไหลหลากเข้าท่วมบ้านเรือนประชาชนในพื้นที่ 3 อำเภอ (อ.ศรีสัชนาลัย, อ.สวรรคโลก และ อ.ศรีนคร) วันที่ 20 ส.ค. 69 ศบภ.มทบ.39 ร่วมกับ บชร.3 , กอ.รมน.จังหวัด ส.ท. และ หน่วยงาน จ.สุโขทัย เข้าช่วยเหลือในการบรรเทาสาธารณภัยอุทกภัยในพื้นที่ เวลา 11.00 น. เข้าร่วมรับฟังบรรยายสรุปสถานการณ์การเกิดอุทกภัยในพื้นที่ จ.สุโขทัย จาก นายฤทธิชัย ธรรมแสง หัวหน้าสำนักงานบรรเทาสาธารณภัยจังหวัดสุโขทัย เพื่อรับมอบภารกิจก่อนเข้าปฏิบัติงานในพื้นที่การเกิดอุทกภัย ณ ห้องศูนย์บัญชาการเหตุการณ์จังหวัดสุโขทัย ชั้น 2 ศาลากลางจังหวัดสุโขทัย (หลังเก่า) และได้ดำเนินเคลื่อนย้ายเข้าพื้นที่ ต.บ้านตึก อ.ศรีสัชนาลัย เพื่อช่วยเหลือประชาชน ในพื้นที่ต่อไป เวลา 14.00 น. นายนพฤทธิ์ ศิริโกศล ผวจ.สุโขทัย, พล.ต.นพดล วัชรจิตบวร ผบ.มทบ.39, พ.อ.รังสรรค์ คุ้มร - Facebook",
+      "summary": "“กองทัพบก ช่วยเหลือประชาชนประสบอุทกภัย พื้นที่จังหวัดสุโขทัย” วันที่ 19 ส.ค. 69 ได้เกิดฝนตกต่อเนื่องถึงช่วงเช้าวันที่ 20 ส.ค. 69 ในพื้นที่ จ.สุโขทัย โดยเฉพาะในพื้นที่ อ.ศรีสัชนาลัย วัดปริมาณน้ำฝนสูงสุดได้ที่สถานีบ้านทุ่งพล้อ ต.ป่างิ้ว ปริมาณฝน 249.5 มม. (24 ชม.) ทำให้เกิดน้ำป่าไหลหลากเข้าท่วมบ้านเรือนประชาชนในพื้นที่ 3 อำเภอ (อ.ศรีสัชนาลัย, อ.สวรรคโลก และ อ.ศรีนคร) วันที่ 20 ส.ค. 69 ศบภ.มทบ.39 ร่วมกับ บชร.3 , กอ.รมน.จังหวัด ส.ท. และ หน่วยงาน จ.สุโขทัย เข้าช่วยเหลือในการบรรเทาสาธารณภัยอุทกภัยในพื้นที่ เวลา 11.00 น. เข้าร่วมรับฟังบรรยายสรุปสถานการณ์การเกิดอุทกภัยในพื้นที่ จ.สุโขทัย จาก นายฤทธิชั",
+      "url": "https://news.google.com/rss/articles/CBMivwdBVV95cUxQSkhPYnpLdjVVeWFEZjVSclRpRzN2bC1rM1RRTWVxRWpIRVVNOXVxZ3NvRDFERFNMbm1ZbDBwRDlOR3pjQ01FUWFXRGxIa3dqcVk2OVF1eXF3dkxqeUh1NnYxdEN6aDFZWFRfRXdqbEI0azFRSDU3TGFNbkh4X2pDNjh6aW9abU9EaW5teU1hYXZWVjB2eXlpOTlMcXk2LWJYZU5xVlFydVhxVWRyRHRqVkY2U3BXTS1vYnBOT3BtN2JrM3VQamRNclBIM2ZpUnU3dTUzTS02T3N3clE3N2ZZOFNULXo3aFBHYWRycFprSjZUeTN2ZExUVXdMS3I0SVhUc2gxZ0l4RElvWGY5WGdjdzhxVnpyMXkxRDZxcjgwSlVCWmE3RXpkYUQwb2w4Ym1MX1laRWVmTC1RdUNwWnpHVGgtOGNrVUdxVXd1MlhFMllZQTIwN2lMbXQwZlhKTzdHV2RCTElLVm41QnljdUdxRnc1dHpsLUlMQVo4bjlIVEJjRVB5SXNSNXl2RG9wbU0zTFNVcmxBcEs2M0RHc0VIc3lLZURJRXpXMDR0TEx1RldQUUJ2TVFpUWxyR2o0ZzBlNTRRYkdYRE9VVndDemlnamFaS1lfMmdzM1A0bWMyMUNuVUJsUHBsTUdVRzJ2SGE5U2k5NjRqc0lNd3Zoc0RJZk5YVGRRb2tkamg1MDBZVjl2cTUzT2RjOGFINFRnV1d3eEU4X1dLYmhNQWxXdTVFRE56akFCdXJ1YlYtT1VoTnJIWE55bGxKWnNUby0tbEUtMHB5ZHZOZ2psUzBPUVdISU5OWkdjWmwtY0RkZDY2MG9nSmtpMTdBTGFiLWhxcnlla2VHLVZZa0tnazVsbklFNy1LUUJkcjhYNUo2d1h1RWUxZWJPelJtTXpkVHI1SjhjVjNiYlRFOVVwVkFlY0hfUlh1Y3RpSURhNHZQMUxWeFBiODhsd1pTb0huWW50ZE9RMHhVRDNvTS1pekJ0MVk3N1hKelRCZHZyYmE4dHB2bTVLZGVjNnhhZVlMd0hjclRxZERHejFmSzVrOWVHZG9PMlc5SFhvQV9WeEZpZ3NLY25ybjcwQkJXdjdQM0twNHVPX3NMVVlmbmJZakZJTWtyVGxRaXBPRTN0SXlBRk5GcUFKOEZKT1Vfb1ZXazY1Ykd1aU9sUFlJSHhmaEtvcUVKbm9qMHVLbnJqVVlBbDdkbWtBclVnRDJNLUhXb2xXRGpOQjVObGZULTVPLWhNczlOd2s0YU16R0NHY1c1Z1REbw?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-21T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_2bac2c29a7bf525ef3f88483",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "สำนักงานประชาสัมพันธ์สุโขทัย จัดโครงการผู้ว่าฯสุโขทัยพบสื่อมวลชน ครั้งที่ 3/2569 - banmuang.co.th",
+      "summary": "สำนักงานประชาสัมพันธ์สุโขทัย จัดโครงการผู้ว่าฯสุโขทัยพบสื่อมวลชน ครั้งที่ 3/2569 banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zQTV6RXZzM1BoZmdmVXNhTFgxRk96RkU1ekVqanBLekFvZGJucU1BYW9aOS16QXZzb09taEVtUjlhalFVRmswSlA1SVUzZ2xQYzZCUWlEb1c?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-09-04T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_f57187283e8504c8d9c43432",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "แผนปฏิบัติราชการรายปี (พ.ศ. 2569) ของกระทรวงพาณิชย์ - กระทรวงพาณิชย์",
+      "summary": "แผนปฏิบัติราชการรายปี (พ.ศ. 2569) ของกระทรวงพาณิชย์ กระทรวงพาณิชย์",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3ampwQm1YX1lPeG56MTNKdzdiS1QxQ1lVTHk3VEZVTWtsRURWYW5qeGF1TE9tSHlfZERpb2NpWnVGTk10SVVobWFmMWxrU1owNm1URnhoampGN3dzVW1zZ3Q0YUJKdjFzOVdXcmhxcGtJUQ?oc=5",
+      "agency": "กระทรวงพาณิชย์",
+      "published_at": "2026-10-23T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_90713ca01bf2d3ee68112e3a",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "No Gift Policy 2569 - undefined - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดสุโขทัย - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "No Gift Policy 2569 - undefined - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดสุโขทัย สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jdGFRSjZ0Z2Q0NHYxV1g1WUh2eVdwZzMtYTBVcHREUTNzYXBmS3JjRUFaalR0clNIT2E2MHFwalVBME9lTVhRZ1RpNjh2TGFlZmQwNGZyUmp5djZ2S05XUXhLeXVvUmtuMkJPaklPLW93cEE?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-04-19T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_e6f51802803eb05ac8f7a854",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ธนาคารกรุงเทพ น้อมถวายผ้าพระกฐินพระราชทาน ประจำปี 2569 ต่อเนื่องเป็นปีที่ 60 จังหวัดสุโขทัย - ThaiPublica",
+      "summary": "ธนาคารกรุงเทพ น้อมถวายผ้าพระกฐินพระราชทาน ประจำปี 2569 ต่อเนื่องเป็นปีที่ 60 จังหวัดสุโขทัย ThaiPublica",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NVNSTThxMDFNN2NDM1NxbFUxOVhxWEdETHpNUjhjbzl0VEE3elBRZktjXzVNNEt2NEtuNjYyUks3OWo5elcyZmIteGdrWFN4Q2tGTXU5M1F3YmV6dnRQSVZHekxEUUpxLUFRb01nbnI?oc=5",
+      "agency": "ThaiPublica",
+      "published_at": "2026-11-12T08:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_d7b42b551ed8273d5d186f79",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ผู้ว่าฯสุโขทัย นำทีม ตะลุยป่าโซกพระร่วง หนุนท่องเที่ยวอันซีน - แนวหน้า",
+      "summary": "ผู้ว่าฯสุโขทัย นำทีม ตะลุยป่าโซกพระร่วง หนุนท่องเที่ยวอันซีน แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBObWZRSTI0cGQ1Qms3c25ISWpmSmp2TTNlNWFQQjVBQXllS0p2NW5kdjdmWG12WkJtcExBUXA4Q2JWalFCNmlZZlpWTktOdWROZTVLSnhLRW5qQQ?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-11-05T08:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_22d1ef66a36cd303801c5794",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "“สุริยะ-ปิยะรัฐชย์” ติดตามแผนบริหารจัดการน้ำสุโขทัย บรรเทาอุทกภัยและภัยแล้ง - Thairath.co.th",
+      "summary": "“สุริยะ-ปิยะรัฐชย์” ติดตามแผนบริหารจัดการน้ำสุโขทัย บรรเทาอุทกภัยและภัยแล้ง Thairath.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10eDRXb0JyVUZROE1ZRnA4ckJOODdrZE1kNGZNVmJaUGhrZFo1azYwUXRUR3B3UkU4UDZHMWlNWklvZTlzSDhaMGJVaVlyTmpRcDl3a3laVi1LelU?oc=5",
+      "agency": "Thairath.co.th",
+      "published_at": "2026-10-10T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_6902e83cb02f40746241fd83",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ศธจ.สุโขทัย ร่วมประชุมรับการตรวจราชการแบบบูรณาการ รอบที่ 2/2569 ผู้ตรวจราชการสำนักนายกรัฐมนตรี เขต 17 มุ่งขับเคลื่อนยุทธศาสตร์ชาติและนโยบายสำคัญของรัฐบาล - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "ศธจ.สุโขทัย ร่วมประชุมรับการตรวจราชการแบบบูรณาการ รอบที่ 2/2569 ผู้ตรวจราชการสำนักนายกรัฐมนตรี เขต 17 มุ่งขับเคลื่อนยุทธศาสตร์ชาติและนโยบายสำคัญของรัฐบาล สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNekFJLVJFc2VIVVlHV3ZtZ3RTaE42SXhiXy1hdGgtbFNkMXlseFZ6Tjh5QXlqX0phdVlJcEYteEo3SkZDUDJ4X3JyZDlwZF9EWVVfT0FIbWJxSm1RVW9tUzFwbUFxZ0F2YUxQd0d5YWRyZU5RSTlIWkk2MUkwbWtMZ0RrYjVka0ZFb2RTWjM2ZjhRWE43ZTd6VDlpQVZJcUFPVkNxU1I2ZU1YZFZCS29tTTBFbFU0aUVKSTZ0UGlnZVh5dERYSF8wSnUteDhNSFA1QjM5T0NHMlN4Q2hzVFlQYmR0QUpwb3hqUFI2Q0Y0eVhLeFpULW5EV3lIQVdvQTE5Q21ub0piNEJjblJWenNEZXJ1WU1mYmE1aW55M1g5Mjd4a0JfZlRNaXRaQVcwcE5fZHpiUjlHeXRIckJzbDRlUW5rVlhDdw?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-07-21T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_e175cbb41b060175cad12290",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "โรงพยาบาลสุโขทัย เข้าร่วมพิธีถวายผ้ากฐินพระราชทาน ประจำปี 2569 ณ วัดราษฎร์ศรัทธาธรรม อำเภอศรีนคร จังหวัดสุโขทัย - สำนัก สารนิเทศ",
+      "summary": "โรงพยาบาลสุโขทัย เข้าร่วมพิธีถวายผ้ากฐินพระราชทาน ประจำปี 2569 ณ วัดราษฎร์ศรัทธาธรรม อำเภอศรีนคร จังหวัดสุโขทัย สำนัก สารนิเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2aV9sYk9HOGx3REh0anVQYkdrcEdCSTY4TUVvNkZDa19jMHVUOE1EWm0zZS1LaDMyNGt6akptVlhqRnR4OUVPUkRZY3ZfV1o2aEw4aWRkQzBJZw?oc=5",
+      "agency": "สำนัก สารนิเทศ",
+      "published_at": "2026-11-22T07:48:29.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_51fd654320c3a10e7761b1d8",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "จังหวัดสุโขทัยจัดพิธีเปิดหน่วยแพทย์เคลื่อนที่ พอ.สว. และเปิดโครงการหน่วยบำบัดทุกข์ บำรุงสุข สร้างรอยยิ้มให้ประชาชน จังหวัดเคลื่อนที่ ณ บ้านด่านลานหอย - NBT CONNEXT",
+      "summary": "จังหวัดสุโขทัยจัดพิธีเปิดหน่วยแพทย์เคลื่อนที่ พอ.สว. และเปิดโครงการหน่วยบำบัดทุกข์ บำรุงสุข สร้างรอยยิ้มให้ประชาชน จังหวัดเคลื่อนที่ ณ บ้านด่านลานหอย NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwMmlkX0FqVG5tSGtIWDR6eVZjNldtbF9CRkdYMHNwSnpsTC1pTjVuTnNIVkg5LWI3VF9tOWVOaFI1UUFOci1YWlY4aXFzYzVpemRxSGhCVUlQYWVkcmplOUtlb0Q5R2dYYkJFdA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-11-27T08:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_6a994bc4b2f7199df89d6be8",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ศธจ.สุโขทัย จัดการประชุมคณะอนุกรรมการบริหารราชการเชิงยุทธศาสตร์ ครั้งที่ 3/2569 มุ่งขับเคลื่อนนโยบายการศึกษาเชิงพื้นที่อย่างมีประสิทธิภาพ - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "ศธจ.สุโขทัย จัดการประชุมคณะอนุกรรมการบริหารราชการเชิงยุทธศาสตร์ ครั้งที่ 3/2569 มุ่งขับเคลื่อนนโยบายการศึกษาเชิงพื้นที่อย่างมีประสิทธิภาพ สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQQm9WU1ZaVWxnVGtBa0JOZWQ2RDFmYTY0LW5WV1FCYmhLTUxfbGF4QkV4bkZId0VvSHZGQjhIWjlKSnBPT002NW90NVB3Z005cGtGdkVuM25NdktjZ1RYbDVEcktHUHB5bVdYSV9GRXkxRHktVndsbm9FcU54WU5vYWk0Nk1qVWhJNE1VVzJaRjZOcVJVUFlIUjJuUHpyZll6Vi1HM1VEdC1GSDcxQjlXdVFsVTRNakJHdWdjeTdyUTBlM2E4S2g4NGJrT2ljUF9YajgzTHR1V1h5d2hNclNqeTFybzg4SEY0OWNZXzN5QTNaQXVfNno1bDgxQ1pVRWs1NjJmMmtrenEyTWswVGtTS1VwV1BURmx2NUNBRFJWczBaVUZLMDROLUEwTEczRmt0UmJ5QURyU3RaS0Jk?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-08-20T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_1f6ce7a3aec98a600c96b889",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "จังหวัดสุโขทัยเปิดกิจกรรม “ลานเทศน์ลานธรรม” (เทศน์มหาชาติเวสสันดรชาดก) สืบสานพระพุทธศาสนาในงานประเพณีลอยกระทง เผาเทียน เล่นไฟ จังหวัดสุโขทัย ประจำปี 2569 - NBT CONNEXT",
+      "summary": "จังหวัดสุโขทัยเปิดกิจกรรม “ลานเทศน์ลานธรรม” (เทศน์มหาชาติเวสสันดรชาดก) สืบสานพระพุทธศาสนาในงานประเพณีลอยกระทง เผาเทียน เล่นไฟ จังหวัดสุโขทัย ประจำปี 2569 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KS0V2cTVGaW9BOWNkU2N4MG8zYXpzZDluaGg4U2lXZ25KVk5IeWhUY2QzM0M2eHZZenBkMUZsUThpaUNWbXFQU1JpOTBfb2JwT2ZSRFpHQTZRLVJKMDhzMERWTHl4TEsxdVVTWA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-11-17T08:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    },
+    {
+      "id": "sukhothai_news_9465636d86072d8f518174a8",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_news_rss",
+      "title": "ศธจ.สุโขทัย ร่วมงานรัฐพิธี “วันปิยมหาราช” 2569 น้อมรำลึกในพระมหากรุณาธิคุณ พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "ศธจ.สุโขทัย ร่วมงานรัฐพิธี “วันปิยมหาราช” 2569 น้อมรำลึกในพระมหากรุณาธิคุณ พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPVVNGOTRiaDRGLVZVcUJxeXowSzJ5bkV4Z1hxdW1abWRvTXVvOHV4SmxMRVNLRXVwNlAydndHRWxCVTJsc1BfN2pTalRlT040bnc4Sl9uSElpcHJqZEJhQjVmSUVhZUJEeTNjM2tBbDZmQU5jWC11Q2N0MDJ1UG9IUlN1Z3BjeDBZLXF0RGxYd0xMbDN3VU95Z1kwUm1WQWdoaXBZNEd1LUFtOFBSbmFIMXJ4cXpxSDl5VXhHS1dqM2diZWxYbEdhd29OaFI3ZHdPMHNOb2gtSVVrWjk2X3V2YmtacnoyTS1UZGlHQmZYS1g3aGpiQlhpMVFRU3phWDBUenhoUmlwdVhhUEgzQWpFNWZrYUxnVnlUaGJUSlM4RDdEQmUzQlllckdEMW9DQ0E2QW1JUHkxamI2TEV1NklNSFkyaFVTZw?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-10-23T07:00:00.000Z",
+      "tags": [
+        "สุโขทัย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:55:15.774Z"
+    }
+  ]
+}

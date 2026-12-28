@@ -1,0 +1,2097 @@
+{
+  "province": "uthaithani",
+  "generated_at": "2026-12-28T15:58:14.171Z",
+  "stats": {
+    "checked": 405,
+    "inserted": 405,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "uthaithani_air4thai": {
+      "ok": true,
+      "count": 1
+    },
+    "uthaithani_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "uthaithani_thaiwater_level": {
+      "ok": true,
+      "count": 13
+    },
+    "uthaithani_thaiwater_rain": {
+      "ok": true,
+      "count": 15
+    },
+    "uthaithani_thaiwater_dam": {
+      "ok": true,
+      "count": 1
+    },
+    "uthaithani_tmd_weather": {
+      "ok": true,
+      "count": 1
+    },
+    "uthaithani_nasa_firms": {
+      "ok": true,
+      "count": 6
+    },
+    "uthaithani_gdcatalog": {
+      "ok": true,
+      "count": 347
+    },
+    "uthaithani_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "uthaithani_news_rss": {
+      "ok": true,
+      "count": 25
+    }
+  },
+  "datasets_count": 347,
+  "datasets_preview": [
+    {
+      "id": "uthaithani:ckan:af58c918-de4f-43af-9a91-4a8b4f2cf9c1",
+      "external_id": "af58c918-de4f-43af-9a91-4a8b4f2cf9c1",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:08:07.932Z",
+      "source_modified_at": "2026-12-27T17:11:19.429Z",
+      "content_hash": "b7d067e8f93e02cf8094eda48dd95782ba842e44b7e14616184893c98d8072f5",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:34:26.795Z",
+      "source_modified_at": "2026-12-27T17:10:13.364Z",
+      "content_hash": "c994b90263a8d752edd52e659f3f4b2bafcaa152da72755e83e403b35e4cd6e7",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:ddf3c8c5-88cd-4bbd-b60d-ab18e87f4cd2",
+      "external_id": "ddf3c8c5-88cd-4bbd-b60d-ab18e87f4cd2",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:19:17.060Z",
+      "source_modified_at": "2026-12-27T17:09:53.050Z",
+      "content_hash": "75f9991c13944754b3cb1dc7740efbd3bc6ca63cc280649a38af597fa5235d04",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:b960a735-5d62-4eb8-aa84-4244655d17c0",
+      "external_id": "b960a735-5d62-4eb8-aa84-4244655d17c0",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:08:12.123Z",
+      "source_modified_at": "2026-12-27T17:09:24.160Z",
+      "content_hash": "86419ac21fa87f73dbd8593f0e714aa9fc1159f58320d665901db6435fe0e027",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:14:19.403Z",
+      "source_modified_at": "2026-12-27T17:07:56.733Z",
+      "content_hash": "9f9bb48e0861eef495f7270f9e693d9c4700e6adc45403108c57e24e6e152cdc",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:24c8e955-a2a2-4ac9-a105-ef220bda6809",
+      "external_id": "24c8e955-a2a2-4ac9-a105-ef220bda6809",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:08:15.376Z",
+      "source_modified_at": "2026-12-27T17:06:07.905Z",
+      "content_hash": "e16a3a59842584d9ad54ebcc81e47e5852761b75145f147545ca8085df878c3f",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:34:33.321Z",
+      "source_modified_at": "2026-12-27T17:01:59.080Z",
+      "content_hash": "fded14a99ac6e4ac7d1fbb04cbebb879013e2648b5615ab6b9c95d83d2c96095",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:0353031f-de93-44cc-b7e3-8b472664c99c",
+      "external_id": "0353031f-de93-44cc-b7e3-8b472664c99c",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณกากของเสียอุตสาหกรรมที่เกิดขึ้น",
+      "description": "ปริมาณกากของเสียอุตสาหกรรมที่เกิดขึ้นในจังหวัดอุทัยธานี",
+      "organization": "สำนักงานอุตสาหกรรมจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "ขยะอุตสาหกรรม"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_66_02_029",
+      "source_created_at": "2023-02-10T06:21:43.358Z",
+      "source_modified_at": "2026-12-22T02:15:02.727Z",
+      "content_hash": "2a0880d9c5ca52d9d7e1dd72aa5e800936c8d0c3d9850568a92983137238d0d7",
+      "search_text": "ปริมาณกากของเสียอุตสาหกรรมที่เกิดขึ้น ปริมาณกากของเสียอุตสาหกรรมที่เกิดขึ้นในจังหวัดอุทัยธานี สำนักงานอุตสาหกรรมจังหวัดอุทัยธานี environment ขยะอุตสาหกรรม CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_66_02_029",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การบริหารจัดการขยะ",
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:2cc02ac8-a0b2-47d3-b52c-94dbf6fb2957",
+      "external_id": "2cc02ac8-a0b2-47d3-b52c-94dbf6fb2957",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "จำนวนพื้นที่ปลูก พื้นที่เก็บเกี่ยว ผลผลิตที่ได้ ผลผลิตต่อไร่ ของ5พืชเศรษฐกิจ",
+      "description": "พืชเศรษฐกิจของจังหวัดอุทัยธานี",
+      "organization": "สำนักงานเกษตรจังหวัดอุทัยธานี",
+      "category": "agriculture",
+      "tags": [
+        "ผลผลิต",
+        "พืชเศรษฐกิจ",
+        "พื้นที่ปลูก",
+        "พื้นที่เก็บเกี่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_023",
+      "source_created_at": "2022-12-16T05:48:07.648Z",
+      "source_modified_at": "2026-12-18T07:30:20.883Z",
+      "content_hash": "bfbb531902242f8c73a522547b09a21beaae6fdd8f2d1a0bb65412347d28738b",
+      "search_text": "จำนวนพื้นที่ปลูก พื้นที่เก็บเกี่ยว ผลผลิตที่ได้ ผลผลิตต่อไร่ ของ5พืชเศรษฐกิจ พืชเศรษฐกิจของจังหวัดอุทัยธานี สำนักงานเกษตรจังหวัดอุทัยธานี agriculture ผลผลิต พืชเศรษฐกิจ พื้นที่ปลูก พื้นที่เก็บเกี่ยว CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_023",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การเกษตร",
+          "ภาวะภัยแล้ง",
+          "เกษตรอินทรีย์และเกษตรปลอดภัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:1f802ea2-024e-4f69-b3a5-fb67f05becee",
+      "external_id": "1f802ea2-024e-4f69-b3a5-fb67f05becee",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "test",
+      "description": "test",
+      "organization": "สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดอุทัยธานี",
+      "category": "general",
+      "tags": [],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX"
+      ],
+      "license": "Creative Commons Attribution",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/test-2026",
+      "source_created_at": "2026-11-23T09:16:11.237Z",
+      "source_modified_at": "2026-11-24T07:28:57.706Z",
+      "content_hash": "9f59a7971eb53215ff35a264bd3ce1b6c6eb6539469cf8caf2fa518c132fb98a",
+      "search_text": "test test สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดอุทัยธานี general  CSV JSON XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "test-2026",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:b6e5a310-976a-4b0f-8a21-9b5921a971b6",
+      "external_id": "b6e5a310-976a-4b0f-8a21-9b5921a971b6",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "probe2126",
+      "description": "probe",
+      "organization": "สำนักงานพัฒนาชุมชนจังหวัดอุทัยธานี",
+      "category": "general",
+      "tags": [],
+      "formats": [
+        "XLSX"
+      ],
+      "license": "Creative Commons Attribution",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/probe2126",
+      "source_created_at": "2026-11-24T07:17:47.223Z",
+      "source_modified_at": "2026-11-24T07:18:27.807Z",
+      "content_hash": "f417b0ca74d312d0678620859adc24212dc7768b495f566ba5cd90c0701f2ea7",
+      "search_text": "probe2126 probe สำนักงานพัฒนาชุมชนจังหวัดอุทัยธานี general  XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "probe2126",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:8c671df6-9240-498d-a069-76a1e0e877d8",
+      "external_id": "8c671df6-9240-498d-a069-76a1e0e877d8",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "จำนวนวันที่ฝนตก",
+      "description": "ข้อมูลภูมิอากาศ ปริมาณน้ำฝน และวันที่ฝนตก จากสถานีอุตุนิยมวิทยาจังหวัดอุทัยธานี",
+      "organization": "สำนักงานอุตุนิยมวิทยาจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "น้ำฝน",
+        "ปริมาณน้ำฝน",
+        "ฝน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_015",
+      "source_created_at": "2022-08-23T15:24:12.711Z",
+      "source_modified_at": "2026-11-17T00:37:53.921Z",
+      "content_hash": "bf817b2fc8964f7fea7bc6fe0958618b4fc4b44de5889ef6ca297a08e3ccec9d",
+      "search_text": "จำนวนวันที่ฝนตก ข้อมูลภูมิอากาศ ปริมาณน้ำฝน และวันที่ฝนตก จากสถานีอุตุนิยมวิทยาจังหวัดอุทัยธานี สำนักงานอุตุนิยมวิทยาจังหวัดอุทัยธานี environment น้ำฝน ปริมาณน้ำฝน ฝน CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_015",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ภาวะภัยแล้ง",
+          "สภาพภูมิอากาศ"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:d1262465-8cac-43dd-a017-d43f9c3bc375",
+      "external_id": "d1262465-8cac-43dd-a017-d43f9c3bc375",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณน้ำฝน",
+      "description": "ข้อมูลภูมิอากาศ ปริมาณน้ำฝน และวันที่ฝนตก จากสถานีอุตุนิยมวิทยาจังหวัดอุทัยธานี",
+      "organization": "สำนักงานอุตุนิยมวิทยาจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "จำนวนวันที่ฝนตก",
+        "น้ำฝน",
+        "ปริมาณน้ำฝน",
+        "ฝน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_022",
+      "source_created_at": "2022-07-20T09:12:29.362Z",
+      "source_modified_at": "2026-11-17T00:36:52.448Z",
+      "content_hash": "afef2816b71242d9e8868a1b1edf9fd0a9813a6c435e99e83b1c25d947afae87",
+      "search_text": "ปริมาณน้ำฝน ข้อมูลภูมิอากาศ ปริมาณน้ำฝน และวันที่ฝนตก จากสถานีอุตุนิยมวิทยาจังหวัดอุทัยธานี สำนักงานอุตุนิยมวิทยาจังหวัดอุทัยธานี environment จำนวนวันที่ฝนตก น้ำฝน ปริมาณน้ำฝน ฝน CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_022",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ภาวะภัยแล้ง",
+          "สภาพภูมิอากาศ"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:fea73452-9b2e-4654-99b0-9b759dc38f52",
+      "external_id": "fea73452-9b2e-4654-99b0-9b759dc38f52",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยว ณ แหล่งท่องเที่ยวหุบป่าตาด",
+      "description": "ข้อมูลจำนวนนักท่องเที่ยว ณ หุบป่าตาด ประกอบด้วย จำนวนนักท่องเที่ยวไทยและต่างชาติ จำแนกตามเพศ",
+      "organization": "สำนักงานท่องเที่ยวและกีฬาจังหวัดอุทัยธานี",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "หุบป่าตาด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/hubphatad01",
+      "source_created_at": "2026-10-19T02:54:38.615Z",
+      "source_modified_at": "2026-10-30T08:29:20.229Z",
+      "content_hash": "2b4683185460cd6f9832455dc59bd0f6be917bf3097bd4d5139e9314291a134a",
+      "search_text": "จำนวนนักท่องเที่ยว ณ แหล่งท่องเที่ยวหุบป่าตาด ข้อมูลจำนวนนักท่องเที่ยว ณ หุบป่าตาด ประกอบด้วย จำนวนนักท่องเที่ยวไทยและต่างชาติ จำแนกตามเพศ สำนักงานท่องเที่ยวและกีฬาจังหวัดอุทัยธานี tourism จำนวนนักท่องเที่ยว หุบป่าตาด CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "hubphatad01",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:0df2c028-2004-4f44-8c98-1cd99e83bb36",
+      "external_id": "0df2c028-2004-4f44-8c98-1cd99e83bb36",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณฝุ่นละออง PM 2.5",
+      "description": "สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดอุทัยธานี ได้มีการ ประชาสัมพันธ์สถานการณ์คุณภาพอากาศ และฝุ่นละอองขนาดเล็ก PM 2.5 เป็นประจำทุกวัน เพื่อเฝ้าระวังผลกระทบต่อสุขภาพประชาชน โดยเผยแพร่ ผ่านทางช่องทางสื่อสารต่างๆ เช่น onepage เฟสบุ๊ค เว็บไซต์ และกลุ่มไลน์ เพื่อดำเนินการเฝ้าระวังสถานการณ์ฝุ่นละอองขนาดเล็ก PM2.5 ที่อาจส่งผลกระทบต่อสุขภาพประชาชน",
+      "organization": "สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดอุทัยธานี",
+      "category": "health",
+      "tags": [
+        "PM2.5จังหวัดอุทัยธานี",
+        "Pm2.5",
+        "ปริมาณฝุ่นละอองPM2.5",
+        "ฝุ่นละอองPM2.5"
+      ],
+      "formats": [
+        "XLSL",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/uthai1",
+      "source_created_at": "2022-12-20T06:48:33.172Z",
+      "source_modified_at": "2026-09-25T04:33:24.810Z",
+      "content_hash": "fd22396d894ca8cc7072b64486d101a675ee5f2a6c929228fb8277aac6bbcff6",
+      "search_text": "ปริมาณฝุ่นละออง PM 2.5 สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดอุทัยธานี ได้มีการ ประชาสัมพันธ์สถานการณ์คุณภาพอากาศ และฝุ่นละอองขนาดเล็ก PM 2.5 เป็นประจำทุกวัน เพื่อเฝ้าระวังผลกระทบต่อสุขภาพประชาชน โดยเผยแพร่ ผ่านทางช่องทางสื่อสารต่างๆ เช่น onepage เฟสบุ๊ค เว็บไซต์ และกลุ่มไลน์ เพื่อดำเนินการเฝ้าระวังสถานการณ์ฝุ่นละอองขนาดเล็ก PM2.5 ที่อาจส่งผลกระทบต่อสุขภาพประชาชน สำนักงานทรัพยากรธรรมชาติและสิ่งแวดล้อมจังหวัดอุทัยธานี health PM2.5จังหวัดอุทัยธานี Pm2.5 ปริมาณฝุ่นละอองPM2.5 ฝุ่นละอองPM2.5 XLSL CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "uthai1",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ฝุ่นละออง"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:b4360ef0-e7fa-419d-aa5c-834f0cfac22b",
+      "external_id": "b4360ef0-e7fa-419d-aa5c-834f0cfac22b",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "การบริหารจัดการขยะอันตราย",
+      "description": "การบริหารจัดการขยะอันตราย",
+      "organization": "สำนักงานส่งเสริมการปกครองท้องถิ่นจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "ขยะอันตราย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "อื่นๆ",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/https-waste-dla-go-th",
+      "source_created_at": "2026-09-02T07:18:47.760Z",
+      "source_modified_at": "2026-09-02T07:27:59.735Z",
+      "content_hash": "7a529bed2d071682c0faa211523418f9383167cfac6ed69446438f05ba1bf67a",
+      "search_text": "การบริหารจัดการขยะอันตราย การบริหารจัดการขยะอันตราย สำนักงานส่งเสริมการปกครองท้องถิ่นจังหวัดอุทัยธานี environment ขยะอันตราย CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "https-waste-dla-go-th",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:95607ed3-c6a7-4756-9387-b9d692368c1e",
+      "external_id": "95607ed3-c6a7-4756-9387-b9d692368c1e",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "พื้นที่ทำการเกษตร",
+      "description": "พื้นที่การเกษตรจังหวัดอุทัยธานี ปี 2563-2567",
+      "organization": "สำนักงานเกษตรจังหวัดอุทัยธานี",
+      "category": "agriculture",
+      "tags": [
+        "พื้นที่การเกษตร"
+      ],
+      "formats": [
+        "CSV",
+        ".CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_025",
+      "source_created_at": "2022-12-16T05:57:25.352Z",
+      "source_modified_at": "2026-08-25T08:06:37.077Z",
+      "content_hash": "136faf75b4c206aa40b908461073147c3645224396af5d1fc03c093f93ce178b",
+      "search_text": "พื้นที่ทำการเกษตร พื้นที่การเกษตรจังหวัดอุทัยธานี ปี 2563-2567 สำนักงานเกษตรจังหวัดอุทัยธานี agriculture พื้นที่การเกษตร CSV .CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_025",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ภาวะภัยแล้ง",
+          "เกษตรอินทรีย์และเกษตรปลอดภัย"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "external_id": "a0072a36-170d-4505-b8f1-de6d467c5f1b",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณการผลิตยางพารา",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ยางพารา"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/oae-dataoae1404",
+      "source_created_at": "2025-01-09T09:31:14.999Z",
+      "source_modified_at": "2026-08-23T17:12:34.733Z",
+      "content_hash": "1338a711b966a9e30d7f0a4114760a69f74765aeff8f5cb1fafe64ceff14e63e",
+      "search_text": "ปริมาณการผลิตยางพารา ข้อมูลเนื้อที่ยืนต้น เนื้อที่กรีดได้ ผลผลิต ผลผลิตต่อไร่ ยางพารา ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ยางพารา PDF CSV XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1404",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
+      "external_id": "c10379a2-791b-44ae-87a0-53355a99be1b",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณการผลิตปาล์มน้ำมัน",
+      "description": "ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิต",
+        "ปาล์มน้ำมัน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/oae-dataoae1504",
+      "source_created_at": "2025-01-09T09:31:10.092Z",
+      "source_modified_at": "2026-08-23T17:10:54.111Z",
+      "content_hash": "e92719a90fc4e3877c3bf62733755aea87409aab38761160a4f97ac0754da8a7",
+      "search_text": "ปริมาณการผลิตปาล์มน้ำมัน ข้อมูลเนื้อที่ยืนต้น เนื้อที่ให้ผล ผลผลิต ผลผลิตต่อไร่ ปาล์มน้ำมัน ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิต ปาล์มน้ำมัน PDF CSV XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1504",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "external_id": "a80e842d-1e48-4b32-bdc5-27df3e47dbff",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าวโพดเลี้ยงสัตว์",
+        "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/oae-dataoae1204",
+      "source_created_at": "2025-01-09T09:31:18.832Z",
+      "source_modified_at": "2026-08-18T17:05:42.567Z",
+      "content_hash": "9ce9cc222df377c8953bf8d086731e6acba3db24359d6ef1680bd568dc6e564a",
+      "search_text": "ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าวโพดเลี้ยงสัตว์ ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าวโพดเลี้ยงสัตว์ ปริมาณการผลิตข้าวโพดเลี้ยงสัตว์ PDF CSV XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1204",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "external_id": "5b3ab1a4-dc21-4d99-b476-709923203e0d",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ปริมาณการผลิตมันสำปะหลัง",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ปริมาณการผลิตมันสำปะหลัง",
+        "มันสำปะหลังโรงงาน"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/oae-dataoae1304",
+      "source_created_at": "2025-01-09T09:31:17.197Z",
+      "source_modified_at": "2026-08-18T17:04:43.967Z",
+      "content_hash": "9c180e844c218006be279607cd9011caf99aadbec2a9889371bc64f28dfbea32",
+      "search_text": "ปริมาณการผลิตมันสำปะหลัง ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ มันสำปะหลัง ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ปริมาณการผลิตมันสำปะหลัง มันสำปะหลังโรงงาน PDF CSV XLSX อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1304",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:5661555f-4bed-4a61-9e65-5ea94237d922",
+      "external_id": "5661555f-4bed-4a61-9e65-5ea94237d922",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "ระดับน้ำแม่น้ำสะแกกรัง",
+      "description": "ระดับน้ำแม่น้ำสะแกกรัง",
+      "organization": "โครงการชลประทานจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "ระดับน้ำแม่น้ำสะแกกรัง"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/https-uthaithani-gdcatalog-go-th-organization-uthai_rid",
+      "source_created_at": "2026-04-16T07:09:44.924Z",
+      "source_modified_at": "2026-08-11T09:58:49.987Z",
+      "content_hash": "544d7febcec71547104bb9419c81423adad8ef90edad243d40113f74de65cbbf",
+      "search_text": "ระดับน้ำแม่น้ำสะแกกรัง ระดับน้ำแม่น้ำสะแกกรัง โครงการชลประทานจังหวัดอุทัยธานี environment ระดับน้ำแม่น้ำสะแกกรัง CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "https-uthaithani-gdcatalog-go-th-organization-uthai_rid",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:51b1df2c-f232-4b24-8e12-46f6ca9b658d",
+      "external_id": "51b1df2c-f232-4b24-8e12-46f6ca9b658d",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "น้ำใช้การได้ในเขื่อนทัพเสลาและอ่างเก็บน้ำห้วยขุนแก้ว",
+      "description": "ข้อมูลน้ำใช้การได้ในเขื่อนทัพเสลาและอ่างห้วยขุนแก้ว จัดเก็บข้อมูลรายวันเริ่มจัดเก็บตั้งแต่ปี 2563",
+      "organization": "โครงการชลประทานจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "น้ำ",
+        "น้ำใช้การได้",
+        "อ่างเก็บน้ำห้วยขุนแก้ว",
+        "เขื่อนทัพเสลา"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_020",
+      "source_created_at": "2022-08-23T14:40:51.754Z",
+      "source_modified_at": "2026-08-11T09:58:24.686Z",
+      "content_hash": "3eae74909ac2ab1d56fdfeb1252155845ca46183c0ac07d607ddd6c16eb851c2",
+      "search_text": "น้ำใช้การได้ในเขื่อนทัพเสลาและอ่างเก็บน้ำห้วยขุนแก้ว ข้อมูลน้ำใช้การได้ในเขื่อนทัพเสลาและอ่างห้วยขุนแก้ว จัดเก็บข้อมูลรายวันเริ่มจัดเก็บตั้งแต่ปี 2563 โครงการชลประทานจังหวัดอุทัยธานี environment น้ำ น้ำใช้การได้ อ่างเก็บน้ำห้วยขุนแก้ว เขื่อนทัพเสลา CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_020",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การบริหารจัดการน้ำทั้งระบบ",
+          "ภาวะภัยแล้ง"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:513532e4-227d-46c1-8637-389dc3baab30",
+      "external_id": "513532e4-227d-46c1-8637-389dc3baab30",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "น้ำเข้าในเขื่อนทัพเสลาและอ่างเก็บน้ำห้วยขุนแก้ว",
+      "description": "ข้อมูลน้ำเข้าในเขื่อนทัพเสลาและอ่างห้วยขุนแก้ว จัดเก็บโดยส่วนบริหารจัดการน้ำและบำรุงรักษา",
+      "organization": "โครงการชลประทานจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "น้ำเข้าในอ่างเก็บน้ำห้วยขุนแก้ว",
+        "น้ำเข้าในเขื่อนทัพเสลา"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_019",
+      "source_created_at": "2022-08-23T14:50:19.327Z",
+      "source_modified_at": "2026-08-11T09:56:57.220Z",
+      "content_hash": "813cfa0a2c6ea207af98224ef91dc34894399fcc7203f3b17c33b69fe4ec84a4",
+      "search_text": "น้ำเข้าในเขื่อนทัพเสลาและอ่างเก็บน้ำห้วยขุนแก้ว ข้อมูลน้ำเข้าในเขื่อนทัพเสลาและอ่างห้วยขุนแก้ว จัดเก็บโดยส่วนบริหารจัดการน้ำและบำรุงรักษา โครงการชลประทานจังหวัดอุทัยธานี environment น้ำเข้าในอ่างเก็บน้ำห้วยขุนแก้ว น้ำเข้าในเขื่อนทัพเสลา CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_019",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การบริหารจัดการน้ำทั้งระบบ",
+          "ภาวะภัยแล้ง"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    },
+    {
+      "id": "uthaithani:ckan:440c50a3-5a0c-4c08-8d5c-e9b5976c65d0",
+      "external_id": "440c50a3-5a0c-4c08-8d5c-e9b5976c65d0",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_gdcatalog",
+      "title": "น้ำกักเก็บในเขื่อนทัพเสลาและอ่างเก็บน้ำห้วยขุนแก้ว",
+      "description": "ข้อมูลน้ำกักเก็บในเขื่อนทัพเสลาและอ่างห้วยขุนแก้ว จัดเก็บข้อมูลโดยส่วนบริหารจัดการน้ำและบำรุงรักษา",
+      "organization": "โครงการชลประทานจังหวัดอุทัยธานี",
+      "category": "environment",
+      "tags": [
+        "น้ำกักเก็บในอ่างเก็บน้ำห้วยขุนแก้ว",
+        "น้ำกักเก็บในเขื่อนทัพเสลา"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uthaithani.gdcatalog.go.th/dataset/dataset_65_01_018",
+      "source_created_at": "2022-08-23T14:30:09.004Z",
+      "source_modified_at": "2026-08-11T09:55:54.343Z",
+      "content_hash": "d2f7b82aeb053eaae176df2b6b48700f524f8838b17826af031151e89e9d52f8",
+      "search_text": "น้ำกักเก็บในเขื่อนทัพเสลาและอ่างเก็บน้ำห้วยขุนแก้ว ข้อมูลน้ำกักเก็บในเขื่อนทัพเสลาและอ่างห้วยขุนแก้ว จัดเก็บข้อมูลโดยส่วนบริหารจัดการน้ำและบำรุงรักษา โครงการชลประทานจังหวัดอุทัยธานี environment น้ำกักเก็บในอ่างเก็บน้ำห้วยขุนแก้ว น้ำกักเก็บในเขื่อนทัพเสลา CSV อุทัยธานี",
+      "raw_metadata": {
+        "ckan_name": "dataset_65_01_018",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "การบริหารจัดการน้ำทั้งระบบ",
+          "ภาวะภัยแล้ง"
+        ]
+      },
+      "fetched_at": "2026-12-28T15:57:43.695Z",
+      "updated_at": "2026-12-28T15:57:43.695Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "uthaithani:air_quality:air4thai:98t",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "98t",
+      "station_name": "สถานีสวนเฉลิมพระเกียรติพระบาทสมเด็จพระเจ้าอยู่หัว เฉลิมพระชนมพรรษา 80 พรรษา",
+      "district": "ต.อุทัยใหม่ อ.เมือง",
+      "latitude": 15.384667,
+      "longitude": 100.024992,
+      "primary_value": 31.5,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 31.5,
+        "pm10": 57,
+        "aqi": 76,
+        "o3": 30,
+        "co": 0.6,
+        "no2": null,
+        "so2": 0,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.อุทัยใหม่ อ.เมือง, อุทัยธานี"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:air_quality:open_meteo:uthaithani_center",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_61",
+      "station_name": "จุดศูนย์กลางจังหวัดอุทัยธานี (Open-Meteo)",
+      "district": "อ.เมืองอุทัยธานี",
+      "latitude": 15.400002,
+      "longitude": 100,
+      "primary_value": 31.7,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 31.7,
+        "pm10": 32.1,
+        "us_aqi": 67,
+        "ozone": 61,
+        "no2": 23.6,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:2781",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Ct.9",
+      "station_name": "บ้านบุ่งอ้ายเจี้ยม",
+      "district": "อ.ลานสัก",
+      "latitude": 15.51829,
+      "longitude": 99.483528,
+      "primary_value": 123.73,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 123.73,
+        "waterlevel_m": null,
+        "storage_percent": 21.54,
+        "situation_level": 2,
+        "river": "ห้วยทับเสลา",
+        "diff_wl_bank": 4.19,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ระบำ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T11:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:2777",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Ct.19",
+      "station_name": "บ้านดอนใหญ่",
+      "district": "อ.เมืองอุทัยธานี",
+      "latitude": 15.4603,
+      "longitude": 100.02173,
+      "primary_value": 17.77,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 17.77,
+        "waterlevel_m": null,
+        "storage_percent": 18.28,
+        "situation_level": 2,
+        "river": "น้ำตากแดด",
+        "diff_wl_bank": 6.75,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หนองไผ่แบน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T11:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:2770",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Ct.2A",
+      "station_name": "บ้านหาดทนง",
+      "district": "อ.เมืองอุทัยธานี",
+      "latitude": 15.41085,
+      "longitude": 100.05707,
+      "primary_value": 15.51,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 15.51,
+        "waterlevel_m": null,
+        "storage_percent": 50.43,
+        "situation_level": 3,
+        "river": "แม่น้ำสะแกกรัง",
+        "diff_wl_bank": 5.83,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "สะแกกรัง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T11:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:598",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKG001",
+      "station_name": "สว่างอารมณ์",
+      "district": "อ.สว่างอารมณ์",
+      "latitude": 15.58585,
+      "longitude": 99.86565,
+      "primary_value": 33.8,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 33.8,
+        "waterlevel_m": null,
+        "storage_percent": 47.26,
+        "situation_level": 3,
+        "river": "น้ำตากแดด",
+        "diff_wl_bank": 4.02,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "สว่างอารมณ์",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:30:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316407",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.7",
+      "station_name": "บ้านท่ามะนาว",
+      "district": "อ.ลานสัก",
+      "latitude": 15.474444,
+      "longitude": 99.518583,
+      "primary_value": 114.56,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 114.56,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 114.56,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ลานสัก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316409",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.9",
+      "station_name": "ฝายทับเสลา",
+      "district": "อ.หนองฉาง",
+      "latitude": 15.407623,
+      "longitude": 99.714458,
+      "primary_value": 73.79,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 73.79,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 73.79,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เขากวางทอง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:700559",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MKSNU03",
+      "station_name": "หน่วยพิทักษ์ป่าเขาบันได",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.27736,
+      "longitude": 99.15219,
+      "primary_value": 210.57,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 210.57,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": "ห้วยแม่ดี",
+        "diff_wl_bank": 210.57,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "แก่นมะกรูด",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316406",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.6",
+      "station_name": "เขื่อนทับเสลา",
+      "district": "อ.ลานสัก",
+      "latitude": 15.543873,
+      "longitude": 99.447679,
+      "primary_value": 154.34,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 154.34,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 154.34,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ระบำ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316734",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTC13",
+      "station_name": "บ้านผาทั่ง",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.1054,
+      "longitude": 99.5358,
+      "primary_value": 131.63,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 131.63,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 131.63,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ห้วยแห้ง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316415",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.15",
+      "station_name": "วัดโคกหม้อ",
+      "district": "อ.ทัพทัน",
+      "latitude": 15.534278,
+      "longitude": 99.899083,
+      "primary_value": 28.4,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 28.4,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 28.4,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "โคกหม้อ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316414",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.14",
+      "station_name": "อบต.สว่างแจ้งสบายใจ",
+      "district": "อ.สว่างอารมณ์",
+      "latitude": 15.559001,
+      "longitude": 99.864809,
+      "primary_value": 33.44,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 33.44,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 33.44,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "สว่างอารมณ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316416",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.16",
+      "station_name": "วัดเวฬุวนาราม",
+      "district": "อ.เมืองอุทัยธานี",
+      "latitude": 15.325393,
+      "longitude": 100.070035,
+      "primary_value": 15.05,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 15.05,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 15.05,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่าซุง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316410",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.10",
+      "station_name": "วัดผาลาดธาราราม",
+      "district": "อ.ทัพทัน",
+      "latitude": 15.426389,
+      "longitude": 99.728639,
+      "primary_value": 69.28,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 69.28,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 69.28,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ตลุกดู่",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1119644",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TG28",
+      "station_name": "ที่ทำการผู้ใหญ่บ้าน หมู่ 3",
+      "district": "อ.สว่างอารมณ์",
+      "latitude": 15.56532,
+      "longitude": 99.86452,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": null,
+        "tambon": "สว่างอารมณ์",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1119645",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TG10",
+      "station_name": "องค์การบริหารส่วนตำบลหนองนางนวล",
+      "district": "อ.หนองฉาง",
+      "latitude": 15.33408,
+      "longitude": 99.86665,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": null,
+        "tambon": "หนองนางนวล",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-28T14:50:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1654",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0680",
+      "station_name": "บ้านพุบอน",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.07572,
+      "longitude": 99.419734,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านไร่",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1655",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0679",
+      "station_name": "บ้านหินตุ้ม",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.046578,
+      "longitude": 99.476521,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านไร่",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1656",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0165",
+      "station_name": "บ้านกระแหน่",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.294661,
+      "longitude": 99.43493,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "คอกควาย",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1657",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0472",
+      "station_name": "บ้านปางสวรรค์",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.203169,
+      "longitude": 99.420237,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "คอกควาย",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1658",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0950",
+      "station_name": "บ้านหินโหง่น",
+      "district": "อ.ห้วยคต",
+      "latitude": 15.234026,
+      "longitude": 99.588856,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยคต",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1659",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0226",
+      "station_name": "บ้านหนองจอก",
+      "district": "อ.ห้วยคต",
+      "latitude": 15.277273,
+      "longitude": 99.554759,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยคต",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1660",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0471",
+      "station_name": "บ้านห้วยลึก",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.218677,
+      "longitude": 99.50252,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "คอกควาย",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1661",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0171",
+      "station_name": "บ้านบุ่ง",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.12854,
+      "longitude": 99.464856,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "เจ้าวัด",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1663",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0271",
+      "station_name": "บ้านซับป่าพลู",
+      "district": "อ.ลานสัก",
+      "latitude": 15.417764,
+      "longitude": 99.509529,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ป่าอ้อ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1664",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0949",
+      "station_name": "บ้านโป่งมะค่า",
+      "district": "อ.ลานสัก",
+      "latitude": 15.494331,
+      "longitude": 99.445433,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ระบำ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T09:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1665",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0270",
+      "station_name": "บ้านโป่งสามสิบ",
+      "district": "อ.ลานสัก",
+      "latitude": 15.44668,
+      "longitude": 99.453534,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ระบำ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:1666",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0951",
+      "station_name": "บ้านกลาง",
+      "district": "อ.ห้วยคต",
+      "latitude": 15.313404,
+      "longitude": 99.58156,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยคต",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-28T14:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:rainfall:thaiwater:13869",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "SWR002",
+      "station_name": "รพสต.แก่นมะกรูด",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.16183,
+      "longitude": 99.28896,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แก่นมะกรูด",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:dam_storage:thaiwater:18",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_dam",
+      "metric_type": "dam_storage",
+      "station_id": "25",
+      "station_name": "เขื่อนทับเสลา",
+      "district": "อ.ลานสัก",
+      "latitude": 15.534533,
+      "longitude": 99.450405,
+      "primary_value": 92.88,
+      "primary_unit": "% ความจุ",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "dam_storage_mcm": 148.61,
+        "dam_storage_percent": 92.88,
+        "dam_inflow": 0,
+        "dam_released": 1.5,
+        "dam_uses_water": 131.61,
+        "basin": "ลุ่มน้ำสะแกกรัง",
+        "dam_date": "2026-12-28",
+        "agency": "ชป.",
+        "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:weather:tmd:48410",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48410",
+      "station_name": "สถานีอุตุนิยมวิทยา อุทัยธานี",
+      "district": "สถานีอุทัยธานี",
+      "latitude": 15.37417,
+      "longitude": 100.03889,
+      "primary_value": 16.9,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 16.9,
+        "max_temp_c": 29.3,
+        "min_temp_c": 16.5,
+        "relative_humidity_pct": 85,
+        "pressure_hpa": 1019.87,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-28T00:00:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    },
+    {
+      "id": "uthaithani:hotspot:firms_viirs:uthaithani",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_nasa_firms",
+      "metric_type": "hotspot",
+      "station_id": "VIIRS_61",
+      "station_name": "จุดความร้อนดาวเทียม 24 ชม. พื้นที่จังหวัดอุทัยธานีและแนวชายแดน",
+      "district": "ครอบคลุมพื้นที่จังหวัดอุทัยธานี",
+      "latitude": 15.3835,
+      "longitude": 100.0246,
+      "primary_value": 6,
+      "primary_unit": "จุด/24ชม.",
+      "status_label": "เฝ้าระวังเล็กน้อย",
+      "metrics": {
+        "hotspot_count_24h": 6,
+        "high_confidence_count": 0,
+        "max_frp_mw": 4.25,
+        "satellite": "NOAA-20 VIIRS (375m)",
+        "matching_method": "province_bbox",
+        "bbox": [
+          14.95,
+          15.82,
+          99.05,
+          100.15
+        ],
+        "sample_hotspots": [
+          {
+            "lat": 15.0193,
+            "lon": 100.12955,
+            "frp": 4.25,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "0635"
+          },
+          {
+            "lat": 15.57789,
+            "lon": 99.55963,
+            "frp": 1.51,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "1908"
+          },
+          {
+            "lat": 15.00209,
+            "lon": 99.66459,
+            "frp": 1.36,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "1910"
+          },
+          {
+            "lat": 15.1002,
+            "lon": 99.68916,
+            "frp": 0.89,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "1910"
+          },
+          {
+            "lat": 15.21769,
+            "lon": 99.76226,
+            "frp": 0.75,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "1908"
+          },
+          {
+            "lat": 15.21433,
+            "lon": 99.76167,
+            "frp": 0.75,
+            "confidence": "nominal",
+            "acq_date": "2026-12-27",
+            "acq_time": "1908"
+          }
+        ],
+        "provider": "NASA FIRMS"
+      },
+      "observed_at": "2026-12-27T19:10:00.000Z",
+      "fetched_at": "2026-12-28T15:49:37.241Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "uthaithani_news_14a4a56f7368a907c471f1f7",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "อุทัยธานีชวนเที่ยว Balloon Festival 2026 ชมบอลลูนกลางหุบเขา ชิมอาหารกว่า 100 ร้าน - banmuang.co.th",
+      "summary": "อุทัยธานีชวนเที่ยว Balloon Festival 2026 ชมบอลลูนกลางหุบเขา ชิมอาหารกว่า 100 ร้าน banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1haXM5SGpiNFZXRnNkNUU2QlEyelZhdWVaOUEwT0lvaU5ENDVKakhIbEw2Yy1oYnMzS2JmRlpUbkJ5VG9neWc5MW5BNmQ3RjVkdnZxenhJTkQ?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-12-27T01:13:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_d46b8d636e3100e8bad544df",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "แสดงความมุทิตาจิต เนื่องในโอกาสเกษียณอายุราชการ ปีพุทธศักราช 2569 นายอิทธิพงศ์ ตันมณี รองผู้ว่าราชการจังหวัดอุทัยธานี - กระทรวงแรงงาน",
+      "summary": "แสดงความมุทิตาจิต เนื่องในโอกาสเกษียณอายุราชการ ปีพุทธศักราช 2569 นายอิทธิพงศ์ ตันมณี รองผู้ว่าราชการจังหวัดอุทัยธานี กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMi0gpBVV95cUxOeDhSVDJkbXpmcUlQRkFxUDNycHcxU3RXVWxBVlNtVHZ6Njc1R2JPSmNpTXRlb0lyN2NjXzlvcUd6X1A5Q0NqN2Z3TkNoLWpjcGk5X056VmVpLXFOWktCT0g1NFBWRzFjWnBkY2tsLWtNQWJhWUpKekI4bjZpSGFuWjN2NndRTm9Kamd5MFVSOUZFWU4zZFEzYVVmTW9zeC1STHpNbTNUeTJXUXh4M29ZTnB2cEtpUUZUQW9hMDVpSTdXLUZPeHlYcXdCQ3pPdVdieWVRNG5uWlRDTk1LeWNfbTVDbEVCWTlPZTc4SnpnS2NzYXkyaWdGaE5UNEo3QjdRQXcxNGtPVkZpR3RXLVRkS09aLW90aGdQQWRTOG4tUEU2NTBQSGNfYVpNdUNld016NFB6S2lxOWR1V09YVUF1TkhKYmZ5RWthRkp0bVlUZUhSdF9kdWZBaDNMUllLc3RiVEZKRmN2OVZCRHdrWWJwV25FcWd5V0JSWG5GNURhdHNTUnA1eG9USDJDY0FDQ0QwaG5JeTdlQUFlY1RqZFE0RHo0M3RySVFfNGM4S1kySi1WVzI3ZWVTYkRTSEJCRG9nRmxWRE01N3d5MmZyU3Z6MXdqdnFCRlBrRVlZY0tTb0hRVFZGYThsbjJyNWFhZ3gwZ0J0Rnd6b3Rsd2dLMWw0bFlxR1N3STJQZUZfaHFNV0lJLWpicFh3WlU4amJHcndzWkU3WTZyb0kydkw4ZG9sRlh1MjdBRjJoNk5GN0syWnFMWW9HMXd4Vms1MS1RY2hlMGRVRkxfZ3R1cHVHVE5xWlMySDZmdDktbVh0NGQ3Vk05Q2Nhd0ZCNlZaRlBGYndpNXBzdl9ERjBlc2toRjBIalI2d3lBdDFBb09OX1p2ZlkwQTBGQnktTExpcldWbjFOcGJ2QU4xdlhNUWk5X3gwaU9aT2ZNMGlBVEl1bE5saWI2OTB2TG9MQk90WjVOTGJUd0FoMnBKV3k1cks1QUNEZzBFTVpZUXNFbmNYSm05ZkwtUmo4WDB1bE9tU3ViVTBvNURCemlXZkpzcTdZMHdyUm1JaHlWbTg5VE04RkQ4LVBQVnZRUWZERDJER0RyX1pocUtZdmJMR0R3QTR2RnpQYUtnNFM2Q1p6SXZRazZ6MkdsUnBHekdQNFlrTnlXSk1JYXhkLWJDWEVXaGNIc0hjSVBfOEhGWWlrMWxMdlFRTDJEVjNndzZNNG1qNW9md1FRTUdZNnUycE5Jd2ltUmd0SjQycDlXd0FGdVEwb0xSZXpfUVpfRVk1Nm96U3o3XzE3N29CY2pjTzJwbTQzZjhodWtRMFpJeGpqazZrdDNHa2FoMldqU0lZMTZCTlhKQmIzSF9fN0lGZVpwRlhVTlFWeFEyR2tEZkRiSUhlMmxEVHEtSGZtQlJvRDZ4MU1fQlVzZXg0WDk4NDJxVm9tVnN3VnVjM29UWURndmdHUXNUS1A4T2ZnSE5DbjN5RlVaQU9wOWg2SndoSVRJc0RjQ0lMNG95UDdoV3NMVHZYQWdRclhBQVFQYkhyaXMxeDNCbDdCQzF5N2lSbVBXOTd1X01iczJvSEdjc0xIZDBzM3hfNjI0SW05T05yLWJ3czJBdlZJSDM1ZWtOd0dkc3dGWFpSTkRKbGhSTC14Z3VmblZ0ME1fTWdVSUQ5XzJ2QnlmZEdQVWxpazB6RGs1OUw0bm5iUk5uUTduWWtVME1JeUpSTXIzdjA3V1R3NzEzR2ZQdVRZMEEzNUFfeVhxY1ZEY3NVX0V4dVNCeVByY245QmNFeTBBT05iZXJJcUdFTU9rTVFXQkE?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-09-21T09:37:43.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_0eba21cc408de92794d43506",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "ประชาสัมพันธ์ตารางการจัดสรรเวลาออกอากาศให้แก่พรรคการเมืองที่มีสมาชิกได้รับการเลือกตั้งเป็นสมาชิกสภาผู้แทนราษฏรทางสถานีวิทยุกระจายเสียงและสถานีวิทยุโทรทัศน์ของรัฐ ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ประชาสัมพันธ์ตารางการจัดสรรเวลาออกอากาศให้แก่พรรคการเมืองที่มีสมาชิกได้รับการเลือกตั้งเป็นสมาชิกสภาผู้แทนราษฏรทางสถานีวิทยุกระจายเสียงและสถานีวิทยุโทรทัศน์ของรัฐ ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWSkY2QTlwcG4wNWYzVllkSHY4eXJaNXR2YW05aVctZDlHOHZvSU1Fd21rUGtTNzQ0eEVqOWVudkRLSFRSd2c2TFhnQnpRMldWd29RamQxeVVGcDdkY2lESE1uMzlmMExJX1pwRzZsWlh5NWhU?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-17T08:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_d5722c20269c0f773479114b",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "เปิดจวนผู้ว่าราชการจังหวัดอุทัยธานี ทำบุญถวายภัตตาหารเพลแด่พระสงฆ์ และกิจกรรมรดน้ำดำหัวผู้ว่าราชการจังหวัดอุทัยธานี เพื่อความเป็นสิริมงคลและขอพรเนื่องในโอกาสเทศกาลสงกรานต์ และวันปีใหม่ไทย ประจำปี 2569 - NBT CONNEXT",
+      "summary": "เปิดจวนผู้ว่าราชการจังหวัดอุทัยธานี ทำบุญถวายภัตตาหารเพลแด่พระสงฆ์ และกิจกรรมรดน้ำดำหัวผู้ว่าราชการจังหวัดอุทัยธานี เพื่อความเป็นสิริมงคลและขอพรเนื่องในโอกาสเทศกาลสงกรานต์ และวันปีใหม่ไทย ประจำปี 2569 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Tc2Y0eDdOazA5U1BJc1JSTW9nSkU0QTRXSThZcG8tTjBLNjRFREU2TGluN240MDdCRmlpci1jd0I4S05vNnd2QVZreGhzQUNZWGlOMlZnVVE1aVE0RnE1YlBKY2hPVkwzU05SZQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-04-10T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_fc2d4235f40ee1a72d8ba9dd",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "“รมว.ซาบีดา” เปิดงานประเพณีรับขวัญพระแม่โพสพ จ.อุทัยธานี ชูคุณค่าภูมิปัญญา “คนกับข้าว” สืบสานประเพณีท้องถิ่น ต่อยอดทุนวัฒนธรรมสู่การท่องเที่ยวและเศรษฐกิจชุมชน - Thaigov",
+      "summary": "“รมว.ซาบีดา” เปิดงานประเพณีรับขวัญพระแม่โพสพ จ.อุทัยธานี ชูคุณค่าภูมิปัญญา “คนกับข้าว” สืบสานประเพณีท้องถิ่น ต่อยอดทุนวัฒนธรรมสู่การท่องเที่ยวและเศรษฐกิจชุมชน Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWkFfOFd1Q3p3X0UyR2F3cGxycERTdExKUTE2NFVEam12eE9jaHNPeEV0QVZUZTRZUFNSemVPY09OOGNUNzVlOENnMkZSRTl5YlE?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-08-29T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_07dd4db5069e11d45706bdaf",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "เสน่ห์แห่งศรัทธา! อุทัยธานีชวนเที่ยว “ตักบาตรเทโว” 26–27 ต.ค. ยิ่งใหญ่เสมือนพระพุทธเจ้าเสด็จจากดาวดึงส์ - เดลินิวส์",
+      "summary": "เสน่ห์แห่งศรัทธา! อุทัยธานีชวนเที่ยว “ตักบาตรเทโว” 26–27 ต.ค. ยิ่งใหญ่เสมือนพระพุทธเจ้าเสด็จจากดาวดึงส์ เดลินิวส์",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSWxvZW1xd2ctbXhhb1NiRy1qQzZ5NVVoUWVtNDFwbW9jQmxDMjNxNEs2M1N1MUhRRktHbkQwMlJNYWdaN25LRmhGN25WM1RScDg4?oc=5",
+      "agency": "เดลินิวส์",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_a333bb4716de1d46fc891eb9",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "ททท. เปิดฉาก “เนรมิตอุทัยธานี” ชูแนวคิด “THE FIRST GLOW: อรุณ ณ อุทัย” เนรมิต 10 จุดแสงสี ริมแม่น้ำสะแกกรัง ขับเคลื่อน Night Economy กระตุ้นท่องเที่ยวส่งท้ายปี | สวพ.FM91 - LINE TODAY",
+      "summary": "ททท. เปิดฉาก “เนรมิตอุทัยธานี” ชูแนวคิด “THE FIRST GLOW: อรุณ ณ อุทัย” เนรมิต 10 จุดแสงสี ริมแม่น้ำสะแกกรัง ขับเคลื่อน Night Economy กระตุ้นท่องเที่ยวส่งท้ายปี | สวพ.FM91 LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBickNGbjNQR1Qyb2Q5M2VVcVhBanhNamh0WEg4enpRV2RBWmx6aVpBSFoxS1phLXM1TktnWnVaQ2JmNG9GU2hCY3BZM0VBWlU2Vks0VVVn?oc=5",
+      "agency": "LINE TODAY",
+      "published_at": "2026-11-28T08:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_9951e17b9474f3891ce0bdb8",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "\"เนรมิตอุทัยธานี\" แสง สี เสียง สุดอลังการ ภายใต้แนวคิด \"THE FIRST GLOW อรุณ ณ อุทัย\" ชวนสัมผัสแสงแรกแห่งสะแกกรัง 10 จุดทั่วเมือง - www.topnews.co.th",
+      "summary": "\"เนรมิตอุทัยธานี\" แสง สี เสียง สุดอลังการ ภายใต้แนวคิด \"THE FIRST GLOW อรุณ ณ อุทัย\" ชวนสัมผัสแสงแรกแห่งสะแกกรัง 10 จุดทั่วเมือง www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DQWs0SmFkVjF4VnRyS2ZtRmRQR0ZOMDY2S0M0RlowSFN4dXFUZTBWaXRPWHFROC00eHpFT1BtRFFxLUs3SWxSV3Z6ZFBxRU0?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-11-27T08:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_0ee6df24090cdb8ba29153d9",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "พิธีวางพวงมาลาเนื่องในวันปิยมหาราช ประจำปี ๒๕๖๙ - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "พิธีวางพวงมาลาเนื่องในวันปิยมหาราช ประจำปี ๒๕๖๙ สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNWE4ZVBDUWw0eWZDV180SXFvSV9pVkgyME4yMTlaTXZhSkx3SUtVdTIweWowLWFCMnF2eFFLc1NlUHhqbF9jMV9yeU5fX2tUREFtSk9SY3lPeVJpSkgtNDI0UklKOXNlaTFicFN6d2JUX0Z0?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-30T17:49:29.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_b1be180adf6a7b3b7049b7b5",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "ทสจ.อุทัยธานี เปิดกิจกรรม “สวัสดีภาคีเมืองเก่า” เดินหน้าสร้างความร่วมมืออนุรักษ์และพัฒนาเมืองเก่าอุทัยธานี - NBT CONNEXT",
+      "summary": "ทสจ.อุทัยธานี เปิดกิจกรรม “สวัสดีภาคีเมืองเก่า” เดินหน้าสร้างความร่วมมืออนุรักษ์และพัฒนาเมืองเก่าอุทัยธานี NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94aEV3Ml94T1JkZl9tRHhObWFRT2k5YmJlN3VzdzFrR0JWall3Z1RJM0otMDNSY2RvS1R4LWpVMlBMNjFpWW5GOG5BSUVKRjBORjZLajFfYm5wbVNGMThKc0VLaGFacGFJZUYwdA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-09-04T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_35dc22f68f5c650bee09af13",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "ชาวอุทัยธานีกว่า 1,600 คน ร่วมวิ่ง “แสงนำใจไทยทั้งชาติ” ครั้งที่ 12 รณรงค์ต้านโรคหลอดเลือดสมอง - banmuang.co.th",
+      "summary": "ชาวอุทัยธานีกว่า 1,600 คน ร่วมวิ่ง “แสงนำใจไทยทั้งชาติ” ครั้งที่ 12 รณรงค์ต้านโรคหลอดเลือดสมอง banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nMXI5ZkE0c09CR1p6TVZWM1RNcWJ1c2o0SWh5c2VILU9yRVBIQ0dwRHBpd1pqdHl0SkROVGw1R2lVdVVSWkFyUmZIcE9RcDFxSXVqLWdSVno?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-11-02T08:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_a564659c0369a404aee62380",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "\"รมว.วัฒนธรรม\" เปิดการแสดงแสง สี เสียง ชุด \"แสงทิพย์จากฟ้า สู่ศรัทธาสะแกกรัง\" ถ่ายทอดเรื่องราววิถีชีวิตของชาวอุทัยธานี เชื่อมโยงพุทธประวัติ ประเพณีตักบาตรเทโว - topnews.co.th",
+      "summary": "\"รมว.วัฒนธรรม\" เปิดการแสดงแสง สี เสียง ชุด \"แสงทิพย์จากฟ้า สู่ศรัทธาสะแกกรัง\" ถ่ายทอดเรื่องราววิถีชีวิตของชาวอุทัยธานี เชื่อมโยงพุทธประวัติ ประเพณีตักบาตรเทโว topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zY3cyNXR2OWNSaTBBbmRWY1EtUUMtZmJNUVJFSU9uNF9fZ3IwRnZMbFZUMVRGUzNaTk9rZ0ZlclZXRDVHeW0yRVppQTdIcms?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-10-27T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_4139409fc9c2b070d3637970",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "จังหวัดอุทัยธานี เปิดกิจกรรม City Run Uthaithani 2026 Season 2 ส่งเสริมสุขภาพและท่องเที่ยวเชิงกีฬา - NBT CONNEXT",
+      "summary": "จังหวัดอุทัยธานี เปิดกิจกรรม City Run Uthaithani 2026 Season 2 ส่งเสริมสุขภาพและท่องเที่ยวเชิงกีฬา NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZmxzMFExaDdOdG5QY3g2UmhQRW5Tdk13ZkVrWllobWtyUHJkUVhUTFVhMFZDcnJZcTJjMDJCMDJwNGNmT3ZRTlVuMTM5RTdHcUhnZ1c1SnhPWXcyMmJHdDhmZkZEUmVteWtJcw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-11-29T08:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_6339b7b8c1d252cb2cf36268",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "การตรวจเยี่ยมสำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดอุทัยธานี ของนายณรงค์ รักร้อย กรรมการการเลือกตั้ง และคณะ ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "การตรวจเยี่ยมสำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดอุทัยธานี ของนายณรงค์ รักร้อย กรรมการการเลือกตั้ง และคณะ ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93OE9LRHdoOXZISE9jT0tsZmVPMXB0aUQxSG5FdHk3YXE2OFJVV2tMSFVmbkZGN0hrejE3eGJ3TllidjVKUktPVlIzQWJqMWd2blBWajdZMjRlWUVMdlpkUVliN0hkYi1NSVcxVEQ0SVk2Q2tNSEE?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-04-18T02:44:04.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_1304c086b713f87d78c80ced",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "สุดยิ่งใหญ่! “ซาบีดา” เปิดงานประเพณีตักบาตรเทโว จ.อุทัยธานี ประจำปี 2569 - banmuang.co.th",
+      "summary": "สุดยิ่งใหญ่! “ซาบีดา” เปิดงานประเพณีตักบาตรเทโว จ.อุทัยธานี ประจำปี 2569 banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SU1BNVWJ0SGZaUldWRUhUMUVWMlJfX2lpUm9xek1EWXJLWlZnWktWcGRoS0czSENtMTBKalJ5WmpOc3hLN1RkNVRvRmQ2Qmlnc3BEbUdSaVU?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-10-27T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_d1b107a7bfceac782a19ccb7",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "ผลการนับคะแนน นายก อบต. (อย่างไมเป็นทางการ) จังหวัดอุทัยธานี จำนวน 45 แห่ง เมื่อวันที่ 11 มกราคม 2569 ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ผลการนับคะแนน นายก อบต. (อย่างไมเป็นทางการ) จังหวัดอุทัยธานี จำนวน 45 แห่ง เมื่อวันที่ 11 มกราคม 2569 ข่าว/กิจกรรม สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QT1JzUjFodVRFUDh6eHVYa1NqOG0xZG0wdkt4Y0RXZ0s1ZUdscmN4S0lmZWN5YjFKeFFNcUF1ekxJUzBudkRJd3UxMVhCLUJNeWNCYjRic3E5QS12SlNsSm1vblJ1ZnR5RlI3SnlxbDNTQkU1?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-04-21T17:37:58.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_f70cc4ff26087cb1af7f7933",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "จังหวัดอุทัยธานี เปิดงานเทศกาลทุเรียนห้วยคต ครั้งที่ 2 ประจำปี 2569 เชิญชวนสัมผัสความอร่อยของทุเรียนอุทัยธานี - NBT CONNEXT",
+      "summary": "จังหวัดอุทัยธานี เปิดงานเทศกาลทุเรียนห้วยคต ครั้งที่ 2 ประจำปี 2569 เชิญชวนสัมผัสความอร่อยของทุเรียนอุทัยธานี NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCbE1QVm9wM2poRjBKNURwajJnV2I0WE1vUjV5M2FpTy1LYmY4YVBqX1J4Q19aa3d4Z0NGMWlDd3BUaDRDMERTekFUU1I0NGhUNGQ2ejRBUzYxcFljelo2UE5qR1EwOW5saDZXcw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-07-17T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_a09c36478f0fefd6308a6458",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "คณะสงฆ์จังหวัดอุทัยธานี ร่วมภาครัฐ มอบบ้านสังฆประชานุเคราะห์ สร้างโอกาสและคุณภาพชีวิตที่ดีแก่ผู้ยากไร้ - NBT CONNEXT",
+      "summary": "คณะสงฆ์จังหวัดอุทัยธานี ร่วมภาครัฐ มอบบ้านสังฆประชานุเคราะห์ สร้างโอกาสและคุณภาพชีวิตที่ดีแก่ผู้ยากไร้ NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rZExJRWFJdVVfZjZLMHFEMTBaRzUzM0FyMk8wdWZaVnZGWVRVTFZnXzRNTzFzZWt5N05oWThVby12SWFoaGFnM1J4amJHcGllWTh6SmNKREVOTlNyNmdVb1hLWmlGbnpTMEMzZA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-08-05T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_ce42a0af9fe25a4158659d0b",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "วธ.เดินหน้าโครงการพลังบวรในมิติศาสนา ขับเคลื่อนสังคมคุณธรรม เปิด \"มหกรรมสีสันแห่งศรัทธา\" ระดับภาคกลาง เชื่อมหลักธรรมทางศาสนา หลักปรัชญาของเศรษฐกิจพอเพียง วิถีวัฒนธรรมไทย จังหวัดอุทัยธานี - topnews.co.th",
+      "summary": "วธ.เดินหน้าโครงการพลังบวรในมิติศาสนา ขับเคลื่อนสังคมคุณธรรม เปิด \"มหกรรมสีสันแห่งศรัทธา\" ระดับภาคกลาง เชื่อมหลักธรรมทางศาสนา หลักปรัชญาของเศรษฐกิจพอเพียง วิถีวัฒนธรรมไทย จังหวัดอุทัยธานี topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mbXQ5TFBvWlFqYXFsemRUMFRRQmZjc0V3c1lpXzZDTXozdlVIUU5Zc1FRdUl5cHNSd0dJSHFtQkZsa2NvX3ptSXZXemJEOFU?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-10-27T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    },
+    {
+      "id": "uthaithani_news_e75ec5086f576dcc01b89916",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "สภาสังคมสงเคราะห์แห่งประเทศไทย ในพระบรมราชูปถัมภ์ ร่วมจังหวัดอุทัยธานี จัดกิจกรรมโครงการน้ำพระทัยพระราชทาน “วันแม่แห่งชาติ ส่วนภูมิภาค 76 จังหวัด” ประจำปี 2569 - NBT CONNEXT",
+      "summary": "สภาสังคมสงเคราะห์แห่งประเทศไทย ในพระบรมราชูปถัมภ์ ร่วมจังหวัดอุทัยธานี จัดกิจกรรมโครงการน้ำพระทัยพระราชทาน “วันแม่แห่งชาติ ส่วนภูมิภาค 76 จังหวัด” ประจำปี 2569 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MY2psdzB0cU5IR1A1aHk4SjNuYzZFNE1Mal8wYk1nSlAtMHVLYUtNb2RaZDh3RUN2WjZ1UTd5TElHR0xwbTBXUnBKWlRwLWVOVGZVSUsyRzlmQjhfZDQ4RHh0LUpYdC1CN3hFdQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-08-25T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-28T15:58:13.573Z"
+    }
+  ]
+}
