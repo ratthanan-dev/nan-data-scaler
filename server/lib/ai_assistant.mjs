@@ -1,0 +1,1854 @@
+import { PROVINCES, getProvince, getActiveProvinces } from '../connectors/provinces.mjs';
+import {
+  getHubStats,
+  listProvinces,
+  listDatasets,
+  queryTabularRecords,
+  listEnvironmentReadings,
+  listNews,
+  hybridSearch,
+} from './db.mjs';
+
+// ============================================================
+// Rate Limiting & Short-TTL In-Memory Read Cache
+// ============================================================
+
+const rateBuckets = new Map();
+
+/**
+ * Simple sliding-window per-client rate limiter to protect the single Cloud Run instance.
+ */
+export function checkAskRateLimit(clientKey, { max = 20, windowMs = 60_000 } = {}) {
+  const key = String(clientKey || 'unknown').slice(0, 128);
+  const now = Date.now();
+  const cutoff = now - windowMs;
+
+  if (rateBuckets.size > 500) {
+    for (const [k, arr] of rateBuckets.entries()) {
+      const fresh = arr.filter((t) => t > cutoff);
+      if (fresh.length === 0) rateBuckets.delete(k);
+      else rateBuckets.set(k, fresh);
+    }
+  }
+
+  const prev = (rateBuckets.get(key) || []).filter((t) => t > cutoff);
+  if (prev.length >= max) {
+    const oldest = prev[0];
+    const retryAfterSec = Math.max(1, Math.ceil((oldest + windowMs - now) / 1000));
+    rateBuckets.set(key, prev);
+    return { allowed: false, retryAfterSec };
+  }
+
+  prev.push(now);
+  rateBuckets.set(key, prev);
+  return { allowed: true, retryAfterSec: 0 };
+}
+
+const CACHE_TTL_MS = 60_000;
+const statsCache = new Map();
+const envCache = new Map();
+let provincesCache = { expiresAt: 0, value: null };
+
+async function getCachedStats(province) {
+  const now = Date.now();
+  const hit = statsCache.get(province);
+  if (hit && hit.expiresAt > now) return hit.value;
+  const value = await getHubStats(province);
+  statsCache.set(province, { expiresAt: now + CACHE_TTL_MS, value });
+  return value;
+}
+
+async function getCachedEnv(province) {
+  const now = Date.now();
+  const hit = envCache.get(province);
+  if (hit && hit.expiresAt > now) return hit.value;
+  const value = await listEnvironmentReadings({ province, metricType: 'all' });
+  envCache.set(province, { expiresAt: now + CACHE_TTL_MS, value });
+  return value;
+}
+
+async function getCachedProvinces() {
+  const now = Date.now();
+  if (provincesCache.value && provincesCache.expiresAt > now) return provincesCache.value;
+  const value = await listProvinces();
+  provincesCache = { expiresAt: now + CACHE_TTL_MS, value };
+  return value;
+}
+
+// ============================================================
+// Province Scope Resolution
+// ============================================================
+
+const ACTIVE_PROVINCE_MATCHERS = [
+  {
+    slug: 'bangkok',
+    patterns: [/กรุงเทพมหานคร/, /กรุงเทพฯ/, /กรุงเทพ/, /กทม\.?/, /\bbangkok\b/i, /\bbkk\b/i],
+    removeTerms: ['กรุงเทพมหานคร', 'กรุงเทพฯ', 'กรุงเทพ', 'กทม.', 'กทม', 'bangkok', 'bkk'],
+  },
+  {
+    slug: 'chiangmai',
+    patterns: [/เชียงใหม่/, /\bchiang\s*mai\b/i],
+    removeTerms: ['เชียงใหม่', 'chiangmai', 'chiang mai'],
+  },
+  {
+    slug: 'chiangrai',
+    patterns: [/เชียงราย/, /\bchiang\s*rai\b/i],
+    removeTerms: ['เชียงราย', 'chiangrai', 'chiang rai'],
+  },
+  {
+    slug: 'maehongson',
+    patterns: [/แม่ฮ่องสอน/, /\bmae\s*hong\s*son\b/i],
+    removeTerms: ['แม่ฮ่องสอน', 'maehongson', 'mae hong son'],
+  },
+  {
+    slug: 'kamphaengphet',
+    patterns: [/กำแพงเพชร/, /\bkamphaeng\s*phet\b/i],
+    removeTerms: ['กำแพงเพชร', 'kamphaengphet', 'kamphaeng phet'],
+  },
+  {
+    slug: 'nakhonsawan',
+    patterns: [/นครสวรรค์/, /ปากน้ำโพ/, /\bnakhon\s*sawan\b/i],
+    removeTerms: ['นครสวรรค์', 'ปากน้ำโพ', 'nakhonsawan', 'nakhon sawan'],
+  },
+  {
+    slug: 'phitsanulok',
+    patterns: [/พิษณุโลก/, /เขื่อนแควน้อย/, /\bphitsanulok\b/i],
+    removeTerms: ['พิษณุโลก', 'phitsanulok'],
+  },
+  {
+    slug: 'phetchabun',
+    patterns: [/เพชรบูรณ์/, /\bphetchabun\b/i],
+    removeTerms: ['เพชรบูรณ์', 'phetchabun'],
+  },
+  {
+    slug: 'uthaithani',
+    patterns: [/อุทัยธานี/, /\buthai\s*thani\b/i],
+    removeTerms: ['อุทัยธานี', 'uthaithani', 'uthai thani'],
+  },
+  {
+    slug: 'uttaradit',
+    patterns: [/อุตรดิตถ์/, /เขื่อนสิริกิติ์/, /\buttaradit\b/i],
+    removeTerms: ['อุตรดิตถ์', 'uttaradit'],
+  },
+  {
+    slug: 'sukhothai',
+    patterns: [/สุโขทัย/, /\bsukhothai\b/i],
+    removeTerms: ['สุโขทัย', 'sukhothai'],
+  },
+  {
+    slug: 'lampang',
+    patterns: [/ลำปาง/, /\blampang\b/i],
+    removeTerms: ['ลำปาง', 'lampang'],
+  },
+  {
+    slug: 'lamphun',
+    patterns: [/ลำพูน/, /\blamphun\b/i],
+    removeTerms: ['ลำพูน', 'lamphun'],
+  },
+  {
+    slug: 'phichit',
+    patterns: [/พิจิตร/, /\bphichit\b/i],
+    removeTerms: ['พิจิตร', 'phichit'],
+  },
+  {
+    slug: 'phayao',
+    patterns: [/พะเยา/, /\bphayao\b/i],
+    removeTerms: ['พะเยา', 'phayao'],
+  },
+  {
+    slug: 'nan',
+    patterns: [/จังหวัดน่าน/, /จ\.น่าน/, /เมืองน่าน/, /น่าน(?!น้ำ|ฟ้า)/, /\bnan\b/i],
+    removeTerms: ['จังหวัดน่าน', 'จ.น่าน', 'เมืองน่าน', 'น่าน', 'nan'],
+  },
+  {
+    slug: 'phrae',
+    patterns: [
+      /จังหวัดแพร่/,
+      /จ\.แพร่/,
+      /เมืองแพร่/,
+      /(?<!เผย|การ|ที่|มี|จะ|ให้|ถูก|ออก)แพร่(?!ระบาด|กระจาย|หลาย|ภาพ|เชื้อ|พันธุ์|สะพัด|ข่าว|ออก)/,
+      /\bphrae\b/i,
+    ],
+    removeTerms: ['จังหวัดแพร่', 'จ.แพร่', 'เมืองแพร่', 'แพร่', 'phrae'],
+  },
+  {
+    slug: 'tak',
+    patterns: [
+      /จังหวัดตาก/,
+      /จ\.ตาก/,
+      /เมืองตาก/,
+      /แม่สอด/,
+      /เขื่อนภูมิพล/,
+      /(?<!กระ|ไป|โดน|ถูก)ตาก(?!ผ้า|แดด|แห้ง|ลม|อากาศ|น้ำค้าง)/,
+      /\btak\b/i,
+    ],
+    removeTerms: ['จังหวัดตาก', 'จ.ตาก', 'เมืองตาก', 'ตาก', 'tak'],
+  },
+];
+
+const UNLAUNCHED_ALIASES = [
+  { slug: 'khonkaen', label: 'ขอนแก่น', patterns: [/ขอนแก่น/, /\bkhon\s*kaen\b/i] },
+  { slug: 'nakhonratchasima', label: 'นครราชสีมา', patterns: [/นครราชสีมา/, /โคราช/, /\bkorat\b/i, /\bnakhon\s*ratchasima\b/i] },
+  { slug: 'chonburi', label: 'ชลบุรี', patterns: [/ชลบุรี/, /พัทยา/, /\bchonburi\b/i] },
+  { slug: 'phuket', label: 'ภูเก็ต', patterns: [/ภูเก็ต/, /\bphuket\b/i] },
+  { slug: 'songkhla', label: 'สงขลา', patterns: [/สงขลา/, /หาดใหญ่/, /\bsongkhla\b/i] },
+];
+
+const ACTIVE_SLUGS = new Set(getActiveProvinces().map((p) => p.slug));
+
+const CROSS_PROVINCE_RE =
+  /ภาคเหนือ|ทุกจังหวัด|ทั้งประเทศ|18\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
+const BANGKOK_TOPIC_RE = /traffy|fondue|ทราฟฟี่|ฟองดูว์|50\s*เขต/i;
+
+export function formatProvinceLabel(slug) {
+  if (!slug || slug === 'all') return `ไทย (${ACTIVE_SLUGS.size} จังหวัด)`;
+  const p = getProvince(slug);
+  if (!p) return slug;
+  return p.slug === 'bangkok' ? p.name_th : `จังหวัด${p.name_th}`;
+}
+
+export function formatProvinceShort(slug) {
+  if (!slug || slug === 'all') return 'ทั้งประเทศ';
+  if (slug === 'bangkok') return 'กทม.';
+  const p = PROVINCES.find((x) => x.slug === slug);
+  return p ? `จ.${p.name_th}` : slug;
+}
+
+export function resolveProvinceScope(message, requestedProvince = 'all') {
+  const text = String(message || '').trim();
+  const reqSlug = String(requestedProvince || 'all').trim().toLowerCase();
+  const safeReq = reqSlug !== 'all' && ACTIVE_SLUGS.has(reqSlug) ? reqSlug : 'all';
+
+  const matchedActive = [];
+  for (const m of ACTIVE_PROVINCE_MATCHERS) {
+    if (m.patterns.some((re) => re.test(text))) {
+      matchedActive.push(m.slug);
+    }
+  }
+
+  let unlaunchedProvince = null;
+  if (matchedActive.length === 0) {
+    for (const u of UNLAUNCHED_ALIASES) {
+      if (u.patterns.some((re) => re.test(text))) {
+        unlaunchedProvince = { slug: u.slug, name_th: u.label };
+        break;
+      }
+    }
+    if (!unlaunchedProvince) {
+      for (const p of PROVINCES.filter((x) => !x.is_active)) {
+        if (text.includes(p.name_th) || new RegExp(`\\b${p.name_en}\\b`, 'i').test(text)) {
+          unlaunchedProvince = { slug: p.slug, name_th: p.name_th };
+          break;
+        }
+      }
+    }
+  }
+
+  let effectiveProvince = safeReq;
+  let explicitProvince = null;
+
+  if (matchedActive.length === 1) {
+    explicitProvince = matchedActive[0];
+    effectiveProvince = matchedActive[0];
+  } else if (matchedActive.length > 1) {
+    effectiveProvince = 'all';
+  } else if (CROSS_PROVINCE_RE.test(text)) {
+    effectiveProvince = 'all';
+  } else if (BANGKOK_TOPIC_RE.test(text)) {
+    explicitProvince = 'bangkok';
+    effectiveProvince = 'bangkok';
+  }
+
+  // If the user explicitly asks to compare provinces while mentioning a single province ("เทียบกับจังหวัดอื่น")
+  if (matchedActive.length === 1 && /เปรียบเทียบ|เทียบกับ|จังหวัดอื่น|ทุกจังหวัด|ทั้งประเทศ/.test(text)) {
+    effectiveProvince = 'all';
+  }
+
+  return {
+    effectiveProvince,
+    explicitProvince,
+    matchedActive,
+    unlaunchedProvince,
+    provinceLabel: formatProvinceLabel(effectiveProvince),
+  };
+}
+
+// ============================================================
+// Intent Classification & Search Term Extraction
+// ============================================================
+
+const INTENT_RULES = [
+  ['air_quality', /pm\s*2\.?5|ฝุ่น|หมอกควัน|aqi|คุณภาพอากาศ|มลพิษ/i],
+  ['hotspot', /ไฟป่า|จุดความร้อน|hotspot|เผาป่า|การเผา|จุดเผา|firms|ดาวเทียม/i],
+  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|\bdam\b/i],
+  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ลุ่มน้ำ|water.?level/i],
+  ['rainfall', /น้ำฝน|ปริมาณฝน|ฝนตก|ฝนสะสม|พายุ|\brain/i],
+  ['weather', /อุณหภูมิ|สภาพอากาศ|อากาศวันนี้|(?<!ความ)ร้อน|หนาว|อากาศเย็น|ความชื้น|พยากรณ์|weather|temp/i],
+  ['traffy', /traffy|fondue|ทราฟฟี่|ฟองดูว์|ร้องเรียน|แจ้งปัญหา|ทางเท้า|ไฟเสีย|เสาไฟฟ้า|ป้ายโฆษณา|หลุมบ่อ|ท่อระบาย|ปัญหาเมือง/i],
+  ['districts', /กี่อำเภอ|รายชื่ออำเภอ|อำเภอ.*อะไร|อำเภอ.*บ้าง|กี่เขต|50\s*เขต|รายชื่อเขต|เขต.*กทม|เขต.*กรุงเทพ|district/i],
+  ['news', /ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|news/i],
+  ['stats_overview', /สรุป|ภาพรวม|สถานการณ์|มีข้อมูลอะไร|มีกี่จังหวัด|กี่ชุดข้อมูล|ครอบคลุม|ช่วยอะไรได้|ทำอะไรได้|สวัสดี|หวัดดี|^hi$|^hello$/i],
+  [
+    'finance',
+    /งบประมาณ|งบการเงิน|งบดุล|งบลงทุน|งบโครงการ|งบจังหวัด|งบท้องถิ่น|งบรายจ่าย|งบกลาง|งบอุดหนุน|(?:เช็ค|ตรวจ|ตรวจสอบ|ดู|ขอ|หา|สรุป)งบ|งบ(?:ของ|ใน|ที่|น่า|ผิด)|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|e-?gp|รายรับ|รายจ่าย|ค่าใช้จ่าย|หนี้สิน|หนี้สาธารณะ|ภาษี|เงินอุดหนุน|เงินสะสม|ทุจริต|คอร์รัปชั[น่]|โกง|น่าสงสัย|ความโปร่งใส|ตรวจสอบบัญชี|สตง\.?|ป\.?ป\.?ช\.?|(?:งบ|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|โครงการ|สัญญา|รายจ่าย).{0,12}ผิดปกติ|ผิดปกติ.{0,12}(?:งบ|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|โครงการ|สัญญา|รายจ่าย)/i,
+  ],
+  [
+    'datasets',
+    /ชุดข้อมูล|dataset|ตาราง|csv|xlsx|excel|สถิติ|ข้อมูลเปิด|ค้นหา|หาข้อมูล|เกษตร|ข้าว|ข้าวโพด|ยาง|ลำไย|ลิ้นจี่|กาแฟ|ขยะ|สาธารณสุข|โรงพยาบาล|รพ\.|โรงเรียน|การศึกษา|ท่องเที่ยว|ประชากร|งบประมาณ|งบการเงิน|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|รายรับ|รายจ่าย|ภาษี|จราจร|อุบัติเหตุ|เศรษฐกิจ|รายได้|ปศุสัตว์|ประมง|ป่าไม้|พลังงาน|น้ำประปา|ไฟฟ้า/i,
+  ],
+];
+
+export function detectIntents(message) {
+  const intents = detectIntentsRaw(message);
+  if (intents.includes('finance') && !intents.includes('datasets')) intents.push('datasets');
+  return intents;
+}
+
+function detectIntentsRaw(message) {
+  const text = String(message || '').trim();
+  const matched = [];
+  for (const [intent, re] of INTENT_RULES) {
+    if (re.test(text)) matched.push(intent);
+  }
+
+  if (matched.length === 0) {
+    return ['datasets'];
+  }
+
+  const hasSpecific = matched.some((m) => m !== 'stats_overview');
+  const explicitHubOverview = /ภาพรวม|มีข้อมูลอะไร|มีกี่จังหวัด|กี่ชุดข้อมูล|ครอบคลุม|ช่วยอะไรได้|ทำอะไรได้/.test(text);
+  const filtered = hasSpecific && !explicitHubOverview ? matched.filter((m) => m !== 'stats_overview') : matched;
+
+  if (
+    filtered.length === 1 &&
+    filtered[0] === 'stats_overview' &&
+    /วันนี้|สถานการณ์|สรุป|ภาพรวม/.test(text)
+  ) {
+    return ['stats_overview', 'air_quality', 'hotspot', 'dam_storage', 'news'];
+  }
+
+  return filtered;
+}
+
+const FALLBACK_TOPIC_KEYWORDS = [
+  'งบการเงิน',
+  'จัดซื้อจัดจ้าง',
+  'การคลัง',
+  'การเงิน',
+  'รายจ่าย',
+  'รายได้',
+  'ภาษี',
+  'ข้าวโพด',
+  'ข้าว',
+  'ขยะ',
+  'โรงพยาบาล',
+  'โรงเรียน',
+  'ท่องเที่ยว',
+  'ประชากร',
+  'งบประมาณ',
+  'เกษตร',
+  'สาธารณสุข',
+  'น้ำท่วม',
+  'ไฟป่า',
+  'ถนน',
+  'ทางเท้า',
+  'ป้าย',
+  'เสาไฟฟ้า',
+  'จราจร',
+  'อุบัติเหตุ',
+  'ประมง',
+  'ปศุสัตว์',
+  'การศึกษา',
+  'เศรษฐกิจ',
+  'พลังงาน',
+  'อำเภอ',
+  'เขต',
+];
+
+const FILLER_PHRASES = [
+  'น่าสงสัย',
+  'ผิดปกติ',
+  'ตรวจสอบ',
+  'เช็คดู',
+  'เช็ค',
+  'ปริมาณการผลิต',
+  'หาชุดข้อมูล',
+  'สรุปให้หน่อย',
+  'ช่วยสรุป',
+  'บอกหน่อย',
+  'ดูข้อมูล',
+  'หาข้อมูล',
+  'หน่อยครับ',
+  'หน่อยค่ะ',
+  'มีอะไรบ้าง',
+  'เป็นอย่างไร',
+  'เป็นยังไง',
+  'ได้ไหม',
+  'ชุดข้อมูล',
+  'เกี่ยวกับ',
+  'เท่าไหร่',
+  'เท่าไร',
+  'ข้อมูล',
+  'ค้นหา',
+  'จังหวัด',
+  'วันนี้',
+  'ตอนนี้',
+  'ล่าสุด',
+  'เรื่อง',
+  'หน่อย',
+  'ช่วย',
+  'ครับ',
+  'ค่ะ',
+  'คะ',
+  'มั้ย',
+  'ไหม',
+  'นะ',
+  'ขอ',
+  'ของ',
+  'จ.',
+  'ใน',
+  'ที่',
+];
+
+const FINANCE_AUDIT_RE =
+  /น่าสงสัย|ผิดปกติ|ทุจริต|คอร์รัปชั[น่]|โกง|ส่อทุจริต|โปร่งใส|ตรวจสอบบัญชี|เช็คงบ|ตรวจสอบงบ|ตรวจงบ|จัดซื้อ|จัดจ้าง|e-?gp|สตง\.?|ป\.?ป\.?ช\.?/i;
+
+const FINANCE_CORE_RE =
+  /งบประมาณ|งบรายจ่าย|งบการเงิน|งบดุล|งบลงทุน|งบอุดหนุน|รายรับ|รายจ่าย|รายได้|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|ภาษี|เงินฝาก|สินเชื่อ|เงินอุดหนุน|ค่าใช้จ่าย|หนี้สิน/;
+
+const BUDGET_STRONG_RE =
+  /งบประมาณ|งบรายจ่าย|งบการเงิน|งบดุล|งบลงทุน|งบอุดหนุน|การคลัง|จัดซื้อ|จัดจ้าง|รายรับรายจ่าย/;
+
+const FINANCE_SUBTOPICS = [
+  'ท่องเที่ยว',
+  'OTOP',
+  'ไฟป่า',
+  'หมอกควัน',
+  'อุทกภัย',
+  'น้ำท่วม',
+  'พลังงาน',
+  'อบจ',
+  'การศึกษา',
+  'สาธารณสุข',
+  'เกษตร',
+];
+
+function stripFiscalYear(text) {
+  return String(text || '').replace(/ประจำปีงบประมาณ|ปีงบประมาณ/g, ' ');
+}
+
+export function isFinanceAuditQuery(message) {
+  return FINANCE_AUDIT_RE.test(String(message || ''));
+}
+
+export function pickFinanceTerms(message) {
+  const text = String(message || '');
+  const terms = ['งบประมาณ'];
+  const push = (t) => {
+    if (!terms.includes(t)) terms.push(t);
+  };
+  const map = [
+    [/การเงิน|งบการเงิน|งบดุล|สินเชื่อ|เงินฝาก|หนี้/, 'การเงิน'],
+    [/การคลัง|ภาษี|เงินสะสม/, 'การคลัง'],
+    [/จัดซื้อ|จัดจ้าง|e-?gp/i, 'จัดซื้อ'],
+    [/รายจ่าย|ค่าใช้จ่าย|งบรายจ่าย/, 'รายจ่าย'],
+    [/รายได้|รายรับ|otop/i, 'รายได้'],
+  ];
+  for (const [re, term] of map) {
+    if (re.test(text)) push(term);
+  }
+  if (terms.length < 3) {
+    push('รายจ่าย');
+    push('รายได้');
+  }
+  return terms.slice(0, 4);
+}
+
+export function scoreFinanceDataset(dataset, message = '') {
+  const cleanTitle = stripFiscalYear(dataset?.title);
+  const cleanDesc = stripFiscalYear(dataset?.description);
+  const tagsText = Array.isArray(dataset?.tags) ? dataset.tags.join(' ') : '';
+
+  let score = 0;
+  if (BUDGET_STRONG_RE.test(cleanTitle)) score += 18;
+  else if (FINANCE_CORE_RE.test(cleanTitle)) score += 10;
+
+  if (FINANCE_CORE_RE.test(tagsText)) score += 6;
+  if (FINANCE_CORE_RE.test(cleanDesc)) score += 4;
+
+  if (score === 0) return 0;
+
+  const msgLower = String(message || '').toLowerCase();
+  const titleLower = String(dataset?.title || '').toLowerCase();
+  for (const kw of FINANCE_SUBTOPICS) {
+    const kwLower = kw.toLowerCase();
+    if (msgLower.includes(kwLower) && titleLower.includes(kwLower)) {
+      score += 8;
+    }
+  }
+
+  const asksRevenueOnly = /รายได้|รายรับ|otop/i.test(message) && !/งบ|การคลัง|จัดซื้อ|จัดจ้าง/.test(message);
+  if (!asksRevenueOnly && /งบ|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง/.test(message) && BUDGET_STRONG_RE.test(cleanTitle)) {
+    score += 4;
+  }
+  if (/รายได้|รายรับ|otop/i.test(message) && cleanTitle.includes('รายได้')) {
+    score += 6;
+  }
+  if (/จัดซื้อ|จัดจ้าง/.test(message) && /จัดซื้อ|จัดจ้าง/.test(cleanTitle)) {
+    score += 6;
+  }
+
+  return score;
+}
+
+export function extractSearchQuery(message, matchedSlugs = []) {
+  let cleaned = String(message || '').trim();
+
+  // Identify strongest topic keyword before stripping
+  const fallbackKeyword = FALLBACK_TOPIC_KEYWORDS.find((kw) => cleaned.includes(kw)) || '';
+
+  // Remove matched province aliases
+  for (const slug of matchedSlugs) {
+    const m = ACTIVE_PROVINCE_MATCHERS.find((x) => x.slug === slug);
+    if (!m) continue;
+    for (const term of m.removeTerms) {
+      cleaned = cleaned.replace(new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), ' ');
+    }
+  }
+
+  for (const phrase of FILLER_PHRASES) {
+    cleaned = cleaned.replaceAll(phrase, ' ');
+  }
+
+  cleaned = cleaned
+    .replace(/[?？!.,;:"'()\[\]{}]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  // If the cleaned string is very short or empty, prefer the matched topic keyword
+  if (cleaned.length < 2 && fallbackKeyword) {
+    cleaned = fallbackKeyword;
+  }
+
+  return {
+    query: cleaned || fallbackKeyword || String(message || '').trim().slice(0, 60),
+    fallbackKeyword,
+  };
+}
+
+// ============================================================
+// Formatting Helpers
+// ============================================================
+
+function formatThaiTime(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '';
+  try {
+    return d.toLocaleString('th-TH', {
+      dateStyle: 'medium',
+      timeStyle: 'short',
+      timeZone: 'Asia/Bangkok',
+    });
+  } catch {
+    return iso;
+  }
+}
+
+function fmtNum(val, digits = 0) {
+  if (val === null || val === undefined || val === '' || Number.isNaN(Number(val))) return '—';
+  const num = Number(val);
+  return num.toLocaleString('th-TH', {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
+  });
+}
+
+function sortByPrimaryDesc(rows) {
+  return [...rows].sort((a, b) => (Number(b.primary_value) || -Infinity) - (Number(a.primary_value) || -Infinity));
+}
+
+function topDistinctByProvince(rows, limit = 5) {
+  const seen = new Set();
+  const out = [];
+  for (const r of rows) {
+    if (!seen.has(r.province_slug)) {
+      seen.add(r.province_slug);
+      out.push(r);
+      if (out.length >= limit) break;
+    }
+  }
+  return out;
+}
+
+function latestObserved(rows) {
+  let latest = null;
+  let latestTs = 0;
+  for (const r of rows) {
+    if (!r.observed_at) continue;
+    const ts = new Date(r.observed_at).getTime();
+    if (!Number.isNaN(ts) && ts > latestTs) {
+      latestTs = ts;
+      latest = r.observed_at;
+    }
+  }
+  return latest;
+}
+
+function pickTraffyFilter(message) {
+  const topicWords = ['ทางเท้า', 'ถนน', 'เสาไฟฟ้า', 'ไฟเสีย', 'ป้ายโฆษณา', 'ป้าย', 'ขยะ', 'ท่อระบาย', 'น้ำท่วม', 'ต้นไม้', 'หลุมบ่อ', 'เสียงดัง', 'จราจร', 'แสงสว่าง', 'สะพาน', 'คลอง'];
+  return topicWords.find((w) => message.includes(w)) || '';
+}
+
+function pickNewsFilter(message) {
+  const cleaned = String(message || '')
+    .replace(/ข่าวสาร|ข่าวประกาศ|ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|ล่าสุด|วันนี้|ของ|ใน|ที่|จังหวัด|จ\.|กทม\.?|กรุงเทพมหานคร|กรุงเทพฯ|กรุงเทพ|ครับ|ค่ะ|หน่อย|มีอะไรบ้าง/g, ' ')
+    .replace(/[?？!]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return cleaned.length >= 2 && cleaned.length <= 40 ? cleaned : '';
+}
+
+function summarizeRecord(recordData) {
+  if (!recordData || typeof recordData !== 'object') return '';
+  const entries = Object.entries(recordData)
+    .filter(([, v]) => v !== null && v !== undefined && String(v).trim() !== '')
+    .slice(0, 6)
+    .map(([k, v]) => `${k}: ${String(v).slice(0, 60)}`);
+  return entries.join(' · ');
+}
+
+// ============================================================
+// Grounded Context Retrieval
+// ============================================================
+
+async function retrieveContext(message, scope, intents) {
+  const { effectiveProvince, matchedActive } = scope;
+  const needEnv = intents.some((i) =>
+    ['air_quality', 'hotspot', 'dam_storage', 'water_level', 'rainfall', 'weather', 'stats_overview'].includes(i)
+  );
+  const needTraffy = intents.includes('traffy');
+  const needDistricts = intents.includes('districts');
+  const needNews = intents.includes('news') || intents.includes('stats_overview');
+  const needFinance = intents.includes('finance');
+  const needDatasets = intents.includes('datasets') || (!needEnv && !needTraffy && !needDistricts && !needNews);
+
+  const { query: searchQuery, fallbackKeyword } = extractSearchQuery(message, matchedActive);
+  const traffyFilter = needTraffy ? pickTraffyFilter(message) : '';
+  const newsFilter = needNews && !intents.includes('stats_overview') ? pickNewsFilter(message) : '';
+
+  const ctx = {
+    stats: null,
+    provinces: [],
+    env: {
+      air: [],
+      airTopDistinct: [],
+      hotspots: [],
+      totalHotspots: 0,
+      dams: [],
+      water: [],
+      rain: [],
+      weather: [],
+      rawCount: 0,
+    },
+    traffy: {
+      rows: [],
+      total: 0,
+      filteredBy: '',
+      byCategory: {},
+      byStatus: {},
+    },
+    districts: {
+      datasetId: '',
+      rows: [],
+      total: 0,
+    },
+    news: [],
+    search: {
+      query: searchQuery,
+      finance: needFinance,
+      isAudit: needFinance && isFinanceAuditQuery(message),
+      isCategoryFallback: false,
+      fallbackKeyword,
+      datasets: [],
+      tabular_records: [],
+      news: [],
+    },
+  };
+
+  const tasks = [
+    getCachedStats(effectiveProvince)
+      .then((s) => {
+        ctx.stats = s;
+      })
+      .catch(() => {}),
+    getCachedProvinces()
+      .then((p) => {
+        ctx.provinces = p;
+      })
+      .catch(() => {}),
+  ];
+
+  if (needEnv) {
+    tasks.push(
+      getCachedEnv(effectiveProvince)
+        .then((rows) => {
+          ctx.env.rawCount = rows.length;
+          const airRows = sortByPrimaryDesc(
+            rows.filter((r) => r.metric_type === 'air_quality' || r.metric_type === 'air_quality_model')
+          );
+          ctx.env.air = airRows;
+          ctx.env.airTopDistinct =
+            effectiveProvince === 'all' ? topDistinctByProvince(airRows, 6) : airRows.slice(0, 6);
+
+          const hsRows = sortByPrimaryDesc(rows.filter((r) => r.metric_type === 'hotspot'));
+          ctx.env.hotspots = hsRows;
+          ctx.env.totalHotspots = hsRows.reduce((sum, r) => sum + (Number(r.primary_value) || 0), 0);
+
+          ctx.env.dams = sortByPrimaryDesc(rows.filter((r) => r.metric_type === 'dam_storage'));
+          ctx.env.water = sortByPrimaryDesc(rows.filter((r) => r.metric_type === 'water_level'));
+          ctx.env.rain = sortByPrimaryDesc(rows.filter((r) => r.metric_type === 'rainfall'));
+          ctx.env.weather = [...rows.filter((r) => r.metric_type === 'weather')].sort(
+            (a, b) => (Number(a.primary_value) || 999) - (Number(b.primary_value) || 999)
+          );
+        })
+        .catch(() => {})
+    );
+  }
+
+  if (needTraffy) {
+    tasks.push(
+      (async () => {
+        let res = await queryTabularRecords({
+          datasetId: 'bangkok:traffy:live_reports',
+          q: traffyFilter,
+          limit: 20,
+        });
+        let usedFilter = traffyFilter;
+        if (res.items.length === 0 && traffyFilter) {
+          res = await queryTabularRecords({
+            datasetId: 'bangkok:traffy:live_reports',
+            q: '',
+            limit: 20,
+          });
+          usedFilter = '';
+        }
+        const byCategory = {};
+        const byStatus = {};
+        for (const row of res.items) {
+          const cat = String(row.record_data?.['ประเภท'] || 'ไม่ระบุ');
+          const st = String(row.record_data?.['สถานะ'] || 'ไม่ระบุ');
+          byCategory[cat] = (byCategory[cat] || 0) + 1;
+          byStatus[st] = (byStatus[st] || 0) + 1;
+        }
+        ctx.traffy = {
+          rows: res.items,
+          total: res.total,
+          filteredBy: usedFilter,
+          byCategory,
+          byStatus,
+        };
+      })().catch(() => {})
+    );
+  }
+
+  if (needDistricts) {
+    const dsId =
+      effectiveProvince === 'bangkok'
+        ? 'bangkok:ref:dopa_districts_50'
+        : effectiveProvince === 'nan'
+          ? 'nan:ref:dopa_districts_55'
+          : '';
+    if (dsId) {
+      tasks.push(
+        queryTabularRecords({ datasetId: dsId, q: '', limit: dsId.includes('bangkok') ? 50 : 20 })
+          .then((res) => {
+            ctx.districts = { datasetId: dsId, rows: res.items, total: res.total };
+          })
+          .catch(() => {})
+      );
+    }
+  }
+
+  if (needNews) {
+    tasks.push(
+      (async () => {
+        let items = await listNews({ province: effectiveProvince, q: newsFilter, limit: 8 });
+        if (items.length === 0 && newsFilter) {
+          items = await listNews({ province: effectiveProvince, q: '', limit: 8 });
+        }
+        ctx.news = items;
+      })().catch(() => {})
+    );
+  }
+
+  if (needDatasets) {
+    tasks.push(
+      (async () => {
+        if (needFinance) {
+          const financeTerms = pickFinanceTerms(message);
+          const isAudit = isFinanceAuditQuery(message);
+          const [lists, tabRes] = await Promise.all([
+            Promise.all(
+              financeTerms.map((term) =>
+                listDatasets({ province: effectiveProvince, q: term, limit: 12 }).catch(() => ({ items: [] }))
+              )
+            ),
+            hybridSearch({ q: financeTerms[0], province: effectiveProvince, type: 'tabular', limit: 5 }).catch(() => ({})),
+          ]);
+          const seenIds = new Set();
+          const scored = [];
+          for (const list of lists) {
+            for (const d of list.items || []) {
+              if (!d?.id || seenIds.has(d.id)) continue;
+              seenIds.add(d.id);
+              const score = scoreFinanceDataset(d, message);
+              if (score > 0) {
+                scored.push({ d, score });
+              }
+            }
+          }
+          scored.sort((a, b) => {
+            if (b.score !== a.score) return b.score - a.score;
+            const tA = new Date(a.d.source_modified_at || a.d.updated_at || 0).getTime() || 0;
+            const tB = new Date(b.d.source_modified_at || b.d.updated_at || 0).getTime() || 0;
+            return tB - tA;
+          });
+          let datasets = scored.slice(0, 6).map((x) => x.d);
+          let isCategoryFallback = false;
+
+          if (datasets.length === 0 && effectiveProvince !== 'all') {
+            const econ = await listDatasets({ province: effectiveProvince, category: 'economy', limit: 6 }).catch(() => ({ items: [] }));
+            if ((econ.items || []).length > 0) {
+              datasets = econ.items.slice(0, 6);
+              isCategoryFallback = true;
+            }
+          }
+
+          const tabular = (tabRes.tabular_records || []).filter((r) =>
+            FINANCE_CORE_RE.test(stripFiscalYear(`${r.row_text || ''} ${JSON.stringify(r.record_data || {})}`))
+          );
+
+          ctx.search = {
+            query: financeTerms.join(' / '),
+            finance: true,
+            isAudit,
+            isCategoryFallback,
+            fallbackKeyword,
+            datasets,
+            tabular_records: tabular,
+            news: [],
+          };
+          return;
+        }
+
+        const res = await hybridSearch({
+          q: searchQuery,
+          province: effectiveProvince,
+          type: 'all',
+          limit: 8,
+        });
+        let datasets = res.datasets || [];
+        let tabular = res.tabular_records || [];
+        if (datasets.length > 0 && (searchQuery || fallbackKeyword)) {
+          const kw = (fallbackKeyword || searchQuery).toLowerCase();
+          const matched = datasets.filter((d) => {
+            const hay = `${d.title || ''} ${d.description || ''} ${(d.tags || []).join(' ')} ${d.organization || ''}`.toLowerCase();
+            return hay.includes(kw);
+          });
+          if (matched.length > 0) datasets = matched;
+        }
+        if (datasets.length === 0 && fallbackKeyword && fallbackKeyword !== searchQuery) {
+          const fallback = await listDatasets({
+            province: effectiveProvince,
+            q: fallbackKeyword,
+            limit: 6,
+          });
+          datasets = fallback.items || [];
+        }
+        ctx.search = {
+          query: searchQuery,
+          finance: false,
+          isAudit: false,
+          isCategoryFallback: false,
+          fallbackKeyword,
+          datasets,
+          tabular_records: tabular,
+          news: res.news || [],
+        };
+      })().catch(() => {})
+    );
+  }
+
+  await Promise.all(tasks);
+  return ctx;
+}
+
+// ============================================================
+// Citations Builder (up to 6 deduplicated citations)
+// ============================================================
+
+function buildCitations(scope, intents, ctx) {
+  const out = [];
+  const seen = new Set();
+  const push = (item) => {
+    if (!item || out.length >= 6) return;
+    const key = item.dataset_id || item.url || item.id;
+    if (!key || seen.has(key)) return;
+    seen.add(key);
+    out.push(item);
+  };
+
+  if (intents.includes('traffy') && ctx.traffy.rows.length > 0) {
+    push({
+      id: 'ds:bangkok:traffy:live_reports',
+      kind: 'dataset',
+      title: 'รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue ล่าสุด)',
+      source: 'Traffy Fondue / กรุงเทพมหานคร',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:traffy:live_reports',
+      url: 'https://publicapi.traffy.in.th/share/teamchadchart/search',
+      observed_at: ctx.traffy.rows[0]?.created_at || null,
+    });
+  }
+
+  if (intents.includes('districts') && ctx.districts.datasetId) {
+    push({
+      id: `ds:${ctx.districts.datasetId}`,
+      kind: 'dataset',
+      title:
+        ctx.districts.datasetId === 'bangkok:ref:dopa_districts_50'
+          ? 'รายชื่อ 50 เขต กรุงเทพมหานคร (DOPA)'
+          : 'รายชื่อ 15 อำเภอ จังหวัดน่าน (DOPA)',
+      source: 'กรมการปกครอง (DOPA)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: ctx.districts.datasetId,
+      url: null,
+      observed_at: null,
+    });
+  }
+
+  for (const ds of (ctx.search.datasets || []).slice(0, 4)) {
+    push({
+      id: `ds:${ds.id}`,
+      kind: 'dataset',
+      title: ds.title,
+      source: ds.organization || formatProvinceShort(ds.province_slug),
+      province_slug: ds.province_slug,
+      dataset_id: ds.id,
+      url: ds.source_url || null,
+      observed_at: ds.source_modified_at || ds.updated_at || null,
+    });
+  }
+
+  if (intents.includes('finance') && ctx.search.isAudit) {
+    push({
+      id: 'ref:egp',
+      kind: 'dataset',
+      title: 'ระบบจัดซื้อจัดจ้างภาครัฐ (e-GP)',
+      source: 'กรมบัญชีกลาง (gprocurement.go.th)',
+      province_slug: 'all',
+      dataset_id: null,
+      url: 'https://www.gprocurement.go.th',
+      observed_at: null,
+    });
+  }
+
+  if (intents.includes('air_quality') && ctx.env.air.length > 0) {
+    push({
+      id: 'env:air4thai',
+      kind: 'telemetry',
+      title: 'ค่าฝุ่น PM2.5 สถานีตรวจวัด (Air4Thai / Open-Meteo)',
+      source: 'กรมควบคุมมลพิษ (Air4Thai)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: null,
+      url: 'http://air4thai.pcd.go.th',
+      observed_at: latestObserved(ctx.env.air),
+    });
+  }
+
+  if (intents.includes('hotspot') && ctx.env.hotspots.length > 0) {
+    push({
+      id: 'env:firms',
+      kind: 'telemetry',
+      title: 'จุดความร้อนไฟป่า 24 ชม. (NASA FIRMS VIIRS)',
+      source: 'NASA FIRMS (NOAA-20 VIIRS)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: null,
+      url: 'https://firms.modaps.eosdis.nasa.gov',
+      observed_at: latestObserved(ctx.env.hotspots),
+    });
+  }
+
+  if (
+    (intents.includes('dam_storage') && ctx.env.dams.length > 0) ||
+    (intents.includes('water_level') && ctx.env.water.length > 0) ||
+    (intents.includes('rainfall') && ctx.env.rain.length > 0)
+  ) {
+    const refRows = ctx.env.dams.length ? ctx.env.dams : ctx.env.water.length ? ctx.env.water : ctx.env.rain;
+    push({
+      id: 'env:thaiwater',
+      kind: 'telemetry',
+      title: 'ข้อมูลเขื่อน ระดับน้ำ และปริมาณฝน (ThaiWater)',
+      source: 'สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: null,
+      url: 'https://www.thaiwater.net',
+      observed_at: latestObserved(refRows),
+    });
+  }
+
+  if (intents.includes('weather') && ctx.env.weather.length > 0) {
+    push({
+      id: 'env:tmd',
+      kind: 'telemetry',
+      title: 'สภาพอากาศสถานีตรวจวัด (กรมอุตุนิยมวิทยา)',
+      source: 'กรมอุตุนิยมวิทยา (TMD)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: null,
+      url: 'https://www.tmd.go.th',
+      observed_at: latestObserved(ctx.env.weather),
+    });
+  }
+
+  for (const n of (ctx.news || []).slice(0, 2)) {
+    push({
+      id: `news:${n.id}`,
+      kind: 'news',
+      title: n.title,
+      source: n.agency || formatProvinceShort(n.province_slug),
+      province_slug: n.province_slug || scope.effectiveProvince,
+      dataset_id: null,
+      url: n.url || null,
+      observed_at: n.published_at || null,
+    });
+  }
+
+  return out;
+}
+
+// ============================================================
+// Follow-up Suggestions
+// ============================================================
+
+function buildFollowUps(scope, intents) {
+  const isBkk = scope.effectiveProvince === 'bangkok';
+  const shortProv = scope.effectiveProvince === 'all' ? '' : `ใน${scope.provinceLabel}`;
+  const candidates = [];
+
+  if (intents.includes('finance')) {
+    if (scope.effectiveProvince === 'nan') {
+      return [
+        'งบประมาณโครงการท่องเที่ยวในจังหวัดน่าน',
+        'รายได้จากการท่องเที่ยวและ OTOP จังหวัดน่าน',
+        'เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด',
+      ];
+    }
+    if (scope.effectiveProvince === 'bangkok') {
+      return [
+        'เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด',
+        'ปัญหาเมือง กทม. ล่าสุดใน Traffy Fondue',
+        'ข่าวประกาศราชการล่าสุดในกรุงเทพมหานคร',
+      ];
+    }
+    if (scope.effectiveProvince === 'all') {
+      return [
+        'ข้อมูลงบประมาณจังหวัดพะเยา',
+        'งบประมาณโครงการในจังหวัดเชียงใหม่',
+        'งบประมาณโครงการท่องเที่ยวในจังหวัดน่าน',
+      ];
+    }
+    return [
+      `งบประมาณโครงการ${shortProv}`,
+      `ชุดข้อมูลเศรษฐกิจและรายได้${shortProv}`,
+      'เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด',
+    ];
+  }
+
+  if (!intents.includes('air_quality') && !intents.includes('hotspot')) {
+    candidates.push(
+      scope.effectiveProvince === 'all'
+        ? 'สรุปฝุ่น PM2.5 และจุดความร้อนไฟป่าวันนี้'
+        : `ฝุ่น PM2.5 และไฟป่า${shortProv}วันนี้เป็นอย่างไร`
+    );
+  }
+  if (!intents.includes('dam_storage')) {
+    candidates.push('เขื่อนไหนมีปริมาณน้ำมากที่สุดตอนนี้');
+  }
+  if (!intents.includes('traffy') && (isBkk || scope.effectiveProvince === 'all')) {
+    candidates.push('ปัญหาเมือง กทม. ล่าสุดใน Traffy Fondue');
+  }
+  if (!intents.includes('water_level')) {
+    candidates.push(
+      scope.effectiveProvince === 'all'
+        ? 'ระดับน้ำท่าแม่น้ำสายหลักตอนนี้ปกติไหม'
+        : `ระดับน้ำท่าและฝน${shortProv}ล่าสุด`
+    );
+  }
+  if (!intents.includes('datasets')) {
+    candidates.push(
+      isBkk
+        ? 'รายชื่อ 50 เขตกรุงเทพมหานคร'
+        : `หาชุดข้อมูลการเกษตรและข้าว${shortProv || 'ในน่าน'}`
+    );
+  }
+  if (!intents.includes('news')) {
+    candidates.push(`ข่าวประกาศราชการล่าสุด${shortProv}`);
+  }
+
+  return candidates.slice(0, 3);
+}
+
+// ============================================================
+// Mode B: Deterministic Zero-Key Grounded Thai Synthesizer
+// ============================================================
+
+function synthesizeGroundedThai(message, scope, intents, ctx) {
+  const sections = [];
+  const { effectiveProvince, provinceLabel, unlaunchedProvince } = scope;
+
+  if (unlaunchedProvince) {
+    const activeNames = getActiveProvinces().map((p) => p.name_th).join(', ');
+    sections.push(
+      `### ยังไม่เปิดข้อมูล${unlaunchedProvince.name_th}\n` +
+        `- ขณะนี้จังหวัด**${unlaunchedProvince.name_th}**อยู่ในแผนขยาย **เฟส 3** จึงยังไม่มีข้อมูลตรวจวัดและชุดข้อมูลสดในระบบ\n` +
+        `- ปัจจุบันเปิดใช้งานแล้ว **${ACTIVE_SLUGS.size} จังหวัด**: ${activeNames}\n` +
+        `- หากต้องการถามข้อมูลจังหวัดที่เปิดแล้ว สามารถระบุชื่อจังหวัดหรือเลือกจากปุ่มด้านบนได้ทันที`
+    );
+    return sections.join('\n\n');
+  }
+
+  if (intents.includes('stats_overview')) {
+    const s = ctx.stats;
+    if (s) {
+      const updated = formatThaiTime(s.last_synced_at);
+      sections.push(
+        `### ภาพรวมข้อมูล · ${provinceLabel}\n` +
+          `- ชุดข้อมูลเปิดทั้งหมด: **${fmtNum(s.datasets_count)}** ชุด (${fmtNum(s.resources_count)} ไฟล์)\n` +
+          `- แถวข้อมูลตารางพร้อมค้น: **${fmtNum(s.tabular_records_count)}** แถว\n` +
+          `- จุดตรวจวัดสิ่งแวดล้อม/ดาวเทียม: **${fmtNum(s.env_readings_count)}** รายการ\n` +
+          `- ข่าวประกาศราชการ: **${fmtNum(s.news_count)}** รายการ${updated ? ` · อัปเดตล่าสุด ${updated}` : ''}`
+      );
+    }
+  }
+
+  if (intents.includes('hotspot')) {
+    const hs = ctx.env.hotspots;
+    if (hs.length > 0) {
+      const ts = formatThaiTime(latestObserved(hs));
+      const lines = [
+        `### จุดความร้อนไฟป่า 24 ชม. · ${provinceLabel}`,
+        effectiveProvince === 'all'
+          ? `- รวมจุดความร้อนทั้ง ${hs.length} จังหวัด: **${fmtNum(ctx.env.totalHotspots)} จุด/24ชม.** (NASA FIRMS NOAA-20 VIIRS${ts ? ` · ข้อมูล ณ ${ts}` : ''})`
+          : `- พบจุดความร้อน **${fmtNum(hs[0].primary_value)} จุด/24ชม.** สถานะ **${hs[0].status_label}** (ความแรงสูงสุด ${fmtNum(hs[0].metrics?.max_frp_mw, 1)} MW${ts ? ` · ณ ${ts}` : ''})`,
+      ];
+      if (effectiveProvince === 'all') {
+        for (const r of hs.slice(0, 5)) {
+          lines.push(
+            `- ${formatProvinceShort(r.province_slug)}: **${fmtNum(r.primary_value)} จุด** (${r.status_label}${r.metrics?.max_frp_mw ? ` · FRP สูงสุด ${fmtNum(r.metrics.max_frp_mw, 1)} MW` : ''})`
+          );
+        }
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### จุดความร้อนไฟป่า 24 ชม. · ${provinceLabel}\n- ยังไม่มีรายงานจุดความร้อนล่าสุดในฐานข้อมูลสำหรับพื้นที่นี้`);
+    }
+  }
+
+  if (intents.includes('air_quality')) {
+    const airList = effectiveProvince === 'all' ? ctx.env.airTopDistinct : ctx.env.air.slice(0, 6);
+    if (airList.length > 0) {
+      const ts = formatThaiTime(latestObserved(ctx.env.air));
+      const lines = [
+        `### ฝุ่น PM2.5 ล่าสุด · ${provinceLabel}${ts ? ` (ณ ${ts})` : ''}`,
+      ];
+      if (effectiveProvince === 'all') {
+        lines.push(`- แสดงสถานีค่าสูงสุดแยกตามจังหวัด จากทั้งหมด **${ctx.env.air.length}** สถานีที่เก็บไว้`);
+      }
+      for (const r of airList.slice(0, 5)) {
+        const place = effectiveProvince === 'all' ? `${formatProvinceShort(r.province_slug)} · ${r.station_name}` : `${r.station_name}${r.district ? ` (${r.district})` : ''}`;
+        const aqiStr = r.metrics?.aqi !== null && r.metrics?.aqi !== undefined ? ` · AQI ${fmtNum(r.metrics.aqi)}` : '';
+        lines.push(`- ${place}: **${fmtNum(r.primary_value, 1)} µg/m³** (${r.status_label}${aqiStr})`);
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### ฝุ่น PM2.5 ล่าสุด · ${provinceLabel}\n- ยังไม่มีค่าตรวจวัดคุณภาพอากาศล่าสุดในฐานข้อมูลสำหรับพื้นที่นี้`);
+    }
+  }
+
+  if (intents.includes('dam_storage')) {
+    const dams = ctx.env.dams;
+    if (dams.length > 0) {
+      const ts = formatThaiTime(latestObserved(dams));
+      const lines = [`### ปริมาณน้ำเขื่อนหลัก · ${provinceLabel}${ts ? ` (ข้อมูล ${ts})` : ''}`];
+      for (const d of dams.slice(0, 6)) {
+        const mcm = d.metrics?.dam_storage_mcm !== null && d.metrics?.dam_storage_mcm !== undefined
+          ? ` · ${fmtNum(d.metrics.dam_storage_mcm, 1)} ล้าน ลบ.ม.`
+          : '';
+        const basin = d.metrics?.basin ? ` · ${d.metrics.basin}` : '';
+        const provPrefix = effectiveProvince === 'all' ? `${formatProvinceShort(d.province_slug)} ` : '';
+        lines.push(`- ${provPrefix}**${d.station_name}**: **${fmtNum(d.primary_value, 2)}% ความจุ** (${d.status_label}${mcm}${basin})`);
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### ปริมาณน้ำเขื่อนหลัก · ${provinceLabel}\n- ไม่พบข้อมูลเขื่อนขนาดใหญ่ในพื้นที่นี้ หากต้องการดูภาพรวมเขื่อนหลัก ลองถาม “เขื่อนไหนน้ำเยอะสุดตอนนี้”`);
+    }
+  }
+
+  if (intents.includes('water_level')) {
+    const water = ctx.env.water;
+    if (water.length > 0) {
+      const ts = formatThaiTime(latestObserved(water));
+      const lines = [`### ระดับน้ำท่า · ${provinceLabel}${ts ? ` (ณ ${ts})` : ''}`];
+      for (const w of water.slice(0, 6)) {
+        const prov = effectiveProvince === 'all' ? `${formatProvinceShort(w.province_slug)} · ` : '';
+        const river = w.metrics?.river ? ` (${w.metrics.river})` : '';
+        const diff =
+          w.metrics?.diff_wl_bank !== null && w.metrics?.diff_wl_bank !== undefined && w.metrics?.diff_wl_bank_text
+            ? ` · ${w.metrics.diff_wl_bank_text} ${fmtNum(w.metrics.diff_wl_bank, 2)}`
+            : '';
+        lines.push(`- ${prov}**${w.station_name}**${river}: **${fmtNum(w.primary_value, 2)} ${w.primary_unit}** (${w.status_label}${diff})`);
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### ระดับน้ำท่า · ${provinceLabel}\n- ยังไม่มีข้อมูลสถานีวัดระดับน้ำท่าล่าสุดในพื้นที่นี้`);
+    }
+  }
+
+  if (intents.includes('rainfall')) {
+    const rain = ctx.env.rain;
+    if (rain.length > 0) {
+      const ts = formatThaiTime(latestObserved(rain));
+      const maxRain = rain[0];
+      const lines = [
+        `### ปริมาณฝนสะสม 24 ชม. · ${provinceLabel}${ts ? ` (ณ ${ts})` : ''}`,
+        `- สูงสุดอยู่ที่ ${effectiveProvince === 'all' ? `${formatProvinceShort(maxRain.province_slug)} ` : ''}**${maxRain.station_name}**: **${fmtNum(maxRain.primary_value, 1)} มม.** (${maxRain.status_label})`,
+      ];
+      for (const r of rain.slice(1, 5)) {
+        lines.push(`- ${effectiveProvince === 'all' ? `${formatProvinceShort(r.province_slug)} · ` : ''}${r.station_name}: **${fmtNum(r.primary_value, 1)} มม.** (${r.status_label})`);
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### ปริมาณฝนสะสม 24 ชม. · ${provinceLabel}\n- ยังไม่มีข้อมูลปริมาณฝนล่าสุดในพื้นที่นี้`);
+    }
+  }
+
+  if (intents.includes('weather')) {
+    const wx = ctx.env.weather;
+    if (wx.length > 0) {
+      const ts = formatThaiTime(latestObserved(wx));
+      const lines = [`### สภาพอากาศสถานีกรมอุตุนิยมวิทยา · ${provinceLabel}${ts ? ` (ณ ${ts})` : ''}`];
+      for (const w of wx.slice(0, 6)) {
+        const prov = effectiveProvince === 'all' ? `${formatProvinceShort(w.province_slug)} · ` : '';
+        const range =
+          w.metrics?.min_temp_c !== undefined && w.metrics?.max_temp_c !== undefined
+            ? ` · ต่ำสุด–สูงสุด ${fmtNum(w.metrics.min_temp_c, 1)}–${fmtNum(w.metrics.max_temp_c, 1)} °C`
+            : '';
+        const hum =
+          w.metrics?.relative_humidity_pct !== null && w.metrics?.relative_humidity_pct !== undefined
+            ? ` · ความชื้น ${fmtNum(w.metrics.relative_humidity_pct)}%`
+            : '';
+        lines.push(`- ${prov}**${w.station_name}**: **${fmtNum(w.primary_value, 1)} °C** (${w.status_label}${range}${hum})`);
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### สภาพอากาศ · ${provinceLabel}\n- ยังไม่มีข้อมูลสภาพอากาศล่าสุดในฐานข้อมูลสำหรับพื้นที่นี้`);
+    }
+  }
+
+  if (intents.includes('traffy')) {
+    const tr = ctx.traffy;
+    if (tr.rows.length > 0) {
+      const topCats = Object.entries(tr.byCategory)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 4)
+        .map(([k, v]) => `${k} (${v})`)
+        .join(', ');
+      const topStatus = Object.entries(tr.byStatus)
+        .sort((a, b) => b[1] - a[1])
+        .map(([k, v]) => `${k} (${v})`)
+        .join(', ');
+      const lines = [
+        `### รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue ล่าสุด)`,
+        `- ดึงตัวอย่างล่าสุด **${tr.rows.length}** เรื่อง${tr.filteredBy ? ` (กรองคำว่า “${tr.filteredBy}”)` : ''} จากทั้งหมด **${fmtNum(tr.total)}** เรื่องที่ซิงก์ไว้`,
+        `- ประเภทที่พบบ่อย: ${topCats}`,
+        `- สถานะเรื่อง: ${topStatus}`,
+      ];
+      for (const row of tr.rows.slice(0, 5)) {
+        const d = row.record_data || {};
+        const addr = String(d['ที่อยู่'] || '').replace(/\s+/g, ' ').trim();
+        const desc = String(d['รายละเอียด'] || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+        lines.push(`- **${d.ticket_id || 'เรื่อง'}** [${d['สถานะ'] || '—'}] ${addr}${desc ? ` — ${desc}` : ''}`);
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue)\n- ยังไม่พบรายการแจ้งปัญหาในฐานข้อมูลขณะนี้`);
+    }
+  }
+
+  if (intents.includes('districts')) {
+    if (ctx.districts.rows.length > 0) {
+      const names = ctx.districts.rows
+        .map((r) => {
+          const d = r.record_data || {};
+          return d['ชื่อเขต'] || d['district_name_th'] || d['ชื่ออำเภอ'] || d['amphoe_th'] || d['name_th'] || Object.values(d)[1] || '';
+        })
+        .filter(Boolean);
+      const label = scope.effectiveProvince === 'bangkok' ? '50 เขตกรุงเทพมหานคร' : '15 อำเภอจังหวัดน่าน';
+      sections.push(
+        `### รายชื่อ${label} (พบ ${ctx.districts.total} รายการ)\n` +
+          (names.length > 0 ? `- ${names.slice(0, 50).join(', ')}` : `- พบข้อมูลตาราง ${ctx.districts.total} แถว สามารถกดปุ่มชุดข้อมูลด้านล่างเพื่อดูตารางเต็ม`)
+      );
+    } else if (scope.effectiveProvince !== 'all') {
+      const p = getProvince(scope.effectiveProvince);
+      sections.push(
+        `### ข้อมูลอำเภอ · ${provinceLabel}\n` +
+          `- ${provinceLabel} มีจำนวน **${p.district_count} อำเภอ** ตามข้อมูลทะเบียนจังหวัด (ตารางรายชื่อเขต/อำเภอละเอียดที่พร้อมค้นขณะนี้มีของ กทม. 50 เขต และน่าน 15 อำเภอ)`
+      );
+    } else {
+      const bkk = getProvince('bangkok');
+      const nan = getProvince('nan');
+      sections.push(
+        `### ข้อมูลเขต/อำเภอในระบบ\n` +
+          `- กรุงเทพมหานคร มีตารางรายชื่อครบ **${bkk.district_count} เขต** และจังหวัดน่านมีครบ **${nan.district_count} อำเภอ**\n` +
+          `- ลองถาม “รายชื่อ 50 เขต กทม.” หรือ “อำเภอในน่าน” เพื่อดูรายการเต็ม`
+      );
+    }
+  }
+
+  if (intents.includes('news') || (intents.includes('stats_overview') && ctx.news.length > 0)) {
+    if (ctx.news.length > 0) {
+      const lines = [`### ข่าวประกาศราชการล่าสุด · ${provinceLabel}`];
+      for (const n of ctx.news.slice(0, 4)) {
+        const prov = effectiveProvince === 'all' && n.province_slug ? `${formatProvinceShort(n.province_slug)} · ` : '';
+        const dt = formatThaiTime(n.published_at);
+        lines.push(`- ${prov}**${n.title}** (${n.agency || 'หน่วยงานราชการ'}${dt ? ` · ${dt}` : ''})`);
+      }
+      sections.push(lines.join('\n'));
+    } else if (intents.includes('news')) {
+      sections.push(`### ข่าวประกาศราชการ · ${provinceLabel}\n- ยังไม่พบข่าวประกาศล่าสุดในฐานข้อมูลสำหรับพื้นที่นี้`);
+    }
+  }
+
+  if (intents.includes('finance')) {
+    const ds = ctx.search.datasets || [];
+    const isAudit = Boolean(ctx.search.isAudit);
+    const isCatFallback = Boolean(ctx.search.isCategoryFallback);
+    if (isAudit) {
+      const lines = [`### ตรวจสอบงบประมาณและการเงิน · ${provinceLabel}`];
+      lines.push(
+        `- ระบบนี้**ไม่สามารถชี้ว่างบหรือโครงการใด “น่าสงสัย” หรือทุจริต**ได้ เพราะรวบรวมเฉพาะข้อมูลเปิดจากหน่วยงานรัฐ ไม่มีข้อมูลบัญชีรายละเอียดหรือการจัดซื้อจัดจ้างรายสัญญา`
+      );
+      if (ds.length > 0 && !isCatFallback) {
+        lines.push(
+          `- แต่พบชุดข้อมูลด้านงบประมาณและรายได้ของ${provinceLabel}ที่เปิดเผยแล้ว **${ds.length} ชุด** ด้านล่าง ใช้ตรวจเทียบตัวเลขต้นทางด้วยตัวเองได้`
+        );
+      } else if (ds.length > 0 && isCatFallback) {
+        lines.push(
+          `- ยังไม่พบชุดข้อมูลงบประมาณหรือจัดซื้อจัดจ้างโดยตรงของ${provinceLabel} แต่แสดงชุดข้อมูลหมวดเศรษฐกิจที่ใกล้เคียง **${ds.length} ชุด** ด้านล่าง`
+        );
+      } else {
+        lines.push(
+          `- ยังไม่พบชุดข้อมูลงบประมาณหรือการเงินของ${provinceLabel}ในฐานข้อมูลขณะนี้ (หากสลับเป็น **ไทย (18 จังหวัด)** จะมีข้อมูลงบประมาณของหลายจังหวัด เช่น พะเยา เชียงใหม่ ลำปาง และน่าน)`
+        );
+      }
+      lines.push(
+        `- หากต้องการตรวจสอบจัดซื้อจัดจ้างรายสัญญาหรือความผิดปกติของงบ แนะนำตรวจที่แหล่งทางการโดยตรง ได้แก่ ระบบจัดซื้อจัดจ้างภาครัฐ **e-GP** (` + "`gprocurement.go.th`" + `), ระบบเปิดเผยข้อมูล **ป.ป.ช.** และรายงานตรวจสอบของ **สตง.**`
+      );
+      sections.push(lines.join('\n'));
+    } else if (ds.length === 0) {
+      sections.push(
+        `### ข้อมูลงบประมาณและการเงิน · ${provinceLabel}\n` +
+          `- ยังไม่พบชุดข้อมูลงบประมาณหรือการเงินเปิดเผยของ${provinceLabel}ในระบบขณะนี้\n` +
+          `- ลองสลับขอบเขตเป็น **ไทย (18 จังหวัด)** เพื่อดูข้อมูลงบประมาณที่มีในจังหวัดอื่น เช่น พะเยา เชียงใหม่ ลำปาง น่าน หรือตรวจข้อมูลจัดซื้อจัดจ้างรายสัญญาได้ที่ระบบ **e-GP** (` + "`gprocurement.go.th`" + `)`
+      );
+    }
+  }
+
+  if (intents.includes('datasets') || (!sections.length && ctx.search.datasets.length > 0)) {
+    const ds = ctx.search.datasets || [];
+    const tabRows = ctx.search.tabular_records || [];
+    if (ds.length > 0) {
+      const heading =
+        ctx.search.finance && ctx.search.isCategoryFallback
+          ? `### ชุดข้อมูลหมวดเศรษฐกิจที่ใกล้เคียง · ${provinceLabel}`
+          : ctx.search.finance
+            ? `### ชุดข้อมูลงบประมาณและการเงินที่พบ · ${provinceLabel}`
+            : `### ชุดข้อมูลที่พบสำหรับ “${ctx.search.query}” · ${provinceLabel}`;
+      const lines = [heading];
+      for (const item of ds.slice(0, 5)) {
+        const prov = effectiveProvince === 'all' ? `${formatProvinceShort(item.province_slug)} · ` : '';
+        const org = item.organization || 'หน่วยงานภาครัฐ';
+        const fmts = Array.isArray(item.formats) && item.formats.length ? ` [${item.formats.slice(0, 3).join(', ')}]` : '';
+        const dt = formatThaiTime(item.source_modified_at || item.updated_at);
+        lines.push(`- ${prov}**${item.title}**${fmts} — ${org}${dt ? ` (อัปเดต ${dt})` : ''}`);
+      }
+      if (tabRows.length > 0) {
+        lines.push(`\n**ตัวอย่างข้อมูลแถวตารางที่เกี่ยวข้อง**`);
+        for (const row of tabRows.slice(0, 3)) {
+          const summary = summarizeRecord(row.record_data) || String(row.row_text || '').slice(0, 120);
+          if (summary) lines.push(`- ${summary}`);
+        }
+      }
+      lines.push(`\nกดปุ่มแหล่งอ้างอิงด้านล่างเพื่อเปิดดูไฟล์ดาวน์โหลดและตัวอย่างตารางเต็มได้ทันที`);
+      sections.push(lines.join('\n'));
+    } else if (intents.includes('datasets') && !intents.includes('finance')) {
+      sections.push(
+        `### ผลการค้นหาชุดข้อมูล “${ctx.search.query}” · ${provinceLabel}\n` +
+          `- ไม่พบชุดข้อมูลที่ตรงกับคำค้นนี้โดยตรง ลองใช้คำสั้นลง เช่น **ข้าว**, **งบประมาณ**, **ขยะ**, **PM2.5**, **เขื่อน**, **ท่องเที่ยว** หรือสลับขอบเขตเป็น “ไทย (18 จังหวัด)”`
+      );
+    }
+  }
+
+  if (sections.length === 0) {
+    return (
+      `### พร้อมช่วยค้นข้อมูลรัฐ · ${provinceLabel}\n` +
+      `- สามารถถามเรื่องค่าฝุ่น PM2.5 จุดความร้อนไฟป่า ปริมาณน้ำเขื่อน ระดับน้ำท่า ปริมาณฝน สภาพอากาศ ข่าวราชการ รายงาน Traffy Fondue กทม. หรือค้นหาชุดข้อมูลเปิดและตารางสถิติได้เลย`
+    );
+  }
+
+  return sections.join('\n\n');
+}
+
+// ============================================================
+// Mode A: Multi-Key LLM Synthesis (Gemini -> Groq -> Grounded RAG)
+// ============================================================
+
+export function parseApiKeys(...rawValues) {
+  const out = [];
+  const seen = new Set();
+  for (const raw of rawValues) {
+    if (!raw) continue;
+    for (const part of String(raw).split(/[\s,;]+/)) {
+      const key = part.trim().replace(/^["']|["']$/g, '');
+      if (!key || key.startsWith('$') || seen.has(key)) continue;
+      seen.add(key);
+      out.push(key);
+    }
+  }
+  return out;
+}
+
+export function createKeyPool(name) {
+  return {
+    name,
+    cursor: 0,
+    cooldowns: new Map(),
+  };
+}
+
+export function pickPoolKeys(pool, keys, now = Date.now()) {
+  if (!Array.isArray(keys) || keys.length === 0) return [];
+  const start = pool.cursor % keys.length;
+  pool.cursor = (start + 1) % keys.length;
+
+  const ready = [];
+  for (let offset = 0; offset < keys.length; offset++) {
+    const idx = (start + offset) % keys.length;
+    const key = keys[idx];
+    const until = pool.cooldowns.get(key) || 0;
+    if (until <= now) {
+      if (until > 0) pool.cooldowns.delete(key);
+      ready.push({ key, slot: idx + 1, total: keys.length });
+    }
+  }
+  return ready;
+}
+
+export function markKeyCooldown(pool, key, status, now = Date.now()) {
+  let ms = 15_000;
+  if (status === 401 || status === 403) ms = 600_000;
+  else if (status === 429) ms = 60_000;
+  pool.cooldowns.set(key, now + ms);
+}
+
+const geminiKeyPool = createKeyPool('gemini');
+const groqKeyPool = createKeyPool('groq');
+
+export function getGeminiKeys() {
+  return parseApiKeys(
+    process.env.GOOGLE_GEMINI_API_KEY,
+    process.env.GEMINI_API_KEYS,
+    process.env.GEMINI_API_KEY
+  );
+}
+
+export function getGroqKeys() {
+  return parseApiKeys(process.env.GROQ_API_KEY, process.env.GROQ_API_KEYS);
+}
+
+export function getLlmProviderSummary() {
+  return {
+    gemini_keys: getGeminiKeys().length,
+    groq_keys: getGroqKeys().length,
+  };
+}
+
+function buildCompactContextForLlm(scope, intents, ctx) {
+  const compact = {
+    current_time_th: formatThaiTime(new Date().toISOString()),
+    province_scope: scope.provinceLabel,
+    province_slug: scope.effectiveProvince,
+    unlaunched_province: scope.unlaunchedProvince,
+    active_province_names: getActiveProvinces().map((p) => p.name_th),
+    intents,
+    stats: ctx.stats
+      ? {
+          datasets_count: ctx.stats.datasets_count,
+          resources_count: ctx.stats.resources_count,
+          tabular_records_count: ctx.stats.tabular_records_count,
+          env_readings_count: ctx.stats.env_readings_count,
+          news_count: ctx.stats.news_count,
+          last_synced_at: ctx.stats.last_synced_at,
+        }
+      : null,
+  };
+
+  if (ctx.env.hotspots.length > 0) {
+    compact.hotspots = {
+      total_24h: ctx.env.totalHotspots,
+      provinces: ctx.env.hotspots.slice(0, 8).map((r) => ({
+        province: formatProvinceShort(r.province_slug),
+        count_24h: r.primary_value,
+        status: r.status_label,
+        max_frp_mw: r.metrics?.max_frp_mw ?? null,
+        observed_at: r.observed_at,
+      })),
+    };
+  }
+  if (ctx.env.air.length > 0) {
+    const list = scope.effectiveProvince === 'all' ? ctx.env.airTopDistinct : ctx.env.air.slice(0, 8);
+    compact.pm25 = {
+      total_stations: ctx.env.air.length,
+      stations: list.slice(0, 8).map((r) => ({
+        province: formatProvinceShort(r.province_slug),
+        station: r.station_name,
+        district: r.district,
+        pm25_ug_m3: r.primary_value,
+        aqi: r.metrics?.aqi ?? null,
+        status: r.status_label,
+        observed_at: r.observed_at,
+      })),
+    };
+  }
+  if (ctx.env.dams.length > 0) {
+    compact.dams = ctx.env.dams.slice(0, 9).map((d) => ({
+      province: formatProvinceShort(d.province_slug),
+      name: d.station_name,
+      storage_pct: d.primary_value,
+      storage_mcm: d.metrics?.dam_storage_mcm ?? null,
+      basin: d.metrics?.basin ?? null,
+      status: d.status_label,
+      observed_at: d.observed_at,
+    }));
+  }
+  if (ctx.env.water.length > 0) {
+    compact.water_levels = ctx.env.water.slice(0, 8).map((w) => ({
+      province: formatProvinceShort(w.province_slug),
+      station: w.station_name,
+      river: w.metrics?.river ?? null,
+      value: w.primary_value,
+      unit: w.primary_unit,
+      status: w.status_label,
+      diff_wl_bank: w.metrics?.diff_wl_bank ?? null,
+      diff_wl_bank_text: w.metrics?.diff_wl_bank_text ?? null,
+      observed_at: w.observed_at,
+    }));
+  }
+  if (ctx.env.rain.length > 0) {
+    compact.rainfall_24h = ctx.env.rain.slice(0, 6).map((r) => ({
+      province: formatProvinceShort(r.province_slug),
+      station: r.station_name,
+      mm: r.primary_value,
+      status: r.status_label,
+      observed_at: r.observed_at,
+    }));
+  }
+  if (ctx.env.weather.length > 0) {
+    compact.weather = ctx.env.weather.slice(0, 8).map((w) => ({
+      province: formatProvinceShort(w.province_slug),
+      station: w.station_name,
+      temp_c: w.primary_value,
+      min_temp_c: w.metrics?.min_temp_c ?? null,
+      max_temp_c: w.metrics?.max_temp_c ?? null,
+      humidity_pct: w.metrics?.relative_humidity_pct ?? null,
+      status: w.status_label,
+      observed_at: w.observed_at,
+    }));
+  }
+  if (ctx.traffy.rows.length > 0) {
+    compact.traffy_bangkok = {
+      total_synced: ctx.traffy.total,
+      filtered_by: ctx.traffy.filteredBy,
+      by_category: ctx.traffy.byCategory,
+      by_status: ctx.traffy.byStatus,
+      latest_tickets: ctx.traffy.rows.slice(0, 8).map((r) => r.record_data),
+    };
+  }
+  if (ctx.districts.rows.length > 0) {
+    compact.districts = {
+      dataset_id: ctx.districts.datasetId,
+      total: ctx.districts.total,
+      rows: ctx.districts.rows.slice(0, 50).map((r) => r.record_data),
+    };
+  }
+  if (ctx.news.length > 0) {
+    compact.news = ctx.news.slice(0, 6).map((n) => ({
+      province: formatProvinceShort(n.province_slug),
+      title: n.title,
+      agency: n.agency,
+      published_at: n.published_at,
+      url: n.url,
+    }));
+  }
+  if (ctx.search.datasets.length > 0) {
+    compact.datasets = ctx.search.datasets.slice(0, 6).map((d) => ({
+      id: d.id,
+      province: formatProvinceShort(d.province_slug),
+      title: d.title,
+      organization: d.organization,
+      formats: d.formats,
+      updated_at: d.source_modified_at || d.updated_at,
+      description: String(d.description || '').slice(0, 180),
+    }));
+  }
+  if (ctx.search.tabular_records.length > 0) {
+    compact.tabular_samples = ctx.search.tabular_records.slice(0, 6).map((r) => ({
+      dataset_id: r.dataset_id,
+      data: r.record_data,
+    }));
+  }
+  if (ctx.search.isAudit) {
+    compact.finance_audit_note = {
+      can_detect_fraud_or_suspicious: false,
+      official_audit_sources: ['e-GP (gprocurement.go.th)', 'ป.ป.ช.', 'สตง.'],
+    };
+  }
+
+  return compact;
+}
+
+function buildLlmSystemPrompt() {
+  return (
+    'คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุม 18 จังหวัด: ภาคเหนือ 17 จังหวัด และกรุงเทพมหานคร)\n' +
+    'กติกาสำคัญ:\n' +
+    '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
+    '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
+    '3. หากข้อมูลเป็นจังหวัดที่ยังไม่เปิด (unlaunched_province) หรือไม่มีข้อมูลนั้นใน CONTEXT ให้แจ้งตรงๆ อย่างสุภาพ พร้อมแนะนำจังหวัดหรือหัวข้อที่มีข้อมูลในระบบ\n' +
+    '4. ระบุหน่วยและวันเวลาอ้างอิงให้ชัดเจนเมื่อกล่าวถึงค่าตรวจวัด\n' +
+    '5. หากผู้ใช้ถามหางบหรือโครงการที่ “น่าสงสัย” ผิดปกติ หรือทุจริต ให้ชี้แจงชัดเจนว่าระบบนี้รวบรวมข้อมูลเปิดจากหน่วยงานรัฐ ไม่สามารถตัดสินความผิดปกติหรือการทุจริตได้ แนะนำตรวจที่แหล่งทางการคือ e-GP (gprocurement.go.th), ป.ป.ช. และ สตง. พร้อมสรุปเฉพาะชุดข้อมูลจริงที่มีใน CONTEXT\n' +
+    '6. หากมีชุดข้อมูลใน CONTEXT ให้แนะนำสั้นๆ ท้ายคำตอบว่าสามารถกดปุ่มแหล่งอ้างอิงด้านล่างเพื่อเปิดดูตารางและไฟล์ดาวน์โหลดได้'
+  );
+}
+
+function buildLlmUserPrompt(message, scope, intents, ctx) {
+  const contextJson = JSON.stringify(buildCompactContextForLlm(scope, intents, ctx));
+  return `CONTEXT (ข้อมูลจริงจากฐานข้อมูลกลาง):\n${contextJson}\n\nคำถามผู้ใช้:\n${message}`;
+}
+
+class LlmProviderError extends Error {
+  constructor(message, { status = 0, retryableKey = true } = {}) {
+    super(message);
+    this.status = status;
+    this.retryableKey = retryableKey;
+  }
+}
+
+async function synthesizeWithGeminiKey(apiKey, systemPrompt, history, userPrompt, timeoutMs) {
+  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+  const contents = [];
+  const safeHistory = Array.isArray(history) ? history.slice(-6) : [];
+  for (const turn of safeHistory) {
+    const role = turn?.role === 'assistant' || turn?.role === 'model' ? 'model' : 'user';
+    const text = String(turn?.content || '').trim().slice(0, 600);
+    if (!text) continue;
+    contents.push({ role, parts: [{ text }] });
+  }
+  contents.push({ role: 'user', parts: [{ text: userPrompt }] });
+
+  const generationConfig = {
+    temperature: 0.2,
+    maxOutputTokens: 1200,
+  };
+  if (model.startsWith('gemini-2.5')) {
+    generationConfig.thinkingConfig = { thinkingBudget: 0 };
+  }
+
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': apiKey,
+    },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: systemPrompt }] },
+      contents,
+      generationConfig,
+    }),
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => '');
+    const isInvalidKey = res.status === 400 && /API_KEY_INVALID|API key not valid/i.test(errText);
+    const effectiveStatus = isInvalidKey ? 401 : res.status;
+    throw new LlmProviderError(`Gemini HTTP ${effectiveStatus}`, {
+      status: effectiveStatus,
+      retryableKey: effectiveStatus !== 400,
+    });
+  }
+
+  const data = await res.json();
+  const text = data?.candidates?.[0]?.content?.parts
+    ?.filter((p) => !p?.thought)
+    .map((p) => p?.text || '')
+    .join('')
+    .trim();
+  if (!text) {
+    throw new LlmProviderError('Gemini returned empty text', { status: 502, retryableKey: true });
+  }
+  return text;
+}
+
+async function synthesizeWithGroqKey(apiKey, systemPrompt, history, userPrompt, timeoutMs) {
+  const model = process.env.GROQ_MODEL || 'llama-3.3-70b-versatile';
+  const messages = [{ role: 'system', content: systemPrompt }];
+  const safeHistory = Array.isArray(history) ? history.slice(-6) : [];
+  for (const turn of safeHistory) {
+    const role = turn?.role === 'assistant' || turn?.role === 'model' ? 'assistant' : 'user';
+    const text = String(turn?.content || '').trim().slice(0, 600);
+    if (!text) continue;
+    messages.push({ role, content: text });
+  }
+  messages.push({ role: 'user', content: userPrompt });
+
+  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${apiKey}`,
+    },
+    body: JSON.stringify({
+      model,
+      messages,
+      temperature: 0.2,
+      max_tokens: 1200,
+    }),
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+
+  if (!res.ok) {
+    const effectiveStatus = res.status;
+    throw new LlmProviderError(`Groq HTTP ${effectiveStatus}`, {
+      status: effectiveStatus,
+      retryableKey: effectiveStatus !== 400,
+    });
+  }
+
+  const data = await res.json();
+  const text = String(data?.choices?.[0]?.message?.content || '').trim();
+  if (!text) {
+    throw new LlmProviderError('Groq returned empty text', { status: 502, retryableKey: true });
+  }
+  return text;
+}
+
+async function tryProviderPool({ pool, keys, invoke, deadline }) {
+  const candidates = pickPoolKeys(pool, keys);
+  for (const { key, slot, total } of candidates) {
+    const remaining = deadline - Date.now();
+    if (remaining < 1500) break;
+    const timeoutMs = Math.min(10_000, remaining);
+    try {
+      return await invoke(key, timeoutMs);
+    } catch (err) {
+      const status = err instanceof LlmProviderError ? err.status : 0;
+      const retryableKey = err instanceof LlmProviderError ? err.retryableKey : true;
+      markKeyCooldown(pool, key, status);
+      const reason = status ? `HTTP ${status}` : err?.name || 'network_error';
+      console.warn(`[ask-ai] ${pool.name} key #${slot}/${total} failed (${reason})`);
+      if (!retryableKey) break;
+    }
+  }
+  return '';
+}
+
+async function synthesizeWithLlmProviders(message, history, scope, intents, ctx) {
+  const geminiKeys = getGeminiKeys();
+  const groqKeys = getGroqKeys();
+  if (geminiKeys.length === 0 && groqKeys.length === 0) {
+    return { answer: '', mode: 'grounded_rag' };
+  }
+
+  const systemPrompt = buildLlmSystemPrompt();
+  const userPrompt = buildLlmUserPrompt(message, scope, intents, ctx);
+  const deadline = Date.now() + 18_000;
+
+  if (geminiKeys.length > 0) {
+    const geminiAnswer = await tryProviderPool({
+      pool: geminiKeyPool,
+      keys: geminiKeys,
+      deadline,
+      invoke: (key, timeoutMs) =>
+        synthesizeWithGeminiKey(key, systemPrompt, history, userPrompt, timeoutMs),
+    });
+    if (geminiAnswer) return { answer: geminiAnswer, mode: 'gemini' };
+  }
+
+  if (groqKeys.length > 0) {
+    const groqAnswer = await tryProviderPool({
+      pool: groqKeyPool,
+      keys: groqKeys,
+      deadline,
+      invoke: (key, timeoutMs) =>
+        synthesizeWithGroqKey(key, systemPrompt, history, userPrompt, timeoutMs),
+    });
+    if (groqAnswer) return { answer: groqAnswer, mode: 'groq' };
+  }
+
+  return { answer: '', mode: 'grounded_rag' };
+}
+
+// ============================================================
+// Public Entry Point
+// ============================================================
+
+export async function askGovDataAssistant({ message, province = 'all', history = [] } = {}) {
+  const cleanMessage = String(message || '').trim();
+  const scope = resolveProvinceScope(cleanMessage, province);
+  const intents = detectIntents(cleanMessage);
+
+  const ctx = scope.unlaunchedProvince
+    ? {
+        stats: null,
+        provinces: [],
+        env: { air: [], airTopDistinct: [], hotspots: [], totalHotspots: 0, dams: [], water: [], rain: [], weather: [], rawCount: 0 },
+        traffy: { rows: [], total: 0, filteredBy: '', byCategory: {}, byStatus: {} },
+        districts: { datasetId: '', rows: [], total: 0 },
+        news: [],
+        search: { query: '', finance: false, isAudit: false, isCategoryFallback: false, fallbackKeyword: '', datasets: [], tabular_records: [], news: [] },
+      }
+    : await retrieveContext(cleanMessage, scope, intents);
+
+  const citations = scope.unlaunchedProvince ? [] : buildCitations(scope, intents, ctx);
+  const followUps = buildFollowUps(scope, intents);
+
+  let { answer, mode } = await synthesizeWithLlmProviders(cleanMessage, history, scope, intents, ctx);
+
+  if (!answer) {
+    answer = synthesizeGroundedThai(cleanMessage, scope, intents, ctx);
+    mode = 'grounded_rag';
+  }
+
+  return {
+    answer,
+    province_used: scope.effectiveProvince,
+    province_label: scope.provinceLabel,
+    intents,
+    mode,
+    citations,
+    follow_ups: followUps,
+    generated_at: new Date().toISOString(),
+  };
+}

@@ -116,10 +116,51 @@ export interface SyncRunItem {
   finished_at: string | null;
 }
 
+export interface AiCitation {
+  id: string;
+  kind: 'dataset' | 'telemetry' | 'news';
+  title: string;
+  source: string;
+  province_slug: string;
+  dataset_id: string | null;
+  url: string | null;
+  observed_at: string | null;
+}
+
+export interface AiChatTurn {
+  role: 'user' | 'assistant';
+  content: string;
+}
+
+export interface AskAiResponse {
+  answer: string;
+  province_used: string;
+  province_label: string;
+  intents: string[];
+  mode: 'gemini' | 'groq' | 'grounded_rag';
+  citations: AiCitation[];
+  follow_ups: string[];
+  generated_at: string;
+}
+
 async function getJson<T>(url: string): Promise<T> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json() as Promise<T>;
+}
+
+async function postJson<T>(url: string, body: unknown): Promise<T> {
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const msg = typeof data?.error === 'string' ? data.error : `HTTP ${res.status}`;
+    throw new Error(msg);
+  }
+  return data as T;
 }
 
 export const api = {
@@ -160,6 +201,8 @@ export const api = {
     ),
   syncRuns: (province = 'all') =>
     getJson<{ items: SyncRunItem[] }>(`/api/v1/sync/runs?province=${encodeURIComponent(province)}&limit=15`),
+  ask: (payload: { message: string; province?: string; history?: AiChatTurn[] }) =>
+    postJson<AskAiResponse>('/api/v1/ask', payload),
 };
 
 export const CATEGORY_LABELS: Record<string, string> = {

@@ -22,6 +22,7 @@ import {
 import { createGovDataMcpServer } from './mcp.mjs';
 import { buildOpenApiSpec, buildSwaggerHtml, buildLlmsTxt } from './openapi.mjs';
 import { fetchEnvironmentReadings } from './connectors/environment.mjs';
+import { askGovDataAssistant, checkAskRateLimit, getLlmProviderSummary } from './lib/ai_assistant.mjs';
 
 const app = express();
 app.use(cors());
@@ -132,6 +133,7 @@ app.get('/api/v1/health', (_req, res) => {
     status: 'ok',
     service: runtimeConfig.serviceId,
     default_province: runtimeConfig.defaultProvince,
+    ai_providers: getLlmProviderSummary(),
     timestamp: new Date().toISOString(),
   });
 });
@@ -277,6 +279,36 @@ app.get('/api/v1/sync/runs', async (req, res) => {
     res.json({ province, count: items.length, items });
   } catch (err) {
     res.status(500).json({ error: err.message });
+  }
+});
+
+app.post('/api/v1/ask', async (req, res) => {
+  const clientIp = String(req.get('x-forwarded-for') || '').split(',')[0].trim() || req.ip || 'unknown';
+  const rate = checkAskRateLimit(clientIp);
+  if (!rate.allowed) {
+    res.set('Retry-After', String(rate.retryAfterSec));
+    return res.status(429).json({
+      error: `คุณส่งคำถามถี่เกินไป กรุณารอ ${rate.retryAfterSec} วินาทีแล้วลองใหม่อีกครั้ง`,
+    });
+  }
+
+  const message = String(req.body?.message || '').trim();
+  if (!message) {
+    return res.status(400).json({ error: 'กรุณาพิมพ์คำถามที่ต้องการสอบถาม' });
+  }
+  if (message.length > 800) {
+    return res.status(400).json({ error: 'คำถามยาวเกิน 800 ตัวอักษร กรุณาย่อให้กระชับขึ้น' });
+  }
+
+  const province = String(req.body?.province || 'all');
+  const history = Array.isArray(req.body?.history) ? req.body.history.slice(-6) : [];
+
+  try {
+    const result = await askGovDataAssistant({ message, province, history });
+    res.json(result);
+  } catch (err) {
+    console.error('Ask AI error:', err);
+    res.status(500).json({ error: 'ไม่สามารถประมวลผลคำถามได้ในขณะนี้ กรุณาลองใหม่อีกครั้ง' });
   }
 });
 

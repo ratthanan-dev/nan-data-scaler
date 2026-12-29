@@ -33,6 +33,7 @@ import {
   ChevronRight,
   Flame,
   Droplets,
+  Bot,
 } from 'lucide-react';
 import {
   api,
@@ -61,8 +62,10 @@ import {
   getStandaloneLocalhostUrl,
   type SubmissionRow,
 } from './firebase';
+import { ProvincePicker } from './ProvincePicker';
+import { AskAiPanel, type ChatMessage } from './AskAiPanel';
 
-type TabKey = 'overview' | 'datasets' | 'connect' | 'playground' | 'sources';
+type TabKey = 'overview' | 'ask' | 'datasets' | 'connect' | 'playground' | 'sources';
 
 function statusBadgeClass(label: string): string {
   if (/ดีมาก|ดี$|ปกติ|ไม่มีฝน|ok|completed/.test(label)) return 'badge badge-ok';
@@ -134,6 +137,10 @@ export default function App() {
   const [pgType, setPgType] = useState('all');
   const [pgResult, setPgResult] = useState<unknown>(null);
   const [pgLoading, setPgLoading] = useState(false);
+
+  // Ask AI state (persisted across tab switches)
+  const [chatMessages, setChatMessages] = useState<ChatMessage[]>([]);
+  const [pendingAiPrompt, setPendingAiPrompt] = useState<string | null>(null);
 
   const origin = useMemo(() => window.location.origin, []);
   const activeProvinces = useMemo(() => provinces.filter((p) => p.is_active), [provinces]);
@@ -384,6 +391,46 @@ export default function App() {
     }
   };
 
+  const openDetailById = async (datasetId: string, fallbackTitle?: string) => {
+    const existing = datasets.find((d) => d.id === datasetId);
+    if (existing) {
+      await openDetail(existing);
+      return;
+    }
+    const nowIso = new Date().toISOString();
+    setSelectedDataset({
+      id: datasetId,
+      external_id: datasetId,
+      province_slug: selectedProvince === 'all' ? datasetId.split(':')[0] || 'all' : selectedProvince,
+      source_id: '',
+      title: fallbackTitle || datasetId,
+      description: '',
+      organization: 'กำลังโหลดข้อมูล...',
+      category: 'general',
+      tags: [],
+      formats: [],
+      license: '',
+      update_frequency: '',
+      source_url: '',
+      source_modified_at: null,
+      fetched_at: nowIso,
+      updated_at: nowIso,
+    });
+    setLoadingDetail(true);
+    setDetailResources([]);
+    setDetailRecords([]);
+    try {
+      const detail = await api.datasetDetail(datasetId);
+      setSelectedDataset(detail.dataset);
+      setDetailResources(detail.resources);
+      setDetailRecords(detail.sample_records);
+    } catch (err) {
+      console.error('Detail by ID error:', err);
+    } finally {
+      setLoadingDetail(false);
+    }
+  };
+
   const triggerCardTap = (ds: DatasetItem, el: HTMLElement, clientX?: number, clientY?: number) => {
     const rect = el.getBoundingClientRect();
     const hasCoords = typeof clientX === 'number' && typeof clientY === 'number' && (clientX !== 0 || clientY !== 0);
@@ -459,6 +506,7 @@ export default function App() {
   };
 
   const [menuOpen, setMenuOpen] = useState(false);
+  const [provMenuOpen, setProvMenuOpen] = useState(false);
   const [themeMode, setThemeMode] = useState<'system' | 'light' | 'dark'>(() => {
     try {
       const v = localStorage.getItem('nan-theme');
@@ -637,7 +685,7 @@ tools = as_openai_tools()`;
 
   return (
     <div className="app-shell">
-      <header className={`topbar ${topHidden && !menuOpen ? 'topbar-hidden' : ''}`}>
+      <header className={`topbar ${topHidden && !menuOpen && !provMenuOpen ? 'topbar-hidden' : ''}`}>
         <div className="topbar-inner">
           <div className="brand">
             <div className="brand-mark" aria-hidden="true">
@@ -655,26 +703,15 @@ tools = as_openai_tools()`;
           </div>
 
           <div className="topbar-actions">
-            <div className="province-select-wrap">
-              <MapPin size={13} />
-              <select
-                className="province-select"
-                aria-label="เลือกจังหวัด"
-                value={selectedProvince}
-                onChange={(e) => setSelectedProvince(e.target.value)}
-              >
-                <option value="all">ทั้งหมด ({activeCount} จังหวัด)</option>
-                {activeProvincesByRegion.map(([region, list]) => (
-                  <optgroup key={region} label={`${region} (${list.length})`}>
-                    {list.map((p) => (
-                      <option key={p.slug} value={p.slug}>
-                        {formatProvShort(p.slug)}
-                      </option>
-                    ))}
-                  </optgroup>
-                ))}
-              </select>
-            </div>
+            <ProvincePicker
+              variant="desktop"
+              selectedProvince={selectedProvince}
+              activeCount={activeCount}
+              groups={activeProvincesByRegion}
+              onSelect={setSelectedProvince}
+              formatShort={formatProvShort}
+              onOpenChange={setProvMenuOpen}
+            />
 
             {user ? (
               <button className="btn btn-sm" onClick={signOutUser} title={user.email || ''}>
@@ -715,6 +752,18 @@ tools = as_openai_tools()`;
                     <span className="menu-item-body">
                       <span className="menu-item-title">เชื่อมต่อ MCP</span>
                       <span className="menu-item-sub">/mcp · Claude, Cursor, Agent</span>
+                    </span>
+                  </button>
+                  <button
+                    type="button"
+                    className="menu-item"
+                    role="menuitem"
+                    onClick={() => switchTab('playground')}
+                  >
+                    <Terminal size={16} className="menu-item-icon" />
+                    <span className="menu-item-body">
+                      <span className="menu-item-title">ทดลองค้นหา JSON</span>
+                      <span className="menu-item-sub">ทดสอบผลลัพธ์ API จริงสำหรับนักพัฒนา</span>
                     </span>
                   </button>
                   <a
@@ -794,6 +843,9 @@ tools = as_openai_tools()`;
           <button className={`nav-tab ${tab === 'overview' ? 'active' : ''}`} onClick={() => switchTab('overview')}>
             <Activity size={15} /> ภาพรวม{selectedProvince === 'all' ? 'ทั้งหมด' : currentProvinceObj?.slug === 'bangkok' ? ' กทม.' : currentProvinceObj?.name_th || ''}
           </button>
+          <button className={`nav-tab ${tab === 'ask' ? 'active' : ''}`} onClick={() => switchTab('ask')}>
+            <Bot size={15} /> ถาม AI
+          </button>
           <button className={`nav-tab ${tab === 'datasets' ? 'active' : ''}`} onClick={() => switchTab('datasets')}>
             <Layers size={15} /> คลังชุดข้อมูลเปิด
           </button>
@@ -810,26 +862,14 @@ tools = as_openai_tools()`;
       </header>
 
       <main className="main-content">
-        <div className="mobile-province-bar">
-          <MapPin size={15} />
-          <select
-            className="province-select"
-            aria-label="เลือกจังหวัด"
-            value={selectedProvince}
-            onChange={(e) => setSelectedProvince(e.target.value)}
-          >
-            <option value="all">ภาพรวมทั้งหมด ({activeCount} จังหวัด)</option>
-            {activeProvincesByRegion.map(([region, list]) => (
-              <optgroup key={region} label={`${region} (${list.length})`}>
-                {list.map((p) => (
-                  <option key={p.slug} value={p.slug}>
-                    {p.slug === 'bangkok' ? p.name_th : `จังหวัด${p.name_th}`}
-                  </option>
-                ))}
-              </optgroup>
-            ))}
-          </select>
-        </div>
+        <ProvincePicker
+          variant="mobile"
+          selectedProvince={selectedProvince}
+          activeCount={activeCount}
+          groups={activeProvincesByRegion}
+          onSelect={setSelectedProvince}
+          formatShort={formatProvShort}
+        />
 
         {authNotice && (
           <div className="alert-banner" role="alert" style={{ marginBottom: 16 }}>
@@ -878,9 +918,22 @@ tools = as_openai_tools()`;
                     value={heroSearch}
                     onChange={(e) => setHeroSearch(e.target.value)}
                   />
-                  <button type="submit" className="btn btn-primary">
-                    <Search size={16} /> ค้นหา
-                  </button>
+                  <div className="hero-search-actions">
+                    <button type="submit" className="btn btn-primary">
+                      <Search size={16} /> ค้นหา
+                    </button>
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={() => {
+                        const q = heroSearch.trim();
+                        if (q) setPendingAiPrompt(q);
+                        switchTab('ask');
+                      }}
+                    >
+                      <Bot size={16} /> ถาม AI
+                    </button>
+                  </div>
                 </form>
               </div>
 
@@ -1142,6 +1195,20 @@ tools = as_openai_tools()`;
           </>
         )}
 
+        {/* ==================== TAB: ASK AI ==================== */}
+        {tab === 'ask' && (
+          <AskAiPanel
+            messages={chatMessages}
+            onMessagesChange={setChatMessages}
+            selectedProvince={selectedProvince}
+            provinceDisplayName={provinceDisplayName}
+            formatProvShort={formatProvShort}
+            onOpenDatasetById={openDetailById}
+            pendingPrompt={pendingAiPrompt}
+            onConsumePendingPrompt={() => setPendingAiPrompt(null)}
+          />
+        )}
+
         {/* ==================== TAB: DATASETS ==================== */}
         {tab === 'datasets' && (
           <>
@@ -1332,7 +1399,12 @@ tools = as_openai_tools()`;
           <>
             <div className="section-header" style={{ marginTop: 0 }}>
               <h2>เชื่อมต่อข้อมูลนี้กับ AI โมเดลไหนก็ได้</h2>
-              <span className="section-meta">รองรับ npx thai-gov-mcp, Remote MCP, OpenAPI, REST API และ Python SDK</span>
+              <div className="section-actions">
+                <span className="section-meta">รองรับ npx thai-gov-mcp, Remote MCP, OpenAPI, REST API และ Python SDK</span>
+                <button type="button" className="btn btn-sm" onClick={() => switchTab('playground')}>
+                  <Terminal size={13} /> ทดลองค้นหา JSON
+                </button>
+              </div>
             </div>
 
             <div className="connect-grid">
@@ -1861,17 +1933,17 @@ tools = as_openai_tools()`;
           <Activity size={18} />
           <span>ภาพรวม</span>
         </button>
+        <button className={`mobile-nav-btn ${tab === 'ask' ? 'active' : ''}`} onClick={() => switchTab('ask')}>
+          <Bot size={18} />
+          <span>ถาม AI</span>
+        </button>
         <button className={`mobile-nav-btn ${tab === 'datasets' ? 'active' : ''}`} onClick={() => switchTab('datasets')}>
           <Layers size={18} />
           <span>ชุดข้อมูล</span>
         </button>
-        <button className={`mobile-nav-btn ${tab === 'connect' ? 'active' : ''}`} onClick={() => switchTab('connect')}>
+        <button className={`mobile-nav-btn ${tab === 'connect' || tab === 'playground' ? 'active' : ''}`} onClick={() => switchTab('connect')}>
           <Plug size={18} />
           <span>เชื่อม AI</span>
-        </button>
-        <button className={`mobile-nav-btn ${tab === 'playground' ? 'active' : ''}`} onClick={() => switchTab('playground')}>
-          <Terminal size={18} />
-          <span>ทดลอง</span>
         </button>
         <button className={`mobile-nav-btn ${tab === 'sources' ? 'active' : ''}`} onClick={() => switchTab('sources')}>
           <RefreshCw size={18} />

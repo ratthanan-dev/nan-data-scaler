@@ -140,6 +140,43 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
           responses: { '200': { description: 'ประวัติการซิงก์' } },
         },
       },
+      '/api/v1/ask': {
+        post: {
+          operationId: 'askGovDataAi',
+          summary: 'ถามคำถามภาษาไทยเกี่ยวกับข้อมูลภาครัฐพร้อมแหล่งอ้างอิงจริง (RAG)',
+          description: 'รองรับคำถามเรื่องฝุ่น PM2.5, จุดความร้อนไฟป่า, เขื่อน, ระดับน้ำ, ฝน, อากาศ, Traffy Fondue กทม., รายชื่อเขต/อำเภอ, ข่าวราชการ, งบประมาณ/เศรษฐกิจ และชุดข้อมูลเปิด/ตาราง CSV/XLSX/JSON',
+          requestBody: {
+            required: true,
+            content: {
+              'application/json': {
+                schema: {
+                  type: 'object',
+                  required: ['message'],
+                  properties: {
+                    message: { type: 'string', maxLength: 800, description: 'คำถามภาษาไทยหรืออังกฤษ' },
+                    province: { type: 'string', default: 'all', description: 'slug จังหวัดที่เลือกไว้ หรือ all' },
+                    history: {
+                      type: 'array',
+                      items: {
+                        type: 'object',
+                        properties: {
+                          role: { type: 'string', enum: ['user', 'assistant'] },
+                          content: { type: 'string' },
+                        },
+                      },
+                    },
+                  },
+                },
+              },
+            },
+          },
+          responses: {
+            '200': { description: 'คำตอบพร้อมแหล่งอ้างอิง (citations) และคำถามแนะนำต่อยอด (follow_ups)' },
+            '400': { description: 'คำถามว่างหรือยาวเกินกำหนด' },
+            '429': { description: 'เรียกใช้งานถี่เกินกำหนด' },
+          },
+        },
+      },
     },
   };
 }
@@ -203,6 +240,7 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows (e.g. nan:ref:dopa_districts_55, bangkok:ref:dopa_districts_50, bangkok:traffy:live_reports)
 - GET ${origin}/api/v1/environment?province=all&type=all — Latest PM2.5 (Air4Thai & Open-Meteo), water levels/rainfall/dams (ThaiWater), 24h wildfire hotspots (NASA FIRMS VIIRS), and weather (TMD)
 - GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements & news
+- POST ${origin}/api/v1/ask — Grounded Thai Q&A (RAG) with real-time citations and follow-up suggestions ({ "message": "...", "province": "all" })
 
 ## MCP Tools Available at ${origin}/mcp and via \`npx -y thai-gov-mcp\`
 - search_gov_data
