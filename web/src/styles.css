@@ -178,10 +178,17 @@ textarea {
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 600;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.35;
+  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
   gap: 4px;
+}
+
+.province-chip svg {
+  flex-shrink: 0;
 }
 
 .btn {

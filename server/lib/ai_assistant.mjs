@@ -275,11 +275,110 @@ const ACTIVE_PROVINCE_MATCHERS = [
     patterns: [/ประจวบคีรีขันธ์/, /ประจวบคิรีขันธ์/, /หัวหิน/, /เขื่อนปราณบุรี/, /จังหวัดประจวบ|จ\.ประจวบ|เมืองประจวบ/, /\bprachuap/i],
     removeTerms: ['ประจวบคีรีขันธ์', 'ประจวบคิรีขันธ์', 'จังหวัดประจวบ', 'จ.ประจวบ', 'เมืองประจวบ', 'prachuapkhirikhan', 'prachuap khiri khan', 'prachuap'],
   },
+  // Northeastern Thailand / Isan (20 provinces)
+  {
+    slug: 'nakhonratchasima',
+    patterns: [/นครราชสีมา/, /โคราช/, /เขื่อนลำตะคอง/, /เขื่อนลำพระเพลิง/, /เขื่อนมูลบน/, /เขื่อนลำแชะ/, /\bnakhon\s*ratchasima\b/i, /\bkorat\b/i],
+    removeTerms: ['นครราชสีมา', 'โคราช', 'nakhonratchasima', 'nakhon ratchasima', 'korat'],
+  },
+  {
+    slug: 'buriram',
+    patterns: [/บุรีรัมย์/, /เขื่อนลำนางรอง/, /\bburi\s*ram\b/i],
+    removeTerms: ['บุรีรัมย์', 'buriram', 'buri ram'],
+  },
+  {
+    slug: 'surin',
+    patterns: [/สุรินทร์/, /\bsurin\b/i],
+    removeTerms: ['สุรินทร์', 'surin'],
+  },
+  {
+    slug: 'sisaket',
+    patterns: [/ศรีสะเกษ/, /\bsisaket\b/i, /\bsri\s*saket\b/i],
+    removeTerms: ['ศรีสะเกษ', 'sisaket', 'sri saket'],
+  },
+  {
+    slug: 'ubonratchathani',
+    patterns: [/อุบลราชธานี/, /จ\.อุบล/, /จังหวัดอุบล/, /เมืองอุบล/, /อุบล(?!รัตน์)/, /เขื่อนสิรินธร/, /\bubon/i],
+    removeTerms: ['อุบลราชธานี', 'จังหวัดอุบล', 'จ.อุบล', 'เมืองอุบล', 'ubonratchathani', 'ubon ratchathani', 'ubon'],
+  },
+  {
+    slug: 'yasothon',
+    patterns: [/ยโสธร/, /\byasothon\b/i],
+    removeTerms: ['ยโสธร', 'yasothon'],
+  },
+  {
+    slug: 'chaiyaphum',
+    patterns: [/ชัยภูมิ/, /เขื่อนจุฬาภรณ์/, /\bchaiyaphum\b/i],
+    removeTerms: ['ชัยภูมิ', 'chaiyaphum'],
+  },
+  {
+    slug: 'amnatcharoen',
+    patterns: [/อำนาจเจริญ/, /\bamnat\s*charoen\b/i],
+    removeTerms: ['อำนาจเจริญ', 'amnatcharoen', 'amnat charoen'],
+  },
+  {
+    slug: 'buengkan',
+    patterns: [/บึงกาฬ/, /\bbueng\s*kan\b/i],
+    removeTerms: ['บึงกาฬ', 'buengkan', 'bueng kan'],
+  },
+  {
+    slug: 'nongbualamphu',
+    patterns: [/หนองบัวลำภู/, /\bnong\s*bua\s*lam\s*phu\b/i],
+    removeTerms: ['หนองบัวลำภู', 'nongbualamphu', 'nong bua lam phu'],
+  },
+  {
+    slug: 'khonkaen',
+    patterns: [/ขอนแก่น/, /เขื่อนอุบลรัตน์/, /\bkhon\s*kaen\b/i],
+    removeTerms: ['ขอนแก่น', 'khonkaen', 'khon kaen'],
+  },
+  {
+    slug: 'udonthani',
+    patterns: [/อุดรธานี/, /จ\.อุดร/, /จังหวัดอุดร/, /เมืองอุดร/, /เขื่อนห้วยหลวง/, /\budon/i],
+    removeTerms: ['อุดรธานี', 'จังหวัดอุดร', 'จ.อุดร', 'เมืองอุดร', 'udonthani', 'udon thani', 'udon'],
+  },
+  {
+    slug: 'loei',
+    patterns: [/จังหวัดเลย/, /จ\.เลย/, /เมืองเลย/, /อบจ\.เลย/, /สตจ\.เลย/, /ป\.ป\.ช\.เลย/, /เชียงคาน/, /ภูกระดึง/, /ภูเรือ/, /ด่านซ้าย/, /วังสะพุง/, /\bloei\b/i],
+    removeTerms: ['จังหวัดเลย', 'จ.เลย', 'เมืองเลย', 'loei'],
+  },
+  {
+    slug: 'nongkhai',
+    patterns: [/หนองคาย/, /\bnong\s*khai\b/i],
+    removeTerms: ['หนองคาย', 'nongkhai', 'nong khai'],
+  },
+  {
+    slug: 'mahasarakham',
+    patterns: [/มหาสารคาม/, /จ\.สารคาม/, /จังหวัดสารคาม/, /\bmaha\s*sarakham\b/i],
+    removeTerms: ['มหาสารคาม', 'จังหวัดสารคาม', 'จ.สารคาม', 'mahasarakham', 'maha sarakham'],
+  },
+  {
+    slug: 'roiet',
+    patterns: [/ร้อยเอ็ด/, /\broi\s*et\b/i],
+    removeTerms: ['ร้อยเอ็ด', 'roiet', 'roi et'],
+  },
+  {
+    slug: 'kalasin',
+    patterns: [/กาฬสินธุ์/, /กาฬสินธ์ุ/, /เขื่อนลำปาว/, /\bkalasin\b/i],
+    removeTerms: ['กาฬสินธุ์', 'กาฬสินธ์ุ', 'kalasin'],
+  },
+  {
+    slug: 'sakonnakhon',
+    patterns: [/สกลนคร/, /เขื่อนน้ำอูน/, /เขื่อนน้ำพุง/, /\bsakon\s*nakhon\b/i],
+    removeTerms: ['สกลนคร', 'sakonnakhon', 'sakon nakhon'],
+  },
+  {
+    slug: 'nakhonphanom',
+    patterns: [/นครพนม/, /\bnakhon\s*phanom\b/i],
+    removeTerms: ['นครพนม', 'nakhonphanom', 'nakhon phanom'],
+  },
+  {
+    slug: 'mukdahan',
+    patterns: [/มุกดาหาร/, /\bmukdahan\b/i],
+    removeTerms: ['มุกดาหาร', 'mukdahan'],
+  },
 ];
 
 const UNLAUNCHED_ALIASES = [
-  { slug: 'khonkaen', label: 'ขอนแก่น', patterns: [/ขอนแก่น/, /\bkhon\s*kaen\b/i] },
-  { slug: 'nakhonratchasima', label: 'นครราชสีมา', patterns: [/นครราชสีมา/, /โคราช/, /\bkorat\b/i, /\bnakhon\s*ratchasima\b/i] },
   { slug: 'chonburi', label: 'ชลบุรี', patterns: [/ชลบุรี/, /พัทยา/, /\bchonburi\b/i] },
   { slug: 'phuket', label: 'ภูเก็ต', patterns: [/ภูเก็ต/, /\bphuket\b/i] },
   { slug: 'songkhla', label: 'สงขลา', patterns: [/สงขลา/, /หาดใหญ่/, /\bsongkhla\b/i] },
@@ -288,7 +387,7 @@ const UNLAUNCHED_ALIASES = [
 const ACTIVE_SLUGS = new Set(getActiveProvinces().map((p) => p.slug));
 
 const CROSS_PROVINCE_RE =
-  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ทุกจังหวัด|ทั้งประเทศ|36\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
+  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ทุกจังหวัด|ทั้งประเทศ|56\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
 const BANGKOK_TOPIC_RE = /traffy|fondue|ทราฟฟี่|ฟองดูว์|50\s*เขต/i;
 
 export function formatProvinceLabel(slug) {
@@ -371,8 +470,8 @@ export function resolveProvinceScope(message, requestedProvince = 'all') {
 const INTENT_RULES = [
   ['air_quality', /pm\s*2\.?5|ฝุ่น|หมอกควัน|aqi|คุณภาพอากาศ|มลพิษ/i],
   ['hotspot', /ไฟป่า|จุดความร้อน|hotspot|เผาป่า|การเผา|จุดเผา|firms|ดาวเทียม/i],
-  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|ศรีนครินทร์|วชิราลงกรณ|ป่าสักชลสิทธิ์|ป่าสัก|ขุนด่าน|แก่งกระจาน|ปราณบุรี|กระเสียว|\bdam\b/i],
-  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ท่าจีน|แม่กลอง|บางปะกง|ป่าสัก|เพชรบุรี|ลุ่มน้ำ|water.?level/i],
+  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|ศรีนครินทร์|วชิราลงกรณ|ป่าสักชลสิทธิ์|ป่าสัก|ขุนด่าน|แก่งกระจาน|ปราณบุรี|กระเสียว|ลำปาว|อุบลรัตน์|สิรินธร|ลำตะคอง|ลำพระเพลิง|มูลบน|ลำแชะ|ลำนางรอง|จุฬาภรณ์|ห้วยหลวง|น้ำอูน|น้ำพุง|\bdam\b/i],
+  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ท่าจีน|แม่กลอง|บางปะกง|ป่าสัก|เพชรบุรี|แม่น้ำโขง|แม่น้ำชี|แม่น้ำมูล|ลำน้ำชี|ลำน้ำมูล|ลุ่มน้ำ|water.?level/i],
   ['rainfall', /น้ำฝน|ปริมาณฝน|ฝนตก|ฝนสะสม|พายุ|\brain/i],
   ['weather', /อุณหภูมิ|สภาพอากาศ|อากาศวันนี้|(?<!ความ)ร้อน|หนาว|อากาศเย็น|ความชื้น|พยากรณ์|weather|temp/i],
   ['traffy', /traffy|fondue|ทราฟฟี่|ฟองดูว์|ร้องเรียน|แจ้งปัญหา|ทางเท้า|ไฟเสีย|เสาไฟฟ้า|ป้ายโฆษณา|หลุมบ่อ|ท่อระบาย|ปัญหาเมือง/i],
@@ -815,7 +914,7 @@ async function retrieveContext(message, scope, intents) {
           );
           ctx.env.air = airRows;
           ctx.env.airTopDistinct =
-            effectiveProvince === 'all' ? topDistinctByProvince(airRows, 6) : airRows.slice(0, 6);
+            effectiveProvince === 'all' ? topDistinctByProvince(airRows, 20) : airRows.slice(0, 6);
 
           const hsRows = sortByPrimaryDesc(rows.filter((r) => r.metric_type === 'hotspot'));
           ctx.env.hotspots = hsRows;
@@ -1807,10 +1906,19 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       : null,
   };
 
+  const matchedSet = new Set(scope.matchedActive || []);
+  const prioritizeMatched = (rows) => {
+    if (matchedSet.size === 0) return rows;
+    return [
+      ...rows.filter((r) => matchedSet.has(r.province_slug)),
+      ...rows.filter((r) => !matchedSet.has(r.province_slug)),
+    ];
+  };
+
   if (ctx.env.hotspots.length > 0) {
     compact.hotspots = {
       total_24h: ctx.env.totalHotspots,
-      provinces: ctx.env.hotspots.slice(0, 8).map((r) => ({
+      provinces: prioritizeMatched(ctx.env.hotspots).slice(0, 12).map((r) => ({
         province: formatProvinceShort(r.province_slug),
         count_24h: r.primary_value,
         status: r.status_label,
@@ -1820,10 +1928,16 @@ function buildCompactContextForLlm(scope, intents, ctx) {
     };
   }
   if (ctx.env.air.length > 0) {
-    const list = scope.effectiveProvince === 'all' ? ctx.env.airTopDistinct : ctx.env.air.slice(0, 8);
+    const baseList =
+      scope.effectiveProvince === 'all'
+        ? prioritizeMatched([
+            ...ctx.env.air.filter((r) => matchedSet.has(r.province_slug)),
+            ...ctx.env.airTopDistinct,
+          ]).filter((r, i, arr) => arr.findIndex((x) => x.id === r.id) === i)
+        : ctx.env.air;
     compact.pm25 = {
       total_stations: ctx.env.air.length,
-      stations: list.slice(0, 8).map((r) => ({
+      stations: baseList.slice(0, 12).map((r) => ({
         province: formatProvinceShort(r.province_slug),
         station: r.station_name,
         district: r.district,
@@ -1835,7 +1949,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
     };
   }
   if (ctx.env.dams.length > 0) {
-    compact.dams = ctx.env.dams.slice(0, 9).map((d) => ({
+    compact.dams = prioritizeMatched(ctx.env.dams).slice(0, 40).map((d) => ({
       province: formatProvinceShort(d.province_slug),
       name: d.station_name,
       storage_pct: d.primary_value,
@@ -1966,7 +2080,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุม ${ACTIVE_SLUGS.size} จังหวัด: ภาคเหนือ 17 จังหวัด และภาคกลาง 19 จังหวัด รวมกรุงเทพมหานคร)\n` +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุม ${ACTIVE_SLUGS.size} จังหวัด: ภาคเหนือ 17 จังหวัด, ภาคกลาง 19 จังหวัด รวมกรุงเทพมหานคร และภาคตะวันออกเฉียงเหนือ 20 จังหวัด)\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +

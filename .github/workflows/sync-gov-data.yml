@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       province:
-        description: 'Province slug to sync (default: active — all 36 active provinces)'
+        description: 'Province slug to sync (default: active — all 56 active provinces)'
         required: false
         default: 'active'
       source:

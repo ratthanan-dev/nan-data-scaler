@@ -169,12 +169,27 @@ export async function listProvinces() {
   return res.data || [];
 }
 
+const sourcesCache = new Map();
+const SOURCES_CACHE_TTL_MS = 60_000;
+
 export async function listSources(province = 'all') {
-  let q = sql.from('data_sources').select('*').order('source_type', { ascending: true }).order('name', { ascending: true });
-  if (province && province !== 'all') q = q.eq('province_slug', province);
+  const key = province && province !== 'all' ? province : 'all';
+  const cached = sourcesCache.get(key);
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.items;
+  }
+
+  let q = sql.from('data_sources').select('*').limit(1200);
+  if (key !== 'all') q = q.eq('province_slug', key);
   const res = await q;
   if (!res.success) throw new Error(res.error?.message || 'listSources failed');
-  return res.data || [];
+  const items = [...(res.data || [])].sort((a, b) => {
+    const tCmp = String(a.source_type || '').localeCompare(String(b.source_type || ''), 'en');
+    if (tCmp !== 0) return tCmp;
+    return String(a.name || '').localeCompare(String(b.name || ''), 'th');
+  });
+  sourcesCache.set(key, { expiresAt: Date.now() + SOURCES_CACHE_TTL_MS, items });
+  return items;
 }
 
 export async function listDatasets({ province = 'all', q = '', category = '', organization = '', format = '', limit = 20, offset = 0 } = {}) {
@@ -255,12 +270,12 @@ export async function queryTabularRecords({ datasetId = '', province = 'all', q 
 export async function listEnvironmentReadings({ province = 'all', metricType = 'all' } = {}) {
   if ((!province || province === 'all') && (!metricType || metricType === 'all')) {
     const quotas = [
-      ['air_quality', 120],
+      ['air_quality', 180],
       ['air_quality_model', 80],
       ['dam_storage', 50],
       ['hotspot', 80],
-      ['weather', 80],
-      ['water_level', 80],
+      ['weather', 120],
+      ['water_level', 100],
       ['rainfall', 50],
     ];
     const results = await Promise.all(
@@ -290,7 +305,7 @@ export async function listEnvironmentReadings({ province = 'all', metricType = '
   if (province && province !== 'all') builder = builder.eq('province_slug', province);
   if (metricType && metricType !== 'all') builder = builder.eq('metric_type', metricType);
 
-  const res = await builder.limit(150);
+  const res = await builder.limit(200);
   if (!res.success) throw new Error(res.error?.message || 'listEnvironmentReadings failed');
   return res.data || [];
 }

@@ -87,6 +87,7 @@ function normalizeThaiProvinceName(raw) {
     .replace(/^จังหวัด\s*/, '')
     .replace(/^จ\.\s*/, '')
     .replace(/ประจวบคิรีขันธ์/g, 'ประจวบคีรีขันธ์')
+    .replace(/กาฬสินธ์ุ/g, 'กาฬสินธุ์')
     .trim();
 }
 

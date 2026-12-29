@@ -5,7 +5,7 @@ import { generateEmbedding, formatEmbeddingForDb } from '../lib/embeddings.mjs';
 
 /**
  * Official State Audit Office (สตง.) provincial & regional WordPress portals
- * covering all 36 active provinces (17 North + 19 Central incl. Bangkok via central audit.go.th).
+ * covering all 56 active provinces (17 North + 19 Central incl. Bangkok + 20 Isan).
  */
 export const SAO_PROVINCE_PORTALS = {
   nan: { subdomain: 'nan', region: 'rao9', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดน่าน' },
@@ -45,6 +45,27 @@ export const SAO_PROVINCE_PORTALS = {
   samutsongkhram: { subdomain: 'skm', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม' },
   phetchaburi: { subdomain: 'pbi', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดเพชรบุรี' },
   prachuapkhirikhan: { subdomain: 'pkn', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดประจวบคีรีขันธ์' },
+  // Northeastern Thailand / Isan (20 provinces)
+  nakhonratchasima: { subdomain: 'nma', region: 'rao4', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนครราชสีมา' },
+  buriram: { subdomain: 'brm', region: 'rao4', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดบุรีรัมย์' },
+  surin: { subdomain: 'srn', region: 'rao4', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสุรินทร์' },
+  sisaket: { subdomain: 'ssk', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดศรีสะเกษ' },
+  ubonratchathani: { subdomain: 'ubn', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดอุบลราชธานี' },
+  yasothon: { subdomain: 'yst', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดยโสธร' },
+  chaiyaphum: { subdomain: 'cpm', region: 'rao4', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดชัยภูมิ' },
+  amnatcharoen: { subdomain: 'acr', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดอำนาจเจริญ' },
+  buengkan: { subdomain: 'bkn', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดบึงกาฬ' },
+  nongbualamphu: { subdomain: 'nbp', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดหนองบัวลำภู' },
+  khonkaen: { subdomain: 'khk', region: 'rao7', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดขอนแก่น' },
+  udonthani: { subdomain: 'udn', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี' },
+  loei: { subdomain: 'lei', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดเลย' },
+  nongkhai: { subdomain: 'nki', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดหนองคาย' },
+  mahasarakham: { subdomain: 'mkm', region: 'rao7', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดมหาสารคาม' },
+  roiet: { subdomain: 'ret', region: 'rao7', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดร้อยเอ็ด' },
+  kalasin: { subdomain: 'ksn', region: 'rao7', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดกาฬสินธุ์' },
+  sakonnakhon: { subdomain: 'snk', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร' },
+  nakhonphanom: { subdomain: 'npm', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนครพนม' },
+  mukdahan: { subdomain: 'mdh', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร' },
 };
 
 const SAO_REGIONAL_PORTALS = {
@@ -57,6 +78,26 @@ const SAO_REGIONAL_PORTALS = {
     subdomain: 'rao3',
     officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม)',
     provinces: ['nakhonpathom', 'nonthaburi', 'pathumthani', 'samutprakan', 'samutsakhon', 'suphanburi'],
+  },
+  rao4: {
+    subdomain: 'rao4',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 4 (นครราชสีมา)',
+    provinces: ['nakhonratchasima', 'buriram', 'surin', 'chaiyaphum'],
+  },
+  rao5: {
+    subdomain: 'rao5',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 5 (อุบลราชธานี)',
+    provinces: ['ubonratchathani', 'sisaket', 'yasothon', 'amnatcharoen', 'mukdahan', 'nakhonphanom'],
+  },
+  rao6: {
+    subdomain: 'rao6',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 6 (อุดรธานี)',
+    provinces: ['udonthani', 'nongbualamphu', 'sakonnakhon', 'nongkhai', 'buengkan', 'loei'],
+  },
+  rao7: {
+    subdomain: 'rao7',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 7 (ขอนแก่น)',
+    provinces: ['khonkaen', 'mahasarakham', 'roiet', 'kalasin'],
   },
   rao8: {
     subdomain: 'rao8',
@@ -123,6 +164,27 @@ const PROVINCE_MATCH_RULES = [
   { slug: 'samutsongkhram', re: /สมุทรสงคราม|แม่กลอง/ },
   { slug: 'phetchaburi', re: /เพชรบุรี/ },
   { slug: 'prachuapkhirikhan', re: /ประจวบคีรีขันธ์|ประจวบคิรีขันธ์|จ\.ประจวบ|จังหวัดประจวบ|หัวหิน/ },
+  // Northeastern Thailand / Isan (20 provinces)
+  { slug: 'nakhonratchasima', re: /นครราชสีมา|โคราช/ },
+  { slug: 'buriram', re: /บุรีรัมย์/ },
+  { slug: 'surin', re: /สุรินทร์/ },
+  { slug: 'sisaket', re: /ศรีสะเกษ/ },
+  { slug: 'ubonratchathani', re: /อุบลราชธานี|จ\.อุบล|จังหวัดอุบล|เมืองอุบล|อุบล(?!รัตน์)/ },
+  { slug: 'yasothon', re: /ยโสธร/ },
+  { slug: 'chaiyaphum', re: /ชัยภูมิ/ },
+  { slug: 'amnatcharoen', re: /อำนาจเจริญ/ },
+  { slug: 'buengkan', re: /บึงกาฬ/ },
+  { slug: 'nongbualamphu', re: /หนองบัวลำภู/ },
+  { slug: 'khonkaen', re: /ขอนแก่น/ },
+  { slug: 'udonthani', re: /อุดรธานี/ },
+  { slug: 'loei', re: /จังหวัดเลย|จ\.เลย|เมืองเลย|อบจ\.เลย|สตจ\.เลย|ป\.ป\.ช\.เลย|เชียงคาน|ภูกระดึง|ภูเรือ|ด่านซ้าย|วังสะพุง/ },
+  { slug: 'nongkhai', re: /หนองคาย/ },
+  { slug: 'mahasarakham', re: /มหาสารคาม/ },
+  { slug: 'roiet', re: /ร้อยเอ็ด/ },
+  { slug: 'kalasin', re: /กาฬสินธุ์|กาฬสินธ์ุ/ },
+  { slug: 'sakonnakhon', re: /สกลนคร/ },
+  { slug: 'nakhonphanom', re: /นครพนม/ },
+  { slug: 'mukdahan', re: /มุกดาหาร/ },
 ];
 
 const AUDIT_CATEGORY_RE = /ตรวจ|การเงิน|กฎหมาย|ผลสัมฤทธิ์|จัดซื้อ|รายงาน|วินัย/;
@@ -420,7 +482,7 @@ function parseRssItems(xmlText) {
 
 /**
  * Fetches paced regional Google News Thai RSS batches for NACC (ป.ป.ช.) & SAO (สตง.)
- * so we never trigger 429 rate limits while covering all 36 active provinces.
+ * so we never trigger 429 rate limits while covering all 56 active provinces.
  */
 async function fetchOversightRssBatches(targetSlugs) {
   const targetSet = new Set(targetSlugs);
@@ -482,7 +544,12 @@ async function fetchOversightRssBatches(targetSlugs) {
   for (let i = 0; i < nonBkkSlugs.length; i += 6) {
     const chunk = nonBkkSlugs.slice(i, i + 6);
     const terms = chunk
-      .map((s) => (s === 'ayutthaya' ? '(พระนครศรีอยุธยา OR อยุธยา)' : getProvince(s).name_th))
+      .map((s) => {
+        if (s === 'ayutthaya') return '(พระนครศรีอยุธยา OR อยุธยา)';
+        if (s === 'nakhonratchasima') return '(นครราชสีมา OR โคราช)';
+        if (s === 'loei') return 'จังหวัดเลย';
+        return getProvince(s).name_th;
+      })
       .join(' OR ');
     saoBatches.push({
       slugs: chunk,

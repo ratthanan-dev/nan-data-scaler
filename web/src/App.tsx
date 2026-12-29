@@ -169,7 +169,7 @@ export default function App() {
     () => (selectedProvince === 'all' ? null : provinces.find((p) => p.slug === selectedProvince) || null),
     [provinces, selectedProvince]
   );
-  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 36);
+  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 56);
   const provinceDisplayName = currentProvinceObj
     ? currentProvinceObj.slug === 'bangkok'
       ? currentProvinceObj.name_th
@@ -217,7 +217,7 @@ export default function App() {
     const reqId = ++overviewReqIdRef.current;
     setLoadingOverview(true);
     try {
-      const [st, provinceRes, src, env, nw, sr] = await Promise.all([
+      const [stRes, provinceRes, srcRes, envRes, nwRes, srRes] = await Promise.allSettled([
         api.stats(prov),
         api.provinces(),
         api.sources(prov),
@@ -226,12 +226,18 @@ export default function App() {
         api.syncRuns(prov),
       ]);
       if (reqId !== overviewReqIdRef.current) return;
-      setStats(st);
-      setProvinces(provinceRes.items);
-      setSources(src.items);
-      setEnvReadings(env.items);
-      setNews(nw.items);
-      setSyncRuns(sr.items);
+      if (stRes.status === 'fulfilled') setStats(stRes.value);
+      else console.error('Stats load error:', stRes.reason);
+      if (provinceRes.status === 'fulfilled') setProvinces(provinceRes.value.items);
+      else console.error('Provinces load error:', provinceRes.reason);
+      if (srcRes.status === 'fulfilled') setSources(srcRes.value.items);
+      else console.error('Sources load error:', srcRes.reason);
+      if (envRes.status === 'fulfilled') setEnvReadings(envRes.value.items);
+      else console.error('Environment load error:', envRes.reason);
+      if (nwRes.status === 'fulfilled') setNews(nwRes.value.items);
+      else console.error('News load error:', nwRes.reason);
+      if (srRes.status === 'fulfilled') setSyncRuns(srRes.value.items);
+      else console.error('Sync runs load error:', srRes.reason);
     } catch (err) {
       if (reqId !== overviewReqIdRef.current) return;
       console.error('Overview load error:', err);
@@ -697,7 +703,7 @@ tools = as_openai_tools()`;
                 <span className="brand-title-short">ข้อมูลรัฐไทย</span>
               </h1>
               <p className="brand-subtitle">
-                Thai Open Gov Data Hub · {activeCount} จังหวัด (ภาคเหนือ 17 + ภาคกลาง 19 · สู่ 77 จังหวัด)
+                Thai Open Gov Data Hub · {activeCount} จังหวัด (เหนือ 17 + กลาง 19 + อีสาน 20 · สู่ 77 จังหวัด)
               </p>
             </div>
           </div>
@@ -895,7 +901,7 @@ tools = as_openai_tools()`;
                 <span className="province-chip hero-province-mobile">
                   <MapPin size={12} />
                   {selectedProvince === 'all'
-                    ? `เปิดแล้ว ${activeCount}/77 จังหวัด · ภาคเหนือ 17 + ภาคกลาง 19`
+                    ? `เปิดแล้ว ${activeCount}/77 จังหวัด · เหนือ 17 + กลาง 19 + อีสาน 20`
                     : `${provinceDisplayName} (${activeCount}/77 จังหวัด)`}
                 </span>
                 <h1>ข้อมูลรัฐ{provinceDisplayName} รวมไว้ที่เดียว พร้อมให้ AI เรียกใช้ได้ทันที</h1>
@@ -914,7 +920,7 @@ tools = as_openai_tools()`;
                 >
                   <input
                     className="input"
-                    placeholder="ค้นหา เช่น ขยะ, ข้าว, อยุธยา, นนทบุรี, เชียงใหม่, ทางเท้า..."
+                    placeholder="ค้นหา เช่น ขยะ, ข้าว, ขอนแก่น, โคราช, อยุธยา, เชียงใหม่..."
                     value={heroSearch}
                     onChange={(e) => setHeroSearch(e.target.value)}
                   />
@@ -1947,7 +1953,7 @@ tools = as_openai_tools()`;
 
       <footer className="footer">
         <div className="footer-inner">
-          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เปิดแล้ว {activeCount} จังหวัด (ภาคเหนือครบ 17 จังหวัด + ภาคกลางครบ 19 จังหวัด · เป้าหมาย 77 จังหวัด)</span>
+          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เปิดแล้ว {activeCount} จังหวัด (ภาคเหนือ 17 + ภาคกลาง 19 + อีสาน 20 · เป้าหมาย 77 จังหวัด)</span>
           <span>
             <a href="/docs" target="_blank" rel="noopener noreferrer">เอกสาร API</a> ·{' '}
             <a href="/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a> ·{' '}

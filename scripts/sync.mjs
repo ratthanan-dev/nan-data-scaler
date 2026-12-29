@@ -10,10 +10,12 @@ import {
   PROVINCES,
   WAVE2_SLUGS,
   WAVE3_CENTRAL_SLUGS,
+  WAVE4_ISAN_SLUGS,
   getProvince,
   getActiveProvinces,
   getNorthActiveProvinces,
   getCentralActiveProvinces,
+  getIsanActiveProvinces,
   getProvinceDbRows,
   buildDefaultSources,
 } from '../server/connectors/provinces.mjs';
@@ -42,6 +44,7 @@ const defaultHydrateLimit = hydrateLimitFlag > 0 ? hydrateLimitFlag : isFull ? 1
 function resolveTargetSlugs(raw) {
   if (raw === 'north') return getNorthActiveProvinces().map((p) => p.slug);
   if (raw === 'central') return getCentralActiveProvinces().map((p) => p.slug);
+  if (raw === 'isan' || raw === 'northeast' || raw === 'wave4') return [...WAVE4_ISAN_SLUGS];
   if (raw === 'wave2') return [...WAVE2_SLUGS];
   if (raw === 'wave3' || raw === 'central-new') return [...WAVE3_CENTRAL_SLUGS];
   if (raw === 'active' || raw === 'all') return getActiveProvinces().map((p) => p.slug);
