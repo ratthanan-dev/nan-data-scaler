@@ -1,0 +1,2022 @@
+{
+  "province": "saraburi",
+  "generated_at": "2026-12-29T23:31:15.740Z",
+  "stats": {
+    "checked": 518,
+    "inserted": 518,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "saraburi_air4thai": {
+      "ok": true,
+      "count": 2
+    },
+    "saraburi_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "saraburi_thaiwater_level": {
+      "ok": true,
+      "count": 7
+    },
+    "saraburi_thaiwater_rain": {
+      "ok": true,
+      "count": 15
+    },
+    "saraburi_thaiwater_dam": {
+      "ok": true,
+      "count": 1
+    },
+    "saraburi_tmd_weather": {
+      "ok": true,
+      "count": 0
+    },
+    "saraburi_nasa_firms": {
+      "ok": true,
+      "count": 34
+    },
+    "saraburi_civic_geo": {
+      "ok": true,
+      "count": 13
+    },
+    "saraburi_sao_audit": {
+      "ok": true,
+      "count": 14
+    },
+    "saraburi_nacc_watch": {
+      "ok": true,
+      "count": 0,
+      "note": "no_recent_nacc_items"
+    },
+    "saraburi_gdcatalog": {
+      "ok": true,
+      "count": 464
+    },
+    "saraburi_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "saraburi_news_rss": {
+      "ok": true,
+      "count": 25
+    }
+  },
+  "datasets_count": 466,
+  "datasets_preview": [
+    {
+      "id": "saraburi:ref:dopa_districts_19",
+      "external_id": "dopa_districts_19",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_civic_geo",
+      "title": "ข้อมูลโครงสร้างการปกครอง 13 อำเภอ จังหวัดสระบุรี (รหัส DOPA และรายชื่อตำบล)",
+      "description": "ตารางอ้างอิง 13 อำเภอ และ 111 ตำบล ของจังหวัดสระบุรี (Saraburi) พร้อมรหัสกรมการปกครอง DOPA รหัสไปรษณีย์ และรายชื่อตำบลครบทุกอำเภอ",
+      "organization": "กรมการปกครอง (DOPA) / ข้อมูลอ้างอิงกลาง",
+      "category": "demographics",
+      "tags": [
+        "สระบุรี",
+        "อำเภอ",
+        "ตำบล",
+        "รหัสปกครอง",
+        "DOPA",
+        "รหัสไปรษณีย์"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Open Government Data (MIT thailand-geography-json)",
+      "update_frequency": "annual",
+      "source_url": "https://stat.bora.dopa.go.th/",
+      "source_created_at": "2026-12-29T23:13:38.534Z",
+      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "content_hash": "0217e51ba9c3318ba132671e614e1eb1b2c524ad6b73a678ad39b186ae308ebb",
+      "search_text": "รายชื่ออำเภอจังหวัดสระบุรี Saraburi 13 อำเภอ 111 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 1901 อำเภอเมืองสระบุรี Mueang Saraburi 18000 ปากเพรียว, ดาวเรือง, นาโฉง, โคกสว่าง, หนองโน, หนองยาว, ปากข้าวสาร, หนองปลาไหล, กุดนกเปล้า, ตลิ่งชัน, ตะกุด 1902 อำเภอแก่งคอย Kaeng Khoi 18110 แก่งคอย, ทับกวาง, ตาลเดี่ยว, ห้วยแห้ง, ท่าคล้อ, หินซ้อน, บ้านธาตุ, บ้านป่า, ท่าตูม, ชะอม, สองคอน, เตาปูน, ชำผักแพว, ท่ามะปราง 1903 อำเภอหนองแค Nong Khae 18140 หนองแค, กุ่มหัก, คชสิทธิ์, โคกตูม, โคกแย้, บัวลอย, ไผ่ต่ำ, โพนทอง, ห้วยขมิ้น, ห้วยทราย, หนองไข่น้ำ, หนองแขม, หนองจิก, หนองจรเข้, หนองนาก, หนองปลาหมอ, หนองปลิง, หนองโรง 1904 อำเภอวิหารแดง Wihan Daeng 18150 หนองหมู, บ้านลำ, คลองเรือ, วิหารแดง, หนองสรวง, เจริญธรรม 1905 อำเภอหนองแซง Nong Saeng 18170 หนองแซง, หนองควายโซ, หนองหัวโพ, หนองสีดา, หนองกบ, ไก่เส่า, โคกสะอาด, ม่วงหวาน, เขาดิน 1906 อำเภอบ้านหมอ Ban Mo 18130 บ้านหมอ, บางโขมด, สร่างโศก, ตลาดน้อย, หรเทพ, โคกใหญ่, ไผ่ขวาง, บ้านครัว, หนองบัว 1907 อำเภอดอนพุด Don Phut 18210 ดอนพุด, ไผ่หลิ่ว, บ้านหลวง, ดงตะงาว 1908 อำเภอหนองโดน Nong Don 18190 หนองโดน, บ้านกลับ, ดอนทอง, บ้านโปร่ง 1909 อำเภอพระพุทธบาท Phra Phutthabat 18120 พระพุทธบาท, ขุนโขลน, ธารเกษม, นายาว, พุคำจาน, เขาวง, ห้วยป่าหวาย, พุกร่าง, หนองแก 1910 อำเภอเสาไห้ Sao Hai 18160 เสาไห้, บ้านยาง, หัวปลวก, งิ้วงาม, ศาลารีไทย, ต้นตาล, ท่าช้าง, พระยาทด, ม่วงงาม, เริงราง, เมืองเก่า, สวนดอกไม้ 1911 อำเภอมวกเหล็ก Muak Lek 18180 มวกเหล็ก, มิตรภาพ, หนองย่างเสือ, ลำสมพุง, ลำพญากลาง, ซับสนุ่น 1912 อำเภอวังม่วง Wang Muang 18220 แสลงพัน, คำพราน, วังม่วง 1913 อำเภอเฉลิมพระเกียรติ Chaloem Phra Kiat 18000 เขาดินพัฒนา, บ้านแก้ง, ผึ้งรวง, พุแค, ห้วยบง, หน้าพระลาน",
+      "raw_metadata": {
+        "district_total": 13,
+        "subdistrict_total": 111,
+        "province_code": "19"
+      },
+      "fetched_at": "2026-12-29T23:13:38.534Z",
+      "updated_at": "2026-12-29T23:13:38.534Z"
+    },
+    {
+      "id": "saraburi:sao:audit_reports",
+      "external_id": "sao_audit_reports",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "รายงานและผลการตรวจสอบของ สตง. · จังหวัดสระบุรี",
+      "description": "รวบรวมรายงานการตรวจสอบรายงานการเงิน การตรวจสอบการปฏิบัติตามกฎหมาย การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ และข้อตรวจพบสำคัญของสำนักตรวจเงินแผ่นดินจังหวัดสระบุรีและสำนักงานการตรวจเงินแผ่นดิน พร้อมลิงก์ต้นทาง",
+      "organization": "สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี (สตง.)",
+      "category": "economy",
+      "tags": [
+        "สตง.",
+        "SAO",
+        "รายงานผลการตรวจสอบ",
+        "ข้อตรวจพบ",
+        "งบประมาณ",
+        "การเงินการคลัง",
+        "สระบุรี"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Public Government Data (SAO Thailand)",
+      "update_frequency": "daily",
+      "source_url": "https://sri.audit.go.th/",
+      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_modified_at": "2026-12-11T09:01:29Z",
+      "content_hash": "6cc27e35005b0c39662ca40fc3e2e6abe06d0a1da6539cbe2462a96e34338c04",
+      "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสระบุรี สระบุรี กิจกรรมตรวจสอบ สตง. รองผู้ตรวจเงินแผ่นดิน (สตภ.1) นำคณะลงพื้นที่คลองขนมจีน เพื่อสำรวจข้อมูลในโครงการ “Blue Value” ยกระดับการประเมินคุณค่าและบริหารจัดการทรัพยากรน้ำ สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) ตรวจสอบการปฏิบัติตามกฎหมาย ข้าราชการ สตภ.1 ตัวแทนสำนักงานการตรวจเงินแผ่นดิน เข้าร่วมประชุมระจำปีคณะอนุกรรมการด้านการตรวจสอบการปฏิบัติตามกฎหมาย ขององค์การสถาบันการตรวจสอบสูงสุดระหว่างประเทศ ครั้งที่ 23 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. รองผู้ตรวจเงินแผ่นดิน (สตภ.1) เป็นผู้แทน เข้าร่วมการประชุมระหว่างประเทศ “Closing the Loop: Towards Green Follow-Up Audit” ครั้งที่ 1 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 ร่วมประชุมเสวนา “จากความเสี่ยงด้านสภาพภูมิอากาศสู่ความเสี่ยงทางการคลัง” ในกิจกรรมคู่ขนานการประชุม IMF–ธนาคารโลก ปี 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) จัดซื้อจัดจ้าง/โครงการ ติดตามและสังเกตการณ์โครงการติดตั้งครุภัณฑ์กีฬาพร้อมก่อสร้างอาคารศูนย์เสริมสร้างสุขภาพประชาชนและผู้สูงวัยและโครงการเกี่ยวกับการจัดซื้อจัดจ้างผลิตภัณฑ์และบริการนวัตกรรมในบัญชีนวัตกรรม สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี จัดซื้อจัดจ้าง/โครงการ ขับเคลื่อนภารกิจด้านการเฝ้าระวังการทุจริต การดำเนินโครงการพัฒนาพื้นที่และปรับปรุงภูมิทัศน์ฯและโครงการก่อสร้างและจัดซื้อครุภัณฑ์เครื่องออกกำลังกาย ในพื้นที่จังหวัดสระบุรีภายใต้ศูนย์ส่งเสริมสุขภาพประชาชนและผู้สูงวัย สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. ขับเคลื่อนภารกิจด้านการเฝ้าระวังการทุจริต โครงการที่ได้รับการจัดสรรงบประมาณประจำปี พ.ศ. 2569 ที่มีมูลค่ามากกว่า 100 ล้านบาท สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. ลงพื้นที่เฝ้าระวังการทุจริต กรณีการก่อสร้างเขื่อนป้องกันตลิ่งริมแม่น้ำป่าสักพร้อมปรับปรุงภูมิทัศน์ ร่วมกับ สำนักงาน ป.ป.ช. ภาค 1 สำนักงาน ป.ป.ท. เขต 1 และภาคประชาชน สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. ลงพื้นที่เฝ้าระวังการทุจริต กรณีโครงการก่อสร้างระบบส่งน้ำบ้านไร่ พร้อมด้วยไฟโซล่าเซลล์ ตามแนวถนนคอนกรีตเสริมเหล็ก ร่วมกับ สำนักงาน ป.ป.ช. ภาค 1 สำนักงาน ป.ป.ท. เขต 1 และภาคประชาชน สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. ลงพื้นที่เฝ้าระวังการทุจริต กรณีการใช้อาคารราชพัสดุอาจปล่อยทิ้งร้าง ร่วมกับ สำนักงาน ป.ป.ช. ภาค 1 สำนักงาน ป.ป.ท. เขต 1 และภาคประชาชน สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. ลงพื้นที่ตรวจสอบ โครงการเจาะบ่อบาดาล อำเภอมวกเหล็ก จังหวัดสระบุรี สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. การนำ Objective and Key Results (OKR) มาใช้ในการจัดทำแผนการตรวจสอบ ประจำปีงบประมาณ พ.ศ. 2569 สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. ลงพื้นที่บูรณาการการตรวจสอบร่วมกับกลุ่มงานป้องกันการทุจริต สำนักงาน ป.ป.ช. สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี กิจกรรมตรวจสอบ สตง. Hot mail corruption - พังแล้ว! ถนน 1.4 ล้าน อบจ.สระบุรี เปิดใช้ไม่ถึงเดือน ชาวบ้านจี้ สตง.ตรวจสอบ สตง. / สำนักข่าวอิศรา",
+      "raw_metadata": {
+        "report_count": 14,
+        "region": "rao1"
+      },
+      "fetched_at": "2026-12-29T23:13:53.932Z",
+      "updated_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi:ckan:5cac2b3c-7839-4396-a40f-7479eac8e8fd",
+      "external_id": "5cac2b3c-7839-4396-a40f-7479eac8e8fd",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T01:02:46.342Z",
+      "source_modified_at": "2026-12-29T18:37:40.630Z",
+      "content_hash": "f7b6bce3c3297cce164d06b9b6bbb171530befdf8d95b995ddbe636881429a23",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:a5a6ac7f-4df4-461f-95cc-6a5c23c1dac5",
+      "external_id": "a5a6ac7f-4df4-461f-95cc-6a5c23c1dac5",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T00:58:01.939Z",
+      "source_modified_at": "2026-12-29T18:37:37.212Z",
+      "content_hash": "c6d48068643f0dfe5f62600c3f119d0fff4e970eba949daf9281bd3728990b6a",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:34:11.909Z",
+      "source_modified_at": "2026-12-29T18:37:33.357Z",
+      "content_hash": "b21a76fabd3e8cb51ad1cd4c93a4ee5c137e81bfb2f0787bd07080cf0d6e2659",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:c2b06c7e-178a-4999-b37f-5fd473d430d9",
+      "external_id": "c2b06c7e-178a-4999-b37f-5fd473d430d9",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "น้ำและภูมิอากาศจากสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม",
+      "description": "ข้อมูลปริมาณน้ำฝน ระดับน้ำ และภูมิอากาศจากสถานีโทรมาตรอัตโนมัติและรายละเอียดที่ตั้งสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "ข้อมูลปริมาณน้ำฝน",
+        "ข้อมูลภูมิอากาศ",
+        "ข้อมูลระดับน้ำ",
+        "สถานีโทรมาตรอัตโนมัติ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-waterandweather1",
+      "source_created_at": "2022-05-22T01:00:59.141Z",
+      "source_modified_at": "2026-12-29T18:37:30.022Z",
+      "content_hash": "62c12ae6c8986e4dd619d878873d124bfb3021f9b1aff3b7aea817d8336c07d8",
+      "search_text": "น้ำและภูมิอากาศจากสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม ข้อมูลปริมาณน้ำฝน ระดับน้ำ และภูมิอากาศจากสถานีโทรมาตรอัตโนมัติและรายละเอียดที่ตั้งสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment ข้อมูลปริมาณน้ำฝน ข้อมูลภูมิอากาศ ข้อมูลระดับน้ำ สถานีโทรมาตรอัตโนมัติ CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-waterandweather1",
+        "data_type": "ข้อมูลหลากหลายประเภท",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:44da5e82-2d18-4f95-a28d-e0831cb3fcdc",
+      "external_id": "44da5e82-2d18-4f95-a28d-e0831cb3fcdc",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:19:03.735Z",
+      "source_modified_at": "2026-12-29T18:37:27.462Z",
+      "content_hash": "fbefd2961c4049ffd17561c8daaed3bc34325458901044b198cae011ffbdcdef",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:df0d83eb-0d6e-4218-a197-6d4233454347",
+      "external_id": "df0d83eb-0d6e-4218-a197-6d4233454347",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:07:44.641Z",
+      "source_modified_at": "2026-12-29T18:37:22.306Z",
+      "content_hash": "cb18b377bdccf28cfedef334a8c2235e4c093cbaeac930232a7ea6d7835ea0cc",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:43cd7ef9-7de5-43f2-bfb6-66c79267a987",
+      "external_id": "43cd7ef9-7de5-43f2-bfb6-66c79267a987",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:07:41.181Z",
+      "source_modified_at": "2026-12-29T18:37:08.003Z",
+      "content_hash": "24d6feedc011456b0d54bfc634a0952427a641eb0912a10de5cc4325403a2315",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:dd0f7555-14b3-4060-8a71-d54d6d709726",
+      "external_id": "dd0f7555-14b3-4060-8a71-d54d6d709726",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:07:48.127Z",
+      "source_modified_at": "2026-12-29T18:36:53.503Z",
+      "content_hash": "5041036bc4ed0d6af04af1efd8139dea6361575fa05308e74cca86aab6bbd5c7",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:14:16.523Z",
+      "source_modified_at": "2026-12-29T18:36:36.898Z",
+      "content_hash": "3b7354d8f3afd12e13cde7e2bd103ec49d6756c636f40b930bea1c198e1456af",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:8443406a-8f65-4b87-862b-25f324735940",
+      "external_id": "8443406a-8f65-4b87-862b-25f324735940",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนพื้นที่ป่าในเขตพื้นที่อนุรักษ์ที่ถูกไฟไหม้",
+      "description": "ข้อมูลแสดงจำนวนพื้นที่ป่าในเขตพื้นที่อนุรักษ์ที่ถูกไฟไหม้และสถิติการดับไฟป่าในพื้นที่ป่าอนุรักษ์ที่รับผิดชอบ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "การดับไฟป่า",
+        "ปัญหาไฟป่าและหมอกควัน",
+        "พื้นที่ถูกไฟไหม้",
+        "พื้นที่ป่า",
+        "พื้นที่ป่าอนุรักษ์",
+        "พื้นที่เกิดไฟป่า",
+        "พื้นที่ไฟไหม้",
+        "สถานการณ์ไฟป่า",
+        "หมอกควัน",
+        "ไฟป่า"
+      ],
+      "formats": [
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-fire1",
+      "source_created_at": "2022-05-22T00:58:13.282Z",
+      "source_modified_at": "2026-12-29T18:36:18.063Z",
+      "content_hash": "2e85ab5d769e42da07f539c0e4f88624c363704383bd8b5db63f255b18dce45c",
+      "search_text": "จำนวนพื้นที่ป่าในเขตพื้นที่อนุรักษ์ที่ถูกไฟไหม้ ข้อมูลแสดงจำนวนพื้นที่ป่าในเขตพื้นที่อนุรักษ์ที่ถูกไฟไหม้และสถิติการดับไฟป่าในพื้นที่ป่าอนุรักษ์ที่รับผิดชอบ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การดับไฟป่า ปัญหาไฟป่าและหมอกควัน พื้นที่ถูกไฟไหม้ พื้นที่ป่า พื้นที่ป่าอนุรักษ์ พื้นที่เกิดไฟป่า พื้นที่ไฟไหม้ สถานการณ์ไฟป่า หมอกควัน ไฟป่า XLSX CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-fire1",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:58904828-2bd3-4e4b-9c15-00d19d8c1f15",
+      "external_id": "58904828-2bd3-4e4b-9c15-00d19d8c1f15",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T01:02:40.659Z",
+      "source_modified_at": "2026-12-29T18:36:12.541Z",
+      "content_hash": "a8d3f7fb8da996820a01feeab442b185cfec2bc63b4dde13519896dda0dc471c",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:ad1beae2-c129-4dbf-aed8-f57621f1f855",
+      "external_id": "ad1beae2-c129-4dbf-aed8-f57621f1f855",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำ ในพื้นที่ป่าต้นน้ำ",
+      "description": "ข้อมูลภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำ จากสถานีโทรมาตรอัตโนมัติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "ข้อมูลปริมาณน้ำฝน",
+        "ข้อมูลภูมิอากาศ",
+        "ข้อมูลระดับน้ำ",
+        "สถานีโทรมาตรอัตโนมัติ"
+      ],
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-waterandweather2",
+      "source_created_at": "2022-05-22T01:01:03.999Z",
+      "source_modified_at": "2026-12-29T18:36:09.114Z",
+      "content_hash": "a06968e51b028b8ce794f79174b72f0cd191c7e18fd21f2b872c38ff2e571785",
+      "search_text": "ภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำ ในพื้นที่ป่าต้นน้ำ ข้อมูลภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำ จากสถานีโทรมาตรอัตโนมัติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment ข้อมูลปริมาณน้ำฝน ข้อมูลภูมิอากาศ ข้อมูลระดับน้ำ สถานีโทรมาตรอัตโนมัติ HTML CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-waterandweather2",
+        "data_type": "ข้อมูลหลากหลายประเภท",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:883cd56d-882b-486a-bed1-71bf8e745263",
+      "external_id": "883cd56d-882b-486a-bed1-71bf8e745263",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "รายชื่ออุทยานแห่งชาติในประเทศไทย",
+      "description": "รายชื่ออุทยานแห่งชาติในประเทศไทย ณ ปี 2564",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-nationalparksname",
+      "source_created_at": "2022-05-22T01:00:40.133Z",
+      "source_modified_at": "2026-12-29T18:36:06.064Z",
+      "content_hash": "4759bcbe5f72cae25c8ac339df438249dfde85c1450b5b29247ffec4249add26",
+      "search_text": "รายชื่ออุทยานแห่งชาติในประเทศไทย รายชื่ออุทยานแห่งชาติในประเทศไทย ณ ปี 2564 กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general SDG12 SDG12.b อุทยานแห่งชาติ HTML CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-nationalparksname",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:a7c62e4f-63c3-4b48-b42d-e3c68a4da3d1",
+      "external_id": "a7c62e4f-63c3-4b48-b42d-e3c68a4da3d1",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T01:02:51.730Z",
+      "source_modified_at": "2026-12-29T18:36:03.348Z",
+      "content_hash": "550edc084848103d43e1ae9d376b96d778cdb132fd6198e65ad4dd00d69106af",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:28920499-b69b-469a-b0ea-b31a9da9b9da",
+      "external_id": "28920499-b69b-469a-b0ea-b31a9da9b9da",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T00:59:31.538Z",
+      "source_modified_at": "2026-12-29T18:36:00.070Z",
+      "content_hash": "d0f9096e1ee8c1a14bd36cfe05e4256a68b5722fffe1d7e75600d7dbe4203aa5",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:7eac5840-ae80-40ed-aee4-f9d58e9bd81f",
+      "external_id": "7eac5840-ae80-40ed-aee4-f9d58e9bd81f",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T01:02:35.712Z",
+      "source_modified_at": "2026-12-29T18:35:39.838Z",
+      "content_hash": "c645373111bbed753ed58b3b0539b658339f634ef9a96308aa9602defd3e331b",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:8f29297d-8c05-43b8-92a0-97fa24fe1326",
+      "external_id": "8f29297d-8c05-43b8-92a0-97fa24fe1326",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T00:58:47.926Z",
+      "source_modified_at": "2026-12-29T18:35:37.196Z",
+      "content_hash": "9d5f71455e28cb2cc741cd82f654a8f953ef4fef1a5433b36172aa1b9906d855",
+      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:1ba0b772-ed57-45dc-9a9a-1855a16dba55",
+      "external_id": "1ba0b772-ed57-45dc-9a9a-1855a16dba55",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "อัตราค่าบริการสำหรับยานพาหนะ",
+      "description": "อัตราค่าบริการสำหรับนักท่องเที่ยวที่ต้องการนำยานพาหนะเข้าไปในพื้นที่อุทยานแห่งชาติแต่ละแห่งในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "ค่าจักรยานยนต์",
+        "ค่านำยานพาหนะเข้าอุทยานแห่งชาติ",
+        "ค่ารถ",
+        "ค่ารถผ่านด่านอุทยานแห่งชาติ",
+        "ค่ารถเข้าอุทยานแห่งชาติ",
+        "ค่าเรือ",
+        "ค่าเรือเข้าอุทยานแห่งชาติ",
+        "อัตราค่าบริการสำหรับยานพาหนะ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-serviceforvehicles",
+      "source_created_at": "2022-05-22T01:01:11.828Z",
+      "source_modified_at": "2026-12-29T18:35:14.473Z",
+      "content_hash": "1eed954ba44ad6945c137a43987ebb6b75afebcc43110e66ae716cbc68cf25ec",
+      "search_text": "อัตราค่าบริการสำหรับยานพาหนะ อัตราค่าบริการสำหรับนักท่องเที่ยวที่ต้องการนำยานพาหนะเข้าไปในพื้นที่อุทยานแห่งชาติแต่ละแห่งในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism ค่าจักรยานยนต์ ค่านำยานพาหนะเข้าอุทยานแห่งชาติ ค่ารถ ค่ารถผ่านด่านอุทยานแห่งชาติ ค่ารถเข้าอุทยานแห่งชาติ ค่าเรือ ค่าเรือเข้าอุทยานแห่งชาติ อัตราค่าบริการสำหรับยานพาหนะ PDF XLSX CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-serviceforvehicles",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:c898fd43-02f8-4c83-983b-b2a3ed1f6cc5",
+      "external_id": "c898fd43-02f8-4c83-983b-b2a3ed1f6cc5",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "สวนพฤกษศาสตร์ ภาคเหนือ",
+      "description": "ข้อมูลสวนพฤกษศาสตร์ ในพื้นที่ภาคเหนือ ประกอบด้วย ข้อมูลแสดงประวัติความเป็นมา, ลักษณะภูมิประเทศ, จุดเด่นที่น่าสนใจ, พรรณไม้ในสวน, กิจกรรมและแนวทางการพัฒนาสวน, สิ่งอำนวยความสะดวก, การคมนาคม, สถานที่ท่องเที่ยวที่อยู่ใกล้เคียง, สถานที่ติดต่อ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "สวนพฤกษศาสตร์ภาคเหนือ"
+      ],
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-dataset31_01",
+      "source_created_at": "2022-05-22T01:03:04.878Z",
+      "source_modified_at": "2026-12-29T18:35:07.022Z",
+      "content_hash": "3eca5555cdd8a1e3de0a9140adecb3edcfa2503b81d3331466c57265faf1e71f",
+      "search_text": "สวนพฤกษศาสตร์ ภาคเหนือ ข้อมูลสวนพฤกษศาสตร์ ในพื้นที่ภาคเหนือ ประกอบด้วย ข้อมูลแสดงประวัติความเป็นมา, ลักษณะภูมิประเทศ, จุดเด่นที่น่าสนใจ, พรรณไม้ในสวน, กิจกรรมและแนวทางการพัฒนาสวน, สิ่งอำนวยความสะดวก, การคมนาคม, สถานที่ท่องเที่ยวที่อยู่ใกล้เคียง, สถานที่ติดต่อ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism สวนพฤกษศาสตร์ภาคเหนือ HTML CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_01",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:1c317e3d-6ee9-420d-825e-a2b010d762a6",
+      "external_id": "1c317e3d-6ee9-420d-825e-a2b010d762a6",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "สวนรุกขชาติ ภาคกลาง",
+      "description": "ข้อมูลสวนรุกขชาติ ในพื้นที่ภาคกลาง ประกอบด้วย ข้อมูลแสดงประวัติความเป็นมา, ลักษณะภูมิประเทศ, จุดเด่นที่น่าสนใจ, พรรณไม้ในสวน, กิจกรรมและแนวทางการพัฒนาสวน, สิ่งอำนวยความสะดวก, การคมนาคม, สถานที่ท่องเที่ยวที่อยู่ใกล้เคียง, สถานที่ติดต่อ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "สวนรุกขชาติภาคกลาง"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-dataset31_16",
+      "source_created_at": "2022-05-22T01:03:24.817Z",
+      "source_modified_at": "2026-12-29T18:35:03.691Z",
+      "content_hash": "4dedfbc0b915273b1ad323c4ba710e72ca7feeb1fe1140ac69c526eba289f782",
+      "search_text": "สวนรุกขชาติ ภาคกลาง ข้อมูลสวนรุกขชาติ ในพื้นที่ภาคกลาง ประกอบด้วย ข้อมูลแสดงประวัติความเป็นมา, ลักษณะภูมิประเทศ, จุดเด่นที่น่าสนใจ, พรรณไม้ในสวน, กิจกรรมและแนวทางการพัฒนาสวน, สิ่งอำนวยความสะดวก, การคมนาคม, สถานที่ท่องเที่ยวที่อยู่ใกล้เคียง, สถานที่ติดต่อ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism สวนรุกขชาติภาคกลาง HTML XLSX CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_16",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:8fbe414e-57ee-45bf-81a5-adbd48d94138",
+      "external_id": "8fbe414e-57ee-45bf-81a5-adbd48d94138",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "เว็บไซต์หน่วยงานส่วนภูมิภาคในสังกัดกรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "description": "เว็บไซต์ของหน่วยงานส่วนภูมิภาคในสังกัดกรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "agriculture",
+      "tags": [
+        "สำนักบริหารพื้นที่อนุรักษ์",
+        "หน่วยงานส่วนภูมิภาค",
+        "เว็บไซต์หน่วยงาน"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-http-portal-dnp-go-th-p",
+      "source_created_at": "2022-05-22T01:01:36.131Z",
+      "source_modified_at": "2026-12-29T18:34:57.056Z",
+      "content_hash": "a558c00e037e1ff2daa7909d33ddd0672a6b26512b3f9e98ac4832f9bdaeec9c",
+      "search_text": "เว็บไซต์หน่วยงานส่วนภูมิภาคในสังกัดกรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช เว็บไซต์ของหน่วยงานส่วนภูมิภาคในสังกัดกรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช agriculture สำนักบริหารพื้นที่อนุรักษ์ หน่วยงานส่วนภูมิภาค เว็บไซต์หน่วยงาน HTML XLSX CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-http-portal-dnp-go-th-p",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:4f9f5c38-cff0-4d74-8e37-6c7241a7060c",
+      "external_id": "4f9f5c38-cff0-4d74-8e37-6c7241a7060c",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ประเภทแหล่งท่องเที่ยวในวนอุทยาน",
+      "description": "ข้อมูลประเภทแหล่งท่องเที่ยวในวนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "วนอุทยาน",
+        "แหล่งท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-typesattractionsinpark",
+      "source_created_at": "2022-05-22T01:00:46.746Z",
+      "source_modified_at": "2026-12-29T18:34:49.857Z",
+      "content_hash": "9f21e7afb4a6bc016ea1b41914af283b2f6d4d86b3d24307c79943a1acc0e242",
+      "search_text": "ประเภทแหล่งท่องเที่ยวในวนอุทยาน ข้อมูลประเภทแหล่งท่องเที่ยวในวนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism วนอุทยาน แหล่งท่องเที่ยว HTML CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-typesattractionsinpark",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    },
+    {
+      "id": "saraburi:ckan:1b4c774f-e9c6-4cf3-bd42-1f94ce7726d2",
+      "external_id": "1b4c774f-e9c6-4cf3-bd42-1f94ce7726d2",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_gdcatalog",
+      "title": "ประเภทแหล่งท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลแหล่งท่องเที่ยว 16 ประเภท ได้แก่ ถ้ำ น้ำตก จุดชมวิว ศิลปวัฒนธรรม/โบราณสถาน สัตว์ป่า จุดพักผ่อนในเขตบริการ ชมพรรณไม้/ป่าไม้ ภูเขา/ดอย ธรณีสัณฐาน แม่น้ำ/ลำคลอง/ทะเลสาบ ทะเล/ชายหาด เกาะ/ปะการัง แก่ง น้ำพุร้อน/บ่อน้ำแร่ เส้นทางศึกษาธรรมชาติ หน้าผา",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "agriculture",
+      "tags": [
+        "จุดชมวิว",
+        "จุดพักผ่อนในเขตบริการ",
+        "ชมพรรณไม้/ป่าไม้",
+        "ถ้ำ",
+        "ทะเล/ชายหาด",
+        "ธรณีสัณฐาน",
+        "น้ำตก",
+        "น้ำพุร้อน/บ่อน้ำแร่",
+        "ภูเขา/ดอย",
+        "ศิลปวัฒนธรรม/โบราณสถาน",
+        "สัตว์ป่า",
+        "หน้าผา",
+        "เกาะ/ปะการัง",
+        "เส้นทางศึกษาธรรมชาติ",
+        "แก่ง",
+        "แม่น้ำ/ลำคลอง/ทะเลสาบ",
+        "แหล่งท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://saraburi.gdcatalog.go.th/dataset/dnp-typesofattractionsinnp",
+      "source_created_at": "2022-05-22T01:00:53.152Z",
+      "source_modified_at": "2026-12-29T18:34:45.696Z",
+      "content_hash": "76914074866809e91d2f60ab8d1d5429b90c8243d16be28d71901584f28bf67f",
+      "search_text": "ประเภทแหล่งท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลแหล่งท่องเที่ยว 16 ประเภท ได้แก่ ถ้ำ น้ำตก จุดชมวิว ศิลปวัฒนธรรม/โบราณสถาน สัตว์ป่า จุดพักผ่อนในเขตบริการ ชมพรรณไม้/ป่าไม้ ภูเขา/ดอย ธรณีสัณฐาน แม่น้ำ/ลำคลอง/ทะเลสาบ ทะเล/ชายหาด เกาะ/ปะการัง แก่ง น้ำพุร้อน/บ่อน้ำแร่ เส้นทางศึกษาธรรมชาติ หน้าผา กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช agriculture จุดชมวิว จุดพักผ่อนในเขตบริการ ชมพรรณไม้/ป่าไม้ ถ้ำ ทะเล/ชายหาด ธรณีสัณฐาน น้ำตก น้ำพุร้อน/บ่อน้ำแร่ ภูเขา/ดอย ศิลปวัฒนธรรม/โบราณสถาน สัตว์ป่า หน้าผา เกาะ/ปะการัง เส้นทางศึกษาธรรมชาติ แก่ง แม่น้ำ/ลำคลอง/ทะเลสาบ แหล่งท่องเที่ยว HTML XLSX CSV สระบุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-typesofattractionsinnp",
+        "data_type": "ข้อมูลประเภทอื่นๆ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:30:29.329Z",
+      "updated_at": "2026-12-29T23:30:29.329Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "saraburi:air_quality:air4thai:24t",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "24t",
+      "station_name": "สถานีตำรวจภูธรตำบลหน้าพระลาน",
+      "district": "ต.หน้าพระลาน อ.เฉลิมพระเกียรติ",
+      "latitude": 14.685833,
+      "longitude": 100.871996,
+      "primary_value": 49.4,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "metrics": {
+        "pm25": 49.4,
+        "pm10": 141,
+        "aqi": 135,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.หน้าพระลาน อ.เฉลิมพระเกียรติ, สระบุรี"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:air_quality:air4thai:25t",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "25t",
+      "station_name": "สถานีดับเพลิงพระลักษณ์",
+      "district": "ต.ปากเพรียว อ.เมือง",
+      "latitude": 14.526343,
+      "longitude": 100.926047,
+      "primary_value": 45.6,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "metrics": {
+        "pm25": 45.6,
+        "pm10": 75,
+        "aqi": 122,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ปากเพรียว อ.เมือง, สระบุรี"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:air_quality:open_meteo:saraburi_center",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_19",
+      "station_name": "จุดศูนย์กลางจังหวัดสระบุรี (Open-Meteo)",
+      "district": "อ.เมืองสระบุรี",
+      "latitude": 14.5,
+      "longitude": 100.899994,
+      "primary_value": 20.1,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ดี",
+      "metrics": {
+        "pm25": 20.1,
+        "pm10": 20.2,
+        "us_aqi": 67,
+        "ozone": 10,
+        "no2": 23.3,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:2632",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "S.9",
+      "station_name": "บ้านป่า",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.62918,
+      "longitude": 101.01444,
+      "primary_value": 9.44,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 9.44,
+        "waterlevel_m": null,
+        "storage_percent": 29.56,
+        "situation_level": 2,
+        "river": "แม่น้ำป่าสัก",
+        "diff_wl_bank": 10.51,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ้านป่า",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T08:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:2706",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "S.7A",
+      "station_name": "วัดท่าระหัด",
+      "district": "อ.วังม่วง",
+      "latitude": 14.78944,
+      "longitude": 101.117104,
+      "primary_value": 43.61,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 43.61,
+        "waterlevel_m": null,
+        "storage_percent": 24.81,
+        "situation_level": 2,
+        "river": "ห้วยหมวกเหล็ก",
+        "diff_wl_bank": 5.79,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "คำพราน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T05:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:2623",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "S.32",
+      "station_name": "สถานีแพดับเพลิง",
+      "district": "อ.เมืองสระบุรี",
+      "latitude": 14.53065,
+      "longitude": 100.91317,
+      "primary_value": 6.82,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 6.82,
+        "waterlevel_m": null,
+        "storage_percent": 48.23,
+        "situation_level": 3,
+        "river": "แม่น้ำป่าสัก",
+        "diff_wl_bank": 5.98,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ตะกุด",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T05:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:1373278",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "HDA012",
+      "station_name": "สะพานแมน้ำปาสัก บ้านนาโฉง",
+      "district": "อ.เมืองสระบุรี",
+      "latitude": 14.546983,
+      "longitude": 100.88976,
+      "primary_value": 6.41,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 6.41,
+        "waterlevel_m": null,
+        "storage_percent": 45.74,
+        "situation_level": 3,
+        "river": null,
+        "diff_wl_bank": 5.01,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ปากเพรียว",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-23T13:30:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:1373277",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "HDA011",
+      "station_name": "สะพานคลองส่งน้ำชลประทาน บ้านสร่างโศก",
+      "district": "อ.บ้านหมอ",
+      "latitude": 14.650794,
+      "longitude": 100.742775,
+      "primary_value": 7.02,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 7.02,
+        "waterlevel_m": null,
+        "storage_percent": 42.47,
+        "situation_level": 3,
+        "river": null,
+        "diff_wl_bank": 4.48,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "สร่างโศก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:1316438",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.24",
+      "station_name": "คลองเพรียว",
+      "district": "อ.เมืองสระบุรี",
+      "latitude": 14.529712,
+      "longitude": 100.931485,
+      "primary_value": 14.4,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 14.4,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 14.4,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ปากเพรียว",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:water_level:thaiwater:1316436",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.22",
+      "station_name": "ฝายคลองสุคต",
+      "district": "อ.วังม่วง",
+      "latitude": 14.863621,
+      "longitude": 101.119957,
+      "primary_value": 47.58,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 47.58,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 47.58,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "วังม่วง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1022",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0274",
+      "station_name": "บ้านหนองคล้า",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.490439,
+      "longitude": 101.040808,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ชำผักแพว",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1023",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0275",
+      "station_name": "บ้านโป่งก้อนเส้า",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.491639,
+      "longitude": 101.135569,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ท่ามะปราง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1024",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0449",
+      "station_name": "บ้านถ้ำมงกุฎ",
+      "district": "อ.พระพุทธบาท",
+      "latitude": 14.678451,
+      "longitude": 100.846683,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "เขาวง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1025",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0677",
+      "station_name": "บ้านเจ้าพ่อเขาตก",
+      "district": "อ.พระพุทธบาท",
+      "latitude": 14.693386,
+      "longitude": 100.784861,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "พุกร่าง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1026",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0678",
+      "station_name": "บ้านหินลับ",
+      "district": "อ.มวกเหล็ก",
+      "latitude": 14.672587,
+      "longitude": 101.126529,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "มวกเหล็ก",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1027",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0676",
+      "station_name": "บ้านโป่งไทร",
+      "district": "อ.มวกเหล็ก",
+      "latitude": 15.001741,
+      "longitude": 101.369572,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ลำสมพุง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:1028",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0947",
+      "station_name": "บ้านหนองเอี่ยวใน",
+      "district": "อ.มวกเหล็ก",
+      "latitude": 14.900096,
+      "longitude": 101.321716,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ลำพญากลาง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:455700",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "ONWR01",
+      "station_name": "บ้านโกรกอีดก",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.4417,
+      "longitude": 101.17281,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ชะอม",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:492349",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "ATG072",
+      "station_name": "ท้ายปตร.พระศรีศิลป์",
+      "district": "อ.หนองแค",
+      "latitude": 14.32729,
+      "longitude": 100.87117,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หนองแค",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:500138",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1374",
+      "station_name": "บ้านหมาก",
+      "district": "อ.มวกเหล็ก",
+      "latitude": 14.689007,
+      "longitude": 101.198163,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "มวกเหล็ก",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:501333",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1300",
+      "station_name": "บ้านถ้ำน้ำพุ",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.578354,
+      "longitude": 101.138945,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ทับกวาง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:501334",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1301",
+      "station_name": "บ้านหนองสองห้อง",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.45968,
+      "longitude": 101.037522,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ห้วยแห้ง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:501336",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1303",
+      "station_name": "บ้านถ้ำเต่า",
+      "district": "อ.แก่งคอย",
+      "latitude": 14.704059,
+      "longitude": 100.967959,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ท่าคล้อ",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:501394",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1364",
+      "station_name": "บ้านเขานมนาง",
+      "district": "อ.มวกเหล็ก",
+      "latitude": 14.906886,
+      "longitude": 101.413813,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ลำพญากลาง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:rainfall:thaiwater:501441",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1411",
+      "station_name": "บ้านซับปลากั้ง",
+      "district": "อ.มวกเหล็ก",
+      "latitude": 14.941044,
+      "longitude": 101.375958,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ลำสมพุง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:dam_storage:thaiwater:11",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_thaiwater_dam",
+      "metric_type": "dam_storage",
+      "station_id": "19",
+      "station_name": "เขื่อนป่าสักชลสิทธิ์",
+      "district": "อ.วังม่วง",
+      "latitude": 14.856944,
+      "longitude": 101.076111,
+      "primary_value": 86.32,
+      "primary_unit": "% ความจุ",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "dam_storage_mcm": 752.3,
+        "dam_storage_percent": 86.32,
+        "dam_inflow": 0,
+        "dam_released": 3.89,
+        "dam_uses_water": 737.66,
+        "basin": "ลุ่มน้ำป่าสัก",
+        "dam_date": "2026-12-29",
+        "agency": "ชป.",
+        "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "saraburi:hotspot:firms_viirs:saraburi",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_nasa_firms",
+      "metric_type": "hotspot",
+      "station_id": "VIIRS_19",
+      "station_name": "จุดความร้อนดาวเทียม 24 ชม. พื้นที่จังหวัดสระบุรีและแนวชายแดน",
+      "district": "ครอบคลุมพื้นที่จังหวัดสระบุรี",
+      "latitude": 14.5289,
+      "longitude": 100.9101,
+      "primary_value": 34,
+      "primary_unit": "จุด/24ชม.",
+      "status_label": "หนาแน่นสูง",
+      "metrics": {
+        "hotspot_count_24h": 34,
+        "high_confidence_count": 0,
+        "max_frp_mw": 7.82,
+        "satellite": "NOAA-20 VIIRS (375m)",
+        "matching_method": "province_bbox",
+        "bbox": [
+          14.23,
+          14.99,
+          100.64,
+          101.46
+        ],
+        "sample_hotspots": [
+          {
+            "lat": 14.54754,
+            "lon": 101.05082,
+            "frp": 7.82,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.54688,
+            "lon": 101.04711,
+            "frp": 7.82,
+            "confidence": "low",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.98509,
+            "lon": 100.82332,
+            "frp": 6.13,
+            "confidence": "low",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.53807,
+            "lon": 101.04503,
+            "frp": 5.67,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.54213,
+            "lon": 101.04412,
+            "frp": 5.67,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.84094,
+            "lon": 100.69534,
+            "frp": 3.9,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.53937,
+            "lon": 101.05231,
+            "frp": 3.7,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          },
+          {
+            "lat": 14.634,
+            "lon": 101.07535,
+            "frp": 3.52,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "1832"
+          },
+          {
+            "lat": 14.63306,
+            "lon": 101.07632,
+            "frp": 3.35,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "1832"
+          },
+          {
+            "lat": 14.98439,
+            "lon": 100.81934,
+            "frp": 3.05,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0618"
+          }
+        ],
+        "provider": "NASA FIRMS"
+      },
+      "observed_at": "2026-12-29T18:32:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "saraburi_sao_27e3d363382041d5fbb1a03b",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "[สตง.] รองผู้ตรวจเงินแผ่นดิน (สตภ.1) นำคณะลงพื้นที่คลองขนมจีน เพื่อสำรวจข้อมูลในโครงการ “Blue Value” ยกระดับการประเมินคุณค่าและบริหารจัดการทรัพยากรน้ำ",
+      "summary": "วันศุกร์ที่ 11 ธันวาคม 2569 นา&hellip;",
+      "url": "https://rao1.audit.go.th/%e0%b8%a3%e0%b8%ad%e0%b8%87%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b9%81%e0%b8%9c%e0%b9%88%e0%b8%99%e0%b8%94%e0%b8%b4%e0%b8%99-2/",
+      "agency": "สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา)",
+      "published_at": "2026-12-11T09:01:29Z",
+      "tags": [
+        "สระบุรี",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "กิจกรรมตรวจสอบ สตง."
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi_sao_f34f2e1e70c4a21f92b19762",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "[สตง.] ข้าราชการ สตภ.1 ตัวแทนสำนักงานการตรวจเงินแผ่นดิน เข้าร่วมประชุมระจำปีคณะอนุกรรมการด้านการตรวจสอบการปฏิบัติตามกฎหมาย ขององค์การสถาบันการตรวจสอบสูงสุดระหว่างประเทศ ครั้งที่ 23",
+      "summary": "สำนักงานการตรวจเงินแผ่นดิน ได้&hellip;",
+      "url": "https://rao1.audit.go.th/%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3-%e0%b8%aa%e0%b8%95%e0%b8%a0-1-%e0%b8%95%e0%b8%b1%e0%b8%a7%e0%b9%81%e0%b8%97%e0%b8%99%e0%b8%aa%e0%b8%b3%e0%b8%99/",
+      "agency": "สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา)",
+      "published_at": "2026-12-02T01:39:16Z",
+      "tags": [
+        "สระบุรี",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "ตรวจสอบการปฏิบัติตามกฎหมาย"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi_sao_264942a3e07ed47151e56b4b",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "[สตง.] รองผู้ตรวจเงินแผ่นดิน (สตภ.1) เป็นผู้แทน เข้าร่วมการประชุมระหว่างประเทศ “Closing the Loop: Towards Green Follow-Up Audit” ครั้งที่ 1",
+      "summary": "วันพฤหัสบดีที่ 26 พฤศจิกายน 25&hellip;",
+      "url": "https://rao1.audit.go.th/%e0%b8%a3%e0%b8%ad%e0%b8%87%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b9%81%e0%b8%9c%e0%b9%88%e0%b8%99%e0%b8%94%e0%b8%b4%e0%b8%99-%e0%b8%aa/",
+      "agency": "สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา)",
+      "published_at": "2026-12-02T01:32:28Z",
+      "tags": [
+        "สระบุรี",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "กิจกรรมตรวจสอบ สตง."
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi_sao_fa3320cc3f816b52c97e4b87",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "[สตง.] สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 ร่วมประชุมเสวนา “จากความเสี่ยงด้านสภาพภูมิอากาศสู่ความเสี่ยงทางการคลัง” ในกิจกรรมคู่ขนานการประชุม IMF–ธนาคารโลก ปี 2569",
+      "summary": "วันพุธที่ 28 ตุลาคม 2569 เวลา &hellip;",
+      "url": "https://rao1.audit.go.th/%e0%b8%aa%e0%b8%b3%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b9%81%e0%b8%9c%e0%b9%88/",
+      "agency": "สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา)",
+      "published_at": "2026-10-29T05:07:03Z",
+      "tags": [
+        "สระบุรี",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "กิจกรรมตรวจสอบ สตง."
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi_sao_f6503c6ca34c34f0be5fc676",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "[สตง.] ติดตามและสังเกตการณ์โครงการติดตั้งครุภัณฑ์กีฬาพร้อมก่อสร้างอาคารศูนย์เสริมสร้างสุขภาพประชาชนและผู้สูงวัยและโครงการเกี่ยวกับการจัดซื้อจัดจ้างผลิตภัณฑ์และบริการนวัตกรรมในบัญชีนวัตกรรม",
+      "summary": "เมื่อวันที่ 4-5 มิถุนายน 2569 &hellip;",
+      "url": "https://sri.audit.go.th/%e0%b8%95%e0%b8%b4%e0%b8%94%e0%b8%95%e0%b8%b2%e0%b8%a1%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%aa%e0%b8%b1%e0%b8%87%e0%b9%80%e0%b8%81%e0%b8%95%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b9%82%e0%b8%84-2/",
+      "agency": "สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี",
+      "published_at": "2026-06-05T09:39:00Z",
+      "tags": [
+        "สระบุรี",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "จัดซื้อจัดจ้าง/โครงการ"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi_sao_d465f1ca81954a5220bce930",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_sao_audit",
+      "title": "[สตง.] ขับเคลื่อนภารกิจด้านการเฝ้าระวังการทุจริต การดำเนินโครงการพัฒนาพื้นที่และปรับปรุงภูมิทัศน์ฯและโครงการก่อสร้างและจัดซื้อครุภัณฑ์เครื่องออกกำลังกาย ในพื้นที่จังหวัดสระบุรีภายใต้ศูนย์ส่งเสริมสุขภาพประชาชนและผู้สูงวัย",
+      "summary": "วันพฤหัสบดีที่ 29 พฤษภาคม 2569&hellip;",
+      "url": "https://sri.audit.go.th/%e0%b8%82%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%84%e0%b8%a5%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%94%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2-3/",
+      "agency": "สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี",
+      "published_at": "2026-05-29T09:35:00Z",
+      "tags": [
+        "สระบุรี",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "จัดซื้อจัดจ้าง/โครงการ"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "saraburi_news_55b25d3a6ad2a720632c3544",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ผู้ว่าราชการจังหวัดสระบุรี ร่วมพิธีเปิดงาน OTOP City 2026 - กรมประชาสัมพันธ์",
+      "summary": "ผู้ว่าราชการจังหวัดสระบุรี ร่วมพิธีเปิดงาน OTOP City 2026 กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Y2p5dHFLVm9wbzVDVEk1blFrNEdrRVFsS29kanBfdWlMNnFKaWZ0bEMtQ2k0TmtiaWp1WElaWmVlMEhyS0VfOFBOTWVJY2xOWTNBcTczXzlnRm9VeFJrekVOcHpiT0R0a1pNaVZndHJpY0NldFE?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-22T10:18:30.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_ee1168790f02d910e730a938",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ปัดติโถ! ผู้ว่าฯ สระบุรี จังหวัดที่มีปมภูเขาขยะพิษอื้อฉาว เป็นประธานประกาศเจตนารมณ์ต้านคอร์รัปชัน ชูแนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน”! เมื่อวันที่ 9 ธันวาคม 2569 นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรี เป็นประธานกิจกรรมวันต่อต้านคอร์รัปชันสากล ประจำปี 2569 ณ ศูนย์ราชการจังหวัดสระบุรี ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” โดยมีหัวหน้าส่วนราชการและหน่วยงานที่เกี่ยวข้องเข้าร่วมประกาศเจตนารมณ์ต่อต้านการทุจริต พร้อมแสดงความมุ่งมั่นในการสร้างความโปร่งใสในการปฏิบัติงานของภาครัฐ ขณะที่จังหวัดสระบุรีกำลังถูกจับตามองจากกรณีภูเขาขยะพิษ ซึ่งสถานีข่าว NEWS1 นำเสนอต่อเนื่องถึงปัญหาความเดือดร้อนของชาวบ้านที่ต่อสู้เรียกร้องความเป็นธรรมมายาวนานกว่า 28 ปี รวมถึงข้อสงสัยเกี่ยวกับการขนย้ายกากอุตสาหกรรมที่ประชาชนต้องการคำชี้แจงจากหน่วยงานที่รับผิดชอบ การประกาศเจตนารมณ์ครั้งนี้จึงเป็นโอกาสสำคัญที่จังหวัดสระบุรีจะแสดงให้ประชาชนเห็นถึงความโปร่งใส ด้วยการเปิดเผยข้อมูลการตรวจสอบภูเขาขยะพิษ เส้นทางการขนย้ายกากอุตสาหกรรม ตลอดจนการกำกับดูแลของหน่วยงานราชการอย่างตรงไปตรงมา **เมื่อประกาศเจ - Facebook",
+      "summary": "ปัดติโถ! ผู้ว่าฯ สระบุรี จังหวัดที่มีปมภูเขาขยะพิษอื้อฉาว เป็นประธานประกาศเจตนารมณ์ต้านคอร์รัปชัน ชูแนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน”! เมื่อวันที่ 9 ธันวาคม 2569 นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรี เป็นประธานกิจกรรมวันต่อต้านคอร์รัปชันสากล ประจำปี 2569 ณ ศูนย์ราชการจังหวัดสระบุรี ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” โดยมีหัวหน้าส่วนราชการและหน่วยงานที่เกี่ยวข้องเข้าร่วมประกาศเจตนารมณ์ต่อต้านการทุจริต พร้อมแสดงความมุ่งมั่นในการสร้างความโปร่งใสในการปฏิบัติงานของภาครัฐ ขณะที่จังหวัดสระบุรีกำลังถูกจับตามองจากกรณีภูเขาขยะพิษ ซึ่งสถานีข่าว NEWS1 นำเสนอต่อเนื่องถึงปัญหาควา",
+      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxOTWZ6TWhvOWFTeG9yckN1dnJIYlpBQmhVZXpJWDduZl9nUk5UaWlFaE50MUlYVjh3d2cxcnBhNnI3MHNTekdjNFIwS2VLQW5kV2w1NWx2WmltWWlCSUY5aFZCdnhhRlgzWjhhR0FfYVUybi04SlVEWmt0UUlTdTV6Sm83aFdWbEV4Qzh5VUltUENZak5NMXJZODN0MnhUSlk5ZUZzeFZxeFFqNnR3WHpBUF9wNWJvai1IY25scFJXLWwyRmZ2Y1VKc3VxTGl0YXpHYW5hMUVrbGtmUHlrX2RveDhaak9qVjVET1dIbVg1YkM4X3FxbEJoekVlcVRfZjcxMFZQb0RVSWc5MndseVBPMW1wWTNtc2RUbS0yejBOTkJjc3AxUXgwWElJOURJY0hUU2ktLTBNOGNkQ3pqT25VVW5wWUJPTTJGYVViVTEyR0JwSmR2U3NscXFsbDB6WXN4TzFST3lGakprUnQxbWtfektMb1EtMXg0LXlocWdhY2lEQlJZWGxLS3pjTm95M3pwYmp2Q2E0cDZzMkxhU0xaNmEyUU8xRlVIRVRXWGtaX2tBTnZURThzdzh5X1lPSGJteGlNYm1OWmUzMmh2SHJCUVdBRDlsYUxhU2JRWkoxellyVWtRbVFHR0FxckFxdGlmM1dGVm13cnB2dHY2TE03Sm5xczRVUGdTY1B5WkkyRld3QWNrR25XSVIteTBMVkFLdmo0UTFoaEdFcGp2UndIa0JYN28yb0ZrQU1kd0hJWXNPR3Eta3pWT0lwc2p5MmxCM2h5RVVUUkpVQnRGZ0RGdHA4b1ZGbE1sbndwNS1nUjhpeGV3bFlvWktFejU0ZlNOSlhVajhodVRzbm04VEEyOHpPMXBsRHoxS0dtYldRbkNlUmJMV05nWjlxWlZnbjZNUlRTVHVZUGdjLWNKRVV4cFFyY3dlS3dnenR4NGRsVWZ2QzZ4RFBwS2cwLWxhR2JUdjB1cW1NZGFMblVLbTkzT3B0QlNJb2FYajFvQWM2aGZvTmowRDN2Y2N5Zjk3ZFNjQjU2U25yZUtWZjNfeHFRN3FJRWtuWE41S0lZQko5S29PdGwwQ2ZwR1BWVjNOeExiMGEwbW5DcHJNQ1ZCSDhRdVZfak4tWnhCNUNaZWRCZ0thal9JQndENTZZaTJmWTFmRnZ5ZENCSkZxTE9jMGwtZjIzZk9RRFNEUENxd0N1ZkZDNWtSTWRtcTZkTWFIdmZtZUNHNm10Nmt3VUhZMHdTdUVkZENaeDFqSG9wQk9nRDFPcGZPVWN0SDRQRjNydUk5U0JEWV9PZjBYYlgtU1NVNFJ1bGVkU1pyRExvbXlaUjZ4TlowRUwzc1NoWWlrYkE?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_f461175ecfd73fbb7d7c2a1c",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ราชการ-อปท. ‘สระบุรี’ 113 แห่ง MOU บูรณาการดูแลผู้มีภาวะพึ่งพิง ใช้กลไก ‘กปท.’ จัดการเป็นระบบ - The Coverage",
+      "summary": "ราชการ-อปท. ‘สระบุรี’ 113 แห่ง MOU บูรณาการดูแลผู้มีภาวะพึ่งพิง ใช้กลไก ‘กปท.’ จัดการเป็นระบบ The Coverage",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZGpKQzhhQ2kweGxRMVg2RFZrUEU0VTBCWDNNQnA4UXNzd2dSSTdCLWt5Sk5FNzR4UnBfaUkyV2x1NGZjYjk3WTBRYlVjU2lsVzBuVlZuVmJUN0E?oc=5",
+      "agency": "The Coverage",
+      "published_at": "2026-06-09T11:25:18.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_547d9fb9f17e123317845bee",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "กุลวลี\" ปธ.กมธ.สิ่งแวดล้อม ไล่กวดหน่วยงานราชการสระบุรี ปล่อยนายทุนอุตสาหกรรม ลอยนวล ปล่อยน้ำเสียส่งกลิ่นฟุ้ง ปลาตาย ชาวบ้านเดือดร้อนนับ 10 ปี - ภูมิใจ ไทย",
+      "summary": "กุลวลี\" ปธ.กมธ.สิ่งแวดล้อม ไล่กวดหน่วยงานราชการสระบุรี ปล่อยนายทุนอุตสาหกรรม ลอยนวล ปล่อยน้ำเสียส่งกลิ่นฟุ้ง ปลาตาย ชาวบ้านเดือดร้อนนับ 10 ปี ภูมิใจ ไทย",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hZGg3MWVYWGQyYWtoa3VXcUJOamxXa2thMVlwNkRCVHBzcUQ1bEQybUpfQnVMU1dteUdrbEk0eUxfNXBWeFNacndQTQ?oc=5",
+      "agency": "ภูมิใจ ไทย",
+      "published_at": "2026-07-14T07:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_11fe980f075e25db6b6e741c",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "อุต๊ะ! เปิดประวัติผู้ว่าฯ สระบุรี ดินแดนภูเขาขยะพิษ ที่แท้เคยเป็นรองผู้ว่าฯ ปราจีนบุรี ยุคลุงตู่! ท่ามกลางเสียงคัดค้านของชาวสระบุรีต่อการขนย้ายขยะพิษจากจังหวัดปราจีนบุรีเข้ามาเผาในพื้นที่ เมื่อย้อนดูประวัติการรับราชการของผู้บริหารจังหวัดทั้งสองแห่ง กลับพบข้อมูลที่น่าสนใจอย่างยิ่ง นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อเดือนตุลาคม 2563 ในยุครัฐบาล พล.อ.ประยุทธ์ จันทร์โอชา ขณะที่นายสุรพันธ์ ศิลปสุวรรณ ผู้ว่าราชการจังหวัดปราจีนบุรีคนปัจจุบัน ก็เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดสระบุรี ก่อนจะได้รับการแต่งตั้งเมื่อเดือนพฤศจิกายน 2569 สิ่งที่น่าตั้งคำถามคือ ทำไมชื่อของนายบัญชา เชาวรินทร์ จึงปรากฏอยู่ในประวัติการบริหารราชการของทั้งสองจังหวัดที่กำลังเผชิญปัญหาขยะพิษและกากอุตสาหกรรม จากอดีตรองผู้ว่าฯ จังหวัดที่มีปัญหาขยะพิษ สู่ผู้ว่าฯ จังหวัดที่มีภูเขาขยะพิษ และวันนี้ขยะพิษจากจังหวัดเดิมกลับถูกขนมาเผาในจังหวัดที่ตนเองบริหารอยู่! นายบัญชาต้องตอบให้ชัดเจนว่า ในช่วงที่ดำรงตำแหน่งรองผู้ว่าฯ ปราจีนบุรี ได้รับมอบหมายให้กำกั - Facebook",
+      "summary": "อุต๊ะ! เปิดประวัติผู้ว่าฯ สระบุรี ดินแดนภูเขาขยะพิษ ที่แท้เคยเป็นรองผู้ว่าฯ ปราจีนบุรี ยุคลุงตู่! ท่ามกลางเสียงคัดค้านของชาวสระบุรีต่อการขนย้ายขยะพิษจากจังหวัดปราจีนบุรีเข้ามาเผาในพื้นที่ เมื่อย้อนดูประวัติการรับราชการของผู้บริหารจังหวัดทั้งสองแห่ง กลับพบข้อมูลที่น่าสนใจอย่างยิ่ง นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อเดือนตุลาคม 2563 ในยุครัฐบาล พล.อ.ประยุทธ์ จันทร์โอชา ขณะที่นายสุรพันธ์ ศิลปสุวรรณ ผู้ว่าราชการจังหวัดปราจีนบุรีคนปัจจุบัน ก็เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดสระบุรี ก่อนจะได้รับการแต่งตั้งเมื่อเดือนพฤศจิกาย",
+      "url": "https://news.google.com/rss/articles/CBMi9AdBVV95cUxQbjZFUk1wc2ROdjVxQm9DY01qN0xyVWk5SGQwaGpNWlNKeTl1dk1mQThXWFNpVVRCQld6MEVrbFNPM1kxaFR2c0d2VERoNkw0Qk9RbUdlV0pvcTZDNWdrUV96djloZGpGUHFvNkZpOXZpdzByM2tkVmlZbjRUMUE5bkRucmVLNXluZlhCdjgtNFlyamRVb1d4cVEzOTFnT2JPckFNallUT1ZQM3VrUXZuY0I1OEpuV2Nuc2Y5UGR4M1ppQ3UzRUZ2YThyanEtQWZZNUU4VlNaUmdFRFNTUVFDRkVROS1LTWJtaE12SHNBbFVNYVR4SThORlIzOFZmUl9tdGw5Sm1aZTVSMloxZVNxWGJmRVFUYW5WNXo3TEVpYnJzYTVmTEdHaUE4VDQ5ZWVGRTNxQUxldmFZa2pZYTNpbmowclV4WlUybnlPMGhCZC1kajJKWG84aXR5Z1o4MG5vM3FjLTAxV0dBNjRZc3ZFcDRSZG9ERFBNQy14V3hFb0daeFg1b0FmYklJc004akJCcm1Ya2Q0aFlsX3NaRlA1clZSaG5tVUJiR2VsbFJkZGhyTDFUS3F0WEVmbGtjZWtZNk9uWGRNSDdSQ3hlaF9aN241b0JkN1dQRWVuamxaYVF4cFdWNUdoS3NXczUySERod004UEJOZjJScWdGTm1TYkRGdzQ2d015SzlpV21lb0dlREFWOEVaaG5XOEQtZnd0Y3NEeHhKdGhxdjFVUHdQc2RxVHBpVmR3V240T2pUN1NUSWlnYl9kUUhkQnlGcFM0dGdGNjRFQ3N0czhQdW5MSEkybXUtM2MzRGVfUFhHMVo0SzRlLWJ4Vy1kX2Z4cWlrbEhDeEZ2QjVRQXdXRFVKc181T0hVZkt6YmlWZS03cXI2TWhoUjR4ODNCUDYzVHNCR0pWN0JwTGpuRmttTkhPd0Z3anhRN1FoN0VKd2RwWW9WQjFVXzNPYnBxVDIzb2d0WkFwSGdmNzVvelBLVDFDMTdibV9FSjdCZEZPcnhmVXBRd0tzbG9vYWN2SjBTVlpCOGlqbDdNNzRIN0U4SFRUS3p5bGpJUHRpdHpmQi1LQlY5bUxSNlNXVzVUU3hzbGh6SU9QTXJDYkt1X2wxNU9HOUsyZ0JSYnBWRDl2UjMtWkRNaTlxZG9HUllORi1rVzlvSlVEcXlGOXp6MkdiOUdBb010MUxVaDI2T2VLX3pXbHVFTnJFRzU2akpIWVg3RFJpdUNKbGQ1djVValNxcG5Gdjh3dXNUTG9ibWMzY1Eta0NWMHg0Ulp5eGFmejJudUJoanNTTDBlbFhaZnZ3TFNuNWFOWU1CVDVuanBqWnM4bjBIMWtC?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_7a9e2e2e7b5e2a01c4f5b85e",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ซีพี ออลล์ จับมือ จ.สระบุรี ผลักดันโครงการ “สระบุรีฟู้ดเซอร์พลัส”กระจายอาหารส่วนเกินสู่กลุ่มเปราะบาง - ThaiPublica",
+      "summary": "ซีพี ออลล์ จับมือ จ.สระบุรี ผลักดันโครงการ “สระบุรีฟู้ดเซอร์พลัส”กระจายอาหารส่วนเกินสู่กลุ่มเปราะบาง ThaiPublica",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWZzhPTVFEWVNyV3pCVXBuUVZmOEUwOFlBUTNYTW1lbEdjUEJqR1prMjBEQU51d1pMaXZOX2dzeDgzWkV6Rm02WW84bVV0Y1BiSldPbjV1YU9VX2UtYS0xR19ZYjF3X3Jpbkx6TFZ6LVIzaFVhWF9JbkhodGZXdw?oc=5",
+      "agency": "ThaiPublica",
+      "published_at": "2026-10-15T07:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_2308341dac6a6bb82651578b",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "แรงงานจังหวัดสระบุรี ร่วมลงพื้นที่เยี่ยมชมศูนย์ซ่อมรถไฟ บริษัท เอเชีย เอ็นจิเนียริ่งแอนด์เซอร์วิส จำกัด (AES) - กระทรวงแรงงาน",
+      "summary": "แรงงานจังหวัดสระบุรี ร่วมลงพื้นที่เยี่ยมชมศูนย์ซ่อมรถไฟ บริษัท เอเชีย เอ็นจิเนียริ่งแอนด์เซอร์วิส จำกัด (AES) กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMi5AlBVV95cUxQMGdvOWFVYm83TXBEM0EwQkZJN09MRGNUcDBBYzh4TzhSeUZ5dDlqZ1d1Qm5ySFp0QW1sZ1NpNXpuTGtrUjhQYTUzdGRQQjFPTXdXR1dILTM2VTZKSVktNnNKaUczaUplVWduME55d202VlBPbDJGN1otSXNxRjRYY0duWFpDRHhHVjdJY2hBcTVXbG1KUUFHN2JXWWpnTVZXRk1halM4WlhWakZ2QWNYbmgwdHlRNHE3eDdlV0FLRlgzRnJuanpGYVZsUjF1WEVKNndyTnJKdmdHR2FiaWFfSXJxd0c4OEZmc1ozUUlfa0V5eHZzbGVDNnZQaHhBSlBQMFZ3aDFxbTV3Y0VOVkFFeUNqeU5DUzQ3TWVPLWYzczVaaVl2anFHcDd5V19haVpFNEV0WC00Q2VOckp3TkJteDVVXzlfWVUyQjJ6Yll2bVkxYV91VnNDaWd4a2ZFdGdUOW1EelFLbkhfWlhpbktPX0pMTkdJdGJWa2RmNXY1dGNRaEgyN1VTMzVzaUlXUTExdFRyTWVNc2cyalljSHdiSE84UWZzUVJDcGpKQ2N0RkYzMVQxczlsQ0dHT1BHWnFWRG5pZmNrUWxEWTBGcWUxWkRhLWRPbHNGdjNqMGVSdE5zRDlrUnYtQXUwblpGaDIxUU5lWXYtWTlBU0VSOVF0Mlk2ZVJyNTZnRXRGSVliVFlvYUU4NEJLaUl2ZFd0YnJKeXNXemFsSkZkR0ZsckpIVW9GbExKYnpHTWpmbmtXTlZFTlNNMHBxUTVDYVRmUGR1NkNwZVBrTEVGekF1MGJGMUMwWUJzZnRWdTZsNExvdmctU2RKUy1JMmY4S3VVNy1ldkhVYlIyeVU4QWUzQUI4enZ4NjBnWlVYTS1tYUVORkFxSEl6NlpBYkhBRXF2NnRoYkxIM00xVGhyVUNtSVl2VU5lamh6ZVZNdEJLYW04LXhMTktydnh0X1NLU3FhY3lJS3VYdVYxbnA1bW5qdUJmb3JacjQ4TG45MnNTTXdZV3FTYTJ1VC1lNzBIbUxsemwzdmJuNzFjcHRKOXN1clF5N2dPa0hMZGV3V1NocVFzakJyVndDRTlvRUVGUTJFUFloYWgxSkMzMHNsQnRZMlhFME1UdWo2czNZSjYwbjZSVWFlVm5jcTdRVjNWV3c5V2ZtRkR1Y25rYkYzUDNIZmYwYU9tS2E0S1hpVWV1bW94NmRZRENzVEZZalpiQk9lbnVFOWMtMzFMdy1zZmhva3BfeW45Qk9XZWlqWjd5YUhBWDhqZTZCVjlfb3FWSUh2Q19UWXBFdUFxM21zWnp5RUFvR3lqcTBjSUhWMVBhNHEybWUxd0N0dXp2ajdCSVdBV25oRjNhSzZsWVJ6ZTFyWVFjTDFBbDVkLWcycVdPT2ItUEFuV2haNlVmVVFWN1RJT29zYzhjVXAwQWktRjIzWWpUZE5fSk1JNTkzZ2Z6Qm9sd21OLXJ4alRmSFRzc0VUcE5Tc2k3bEZmaFZEUmN0UzFncmlITUZQcVNlN25ReFdSTjdGaG1yUzdfZlB3ZkY0eko0dFJkUW0tWjJGQm56eFFPckk3X1dBMldxQ1RrVHRadUY3S3pVa2FiSFc2d1MxSFk1d1RiV1Q0Z0lXTUNIVUlwX2xqTUk4RE1HSW9SNDNPWmV0Q3NP?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-08-07T04:20:21.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_8f66ce84dbb5593e420ae1b5",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ขอเชิญหน่วยงานและประชาชนผู้มีสิทธิเลือกตั้งและออกเสียงประชามติ ร่วมแสดงความคิดเห็นและข้อเสนอแนะเกี่ยวกับความเหมาะสมในการกำหนดระยะเวลาออกเสียงลงคะแนน - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ขอเชิญหน่วยงานและประชาชนผู้มีสิทธิเลือกตั้งและออกเสียงประชามติ ร่วมแสดงความคิดเห็นและข้อเสนอแนะเกี่ยวกับความเหมาะสมในการกำหนดระยะเวลาออกเสียงลงคะแนน สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HMVBnU3VMWjNNLWdnSjV1VmJUNWUyZmpvRWk3OEszMXBNU3hXWGhQRTJhd0JUZjBOeHV3d1RGM2l6SFRnSlc2cWZCX2VNWm9oalE3UDRWdEVfR0JpVXJlQmVEQ3FFRU5VSDJKV3IzSQ?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-11-16T08:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_72bfa0cd2c8313aaa9b6a69d",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ปลัดมท. ชูผลงาน ผวจ.สระบุรี-ฉะเชิงเทรา จับมือตำรวจ-กรมควบคุมมลพิษ จับโรงงานลอบทิ้งสารพิษ - Thairath.co.th",
+      "summary": "ปลัดมท. ชูผลงาน ผวจ.สระบุรี-ฉะเชิงเทรา จับมือตำรวจ-กรมควบคุมมลพิษ จับโรงงานลอบทิ้งสารพิษ Thairath.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucmNBLUFLRzlma1hfczl6QlpCNEtablRoLXplZTRPMTgtQURnZEp0Q1ptX2xpTlVQbU95YVRZNjlSQTJGZG1JS0hNaVFQMEFmVnZlcno1RDZRS3M?oc=5",
+      "agency": "Thairath.co.th",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_fbcddf925d6a6431d2603f4e",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "จังหวัดสระบุรีจัดพิธีน้อมรำลึก “วันนวมินทรมหาราช” ประจำปี 2569 น้อมสำนึกในพระมหากรุณาธิคุณ รัชกาลที่ 9 - เดลินิวส์",
+      "summary": "จังหวัดสระบุรีจัดพิธีน้อมรำลึก “วันนวมินทรมหาราช” ประจำปี 2569 น้อมสำนึกในพระมหากรุณาธิคุณ รัชกาลที่ 9 เดลินิวส์",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdk1HU25XX1V1WTNPcmdxQ2RON3c1Snpnb3VaMHltSXE2aDNHMWVUSjN5TzhtQWRCZGkxcHFJdk1HWmo4bDJmeGhrZWl1LWhSUFRN?oc=5",
+      "agency": "เดลินิวส์",
+      "published_at": "2026-10-13T07:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_28da969e5620db6e5eb0fadb",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "เวทีเสวนา มีทางออกไหม? “ปัญหาน้ำเสีย จังหวัดสระบุรี” | 9 พ.ย. 69 - Thai PBS",
+      "summary": "เวทีเสวนา มีทางออกไหม? “ปัญหาน้ำเสีย จังหวัดสระบุรี” | 9 พ.ย. 69 Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83cjZna1A1bjZ0V2ttNzRPSVJOWDBzbGdpYmFTVmN2UEgybjFSSGtCaE9GNXlycmpIdHF0SlczTGh2UkNwb2MxcFBrTlRBOEtUNmI5MjJiTnA?oc=5",
+      "agency": "Thai PBS",
+      "published_at": "2026-11-08T08:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_142df467f59b35f399e918e2",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ผู้ว่าราชการจังหวัดสระบุรี สั่งการหน่วยงานที่เกี่ยวข้องลงพื้นที่เร่งแก้ปัญหาน้ำเสียกำชับให้หน่วยงานต้องดำเนินการตามระเบียบและกฎหมาย - NBT CONNEXT",
+      "summary": "ผู้ว่าราชการจังหวัดสระบุรี สั่งการหน่วยงานที่เกี่ยวข้องลงพื้นที่เร่งแก้ปัญหาน้ำเสียกำชับให้หน่วยงานต้องดำเนินการตามระเบียบและกฎหมาย NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VQXcyZ001UXY0al9kbWs4OXpHcUtoOHg3NzhOcGRZRDV5ZjZuaDB2aWszMmRQWXFEUGZGdlJQRl82bGdVY3drSXlYYzRPbjNlSlQ1WHByMHFNVFNnVGQ4TnNLeVcyZ1FKZFVFVA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-05-28T07:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_47caaa5221ccf299a934709b",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "บังเอิญอีกแล้ว! ผู้ว่าฯ ปราจีนบุรี เคยเป็นรองผู้ว่าฯ สระบุรี วันนี้ขยะพิษถูกขนกลับไปจังหวัดเดิม! ยิ่งย้อนดูประวัติการรับราชการของผู้บริหารจังหวัดปราจีนบุรีและสระบุรี ก็ยิ่งมีประเด็นที่สื่อมวลชนและประชาชนต้องตั้งคำถามถึงกระบวนการตัดสินใจขนย้ายขยะพิษข้ามจังหวัดในครั้งนี้ นายสุรพันธ์ ศิลปสุวรรณ ผู้ว่าราชการจังหวัดปราจีนบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดสระบุรีในปี 2568 ก่อนที่คณะรัฐมนตรีจะมีมติเห็นชอบแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อวันที่ 10 พฤศจิกายน 2569 ขณะที่นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อปี 2563 ในยุครัฐบาล พล.อ.ประยุทธ์ จันทร์โอชา ไม่เพียงแต่ผู้ว่าราชการจังหวัดทั้งสองแห่งจะเคยดำรงตำแหน่งรองผู้ว่าฯ ในพื้นที่ของอีกฝ่ายเท่านั้น แต่ทั้งสองยังเคยเป็นผู้บริหารจังหวัดสระบุรีในช่วงเวลาเดียวกันอีกด้วย ที่น่าสนใจคือ หลังจากนายสุรพันธ์ได้รับการแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดปราจีนบุรีไม่นาน ก็ได้เข้าร่วมเปิดปฏิบัติการขนย้ายกากอุตสาหกรรมจากปราจีนบุรีไปกำจัดที่สร - Facebook",
+      "summary": "บังเอิญอีกแล้ว! ผู้ว่าฯ ปราจีนบุรี เคยเป็นรองผู้ว่าฯ สระบุรี วันนี้ขยะพิษถูกขนกลับไปจังหวัดเดิม! ยิ่งย้อนดูประวัติการรับราชการของผู้บริหารจังหวัดปราจีนบุรีและสระบุรี ก็ยิ่งมีประเด็นที่สื่อมวลชนและประชาชนต้องตั้งคำถามถึงกระบวนการตัดสินใจขนย้ายขยะพิษข้ามจังหวัดในครั้งนี้ นายสุรพันธ์ ศิลปสุวรรณ ผู้ว่าราชการจังหวัดปราจีนบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดสระบุรีในปี 2568 ก่อนที่คณะรัฐมนตรีจะมีมติเห็นชอบแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อวันที่ 10 พฤศจิกายน 2569 ขณะที่นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดป",
+      "url": "https://news.google.com/rss/articles/CBMi9AdBVV95cUxPMVF6Y0xoWnFEak4yVDZtQ09MR0hLV0E4UFp0VnFMbnJrSzNsX01GcHEzZDhib3B5VDVqUUpRYUtsU1RJQ1YybExhcFN0OW5KcHBrRzI0aHVTb0c3ZjR0Zlk3VjNRTXFna2dpWUVMSmlvbm9EalZrRjhxLVFYN3NpeTEwYXdqTk91NmxZRXpPVkZFMU5KSzdGLXBiYXZ0eHV2NlBzWml2Q2NlSC1tOTNTb19DR3Q2XzB1b1N5M2lmU0xRWkpJX0poU1dJWmtGNlVDZlBwNnVXN09FTkRILW9BdjIyU2RSNlF0UW1PM3pKSWw3NTU1cWJnNkJnaW45Z09nNWJfY0ZwakJGQ2VFSVlZU3NsOW5fb0ozLW5nejl3cDRLRElzRS1XSll1OC10bzd0Uk9RU2ZMTmxoaHBBTmFCN2xveldfb1RLU3ZuOWNGay1Xd0dSSk9NVWJGcGxzUE5sWUVDOEJZQlJpN3lCek50QTNONXhZcm9PcmtOSGthSkdtMnBTZThrZ1hWNmZzb2F3ZG9OTmpjaFNiUWNLN3pFYmtFN0ZMLTRmaXJQYnNaUUxDWjN2WE5KUmJ5UU5wdEp6aU9rYmpUUEFUYklPdXBmX2ZlRkUzb0VRbHBYTnQ1akIya2F5U21DR2RuX1VhWXFrOHhtZi1NNVoyWWNib3ZLSmZtbjBUX2JnVUZrNnNndVBkT2poLWYwTkFTVGk2TUFyZHRFdF9kWXgzblBWaHE1aEJNVmxnSGM3Tzd0RERyTUpsRndndlVuRzlQN3pPWlJOZ21jRlZJdG81emMzZVJOamtMM2FCekIwU3BoYU5xMi1QbFNCYjFnM01saDFjYXlpSkhjVXRHRmFDVEhQY1VFUGJhQkhNODZLZWxKQ3hOaU9xeFVJQ0p4WlFOc0Y4ZmVHMkNWUnlBQThfNXhzREU0X2pURzRMOWlTUnZQNW82bWpESjRrMjRwYXFmM0t4WmVWODNkdnAxTTVkcG85TUNoMVotSVduWlY2X192Q3haSkp3LS1hUGxwY0xUeVkwanE0SmNPLTdjR3J1VFBPYWRVQjEyYUJ6b0JJeWFVb0xJbTZ6QzBxR0VRaXdlNWxZdC1lZ2JQamg5ZmdFMDdaajRMSk9ET05SU2pOV0ZYLTlDVTdZWng1RE9YcmZYRm1fanNMSVpZSmtZTXJWbmFpRkZmTUhCMDlVZUF3N1puNXZnRHJOYk43ZFpRMU9fMTBpV19kYXYyQ3QyS3JXZzZFajJsZWlHWklQcTllclpiUTZmRU51VVFoZ2prWkVsUjJnTE1lY3RZMVFrVlJMNklKZGZEbnJpWjA3ZGhrbGp3ZlN3NC1ZTFRu?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    },
+    {
+      "id": "saraburi_news_cf0ce094f72b6afc0ba14baa",
+      "province_slug": "saraburi",
+      "source_id": "saraburi_news_rss",
+      "title": "ตรวจติดตามและสังเกตุการณ์การเลือกตั้ง สมาชิกสภาเทศบาลเมืองพระพุทธบาท เขตเลือกตั้งที่ 1 กรณีแทนตำแหน่งที่ว่าง อ.พระพุทธบาท จ.สระบุรี ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ตรวจติดตามและสังเกตุการณ์การเลือกตั้ง สมาชิกสภาเทศบาลเมืองพระพุทธบาท เขตเลือกตั้งที่ 1 กรณีแทนตำแหน่งที่ว่าง อ.พระพุทธบาท จ.สระบุรี ข่าว/กิจกรรม สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWUgtbE5IRmFoTXYzSWdpR05zQS1SMzl2UVV2djd4RXNQQzNpTnJ0MHQ3YktMWHRMaWowRHRKRjloRlNNYUs0R0V6UnA5YXRNTV9rMWpGa2lEZHRJbHJ0ZENWM2lNeXBlMWdGMVM3Yw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-24T07:00:00.000Z",
+      "tags": [
+        "สระบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:31:13.757Z"
+    }
+  ]
+}

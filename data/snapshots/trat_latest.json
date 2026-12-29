@@ -1,0 +1,2202 @@
+{
+  "province": "trat",
+  "generated_at": "2026-12-29T23:46:41.787Z",
+  "stats": {
+    "checked": 419,
+    "inserted": 419,
+    "updated": 0,
+    "skipped": 0
+  },
+  "source_status": {
+    "trat_air4thai": {
+      "ok": true,
+      "count": 1
+    },
+    "trat_open_meteo_aqi": {
+      "ok": true,
+      "count": 1
+    },
+    "trat_thaiwater_level": {
+      "ok": true,
+      "count": 17
+    },
+    "trat_thaiwater_rain": {
+      "ok": true,
+      "count": 15
+    },
+    "trat_thaiwater_dam": {
+      "ok": true,
+      "count": 0
+    },
+    "trat_tmd_weather": {
+      "ok": true,
+      "count": 0
+    },
+    "trat_nasa_firms": {
+      "ok": true,
+      "count": 10
+    },
+    "trat_civic_geo": {
+      "ok": true,
+      "count": 7
+    },
+    "trat_sao_audit": {
+      "ok": true,
+      "count": 50
+    },
+    "trat_nacc_watch": {
+      "ok": true,
+      "count": 3
+    },
+    "trat_gdcatalog": {
+      "ok": true,
+      "count": 355
+    },
+    "trat_data_go_th": {
+      "ok": true,
+      "count": 0,
+      "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
+    },
+    "trat_news_rss": {
+      "ok": true,
+      "count": 25
+    }
+  },
+  "datasets_count": 359,
+  "datasets_preview": [
+    {
+      "id": "trat:ref:dopa_districts_23",
+      "external_id": "dopa_districts_23",
+      "province_slug": "trat",
+      "source_id": "trat_civic_geo",
+      "title": "ข้อมูลโครงสร้างการปกครอง 7 อำเภอ จังหวัดตราด (รหัส DOPA และรายชื่อตำบล)",
+      "description": "ตารางอ้างอิง 7 อำเภอ และ 38 ตำบล ของจังหวัดตราด (Trat) พร้อมรหัสกรมการปกครอง DOPA รหัสไปรษณีย์ และรายชื่อตำบลครบทุกอำเภอ",
+      "organization": "กรมการปกครอง (DOPA) / ข้อมูลอ้างอิงกลาง",
+      "category": "demographics",
+      "tags": [
+        "ตราด",
+        "อำเภอ",
+        "ตำบล",
+        "รหัสปกครอง",
+        "DOPA",
+        "รหัสไปรษณีย์"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Open Government Data (MIT thailand-geography-json)",
+      "update_frequency": "annual",
+      "source_url": "https://stat.bora.dopa.go.th/",
+      "source_created_at": "2026-12-29T23:13:38.534Z",
+      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "content_hash": "485be972f708003e86013cbc8c3a08eb4a2bdfb5453acd9ff37e5a3e764ee059",
+      "search_text": "รายชื่ออำเภอจังหวัดตราด Trat 7 อำเภอ 38 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 2301 อำเภอเมืองตราด Mueang Trat 23000 บางพระ, หนองเสม็ด, หนองโสน, หนองคันทรง, ห้วงน้ำขาว, อ่าวใหญ่, วังกระแจะ, ห้วยแร้ง, เนินทราย, ท่าพริก, ท่ากุ่ม, ตะกาง, ชำราก, แหลมกลัด 2302 อำเภอคลองใหญ่ Khlong Yai 23110 คลองใหญ่, ไม้รูด, หาดเล็ก 2303 อำเภอเขาสมิง Khao Saming 23130 เขาสมิง, แสนตุ้ง, วังตะเคียน, ท่าโสม, สะตอ, ประณีต, เทพนิมิต, ทุ่งนนทรี 2304 อำเภอบ่อไร่ Bo Rai 23140 บ่อพลอย, ช้างทูน, ด่านชุมพล, หนองบอน, นนทรีย์ 2305 อำเภอแหลมงอบ Laem Ngop 23120 แหลมงอบ, น้ำเชี่ยว, บางปิด, คลองใหญ่ 2306 อำเภอเกาะกูด Ko Kut 23000 เกาะหมาก, เกาะกูด 2307 อำเภอเกาะช้าง Ko Chang 23170 เกาะช้าง, เกาะช้างใต้",
+      "raw_metadata": {
+        "district_total": 7,
+        "subdistrict_total": 38,
+        "province_code": "23"
+      },
+      "fetched_at": "2026-12-29T23:13:38.534Z",
+      "updated_at": "2026-12-29T23:13:38.534Z"
+    },
+    {
+      "id": "trat:sao:audited_entities",
+      "external_id": "sao_audited_entities",
+      "province_slug": "trat",
+      "source_id": "trat_sao_audit",
+      "title": "บัญชีรายชื่อหน่วยรับตรวจของ สตง. จังหวัดตราด (46 หน่วยงาน)",
+      "description": "รายชื่อหน่วยรับตรวจ (อปท. อบจ. เทศบาล อบต. และหน่วยงานภาครัฐ) ในเขตอำนาจตรวจสอบของสำนักตรวจเงินแผ่นดินจังหวัดตราด ครอบคลุม 7 อำเภอ ดึงข้อมูลโดยตรงจากพอร์ทัลทางการของ สตง.",
+      "organization": "สำนักตรวจเงินแผ่นดินจังหวัดตราด (สตง.)",
+      "category": "economy",
+      "tags": [
+        "สตง.",
+        "SAO",
+        "หน่วยรับตรวจ",
+        "ตรวจสอบการเงิน",
+        "อปท.",
+        "ตราด"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Public Government Data (SAO Thailand)",
+      "update_frequency": "monthly",
+      "source_url": "https://trt.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
+      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "content_hash": "4718cb1f62a62d7bf4409567fa2e1006cb067e5df022bec20a8d6a46c5eeb096",
+      "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดตราด ตราด อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลเกาะกูด อ.เกาะกูด จ.ตราด เกาะกูด เกาะกูด องค์การบริหารส่วนตำบลเกาะหมาก อ.เกาะกูด จ.ตราด เกาะกูด เกาะหมาก องค์การบริหารส่วนตำบลเขาสมิง อ.เขาสมิง จ.ตราด เขาสมิง เขาสมิง องค์การบริหารส่วนตำบลท่าโสม อ.เขาสมิง จ.ตราด เขาสมิง ท่าโสม องค์การบริหารส่วนตำบลทุ่งนนทรี อ.เขาสมิง จ.ตราด เขาสมิง ทุ่งนนทรี องค์การบริหารส่วนตำบลเทพนิมิต อ.เขาสมิง จ.ตราด เขาสมิง เทพนิมิต องค์การบริหารส่วนตำบลประณีต อ.เขาสมิง จ.ตราด เขาสมิง ประณีต องค์การบริหารส่วนตำบลวังตะเคียน อ.เขาสมิง จ.ตราด เขาสมิง วังตะเคียน องค์การบริหารส่วนตำบลสะตอ อ.เขาสมิง จ.ตราด เขาสมิง สะตอ องค์การบริหารส่วนตำบลแสนตุ้ง อ.เขาสมิง จ.ตราด เขาสมิง แสนตุ้ง องค์การบริหารส่วนตำบลคลองใหญ่ อ.คลองใหญ่ จ.ตราด คลองใหญ่ คลองใหญ่ องค์การบริหารส่วนตำบลไม้รูด อ.คลองใหญ่ จ.ตราด คลองใหญ่ ไม้รูด องค์การบริหารส่วนตำบลช้างทูน อ.บ่อไร่ จ.ตราด บ่อไร่ ช้างทูน องค์การบริหารส่วนตำบลด่านชุมพล อ.บ่อไร่ จ.ตราด บ่อไร่ ด่านชุมพล องค์การบริหารส่วนตำบลนนทรีย์ อ.บ่อไร่ จ.ตราด บ่อไร่ นนทรีย์ องค์การบริหารส่วนตำบลบ่อพลอย อ.บ่อไร่ จ.ตราด บ่อไร่ บ่อพลอย องค์การบริหารส่วนตำบลท่ากุ่ม อ.เมืองตราด จ.ตราด เมืองตราด ท่ากุ่ม องค์การบริหารส่วนตำบลเนินทราย อ.เมืองตราด จ.ตราด เมืองตราด เนินทราย องค์การบริหารส่วนตำบลวังกระแจะ อ.เมืองตราด จ.ตราด เมืองตราด วังกระแจะ องค์การบริหารส่วนตำบลหนองคันทรง อ.เมืองตราด จ.ตราด เมืองตราด หนองคันทรง องค์การบริหารส่วนตำบลหนองโสน อ.เมืองตราด จ.ตราด เมืองตราด หนองโสน องค์การบริหารส่วนตำบลห้วงน้ำขาว อ.เมืองตราด จ.ตราด เมืองตราด ห้วงน้ำขาว องค์การบริหารส่วนตำบลห้วยแร้ง อ.เมืองตราด จ.ตราด เมืองตราด ห้วยแร้ง องค์การบริหารส่วนตำบลแหลมกลัด อ.เมืองตราด จ.ตราด เมืองตราด แหลมกลัด องค์การบริหารส่วนตำบลอ่าวใหญ่ อ.เมืองตราด จ.ตราด เมืองตราด อ่าวใหญ่ องค์การบริหารส่วนตำบลคลองใหญ่ อ.แหลมงอบ จ.ตราด แหลมงอบ คลองใหญ่ องค์การบริหารส่วนตำบลบางปิด อ.แหลมงอบ จ.ตราด แหลมงอบ บางปิด องค์การบริหารส่วนตำบลแหลมงอบ อ.แหลมงอบ จ.ตราด แหลมงอบ แหลมงอบ เทศบาลตำบลเกาะช้าง อ.เกาะช้าง จ.ตราด เกาะช้าง เกาะช้าง เทศบาลตำบลเกาะช้างใต้ อ.เกาะช้าง จ.ตราด เกาะช้าง เกาะช้างใต้ เทศบาลตำบลเขาสมิง อ.เขาสมิง จ.ตราด เขาสมิง เขาสมิง เทศบาลตำบลแสนตุ้ง อ.เขาสมิง จ.ตราด เขาสมิง แสนตุ้ง เทศบาลตำบลตะกาง อ.เมือง จ.ตราด เมืองตราด ตะกาง เทศบาลตำบลชำราก อ.เมือง จ.ตราด เมืองตราด ชำราก เทศบาลตำบลท่าพริกเนินทราย อ.เมืองตราด จ.ตราด เมืองตราด เนินทราย เทศบาลตำบลหนองเสม็ด อ.เมืองตราด จ.ตราด เมืองตราด หนองเสม็ด เทศบาลตำบลน้ำเชี่ยว อ.แหลมงอบ จ.ตราด แหลมงอบ น้ำเชี่ยว เทศบาลตำบลแหลมงอบ อ.แหลมงอบ จ.ตราด แหลมงอบ แหลมงอบ เทศบาลตำบลคลองใหญ่ อ.คลองใหญ่ จ.ตราด คลองใหญ่ คลองใหญ่ เทศบาลตำบลหาดเล็ก อ.คลองใหญ่ จ.ตราด คลองใหญ่ หาดเล็ก เทศบาลตำบลบ่อพลอย อ.บ่อไร่ จ.ตราด บ่อไร่ บ่อพลอย เทศบาลตำบลหนองบอน อ.บ่อไร่ จ.ตราด บ่อไร่ หนองบอน เทศบาลเมืองตราด อ.เมืองตราด จ.ตราด เมืองตราด บางพระ องค์การบริหารส่วนจังหวัดตราด อ.เมืองตราด จ.ตราด เมืองตราด วังกระแจะ เหล่ากาชาดจังหวัดตราด เมืองตราด บางพระ จังหวัดตราด (กรมจังหวัด) เมืองตราด บางพระ",
+      "raw_metadata": {
+        "entity_count": 46,
+        "subdomain": "trt"
+      },
+      "fetched_at": "2026-12-29T23:13:53.932Z",
+      "updated_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat:sao:audit_reports",
+      "external_id": "sao_audit_reports",
+      "province_slug": "trat",
+      "source_id": "trat_sao_audit",
+      "title": "รายงานและผลการตรวจสอบของ สตง. · จังหวัดตราด",
+      "description": "รวบรวมรายงานการตรวจสอบรายงานการเงิน การตรวจสอบการปฏิบัติตามกฎหมาย การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ และข้อตรวจพบสำคัญของสำนักตรวจเงินแผ่นดินจังหวัดตราดและสำนักงานการตรวจเงินแผ่นดิน พร้อมลิงก์ต้นทาง",
+      "organization": "สำนักตรวจเงินแผ่นดินจังหวัดตราด (สตง.)",
+      "category": "economy",
+      "tags": [
+        "สตง.",
+        "SAO",
+        "รายงานผลการตรวจสอบ",
+        "ข้อตรวจพบ",
+        "งบประมาณ",
+        "การเงินการคลัง",
+        "ตราด"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Public Government Data (SAO Thailand)",
+      "update_frequency": "daily",
+      "source_url": "https://trt.audit.go.th/",
+      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_modified_at": "2026-09-11T09:52:12Z",
+      "content_hash": "2fdfda50d1af6f88027b76add076a9a0d52e28f62fbf1f6f2e0705c253e100c5",
+      "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดตราด ตราด กิจกรรมตรวจสอบ สตง. กิจกรรมเข้าวัดปฏิบัติวันธรรมสวนะ ครอบครัวหิ้วตะกร้า ศรัทธาอิ่มบุญ อุดหนุนชุมชน ประจำปีงบประมาณ พ.ศ. ๒๕๖๙ สำนักตรวจเงินแผ่นดินจังหวัดตราด กิจกรรมตรวจสอบ สตง. โครงการฝึกอบรมการเสริมสร้างศักยภาพการคลังท้องถิ่นในจังหวัดตราด ประจำปีงบประมาณ พ.ศ. 2569 สำนักตรวจเงินแผ่นดินจังหวัดตราด ตรวจสอบรายงานการเงิน สรุปผลการตรวจสอบการเงิน (FINANCIAL AUDIT) ของหน่วยรับตรวจ จังหวัดตราด สำนักตรวจเงินแผ่นดินจังหวัดตราด ตรวจสอบการปฏิบัติตามกฎหมาย รายงานการศึกษา วิเคราะห์สภาพปัญหา และข้อตรวจพบที่สำคัญ ของการตรวจสอบการปฏิบัติตามกฎหมาย จังหวัดตราด สำนักตรวจเงินแผ่นดินจังหวัดตราด",
+      "raw_metadata": {
+        "report_count": 4,
+        "region": "rao2"
+      },
+      "fetched_at": "2026-12-29T23:13:53.932Z",
+      "updated_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat:nacc:cases_and_ita",
+      "external_id": "nacc_cases_and_ita",
+      "province_slug": "trat",
+      "source_id": "trat_nacc_watch",
+      "title": "ติดตามมติชี้มูล คดีทุจริต และความโปร่งใส ป.ป.ช. · จังหวัดตราด",
+      "description": "รวบรวมข่าวมติชี้มูลความผิด การลงพื้นที่ตรวจสอบโครงการ บัญชีทรัพย์สิน และผลประเมินคุณธรรมและความโปร่งใส (ITA) ของสำนักงาน ป.ป.ช. ที่เกี่ยวข้องกับจังหวัดตราดจากแหล่งข่าวสาธารณะ (หมายเหตุ: ตามกฎหมาย การชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุด ผู้ถูกกล่าวหายังเป็นผู้บริสุทธิ์จนกว่าศาลจะมีคำพิพากษาถึงที่สุด)",
+      "organization": "สำนักงาน ป.ป.ช. (รวบรวมจากข่าวและแถลงการณ์สาธารณะ)",
+      "category": "economy",
+      "tags": [
+        "ป.ป.ช.",
+        "NACC",
+        "ชี้มูลความผิด",
+        "ทุจริต",
+        "ITA",
+        "ความโปร่งใส",
+        "ตราด"
+      ],
+      "formats": [
+        "JSON",
+        "TABLE"
+      ],
+      "license": "Public News & Official Announcements Index",
+      "update_frequency": "daily",
+      "source_url": "https://www.nacc.go.th",
+      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_modified_at": "2026-12-11T08:00:00.000Z",
+      "content_hash": "b9bc9d9c94dc8a64440dc40a6df70f0ebf5517add55417efcf16f6b15e54042d",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดตราด ตราด ภารกิจป้องกันการทุจริต ป.ป.ช. ภาค 2 ผนึกกำลังจังหวัดตราดและจันทบุรี สร้างความร่วมมือป้องกันการทุจริตรถบรรทุกผิดกฎหมาย | CH7ON - Watch Dramas, Series, Movies, Sports & Entertainment | Replay TV Shows & Live Football Streaming | CH7ON ch7.com ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. ตราด\" ลงพื้นที่เชิงรุก ติดตาม-เฝ้าระวังโครงการขุดลอกอ่างเก็บน้ำคลองมะนาว งบกว่า 9.7 ล้านบาท เพื่อให้มั่นใจว่าเงินภาษีทุกบาทถูกเปลี่ยนเป็นแหล่งน้ำที่แก้ปัญหาให้เกษตรกรได้จริง topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ผนึกกำลังร่วม ! ป.ป.ช.ลงพื้นที่ ต้านทุจริตบนเกาะช้าง nationtv.tv",
+      "raw_metadata": {
+        "item_count": 3,
+        "source_type": "public_rss_index"
+      },
+      "fetched_at": "2026-12-29T23:13:53.932Z",
+      "updated_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:40:56.478Z",
+      "source_modified_at": "2026-12-29T17:12:13.091Z",
+      "content_hash": "bcae9eb7d3fe8b4fdda8e78136977c5292a0aeef719f21506376e2b01a49e0a4",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:f5224858-1263-4c19-aa0f-9e5d70089714",
+      "external_id": "f5224858-1263-4c19-aa0f-9e5d70089714",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:17:24.043Z",
+      "source_modified_at": "2026-12-29T17:12:01.346Z",
+      "content_hash": "8429a68d4c8c19124e770c3092ab332591b2efdeeac1c430db868dd264274fcd",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:d374755e-0bcd-463d-8b34-9a8a40de75d3",
+      "external_id": "d374755e-0bcd-463d-8b34-9a8a40de75d3",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:17:28.153Z",
+      "source_modified_at": "2026-12-29T17:10:45.020Z",
+      "content_hash": "61a85f8684aff453b0c5e2728fdec4d53895b65cbbf78118dad25c9a74b10396",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:17275d1d-7513-48f8-a62d-1680d35b934a",
+      "external_id": "17275d1d-7513-48f8-a62d-1680d35b934a",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:17:20.526Z",
+      "source_modified_at": "2026-12-29T17:09:11.968Z",
+      "content_hash": "784b9100c61e6e3ea2e64874a9e3aaf6c2472a99693557627535981b35d20387",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:15:24.475Z",
+      "source_modified_at": "2026-12-29T17:06:54.665Z",
+      "content_hash": "9fa54fd0909a61236107280afdd3c3fa176a3bd9c5d87125df3daff2c756983d",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX ตราด",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:e97277c0-2855-4924-ba93-78f5d6beea40",
+      "external_id": "e97277c0-2855-4924-ba93-78f5d6beea40",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:54.702Z",
+      "source_modified_at": "2026-12-29T17:03:44.119Z",
+      "content_hash": "8e04bc12177bb354ac049250b9eeb7c714152a9a650537bcb61bc9d39bcf630b",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX ตราด",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:41:03.815Z",
+      "source_modified_at": "2026-12-29T17:02:01.669Z",
+      "content_hash": "30db46376cef763aaebed5e84d4d02989e13867f0ff45a8391761b8b2fbd2ef4",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:c629e552-c9d4-4fec-98bb-cdb3fa4d2e37",
+      "external_id": "c629e552-c9d4-4fec-98bb-cdb3fa4d2e37",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ที่พักที่ได้รับมาตรฐาน",
+      "description": "รายชื่อที่พักที่ได้รับมาตรฐานในจังหวัดตราด ในปี 2565 - 2568",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "ที่พักที่ได้รับมาตรฐาน",
+        "มาตรฐาน",
+        "รีสอร์ท",
+        "เกสเฮ้าส์",
+        "โรงแรม"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/list-hotel-standard",
+      "source_created_at": "2023-06-14T04:45:39.376Z",
+      "source_modified_at": "2026-12-24T07:33:31.882Z",
+      "content_hash": "e2d415527a2f7c623aa1cca44b12533ccb572dbdb1fdfd26f52cac4dab7307c4",
+      "search_text": "ที่พักที่ได้รับมาตรฐาน รายชื่อที่พักที่ได้รับมาตรฐานในจังหวัดตราด ในปี 2565 - 2568 สำนักงานการท่องเที่ยวและกีฬาจังหวัดตราด tourism ที่พักที่ได้รับมาตรฐาน มาตรฐาน รีสอร์ท เกสเฮ้าส์ โรงแรม CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "list-hotel-standard",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:c3ad5a79-a67b-48b1-b2dd-53cb9291060c",
+      "external_id": "c3ad5a79-a67b-48b1-b2dd-53cb9291060c",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "รายชื่อโรงงานแปรรูปทุเรียน",
+      "description": "รายชื่อ การประกอบการ สถานที่ตั้ง และกำลังการผลิต โรงงานแปรรูปทุเรียนในพื้นที่จังหวัดตราด ปี 2565 - ปัจจุบัน (2569)",
+      "organization": "สำนักงานอุตสาหกรรมจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "ทุเรียน",
+        "แปรรูปทุเรียน",
+        "โรงงาน",
+        "โรงงานแปรรูปทุเรียน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/factory",
+      "source_created_at": "2023-05-01T09:17:42.001Z",
+      "source_modified_at": "2026-12-24T07:31:45.630Z",
+      "content_hash": "8bd5aada5089b2ab132825256d5bbae9844fdddeffda73d6c238c625659abb56",
+      "search_text": "รายชื่อโรงงานแปรรูปทุเรียน รายชื่อ การประกอบการ สถานที่ตั้ง และกำลังการผลิต โรงงานแปรรูปทุเรียนในพื้นที่จังหวัดตราด ปี 2565 - ปัจจุบัน (2569) สำนักงานอุตสาหกรรมจังหวัดตราด tourism ทุเรียน แปรรูปทุเรียน โรงงาน โรงงานแปรรูปทุเรียน CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "factory",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:0a69b16f-d68c-4bb8-8264-caa7f28366be",
+      "external_id": "0a69b16f-d68c-4bb8-8264-caa7f28366be",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "พันธุ์ทุเรียนที่ปลูกในจังหวัด",
+      "description": "สายพันธุ์ทุเรียนที่นิยมปลูกในพื้นที่จังหวัดตราด",
+      "organization": "สำนักงานเกษตรจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "ทุเรียนตราด",
+        "สายพันธุ์ทุเรียน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/durian-trat",
+      "source_created_at": "2024-06-17T03:31:45.350Z",
+      "source_modified_at": "2026-12-24T07:28:03.172Z",
+      "content_hash": "c2732f7c7f9cfc24eb5d038935da5a3e3e40045cc6b6b16f00386f94fba3060b",
+      "search_text": "พันธุ์ทุเรียนที่ปลูกในจังหวัด สายพันธุ์ทุเรียนที่นิยมปลูกในพื้นที่จังหวัดตราด สำนักงานเกษตรจังหวัดตราด tourism ทุเรียนตราด สายพันธุ์ทุเรียน CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "durian-trat",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:28fcb090-9536-4681-b5c2-5c0e72b31698",
+      "external_id": "28fcb090-9536-4681-b5c2-5c0e72b31698",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "โครงการก่อสร้าง ซ่อมแซมและปรับปรุง ระบบป้องกันน้ำท่วม",
+      "description": "จำนวนโครงการก่อสร้าง ซ่อมแซมและปรับปรุง ระบบป้องกันน้ำท่วม",
+      "organization": "สำนักงานโยธาธิการและผังเมืองจังหวัดตราด",
+      "category": "environment",
+      "tags": [
+        "ระบบป้องกันน้ำท่วม"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/dpttrat-dpt-mail-go-th",
+      "source_created_at": "2024-05-24T07:56:49.492Z",
+      "source_modified_at": "2026-12-24T07:26:14.526Z",
+      "content_hash": "3616dc3b6cf0d8f3fb14ffcb64c60bfd02248b2cda52d230e706ca219a419d26",
+      "search_text": "โครงการก่อสร้าง ซ่อมแซมและปรับปรุง ระบบป้องกันน้ำท่วม จำนวนโครงการก่อสร้าง ซ่อมแซมและปรับปรุง ระบบป้องกันน้ำท่วม สำนักงานโยธาธิการและผังเมืองจังหวัดตราด environment ระบบป้องกันน้ำท่วม CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "dpttrat-dpt-mail-go-th",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:2a648161-a1dd-4cd2-b528-493b80e83e6f",
+      "external_id": "2a648161-a1dd-4cd2-b528-493b80e83e6f",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "แหล่งท่องเที่ยวในจังหวัด",
+      "description": "แหล่งท่องเที่ยว หมายถึง สถานที่หรือพื้นที่ที่มีคุณค่าทางธรรมชาติ วัฒนธรรม ประวัติศาสตร์ หรือมีสิ่งที่ดึงดูดความสนใจของนักท่องเที่ยว ให้เดินทางไปเยือน เพื่อพักผ่อนหย่อนใจ เรียนรู้ หรือได้รับประสบการณ์ใหม่ ๆ",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดตราด",
+      "category": "agriculture",
+      "tags": [
+        "การท่องเที่ยว",
+        "สถานที่ท่องเที่ยว",
+        "แหล่งท่องเที่ยว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/tourism-location",
+      "source_created_at": "2023-06-14T04:32:08.346Z",
+      "source_modified_at": "2026-12-24T07:23:13.263Z",
+      "content_hash": "8fc409da84405ff02a4bfad2c6550657dcd80f9809cc20e0e9d6c206dbfc8bcf",
+      "search_text": "แหล่งท่องเที่ยวในจังหวัด แหล่งท่องเที่ยว หมายถึง สถานที่หรือพื้นที่ที่มีคุณค่าทางธรรมชาติ วัฒนธรรม ประวัติศาสตร์ หรือมีสิ่งที่ดึงดูดความสนใจของนักท่องเที่ยว ให้เดินทางไปเยือน เพื่อพักผ่อนหย่อนใจ เรียนรู้ หรือได้รับประสบการณ์ใหม่ ๆ สำนักงานการท่องเที่ยวและกีฬาจังหวัดตราด agriculture การท่องเที่ยว สถานที่ท่องเที่ยว แหล่งท่องเที่ยว CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "tourism-location",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:31675764-2227-4b09-91a4-338eb9305a6c",
+      "external_id": "31675764-2227-4b09-91a4-338eb9305a6c",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ใบอนุญาตผู้ประกอบการรถโดยสาร",
+      "description": "เลขที่ใบอนุญาตผู้ประกอบการรถโดยสาร ปี 2565 - ปัจจุบัน (2569)",
+      "organization": "สำนักงานขนส่งจังหวัดตราด",
+      "category": "general",
+      "tags": [
+        "รถโดยสาร",
+        "ใบอนุญาต",
+        "ใบอนุญาตผู้ประกอบการ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/bus-operator-license",
+      "source_created_at": "2023-06-14T06:28:36.772Z",
+      "source_modified_at": "2026-12-24T07:19:39.749Z",
+      "content_hash": "72ad5e8faf623d6e40e0caa9d005c14bbfdf6b7ac998c818a5ead7de9043beee",
+      "search_text": "ใบอนุญาตผู้ประกอบการรถโดยสาร เลขที่ใบอนุญาตผู้ประกอบการรถโดยสาร ปี 2565 - ปัจจุบัน (2569) สำนักงานขนส่งจังหวัดตราด general รถโดยสาร ใบอนุญาต ใบอนุญาตผู้ประกอบการ CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "bus-operator-license",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:d13ef6d9-ae59-40e6-b461-596dc6a835c7",
+      "external_id": "d13ef6d9-ae59-40e6-b461-596dc6a835c7",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "การเกิดอุทกภัยในจังหวัด",
+      "description": "ข้อมูลการเกิดอุทกภัยในจังหวัดตราด ย้อนหลังปี พ.ศ. 2562 - 2567 ซึ่งจัดเก็บข้อมูลจากการรายงานเข้าระบบข้อมูลสาธารณภัย กรมป้องกันและบรรเทาสาธารณภัย",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "นํ้าท่วม",
+        "อุทกภัย"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/15-2562-2566",
+      "source_created_at": "2023-04-05T08:05:09.625Z",
+      "source_modified_at": "2026-12-24T07:08:54.982Z",
+      "content_hash": "b9b3607aa6f4c1da6a4836d833c2dfdadd83286c080606fc2a62d8650e73d773",
+      "search_text": "การเกิดอุทกภัยในจังหวัด ข้อมูลการเกิดอุทกภัยในจังหวัดตราด ย้อนหลังปี พ.ศ. 2562 - 2567 ซึ่งจัดเก็บข้อมูลจากการรายงานเข้าระบบข้อมูลสาธารณภัย กรมป้องกันและบรรเทาสาธารณภัย สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดตราด tourism นํ้าท่วม อุทกภัย CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "15-2562-2566",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:58736206-25d9-4fc8-8978-9da3051ddd14",
+      "external_id": "58736206-25d9-4fc8-8978-9da3051ddd14",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "งบประมาณที่ใช้ในการพัฒนาและปรับปรุงระบบสาธารณูปโภคและโครงสร้างพื้นฐาน",
+      "description": "งบประมาณในแต่ละโครงการที่ได้รับการจัดสรรงบประมาณตามพระราชบัญญัติงบประมาณรายจ่ายประจําปี",
+      "organization": "สำนักงานจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "งบประมาณ",
+        "งบพัฒนาจังหวัด",
+        "แผนปฏิบัติราชการ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/plan2567",
+      "source_created_at": "2024-06-21T09:57:06.109Z",
+      "source_modified_at": "2026-12-24T07:03:12.671Z",
+      "content_hash": "19659d07f22ba8cca3a359e081377271fcb2631cc12c4a08ac28120b600c7d74",
+      "search_text": "งบประมาณที่ใช้ในการพัฒนาและปรับปรุงระบบสาธารณูปโภคและโครงสร้างพื้นฐาน งบประมาณในแต่ละโครงการที่ได้รับการจัดสรรงบประมาณตามพระราชบัญญัติงบประมาณรายจ่ายประจําปี สำนักงานจังหวัดตราด tourism งบประมาณ งบพัฒนาจังหวัด แผนปฏิบัติราชการ CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "plan2567",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:78d8d4d0-0520-49d7-9713-8ea9cc93e5e1",
+      "external_id": "78d8d4d0-0520-49d7-9713-8ea9cc93e5e1",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ที่พักระดับมาตรฐาน",
+      "description": "โรงแรม/รีสอร์ท/เกสเฮาส์/Home stay ในจังหวัดตราดที่ได้รับระดับมาตรฐาน ในปี 2565 - ปัจจุบัน (2569)",
+      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "Home stay",
+        "ที่พัก",
+        "รีสอร์ท",
+        "เกสเฮาส์",
+        "โรงแรม",
+        "ได้รับมาตรฐาน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/home-stay",
+      "source_created_at": "2023-03-19T13:54:09.605Z",
+      "source_modified_at": "2026-12-24T06:45:10.008Z",
+      "content_hash": "fa7f1f1f5e4ad784616e97fbeb9542ddd9ec1750ea6b5df984f2504e887857af",
+      "search_text": "ที่พักระดับมาตรฐาน โรงแรม/รีสอร์ท/เกสเฮาส์/Home stay ในจังหวัดตราดที่ได้รับระดับมาตรฐาน ในปี 2565 - ปัจจุบัน (2569) สำนักงานการท่องเที่ยวและกีฬาจังหวัดตราด tourism Home stay ที่พัก รีสอร์ท เกสเฮาส์ โรงแรม ได้รับมาตรฐาน CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "home-stay",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:c9b6f3eb-f980-47b9-8308-e1dfd9d683f5",
+      "external_id": "c9b6f3eb-f980-47b9-8308-e1dfd9d683f5",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "โครงการชลประทานอ่างเก็บน้ำขนาดกลาง",
+      "description": "ข้อมูลโครงการชลประทานอ่างเก็บน้ำขนาดกลางของจังหวัดตราด",
+      "organization": "โครงการชลประทานตราด",
+      "category": "environment",
+      "tags": [
+        "ชลประทาน",
+        "อ่างเก็บน้ำ",
+        "อ่างเก็บน้ำขนาดกลาง",
+        "โครงการชลประทาน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/medium-sized-irrigation-project",
+      "source_created_at": "2024-06-20T08:52:53.914Z",
+      "source_modified_at": "2026-12-24T06:37:24.821Z",
+      "content_hash": "ea2171811dc8bc211c0f5553a7caa9efc608aec92c992dd2d32bdc529a3c30b7",
+      "search_text": "โครงการชลประทานอ่างเก็บน้ำขนาดกลาง ข้อมูลโครงการชลประทานอ่างเก็บน้ำขนาดกลางของจังหวัดตราด โครงการชลประทานตราด environment ชลประทาน อ่างเก็บน้ำ อ่างเก็บน้ำขนาดกลาง โครงการชลประทาน CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "medium-sized-irrigation-project",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:f19ab5da-270f-4bf7-b86b-1868fcf8149c",
+      "external_id": "f19ab5da-270f-4bf7-b86b-1868fcf8149c",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "พื้นที่ประสบปัญหาไฟป่าและหมอกควัน",
+      "description": "จังหวัดตราดมีการประกาศเขตพื้นที่ประสบสาธารณภัยจังหวัดตราด (ไฟป่าและหมอกควัน) ตามแผนการป้องกันและบรรเทาสาธารณภัยแห่งชาติ พ.ศ. 2558",
+      "organization": "สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดตราด",
+      "category": "environment",
+      "tags": [
+        "ประสบภัย",
+        "พื้นที่ประสบภัย",
+        "หมอกควัน",
+        "ไฟป่า"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/fire_and_smog",
+      "source_created_at": "2025-10-15T09:03:42.773Z",
+      "source_modified_at": "2026-12-24T06:26:33.247Z",
+      "content_hash": "a566062efe7847bad8e1a22eab5548b1d299430c971e00072fee8f99dbfb5b85",
+      "search_text": "พื้นที่ประสบปัญหาไฟป่าและหมอกควัน จังหวัดตราดมีการประกาศเขตพื้นที่ประสบสาธารณภัยจังหวัดตราด (ไฟป่าและหมอกควัน) ตามแผนการป้องกันและบรรเทาสาธารณภัยแห่งชาติ พ.ศ. 2558 สำนักงานป้องกันและบรรเทาสาธารณภัยจังหวัดตราด environment ประสบภัย พื้นที่ประสบภัย หมอกควัน ไฟป่า CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "fire_and_smog",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:40bbdb43-9ed5-4ef4-8619-b3cfcec066e0",
+      "external_id": "40bbdb43-9ed5-4ef4-8619-b3cfcec066e0",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "รถโดยสารประจำทางและเส้นทางการเดินรถ",
+      "description": "การบริการรถประจำทางสาธารณะตามเส้นทางการเดินทางต่างๆ ทั้งภายในจังหวัดและภายนอกจังหวัดตราด",
+      "organization": "สำนักงานขนส่งจังหวัดตราด",
+      "category": "agriculture",
+      "tags": [
+        "รถประจำทาง",
+        "รถโดยสาร",
+        "รถโดยสารประจำทาง",
+        "เส้นทางการเดินรถ",
+        "เส้นทางรถโดยสาร"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/bus-route",
+      "source_created_at": "2023-03-16T09:37:24.193Z",
+      "source_modified_at": "2026-12-24T04:19:48.328Z",
+      "content_hash": "cb8565a8c681b4b95930bde6aa9993c8d38ffe1b33fd3096a1c235bc5f19b036",
+      "search_text": "รถโดยสารประจำทางและเส้นทางการเดินรถ การบริการรถประจำทางสาธารณะตามเส้นทางการเดินทางต่างๆ ทั้งภายในจังหวัดและภายนอกจังหวัดตราด สำนักงานขนส่งจังหวัดตราด agriculture รถประจำทาง รถโดยสาร รถโดยสารประจำทาง เส้นทางการเดินรถ เส้นทางรถโดยสาร CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "bus-route",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:bd05c501-eafb-41d2-8ba6-b1fa936e4fdb",
+      "external_id": "bd05c501-eafb-41d2-8ba6-b1fa936e4fdb",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "ผลผลิตทุเรียน GI",
+      "description": "ปริมาณผลผลิตทุเรียน GI จังหวัดตราด GI คือ เครื่องหมายที่ใช้กับสินค้าที่มาจากแหล่งผลิตที่เฉพาะเจาะจง ซึ่งคุณภาพหรือชื่อเสียงของสินค้านั้นๆ เป็นผลมาจากการผลิตในพื้นที่ดังกล่าว",
+      "organization": "สำนักงานเกษตรจังหวัดตราด",
+      "category": "tourism",
+      "tags": [
+        "ทุเรียนGI",
+        "ผลผลิตทุเรียน",
+        "ผลผลิตทุเรียนGI"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/productivity-durian-gi",
+      "source_created_at": "2023-07-19T03:27:32.554Z",
+      "source_modified_at": "2026-12-24T04:17:33.784Z",
+      "content_hash": "41cebf4727fc90689d181fce026cac6ce9eb1bd0d829e3fe50a2658f15652f42",
+      "search_text": "ผลผลิตทุเรียน GI ปริมาณผลผลิตทุเรียน GI จังหวัดตราด GI คือ เครื่องหมายที่ใช้กับสินค้าที่มาจากแหล่งผลิตที่เฉพาะเจาะจง ซึ่งคุณภาพหรือชื่อเสียงของสินค้านั้นๆ เป็นผลมาจากการผลิตในพื้นที่ดังกล่าว สำนักงานเกษตรจังหวัดตราด tourism ทุเรียนGI ผลผลิตทุเรียน ผลผลิตทุเรียนGI CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "productivity-durian-gi",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    },
+    {
+      "id": "trat:ckan:e03e66d5-a418-474c-bba4-c5eebd2f8975",
+      "external_id": "e03e66d5-a418-474c-bba4-c5eebd2f8975",
+      "province_slug": "trat",
+      "source_id": "trat_gdcatalog",
+      "title": "กองทุนพัฒนาเอสเอ็มอีตามแนวประชารัฐ",
+      "description": "การดำเนินงานสินเชื่อกองทุนพัฒนาเอสเอ็มอีตามแนวประชารัฐ",
+      "organization": "สำนักงานอุตสาหกรรมจังหวัดตราด",
+      "category": "general",
+      "tags": [
+        "SMEs",
+        "ประชารัฐ",
+        "สินเชื่อ",
+        "สินเชื่อกองทุน",
+        "เงินลงทุน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://trat.gdcatalog.go.th/dataset/thaismefund",
+      "source_created_at": "2024-05-20T04:44:32.803Z",
+      "source_modified_at": "2026-12-24T04:15:00.027Z",
+      "content_hash": "9526a42def36c25f9db94e6433b84dd635dd0e759b839f0c3ab27b68f8f8ce0e",
+      "search_text": "กองทุนพัฒนาเอสเอ็มอีตามแนวประชารัฐ การดำเนินงานสินเชื่อกองทุนพัฒนาเอสเอ็มอีตามแนวประชารัฐ สำนักงานอุตสาหกรรมจังหวัดตราด general SMEs ประชารัฐ สินเชื่อ สินเชื่อกองทุน เงินลงทุน CSV ตราด",
+      "raw_metadata": {
+        "ckan_name": "thaismefund",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T23:46:18.363Z",
+      "updated_at": "2026-12-29T23:46:18.363Z"
+    }
+  ],
+  "env_readings": [
+    {
+      "id": "trat:air_quality:air4thai:87t",
+      "province_slug": "trat",
+      "source_id": "trat_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "87t",
+      "station_name": "สนามกีฬากลางจังหวัดตราด",
+      "district": "ต.บางพระ อ.เมือง",
+      "latitude": 12.234862,
+      "longitude": 102.523721,
+      "primary_value": 30.2,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 30.2,
+        "pm10": null,
+        "aqi": 71,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.บางพระ อ.เมือง, ตราด"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:air_quality:open_meteo:trat_center",
+      "province_slug": "trat",
+      "source_id": "trat_open_meteo_aqi",
+      "metric_type": "air_quality_model",
+      "station_id": "OM_23",
+      "station_name": "จุดศูนย์กลางจังหวัดตราด (Open-Meteo)",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.200005,
+      "longitude": 102.5,
+      "primary_value": 7.6,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ดีมาก",
+      "metrics": {
+        "pm25": 7.6,
+        "pm10": 7.7,
+        "us_aqi": 51,
+        "ozone": 21,
+        "no2": 7.4,
+        "provider": "Open-Meteo Atmospheric Model"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1121267",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU473",
+      "station_name": "สะพานคลองสะตอ",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.7065,
+      "longitude": 102.415,
+      "primary_value": 94.7,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 94.7,
+        "waterlevel_m": null,
+        "storage_percent": -1.33,
+        "situation_level": 1,
+        "river": "คลองสะตอ",
+        "diff_wl_bank": 3.51,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หนองบอน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:137",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TRD001",
+      "station_name": "เมืองตราด",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.325195,
+      "longitude": 102.5005,
+      "primary_value": -0.16,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": -0.16,
+        "waterlevel_m": null,
+        "storage_percent": 88.57,
+        "situation_level": 4,
+        "river": "แม่น้ำเขาสมิง",
+        "diff_wl_bank": 0.85,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ห้วยแร้ง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:136",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TRD003",
+      "station_name": "วังกระแจะ",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.262445,
+      "longitude": 102.52681,
+      "primary_value": 0.31,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 0.31,
+        "waterlevel_m": null,
+        "storage_percent": 86.35,
+        "situation_level": 4,
+        "river": "แม่น้ำตราด",
+        "diff_wl_bank": 0.92,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วังกระแจะ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:2661",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Z.58",
+      "station_name": "บ้านเขาสมิง",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.35731,
+      "longitude": 102.43789,
+      "primary_value": 2.55,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 2.55,
+        "waterlevel_m": null,
+        "storage_percent": 79.6,
+        "situation_level": 4,
+        "river": "แม่น้ำเขาสมิง",
+        "diff_wl_bank": 1.95,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เขาสมิง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T12:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1198626",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TRD005",
+      "station_name": "คลองประณีต บ.ตลุง",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.511324,
+      "longitude": 102.37168,
+      "primary_value": 4.23,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 4.23,
+        "waterlevel_m": null,
+        "storage_percent": 76.95,
+        "situation_level": 4,
+        "river": "คลองประณีต",
+        "diff_wl_bank": 0.99,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ประณีต",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1198627",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TRD006",
+      "station_name": "คลองโสน",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.513374,
+      "longitude": 102.50484,
+      "primary_value": 7.6,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 7.6,
+        "waterlevel_m": null,
+        "storage_percent": 20.55,
+        "situation_level": 2,
+        "river": "คลองโสน",
+        "diff_wl_bank": 8.12,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วังตะเคียน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:2568",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Z.10",
+      "station_name": "บ้านศรีบัวทอง",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.4765,
+      "longitude": 102.47787,
+      "primary_value": 3.43,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 3.43,
+        "waterlevel_m": null,
+        "storage_percent": 12.54,
+        "situation_level": 2,
+        "river": "แม่น้ำเขาสมิง",
+        "diff_wl_bank": 9.97,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เทพนิมิต",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T12:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:138",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TRD002",
+      "station_name": "ห้วยแร้ง",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.369261,
+      "longitude": 102.54332,
+      "primary_value": -0.13,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": -0.13,
+        "waterlevel_m": null,
+        "storage_percent": 53.13,
+        "situation_level": 3,
+        "river": "คลองห้วยแร้ง",
+        "diff_wl_bank": 3.69,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ห้วยแร้ง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1198628",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TRD007",
+      "station_name": "คลองเขาระกำ",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.25058,
+      "longitude": 102.475716,
+      "primary_value": 2.64,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 2.64,
+        "waterlevel_m": null,
+        "storage_percent": 34.45,
+        "situation_level": 3,
+        "river": "คลองบางพระ",
+        "diff_wl_bank": 2.05,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วังกระแจะ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316639",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.01",
+      "station_name": "ชลประทานวังกระแจะ",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.250492,
+      "longitude": 102.530206,
+      "primary_value": 0.6,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.6,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.6,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "วังกระแจะ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316648",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.10",
+      "station_name": "วัดวุรุณดิตถาราม",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.282,
+      "longitude": 102.615378,
+      "primary_value": 1.39,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 1.39,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 1.39,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่ากุ่ม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316640",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.02",
+      "station_name": "ชลประทานตราด",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.243311,
+      "longitude": 102.506553,
+      "primary_value": 0.71,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.71,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.71,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "หนองเสม็ด",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316644",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.06",
+      "station_name": "วัดเทพนิมิต",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.433914,
+      "longitude": 102.433072,
+      "primary_value": 5.9,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 5.9,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 5.9,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เทพนิมิต",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316646",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.08",
+      "station_name": "วัดคลองขุด",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.360417,
+      "longitude": 102.549297,
+      "primary_value": 0.44,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.44,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.44,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ห้วยแร้ง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316641",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.03",
+      "station_name": "บ้านปลายคลอง",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.260545,
+      "longitude": 102.46482,
+      "primary_value": 3.55,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 3.55,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 3.55,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "วังกระแจะ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316642",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.04",
+      "station_name": "บ้านไร่ป่า",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.287519,
+      "longitude": 102.524556,
+      "primary_value": 1.25,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 1.25,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 1.25,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เนินทราย",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:water_level:thaiwater:1316643",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTR.05",
+      "station_name": "เขาสมิง",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.348571,
+      "longitude": 102.454615,
+      "primary_value": 1.51,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 1.51,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 1.51,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ทุ่งนนทรี",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1121277",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU484",
+      "station_name": "ที่ทำการอุทยานแห่งชาติเกาะช้าง",
+      "district": "อ.เกาะช้าง",
+      "latitude": 12.12542,
+      "longitude": 102.26843,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "เกาะช้าง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T23:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1048",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0278",
+      "station_name": "บ้านตาบาด",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.60122,
+      "longitude": 102.567709,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ่อพลอย",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1049",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0995",
+      "station_name": "บ้านหนองบอน",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.681499,
+      "longitude": 102.466076,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หนองบอน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1052",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0470",
+      "station_name": "บ้านสลักเพชรเหนือ",
+      "district": "อ.เกาะช้าง",
+      "latitude": 12.009583,
+      "longitude": 102.366823,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "เกาะช้างใต้",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:3730",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48501",
+      "station_name": "ตราด",
+      "district": "อ.คลองใหญ่",
+      "latitude": 11.78033,
+      "longitude": 102.87808,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "คลองใหญ่",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1080955",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1666",
+      "station_name": "บ้านมะม่วง",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.549057,
+      "longitude": 102.57967,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นนทรีย์",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1080956",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1667",
+      "station_name": "บ้านจันทิ",
+      "district": "อ.เมืองตราด",
+      "latitude": 12.29452,
+      "longitude": 102.615646,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ท่ากุ่ม",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1080957",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1668",
+      "station_name": "บ้านคลองสน",
+      "district": "อ.เกาะช้าง",
+      "latitude": 12.131568,
+      "longitude": 102.277121,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "เกาะช้าง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1100913",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB36",
+      "station_name": "โรงเรียนบ้านหนองบอน หมู่ 3",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.68204,
+      "longitude": 102.45544,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "หนองบอน",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T21:50:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1100914",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB41",
+      "station_name": "โรงเรียนอัมพรจินตกานนท์",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.62129,
+      "longitude": 102.47339,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "หนองบอน",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T21:50:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1100915",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TJ39",
+      "station_name": "ที่ทำการอุทยานแห่งชาติหมู่เกาะช้าง หมู่ 3",
+      "district": "อ.เกาะช้าง",
+      "latitude": 12.12466,
+      "longitude": 102.26909,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "เกาะช้าง",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T21:50:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1100917",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB44",
+      "station_name": "บ้านตาพราย 102 ม.1",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.54511,
+      "longitude": 102.44187,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "สะตอ",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T14:20:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1100918",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB49",
+      "station_name": "บ้านเกาะลอย 74 หมู่ 3",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.51897,
+      "longitude": 102.46249,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "สะตอ",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T21:50:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1100919",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB53",
+      "station_name": "ศาลาเอนกประสงค์บ้านต่อกราด หมู่ 8",
+      "district": "อ.เขาสมิง",
+      "latitude": 12.61639,
+      "longitude": 102.41057,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "สะตอ",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T21:50:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:rainfall:thaiwater:1109555",
+      "province_slug": "trat",
+      "source_id": "trat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "ONE066",
+      "station_name": "วัดทุ่งตอง",
+      "district": "อ.บ่อไร่",
+      "latitude": 12.515793,
+      "longitude": 102.59027,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นนทรีย์",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T22:00:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    },
+    {
+      "id": "trat:hotspot:firms_viirs:trat",
+      "province_slug": "trat",
+      "source_id": "trat_nasa_firms",
+      "metric_type": "hotspot",
+      "station_id": "VIIRS_23",
+      "station_name": "จุดความร้อนดาวเทียม 24 ชม. พื้นที่จังหวัดตราดและแนวชายแดน",
+      "district": "ครอบคลุมพื้นที่จังหวัดตราด",
+      "latitude": 12.2428,
+      "longitude": 102.5175,
+      "primary_value": 10,
+      "primary_unit": "จุด/24ชม.",
+      "status_label": "เฝ้าระวังเล็กน้อย",
+      "metrics": {
+        "hotspot_count_24h": 10,
+        "high_confidence_count": 0,
+        "max_frp_mw": 9.7,
+        "satellite": "NOAA-20 VIIRS (375m)",
+        "matching_method": "province_bbox",
+        "bbox": [
+          11.56,
+          12.76,
+          102.21,
+          102.91
+        ],
+        "sample_hotspots": [
+          {
+            "lat": 12.7166,
+            "lon": 102.73183,
+            "frp": 9.7,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0616"
+          },
+          {
+            "lat": 12.71654,
+            "lon": 102.73431,
+            "frp": 8.32,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0616"
+          },
+          {
+            "lat": 12.54363,
+            "lon": 102.7219,
+            "frp": 4.45,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "0616"
+          },
+          {
+            "lat": 12.53101,
+            "lon": 102.90253,
+            "frp": 3.25,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "0559"
+          },
+          {
+            "lat": 12.61378,
+            "lon": 102.90797,
+            "frp": 3.18,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "0559"
+          },
+          {
+            "lat": 12.64498,
+            "lon": 102.87614,
+            "frp": 2.68,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "0559"
+          },
+          {
+            "lat": 12.52607,
+            "lon": 102.90454,
+            "frp": 1.99,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "0559"
+          },
+          {
+            "lat": 12.21189,
+            "lon": 102.68139,
+            "frp": 1.01,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "1849"
+          },
+          {
+            "lat": 12.70404,
+            "lon": 102.85585,
+            "frp": 0.63,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "1849"
+          },
+          {
+            "lat": 12.69652,
+            "lon": 102.2998,
+            "frp": 0.36,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "1849"
+          }
+        ],
+        "provider": "NASA FIRMS"
+      },
+      "observed_at": "2026-12-29T05:59:00.000Z",
+      "fetched_at": "2026-12-29T23:13:27.450Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "trat_sao_08f280ef3443f24c8069249a",
+      "province_slug": "trat",
+      "source_id": "trat_sao_audit",
+      "title": "[สตง.] กิจกรรมเข้าวัดปฏิบัติวันธรรมสวนะ ครอบครัวหิ้วตะกร้า ศรัทธาอิ่มบุญ อุดหนุนชุมชน ประจำปีงบประมาณ พ.ศ. ๒๕๖๙",
+      "summary": "วันศุกร์ที่ ๑๑ กันยายน ๒๕๖๙ เว&hellip;",
+      "url": "https://trt.audit.go.th/%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a7%e0%b8%b1%e0%b8%94%e0%b8%9b%e0%b8%8f%e0%b8%b4%e0%b8%9a%e0%b8%b1%e0%b8%95%e0%b8%b4%e0%b8%a7/",
+      "agency": "สำนักตรวจเงินแผ่นดินจังหวัดตราด",
+      "published_at": "2026-09-11T09:52:12Z",
+      "tags": [
+        "ตราด",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "กิจกรรมตรวจสอบ สตง."
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_sao_2c3719d96d8d587180e57f87",
+      "province_slug": "trat",
+      "source_id": "trat_sao_audit",
+      "title": "[สตง.] โครงการฝึกอบรมการเสริมสร้างศักยภาพการคลังท้องถิ่นในจังหวัดตราด ประจำปีงบประมาณ พ.ศ. 2569",
+      "summary": "ในวันอังคารที่ 21 กรกฎาคม 2569&hellip;",
+      "url": "https://trt.audit.go.th/%e0%b9%82%e0%b8%84%e0%b8%a3%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9d%e0%b8%b6%e0%b8%81%e0%b8%ad%e0%b8%9a%e0%b8%a3%e0%b8%a1%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1/",
+      "agency": "สำนักตรวจเงินแผ่นดินจังหวัดตราด",
+      "published_at": "2026-07-21T04:41:00Z",
+      "tags": [
+        "ตราด",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "กิจกรรมตรวจสอบ สตง."
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_sao_25161e9b3bdd3c693612783b",
+      "province_slug": "trat",
+      "source_id": "trat_sao_audit",
+      "title": "[สตง.] สรุปผลการตรวจสอบการเงิน (FINANCIAL AUDIT) ของหน่วยรับตรวจ จังหวัดตราด",
+      "summary": "สรุปผลการตรวจสอบการเงิน (FINANCIAL AUDIT) ของหน่วยรับตรวจ จังหวัดตราด",
+      "url": "https://trt.audit.go.th/%e0%b8%aa%e0%b8%a3%e0%b8%b8%e0%b8%9b%e0%b8%9c%e0%b8%a5%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b8%aa%e0%b8%ad%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%87%e0%b8%b4/",
+      "agency": "สำนักตรวจเงินแผ่นดินจังหวัดตราด",
+      "published_at": "2025-11-28T06:17:05Z",
+      "tags": [
+        "ตราด",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "ตรวจสอบรายงานการเงิน"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_sao_87d8eaf95989e81cb6e58747",
+      "province_slug": "trat",
+      "source_id": "trat_sao_audit",
+      "title": "[สตง.] รายงานการศึกษา วิเคราะห์สภาพปัญหา และข้อตรวจพบที่สำคัญ ของการตรวจสอบการปฏิบัติตามกฎหมาย จังหวัดตราด",
+      "summary": "รายงานการศึกษา วิเคราะห์สภาพปัญหา และข้อตรวจพบที่สำคัญ ของการตรวจสอบการปฏิบัติตามกฎหมาย จังหวัดตราด",
+      "url": "https://trt.audit.go.th/2397-2/",
+      "agency": "สำนักตรวจเงินแผ่นดินจังหวัดตราด",
+      "published_at": "2025-11-19T01:58:25Z",
+      "tags": [
+        "ตราด",
+        "สตง.",
+        "ตรวจสอบงบประมาณ",
+        "ตรวจสอบการปฏิบัติตามกฎหมาย"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_nacc_d3f01432d35c6858f1708325",
+      "province_slug": "trat",
+      "source_id": "trat_nacc_watch",
+      "title": "[ป.ป.ช.] ป.ป.ช. ภาค 2 ผนึกกำลังจังหวัดตราดและจันทบุรี สร้างความร่วมมือป้องกันการทุจริตรถบรรทุกผิดกฎหมาย | CH7ON - Watch Dramas, Series, Movies, Sports & Entertainment | Replay TV Shows & Live Football Streaming | CH7ON",
+      "summary": "ภารกิจป้องกันการทุจริต — ป.ป.ช. ภาค 2 ผนึกกำลังจังหวัดตราดและจันทบุรี สร้างความร่วมมือป้องกันการทุจริตรถบรรทุกผิดกฎหมาย | CH7ON - Watch Dramas, Series, Movies, Sports & Entertainment | Replay TV Shows & Live Football Streaming | CH7ON (แหล่งข่าว: ch7.com)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UOVRDNnRDZDRmS2pvTTVpMmlsT1RSMDdIRXlXU3R2SHYzUkZzclZNZTBJRUU2VGlVcHV5dEJ1Z1kyRS1qN1FHekNtaHVVVEk?oc=5",
+      "agency": "ป.ป.ช. / ch7.com",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ภารกิจป้องกันการทุจริต"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_nacc_1bd337fb90f7a62e4870af7d",
+      "province_slug": "trat",
+      "source_id": "trat_nacc_watch",
+      "title": "[ป.ป.ช.] \"ป.ป.ช. ตราด\" ลงพื้นที่เชิงรุก ติดตาม-เฝ้าระวังโครงการขุดลอกอ่างเก็บน้ำคลองมะนาว งบกว่า 9.7 ล้านบาท เพื่อให้มั่นใจว่าเงินภาษีทุกบาทถูกเปลี่ยนเป็นแหล่งน้ำที่แก้ปัญหาให้เกษตรกรได้จริง",
+      "summary": "ลงพื้นที่ตรวจสอบ/ไต่สวน — \"ป.ป.ช. ตราด\" ลงพื้นที่เชิงรุก ติดตาม-เฝ้าระวังโครงการขุดลอกอ่างเก็บน้ำคลองมะนาว งบกว่า 9.7 ล้านบาท เพื่อให้มั่นใจว่าเงินภาษีทุกบาทถูกเปลี่ยนเป็นแหล่งน้ำที่แก้ปัญหาให้เกษตรกรได้จริง (แหล่งข่าว: topnews.co.th)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82ZjdaZzgySjZMQmdxNWlfdFZXV1B0eUVMM05INjAwZGw3RG9FNkJsVGJYemc3dGRoMGhidndCVmNsYzgxLVREeG9wcGZqUkE?oc=5",
+      "agency": "ป.ป.ช. / topnews.co.th",
+      "published_at": "2026-09-18T07:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ลงพื้นที่ตรวจสอบ/ไต่สวน"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_nacc_c4532fc11242ac8dab167ac1",
+      "province_slug": "trat",
+      "source_id": "trat_nacc_watch",
+      "title": "[ป.ป.ช.] ผนึกกำลังร่วม ! ป.ป.ช.ลงพื้นที่ ต้านทุจริตบนเกาะช้าง",
+      "summary": "ลงพื้นที่ตรวจสอบ/ไต่สวน — ผนึกกำลังร่วม ! ป.ป.ช.ลงพื้นที่ ต้านทุจริตบนเกาะช้าง (แหล่งข่าว: nationtv.tv)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOc1VPcGRNSWt4Z0EzMWVfWU50Slcxa2NUMVVjbzJObVlQVndETlRCMFJxbDdlcHZoQnZ1SWtneU9ieGR5czNzWUpSenJVS1k?oc=5",
+      "agency": "ป.ป.ช. / nationtv.tv",
+      "published_at": "2021-11-23T08:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ลงพื้นที่ตรวจสอบ/ไต่สวน"
+      ],
+      "fetched_at": "2026-12-29T23:13:53.932Z"
+    },
+    {
+      "id": "trat_news_ff5ec71ebb27626f86c8b531",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "จังหวัดตราด จัดประชุมคณะกรมการจังหวัดและหัวหน้าส่วนราชการจังหวัดตราด ประจำเดือน ธันวาคม 2569 - กรมประชาสัมพันธ์",
+      "summary": "จังหวัดตราด จัดประชุมคณะกรมการจังหวัดและหัวหน้าส่วนราชการจังหวัดตราด ประจำเดือน ธันวาคม 2569 กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRERKRVVaM3YwQmZwUGpWX0NQWm9tM043UlJGZzJTbWJZZnZLS3JrM3NvWnBwSzlranozdnE2WGl1eGRUSFdvcXg2V05KTFB5WXNaU3VUUHRMYU1yMFhzT0RrYVpXS0hwZ2pRa1FWNkYtbURNTWc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-20T08:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_0876b16a8cc9a5ee2f026e23",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "ตราดระดม 67 จุดตรวจรับปีใหม่ 2570 เปิดจุดเช็กรถฟรี 7 วัน หวังลดอุบัติเหตุ - www.topnews.co.th",
+      "summary": "ตราดระดม 67 จุดตรวจรับปีใหม่ 2570 เปิดจุดเช็กรถฟรี 7 วัน หวังลดอุบัติเหตุ www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qSWFjUXM2Q0txZ21JQXhibDZsVUFoSE5pRGtvb3hqZnVXaVdmUER6cWxISnBjXzRVM0lsODRsM2htNFJzMi15Y1BRX1VULVU?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-29T10:21:51.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_1826928b59452d8c149a4a17",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "เลขที่ข่าว 224 / 2569 วันที่เผยแพร่ 21 ธันวาคม 2569 - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เลขที่ข่าว 224 / 2569 วันที่เผยแพร่ 21 ธันวาคม 2569 สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWWmhBZDhnVzNLVlNIc1c5ZHQ2ZHVkZlRLUU1iTFRIY2xHeFJtLThuWk4yOU0wUW80QnlYVlZXY1AyTENieWxNOEhuYWlMYWhobVk5b2FIRjE3cmV1b0xzREpfa0w?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-21T08:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_afb05b9e0312e5e0e3f1ba78",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "จังหวัดตราด นำส่วนราชการกระทรวงมหาดไทยร่วมประชุมขับเคลื่อนภารกิจสำคัญของกระทรวงมหาดไทย - thailand.go.th",
+      "summary": "จังหวัดตราด นำส่วนราชการกระทรวงมหาดไทยร่วมประชุมขับเคลื่อนภารกิจสำคัญของกระทรวงมหาดไทย thailand.go.th",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KbEVCMFVqanZyQ3E5MzYxSDY4S2NmWm40YWp5Z202aUdtZXFPSkhIZ3k5clZ1WkIxM2ttNzJFZnlSc2NmTm5BSW1mRzJkLTg5bVpnOHBsY21Eb2gxRy1vU3J0YUdtdG1WOVhQcDQtbjJZTlVEdUE?oc=5",
+      "agency": "thailand.go.th",
+      "published_at": "2026-12-19T09:39:51.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_d1b11b8c0023a37a1f645c8b",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "ผู้ว่าฯ ตราด ปล่อยขบวนนักเรียนและครูร่วมชมการแสดงโขนพระราชทาน ส่งเสริมการเรียนรู้ด้านศิลปวัฒนธรรมไทย - แนวหน้า",
+      "summary": "ผู้ว่าฯ ตราด ปล่อยขบวนนักเรียนและครูร่วมชมการแสดงโขนพระราชทาน ส่งเสริมการเรียนรู้ด้านศิลปวัฒนธรรมไทย แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHJJSnE1clhmcjg0UEtkelF3OWZDMHJKd3N3eDVPVFZoWTFVSk9lYXlZRU16ZGVicVNlMHF4ay1LbGNkaHJJR0ZPQjNVNmh4Wl9GeTVWVTdkUlg2ZHpwbXNzd2ZULUliWVE?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_ffc5a5433ce08913f3ca841e",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "เปิดแล้ว “หอศิลป์เมืองตราด” TRAT ART GALLERY พื้นที่แห่งศิลปะและความคิดสร้างสรรค์ เชื่อมโยงประวัติศาสตร์ วัฒนธรรม และอัตลักษณ์ท้องถิ่น - banmuang.co.th",
+      "summary": "เปิดแล้ว “หอศิลป์เมืองตราด” TRAT ART GALLERY พื้นที่แห่งศิลปะและความคิดสร้างสรรค์ เชื่อมโยงประวัติศาสตร์ วัฒนธรรม และอัตลักษณ์ท้องถิ่น banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lazF6cG1IWHJGVzhoc2JjVDI2UVBnaTAwMXRyb1lPczRXSkVqOFNqY2tqejdaLThySHhGYXZkeTYyTUQtTTJxaGxzTlRzNmM5ZHluX01uY2k?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-12-19T12:37:00.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_e97d11c6236f0e985f1298b4",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "เลขที่ข่าว 195 /2569 วันที่เผยแพร่ 30 ตุลาคม 2569 - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เลขที่ข่าว 195 /2569 วันที่เผยแพร่ 30 ตุลาคม 2569 สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZGdBM1ZNcEVZTlB2WjBrLVdabGVsNThSRFZFYno2TGh1VlZuWFNUQi1za3MyT29tQ1pnVlZSbFRzcjlsbmsydkM3SzlvWjRZUEQ4Vy1zajNrMWNETkNoS2lIZXc?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-07T08:25:48.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_a28d5f3d3846e9fba0895d57",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "ตราดตั้งเป้าลดอุบัติเหตุปีใหม่ 2570 เสียชีวิตไม่เกิน 2 ราย ระดม 67 จุดตรวจ-บริการทั่วจังหวัด - www.topnews.co.th",
+      "summary": "ตราดตั้งเป้าลดอุบัติเหตุปีใหม่ 2570 เสียชีวิตไม่เกิน 2 ราย ระดม 67 จุดตรวจ-บริการทั่วจังหวัด www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKNFVzT2dMUk0yTWJOb21vQ29xS28xZ2l1czFVcFFUak11bmlYTU9RblNfMG5OeklwVmhBenVScjB3aTJCU0lIVFA4bWRHdEk?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-25T09:39:41.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_7a748e63e937fb3aa24aa37a",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "เลขที่ข่าว 127 /2569 วันที่เผยแพร่ 28 กรกฎาคม 2569 - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เลขที่ข่าว 127 /2569 วันที่เผยแพร่ 28 กรกฎาคม 2569 สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12WWRBZUZTYVFxLUJNdm9yQURYeDdKQm1vOUZURlFBaTI1SU5EaFhCYXNPSWdjck1McUlvV2VwTUQyMzBpNkhoZHlHU1lCeVJCT2NVS1hsZ3ZvZlBuWjF1VjU5Wk0?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-07-30T07:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_8fafa17fd911b2152c05e739",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "สำนักงานเกษตรจังหวัดตราด ประชุมหารือการจัดตั้งศูนย์ประสานงานและประชาสัมพันธ์สินค้าเกษตรและอาหาร (AFC) จังหวัดตราด - กรมประชาสัมพันธ์",
+      "summary": "สำนักงานเกษตรจังหวัดตราด ประชุมหารือการจัดตั้งศูนย์ประสานงานและประชาสัมพันธ์สินค้าเกษตรและอาหาร (AFC) จังหวัดตราด กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yMGtuUlNoQkY4a3d3Ti1DZTk1T0lpcVpvOGJlQk5vQWk2TGdUY0NjbWVOSEJpczAwQk8yYnp5dHRDUnBhQ2YyakVqaWltSWl1Q21pNG96alhhNXlYdlFWVUhKVXlwSmpZdnF1OWVQUmk2NjhuNWc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-17T12:29:47.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_4648df59a8d4a8237252c44a",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "ผู้ว่าฯ ตราดประกาศชัด! ไม่เอาสิ่งเสพติด ธุรกิจสีเทา แรงงานเถื่อน ย้ำทุกหน่วยยึดประชาชนเป็นศูนย์กลาง - topnews.co.th",
+      "summary": "ผู้ว่าฯ ตราดประกาศชัด! ไม่เอาสิ่งเสพติด ธุรกิจสีเทา แรงงานเถื่อน ย้ำทุกหน่วยยึดประชาชนเป็นศูนย์กลาง topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5WXdEeGU2a09hcGh6RjEzd1ZFSnJYSHM4RFg2WnlUWGRvM3VnbTBNeVBWazh0N2J6WnlHdEhYRUVGblN2bF9HeF9GUTFwZHc?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-10-16T07:00:00.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_4b06ac0f71017c66e7c6e8a8",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "เปิดแล้ว! “หอศิลป์เมืองตราด” TRAT ART GALLERY พื้นที่ศิลปะแห่งใหม่ เชื่อมอดีตสู่อัตลักษณ์ท้องถิ่น - topnews.co.th",
+      "summary": "เปิดแล้ว! “หอศิลป์เมืองตราด” TRAT ART GALLERY พื้นที่ศิลปะแห่งใหม่ เชื่อมอดีตสู่อัตลักษณ์ท้องถิ่น topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WR3hoV2VWMEJ1RDc5MHpfelB1Q0hmYmVfQTlQQjdpaUYwN2lRWVBxTzhCRmFPRnFvZDhhUmVQTlpFU0E4WFNVQUNfNWZDWlU?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-19T12:53:04.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    },
+    {
+      "id": "trat_news_23f6c4d3cf2aad1871f39a3c",
+      "province_slug": "trat",
+      "source_id": "trat_news_rss",
+      "title": "ตราด ประชุมรับรองมาตรฐานสถานประกอบการด้านการท่องเที่ยวเชิงสุขภาพและความปลอดภัยจังหวัดตราด - กรมประชาสัมพันธ์",
+      "summary": "ตราด ประชุมรับรองมาตรฐานสถานประกอบการด้านการท่องเที่ยวเชิงสุขภาพและความปลอดภัยจังหวัดตราด กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iZVVELVJZaEVfc2V5V29NejdaVzRCX1NSMXkySEFfclFudWtqSXIzUUI3eDJseEtuY0dzVGtBRWFpUlp0Y3VwYWM5TkpIQy1TaEdNWElXNnhXN0NxOEJtY3ZKaDhlLWZtcGFZcEdFMmNLWmtxd3c?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-19T10:29:59.000Z",
+      "tags": [
+        "ตราด",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T23:46:39.866Z"
+    }
+  ]
+}
