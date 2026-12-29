@@ -9,8 +9,11 @@ import path from 'node:path';
 import {
   PROVINCES,
   WAVE2_SLUGS,
+  WAVE3_CENTRAL_SLUGS,
+  getProvince,
   getActiveProvinces,
   getNorthActiveProvinces,
+  getCentralActiveProvinces,
   getProvinceDbRows,
   buildDefaultSources,
 } from '../server/connectors/provinces.mjs';
@@ -38,7 +41,9 @@ const defaultHydrateLimit = hydrateLimitFlag > 0 ? hydrateLimitFlag : isFull ? 1
 
 function resolveTargetSlugs(raw) {
   if (raw === 'north') return getNorthActiveProvinces().map((p) => p.slug);
+  if (raw === 'central') return getCentralActiveProvinces().map((p) => p.slug);
   if (raw === 'wave2') return [...WAVE2_SLUGS];
+  if (raw === 'wave3' || raw === 'central-new') return [...WAVE3_CENTRAL_SLUGS];
   if (raw === 'active' || raw === 'all') return getActiveProvinces().map((p) => p.slug);
   const validSet = new Set(PROVINCES.map((p) => p.slug));
   const parts = raw
@@ -262,7 +267,7 @@ async function main() {
             console.warn(`[sync][${province}] Could not load existing hashes:`, err.message);
           }
         }
-        console.log(`[sync][${province}] Fetching ${province}.gdcatalog.go.th (existingHashes=${existingHashes.size})...`);
+        console.log(`[sync][${province}] Fetching ${getProvince(province).gdcatalog_url} (existingHashes=${existingHashes.size})...`);
         const ckan = await fetchCkanDatasets(province, {
           maxDatasets: 1000,
           hydrateLimit: defaultHydrateLimit,
@@ -328,6 +333,9 @@ async function main() {
       } catch (err) {
         pErrors.push(`${province}_news_rss: ${err.message}`);
         globalErrors.push(`${province}_news_rss: ${err.message}`);
+      }
+      if (targetSlugs.length > 1 && province !== targetSlugs[targetSlugs.length - 1]) {
+        await new Promise((resolve) => setTimeout(resolve, 1500));
       }
     }
 

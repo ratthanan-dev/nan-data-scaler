@@ -14,20 +14,20 @@ import {
 } from './lib/db.mjs';
 
 const PROVINCE_DESC =
-  'slug จังหวัด: all (ทุกจังหวัดที่เปิดใช้งาน 18 จังหวัด), ภาคเหนือ 17 จังหวัด (nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit, phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani) และ bangkok';
+  'slug จังหวัด: all (ทุกจังหวัดที่เปิดใช้งาน 36 จังหวัด), ภาคเหนือ 17 จังหวัด (nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit, phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani) และภาคกลาง 19 จังหวัด (bangkok, samutprakan, nonthaburi, pathumthani, ayutthaya, angthong, lopburi, singburi, chainat, saraburi, nakhonnayok, ratchaburi, kanchanaburi, suphanburi, nakhonpathom, samutsakhon, samutsongkhram, phetchaburi, prachuapkhirikhan)';
 
 export function createGovDataMcpServer() {
   const server = new McpServer({
     name: 'thai-gov-data-hub',
-    version: '2.2.0',
+    version: '2.3.0',
   });
 
   // 1. Unified hybrid search
   server.tool(
     'search_gov_data',
-    'ค้นหาข้อมูลเปิดภาครัฐไทย (18 จังหวัด: ภาคเหนือครบ 17 จังหวัด + กรุงเทพมหานคร ขยายสู่ 77 จังหวัด) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid พร้อมลิงก์แหล่งอ้างอิง',
+    'ค้นหาข้อมูลเปิดภาครัฐไทย (36 จังหวัด: ภาคเหนือครบ 17 จังหวัด + ภาคกลางครบ 19 จังหวัด รวมกรุงเทพมหานคร ขยายสู่ 77 จังหวัด) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid พร้อมลิงก์แหล่งอ้างอิง',
     {
-      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, ปัว, เชียงใหม่, พิษณุโลก, กทม, Traffy, PM2.5, เขื่อนภูมิพล'),
+      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, อยุธยา, นนทบุรี, เชียงใหม่, กทม, Traffy, PM2.5, เขื่อนศรีนครินทร์'),
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure'),
       type: z.enum(['all', 'datasets', 'news', 'tabular']).optional().default('all'),

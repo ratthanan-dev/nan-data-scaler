@@ -255,13 +255,13 @@ export async function queryTabularRecords({ datasetId = '', province = 'all', q 
 export async function listEnvironmentReadings({ province = 'all', metricType = 'all' } = {}) {
   if ((!province || province === 'all') && (!metricType || metricType === 'all')) {
     const quotas = [
-      ['air_quality', 60],
-      ['air_quality_model', 25],
-      ['dam_storage', 30],
-      ['hotspot', 30],
-      ['weather', 40],
-      ['water_level', 50],
-      ['rainfall', 30],
+      ['air_quality', 120],
+      ['air_quality_model', 80],
+      ['dam_storage', 50],
+      ['hotspot', 80],
+      ['weather', 80],
+      ['water_level', 80],
+      ['rainfall', 50],
     ];
     const results = await Promise.all(
       quotas.map(([mt, lim]) =>

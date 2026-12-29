@@ -184,6 +184,97 @@ const ACTIVE_PROVINCE_MATCHERS = [
     ],
     removeTerms: ['จังหวัดตาก', 'จ.ตาก', 'เมืองตาก', 'ตาก', 'tak'],
   },
+  // Central Thailand (18 new provinces)
+  {
+    slug: 'samutprakan',
+    patterns: [/สมุทรปราการ/, /ปากน้ำ(?!โพ)/, /\bsamut\s*prakan\b/i],
+    removeTerms: ['สมุทรปราการ', 'ปากน้ำ', 'samutprakan', 'samut prakan'],
+  },
+  {
+    slug: 'nonthaburi',
+    patterns: [/นนทบุรี/, /\bnonthaburi\b/i],
+    removeTerms: ['นนทบุรี', 'nonthaburi'],
+  },
+  {
+    slug: 'pathumthani',
+    patterns: [/ปทุมธานี/, /\bpathum\s*thani\b/i],
+    removeTerms: ['ปทุมธานี', 'pathumthani', 'pathum thani'],
+  },
+  {
+    slug: 'ayutthaya',
+    patterns: [/พระนครศรีอยุธยา/, /อยุธยา/, /\bayutthaya\b/i],
+    removeTerms: ['พระนครศรีอยุธยา', 'อยุธยา', 'ayutthaya'],
+  },
+  {
+    slug: 'angthong',
+    patterns: [/อ่างทอง/, /\bang\s*thong\b/i],
+    removeTerms: ['อ่างทอง', 'angthong', 'ang thong'],
+  },
+  {
+    slug: 'lopburi',
+    patterns: [/ลพบุรี/, /\blopburi\b/i],
+    removeTerms: ['ลพบุรี', 'lopburi'],
+  },
+  {
+    slug: 'singburi',
+    patterns: [/สิงห์บุรี/, /\bsing\s*buri\b/i],
+    removeTerms: ['สิงห์บุรี', 'singburi', 'sing buri'],
+  },
+  {
+    slug: 'chainat',
+    patterns: [/ชัยนาท/, /\bchai\s*nat\b/i],
+    removeTerms: ['ชัยนาท', 'chainat', 'chai nat'],
+  },
+  {
+    slug: 'saraburi',
+    patterns: [/สระบุรี/, /เขื่อนป่าสัก/, /\bsaraburi\b/i],
+    removeTerms: ['สระบุรี', 'saraburi'],
+  },
+  {
+    slug: 'nakhonnayok',
+    patterns: [/นครนายก/, /เขื่อนขุนด่าน/, /\bnakhon\s*nayok\b/i],
+    removeTerms: ['นครนายก', 'nakhonnayok', 'nakhon nayok'],
+  },
+  {
+    slug: 'ratchaburi',
+    patterns: [/ราชบุรี/, /\bratchaburi\b/i],
+    removeTerms: ['ราชบุรี', 'ratchaburi'],
+  },
+  {
+    slug: 'kanchanaburi',
+    patterns: [/กาญจนบุรี/, /เขื่อนศรีนครินทร์/, /เขื่อนวชิราลงกรณ/, /\bkanchanaburi\b/i],
+    removeTerms: ['กาญจนบุรี', 'kanchanaburi'],
+  },
+  {
+    slug: 'suphanburi',
+    patterns: [/สุพรรณบุรี/, /เขื่อนกระเสียว/, /\bsuphan\s*buri\b/i],
+    removeTerms: ['สุพรรณบุรี', 'suphanburi', 'suphan buri'],
+  },
+  {
+    slug: 'nakhonpathom',
+    patterns: [/นครปฐม/, /\bnakhon\s*pathom\b/i],
+    removeTerms: ['นครปฐม', 'nakhonpathom', 'nakhon pathom'],
+  },
+  {
+    slug: 'samutsakhon',
+    patterns: [/สมุทรสาคร/, /มหาชัย/, /\bsamut\s*sakhon\b/i],
+    removeTerms: ['สมุทรสาคร', 'มหาชัย', 'samutsakhon', 'samut sakhon'],
+  },
+  {
+    slug: 'samutsongkhram',
+    patterns: [/สมุทรสงคราม/, /แม่กลอง/, /\bsamut\s*songkhram\b/i],
+    removeTerms: ['สมุทรสงคราม', 'แม่กลอง', 'samutsongkhram', 'samut songkhram'],
+  },
+  {
+    slug: 'phetchaburi',
+    patterns: [/เพชรบุรี/, /เขื่อนแก่งกระจาน/, /\bphetchaburi\b/i],
+    removeTerms: ['เพชรบุรี', 'phetchaburi'],
+  },
+  {
+    slug: 'prachuapkhirikhan',
+    patterns: [/ประจวบคีรีขันธ์/, /ประจวบคิรีขันธ์/, /หัวหิน/, /เขื่อนปราณบุรี/, /จังหวัดประจวบ|จ\.ประจวบ|เมืองประจวบ/, /\bprachuap/i],
+    removeTerms: ['ประจวบคีรีขันธ์', 'ประจวบคิรีขันธ์', 'จังหวัดประจวบ', 'จ.ประจวบ', 'เมืองประจวบ', 'prachuapkhirikhan', 'prachuap khiri khan', 'prachuap'],
+  },
 ];
 
 const UNLAUNCHED_ALIASES = [
@@ -197,7 +288,7 @@ const UNLAUNCHED_ALIASES = [
 const ACTIVE_SLUGS = new Set(getActiveProvinces().map((p) => p.slug));
 
 const CROSS_PROVINCE_RE =
-  /ภาคเหนือ|ทุกจังหวัด|ทั้งประเทศ|18\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
+  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ทุกจังหวัด|ทั้งประเทศ|36\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
 const BANGKOK_TOPIC_RE = /traffy|fondue|ทราฟฟี่|ฟองดูว์|50\s*เขต/i;
 
 export function formatProvinceLabel(slug) {
@@ -280,8 +371,8 @@ export function resolveProvinceScope(message, requestedProvince = 'all') {
 const INTENT_RULES = [
   ['air_quality', /pm\s*2\.?5|ฝุ่น|หมอกควัน|aqi|คุณภาพอากาศ|มลพิษ/i],
   ['hotspot', /ไฟป่า|จุดความร้อน|hotspot|เผาป่า|การเผา|จุดเผา|firms|ดาวเทียม/i],
-  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|\bdam\b/i],
-  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ลุ่มน้ำ|water.?level/i],
+  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|ศรีนครินทร์|วชิราลงกรณ|ป่าสักชลสิทธิ์|ป่าสัก|ขุนด่าน|แก่งกระจาน|ปราณบุรี|กระเสียว|\bdam\b/i],
+  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ท่าจีน|แม่กลอง|บางปะกง|ป่าสัก|เพชรบุรี|ลุ่มน้ำ|water.?level/i],
   ['rainfall', /น้ำฝน|ปริมาณฝน|ฝนตก|ฝนสะสม|พายุ|\brain/i],
   ['weather', /อุณหภูมิ|สภาพอากาศ|อากาศวันนี้|(?<!ความ)ร้อน|หนาว|อากาศเย็น|ความชื้น|พยากรณ์|weather|temp/i],
   ['traffy', /traffy|fondue|ทราฟฟี่|ฟองดูว์|ร้องเรียน|แจ้งปัญหา|ทางเท้า|ไฟเสีย|เสาไฟฟ้า|ป้ายโฆษณา|หลุมบ่อ|ท่อระบาย|ปัญหาเมือง/i],
@@ -1207,7 +1298,7 @@ function buildFollowUps(scope, intents) {
     if (scope.effectiveProvince !== 'bangkok') {
       list.push(`บัญชีรายชื่อหน่วยรับตรวจของ สตง. ${shortProv}`);
     } else {
-      list.push('เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด');
+      list.push(`เปรียบเทียบชุดข้อมูลงบประมาณ ${ACTIVE_SLUGS.size} จังหวัด`);
     }
     return list;
   }
@@ -1217,12 +1308,12 @@ function buildFollowUps(scope, intents) {
       return [
         'งบประมาณโครงการท่องเที่ยวในจังหวัดน่าน',
         'รายได้จากการท่องเที่ยวและ OTOP จังหวัดน่าน',
-        'เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด',
+        `เปรียบเทียบชุดข้อมูลงบประมาณ ${ACTIVE_SLUGS.size} จังหวัด`,
       ];
     }
     if (scope.effectiveProvince === 'bangkok') {
       return [
-        'เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด',
+        `เปรียบเทียบชุดข้อมูลงบประมาณ ${ACTIVE_SLUGS.size} จังหวัด`,
         'ปัญหาเมือง กทม. ล่าสุดใน Traffy Fondue',
         'ข่าวประกาศราชการล่าสุดในกรุงเทพมหานคร',
       ];
@@ -1237,7 +1328,7 @@ function buildFollowUps(scope, intents) {
     return [
       `งบประมาณโครงการ${shortProv}`,
       `ชุดข้อมูลเศรษฐกิจและรายได้${shortProv}`,
-      'เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด',
+      `เปรียบเทียบชุดข้อมูลงบประมาณ ${ACTIVE_SLUGS.size} จังหวัด`,
     ];
   }
 
@@ -1287,7 +1378,7 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     const activeNames = getActiveProvinces().map((p) => p.name_th).join(', ');
     sections.push(
       `### ยังไม่เปิดข้อมูล${unlaunchedProvince.name_th}\n` +
-        `- ขณะนี้จังหวัด**${unlaunchedProvince.name_th}**อยู่ในแผนขยาย **เฟส 3** จึงยังไม่มีข้อมูลตรวจวัดและชุดข้อมูลสดในระบบ\n` +
+        `- ขณะนี้จังหวัด**${unlaunchedProvince.name_th}**อยู่ในแผนขยาย **เฟสถัดไป** จึงยังไม่มีข้อมูลตรวจวัดและชุดข้อมูลสดในระบบ\n` +
         `- ปัจจุบันเปิดใช้งานแล้ว **${ACTIVE_SLUGS.size} จังหวัด**: ${activeNames}\n` +
         `- หากต้องการถามข้อมูลจังหวัดที่เปิดแล้ว สามารถระบุชื่อจังหวัดหรือเลือกจากปุ่มด้านบนได้ทันที`
     );
@@ -1561,7 +1652,7 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
         );
       } else {
         lines.push(
-          `- ยังไม่พบชุดข้อมูลงบประมาณหรือการเงินของ${provinceLabel}ในฐานข้อมูลขณะนี้ (หากสลับเป็น **ไทย (18 จังหวัด)** จะมีข้อมูลงบประมาณของหลายจังหวัด เช่น พะเยา เชียงใหม่ ลำปาง และน่าน)`
+          `- ยังไม่พบชุดข้อมูลงบประมาณหรือการเงินของ${provinceLabel}ในฐานข้อมูลขณะนี้ (หากสลับเป็น **ไทย (${ACTIVE_SLUGS.size} จังหวัด)** จะมีข้อมูลงบประมาณของหลายจังหวัด เช่น พะเยา เชียงใหม่ ลำปาง และน่าน)`
         );
       }
       lines.push(
@@ -1572,7 +1663,7 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
       sections.push(
         `### ข้อมูลงบประมาณและการเงิน · ${provinceLabel}\n` +
           `- ยังไม่พบชุดข้อมูลงบประมาณหรือการเงินเปิดเผยของ${provinceLabel}ในระบบขณะนี้\n` +
-          `- ลองสลับขอบเขตเป็น **ไทย (18 จังหวัด)** เพื่อดูข้อมูลงบประมาณที่มีในจังหวัดอื่น เช่น พะเยา เชียงใหม่ ลำปาง น่าน หรือตรวจข้อมูลจัดซื้อจัดจ้างรายสัญญาได้ที่ระบบ **e-GP** (` + "`gprocurement.go.th`" + `)`
+          `- ลองสลับขอบเขตเป็น **ไทย (${ACTIVE_SLUGS.size} จังหวัด)** เพื่อดูข้อมูลงบประมาณที่มีในจังหวัดอื่น เช่น พะเยา เชียงใหม่ ลำปาง น่าน หรือตรวจข้อมูลจัดซื้อจัดจ้างรายสัญญาได้ที่ระบบ **e-GP** (` + "`gprocurement.go.th`" + `)`
       );
     }
   }
@@ -1607,7 +1698,7 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     } else if (intents.includes('datasets') && !intents.includes('finance')) {
       sections.push(
         `### ผลการค้นหาชุดข้อมูล “${ctx.search.query}” · ${provinceLabel}\n` +
-          `- ไม่พบชุดข้อมูลที่ตรงกับคำค้นนี้โดยตรง ลองใช้คำสั้นลง เช่น **ข้าว**, **งบประมาณ**, **ขยะ**, **PM2.5**, **เขื่อน**, **ท่องเที่ยว** หรือสลับขอบเขตเป็น “ไทย (18 จังหวัด)”`
+          `- ไม่พบชุดข้อมูลที่ตรงกับคำค้นนี้โดยตรง ลองใช้คำสั้นลง เช่น **ข้าว**, **งบประมาณ**, **ขยะ**, **PM2.5**, **เขื่อน**, **ท่องเที่ยว** หรือสลับขอบเขตเป็น “ไทย (${ACTIVE_SLUGS.size} จังหวัด)”`
       );
     }
   }
@@ -1875,7 +1966,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    'คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุม 18 จังหวัด: ภาคเหนือ 17 จังหวัด และกรุงเทพมหานคร)\n' +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุม ${ACTIVE_SLUGS.size} จังหวัด: ภาคเหนือ 17 จังหวัด และภาคกลาง 19 จังหวัด รวมกรุงเทพมหานคร)\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +

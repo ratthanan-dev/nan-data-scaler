@@ -7,7 +7,10 @@ const DEFAULT_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/13
  * Fetches JSON/text from Thai government endpoints, supporting a dedicated
  * TLS option for official Thai gov servers with incomplete CA chains (e.g. PCD/TMD).
  */
-export function httpGetText(urlStr, { timeoutMs = 15000, headers = {}, allowInsecureTls = false } = {}) {
+export function httpGetText(
+  urlStr,
+  { timeoutMs = 15000, headers = {}, allowInsecureTls = false, maxRedirects = 5 } = {}
+) {
   return new Promise((resolve, reject) => {
     let urlObj;
     try {
@@ -37,38 +40,86 @@ export function httpGetText(urlStr, { timeoutMs = 15000, headers = {}, allowInse
       reqOptions.agent = new https.Agent({ rejectUnauthorized: false });
     }
 
+    let settled = false;
+    let deadlineTimer = null;
+    const cleanup = () => {
+      if (deadlineTimer) {
+        clearTimeout(deadlineTimer);
+        deadlineTimer = null;
+      }
+    };
+    const settleResolve = (val) => {
+      if (settled) return;
+      settled = true;
+      cleanup();
+      resolve(val);
+    };
+    const settleReject = (err) => {
+      if (settled) return;
+      settled = true;
+      cleanup();
+      reject(err);
+    };
+
     const req = lib.request(reqOptions, (res) => {
-      // Handle redirects (up to 3 hops)
+      // Handle redirects with hop limit and self-redirect loop guard
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
-        const nextUrl = new URL(res.headers.location, urlStr).toString();
+        let nextUrl;
+        try {
+          nextUrl = new URL(res.headers.location, urlStr).toString();
+        } catch (err) {
+          res.resume();
+          settleReject(err);
+          return;
+        }
         res.resume();
-        httpGetText(nextUrl, { timeoutMs, headers, allowInsecureTls }).then(resolve, reject);
+        cleanup();
+        if (maxRedirects <= 0 || nextUrl === urlStr) {
+          settleReject(new Error(`Redirect loop or too many redirects: ${urlStr}`));
+          return;
+        }
+        settled = true;
+        httpGetText(nextUrl, {
+          timeoutMs,
+          headers,
+          allowInsecureTls,
+          maxRedirects: maxRedirects - 1,
+        }).then(resolve, reject);
         return;
       }
 
       const chunks = [];
       let totalBytes = 0;
       const maxBytes = 12 * 1024 * 1024;
+      const abortBytes = 16 * 1024 * 1024;
 
       res.on('data', (chunk) => {
         totalBytes += chunk.length;
         if (totalBytes <= maxBytes) chunks.push(chunk);
+        if (totalBytes > abortBytes) {
+          req.destroy(new Error(`Response exceeded ${abortBytes} bytes: ${urlStr}`));
+        }
       });
       res.on('end', () => {
         const buffer = Buffer.concat(chunks);
-        resolve({
+        settleResolve({
           status: res.statusCode || 0,
           headers: res.headers,
           text: buffer.toString('utf-8'),
           buffer,
         });
       });
+      res.on('error', settleReject);
     });
+
+    deadlineTimer = setTimeout(() => {
+      req.destroy(new Error(`Timeout after ${timeoutMs}ms: ${urlStr}`));
+    }, timeoutMs);
 
     req.on('timeout', () => {
       req.destroy(new Error(`Timeout after ${timeoutMs}ms: ${urlStr}`));
     });
-    req.on('error', reject);
+    req.on('error', settleReject);
     req.end();
   });
 }

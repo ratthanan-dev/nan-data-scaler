@@ -169,7 +169,7 @@ export default function App() {
     () => (selectedProvince === 'all' ? null : provinces.find((p) => p.slug === selectedProvince) || null),
     [provinces, selectedProvince]
   );
-  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 18);
+  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 36);
   const provinceDisplayName = currentProvinceObj
     ? currentProvinceObj.slug === 'bangkok'
       ? currentProvinceObj.name_th
@@ -697,7 +697,7 @@ tools = as_openai_tools()`;
                 <span className="brand-title-short">ข้อมูลรัฐไทย</span>
               </h1>
               <p className="brand-subtitle">
-                Thai Open Gov Data Hub · {activeCount} จังหวัด (ภาคเหนือ 17 + กทม. · สู่ 77 จังหวัด)
+                Thai Open Gov Data Hub · {activeCount} จังหวัด (ภาคเหนือ 17 + ภาคกลาง 19 · สู่ 77 จังหวัด)
               </p>
             </div>
           </div>
@@ -895,8 +895,8 @@ tools = as_openai_tools()`;
                 <span className="province-chip hero-province-mobile">
                   <MapPin size={12} />
                   {selectedProvince === 'all'
-                    ? `เปิดแล้ว ${activeCount}/${provinces.length || 23} จังหวัด · ภาคเหนือ 17 + กทม.`
-                    : `${provinceDisplayName} (${activeCount}/${provinces.length || 23} จังหวัด)`}
+                    ? `เปิดแล้ว ${activeCount}/77 จังหวัด · ภาคเหนือ 17 + ภาคกลาง 19`
+                    : `${provinceDisplayName} (${activeCount}/77 จังหวัด)`}
                 </span>
                 <h1>ข้อมูลรัฐ{provinceDisplayName} รวมไว้ที่เดียว พร้อมให้ AI เรียกใช้ได้ทันที</h1>
                 <p>
@@ -914,7 +914,7 @@ tools = as_openai_tools()`;
                 >
                   <input
                     className="input"
-                    placeholder="ค้นหา เช่น ขยะ, ข้าว, พิษณุโลก, เชียงใหม่, ทางเท้า..."
+                    placeholder="ค้นหา เช่น ขยะ, ข้าว, อยุธยา, นนทบุรี, เชียงใหม่, ทางเท้า..."
                     value={heroSearch}
                     onChange={(e) => setHeroSearch(e.target.value)}
                   />
@@ -1947,7 +1947,7 @@ tools = as_openai_tools()`;
 
       <footer className="footer">
         <div className="footer-inner">
-          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เปิดแล้ว {activeCount} จังหวัด (ภาคเหนือครบ 17 จังหวัด + กทม. · เป้าหมาย 77 จังหวัด)</span>
+          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เปิดแล้ว {activeCount} จังหวัด (ภาคเหนือครบ 17 จังหวัด + ภาคกลางครบ 19 จังหวัด · เป้าหมาย 77 จังหวัด)</span>
           <span>
             <a href="/docs" target="_blank" rel="noopener noreferrer">เอกสาร API</a> ·{' '}
             <a href="/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a> ·{' '}

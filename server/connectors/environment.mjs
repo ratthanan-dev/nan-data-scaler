@@ -81,6 +81,15 @@ async function runWithConcurrency(items, limit, worker) {
   return out;
 }
 
+function normalizeThaiProvinceName(raw) {
+  return String(raw || '')
+    .trim()
+    .replace(/^จังหวัด\s*/, '')
+    .replace(/^จ\.\s*/, '')
+    .replace(/ประจวบคิรีขันธ์/g, 'ประจวบคีรีขันธ์')
+    .trim();
+}
+
 /**
  * Batch-fetches national environmental feeds ONCE and partitions readings across all requested provinces:
  * - Air4Thai (PCD)
@@ -132,7 +141,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
         const parts = area.split(',');
         const lastPart = parts[parts.length - 1]?.trim() || '';
         return (
-          lastPart === province.name_th ||
+          normalizeThaiProvinceName(lastPart) === province.name_th ||
           (province.slug === 'bangkok' && /กรุงเทพ/.test(lastPart))
         );
       });
@@ -231,7 +240,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
     const list = waterRes.value?.waterlevel_data?.data || [];
     for (const province of provinces) {
       const matched = list
-        .filter((x) => x?.geocode?.province_name?.th === province.name_th)
+        .filter((x) => normalizeThaiProvinceName(x?.geocode?.province_name?.th) === province.name_th)
         .sort((a, b) => {
           const sa = Math.abs((toNum(a.situation_level) ?? 3) - 3);
           const sb = Math.abs((toNum(b.situation_level) ?? 3) - 3);
@@ -288,7 +297,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
     const list = rainRes.value?.data || [];
     for (const province of provinces) {
       const matched = list
-        .filter((x) => x?.geocode?.province_name?.th === province.name_th)
+        .filter((x) => normalizeThaiProvinceName(x?.geocode?.province_name?.th) === province.name_th)
         .sort((a, b) => (toNum(b.rain_24h) ?? -1) - (toNum(a.rain_24h) ?? -1))
         .slice(0, 15);
       const rows = matched.map((x) => {
@@ -337,7 +346,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
   if (damRes.status === 'fulfilled') {
     const list = Array.isArray(damRes.value) ? damRes.value : [];
     for (const province of provinces) {
-      const matched = list.filter((d) => d?.geocode?.province_name?.th === province.name_th);
+      const matched = list.filter((d) => normalizeThaiProvinceName(d?.geocode?.province_name?.th) === province.name_th);
       const rows = matched.map((d) => {
         const dam = d.dam || {};
         const geo = d.geocode || {};
@@ -388,7 +397,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
     const rawList = tmdRes.value?.Stations?.Station || [];
     const list = Array.isArray(rawList) ? rawList : [rawList];
     for (const province of provinces) {
-      const matched = list.filter((s) => String(s?.Province || '').trim() === province.name_th);
+      const matched = list.filter((s) => normalizeThaiProvinceName(s?.Province) === province.name_th);
       const rows = matched.map((s) => {
         const obs = s.Observation || {};
         const temp = parseTmdVal(obs.Temperature);

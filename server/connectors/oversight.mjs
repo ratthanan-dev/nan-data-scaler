@@ -5,7 +5,7 @@ import { generateEmbedding, formatEmbeddingForDb } from '../lib/embeddings.mjs';
 
 /**
  * Official State Audit Office (สตง.) provincial & regional WordPress portals
- * covering all 17 active Northern provinces + Bangkok (via central audit.go.th).
+ * covering all 36 active provinces (17 North + 19 Central incl. Bangkok via central audit.go.th).
  */
 export const SAO_PROVINCE_PORTALS = {
   nan: { subdomain: 'nan', region: 'rao9', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดน่าน' },
@@ -26,9 +26,38 @@ export const SAO_PROVINCE_PORTALS = {
   phichit: { subdomain: 'pck', region: 'rao11', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดพิจิตร' },
   uthaithani: { subdomain: 'uti', region: 'rao11', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดอุทัยธานี' },
   bangkok: { subdomain: null, region: 'central', officeTh: 'สำนักงานการตรวจเงินแผ่นดิน (ส่วนกลาง)' },
+  // Central Thailand (18 new provinces)
+  samutprakan: { subdomain: 'spk', region: 'rao3', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรปราการ' },
+  nonthaburi: { subdomain: 'nbi', region: 'rao3', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี' },
+  pathumthani: { subdomain: 'pte', region: 'rao3', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดปทุมธานี' },
+  ayutthaya: { subdomain: 'aya', region: 'rao1', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดพระนครศรีอยุธยา' },
+  angthong: { subdomain: 'atg', region: 'rao1', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดอ่างทอง' },
+  lopburi: { subdomain: 'lri', region: 'rao1', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดลพบุรี' },
+  singburi: { subdomain: 'sbr', region: 'rao11', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสิงห์บุรี' },
+  chainat: { subdomain: 'cnt', region: 'rao11', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดชัยนาท' },
+  saraburi: { subdomain: 'sri', region: 'rao1', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสระบุรี' },
+  nakhonnayok: { subdomain: 'nyk', region: 'rao1', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนครนายก' },
+  ratchaburi: { subdomain: 'rbr', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดราชบุรี' },
+  kanchanaburi: { subdomain: 'kri', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี' },
+  suphanburi: { subdomain: 'spb', region: 'rao3', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสุพรรณบุรี' },
+  nakhonpathom: { subdomain: 'npt', region: 'rao3', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนครปฐม' },
+  samutsakhon: { subdomain: 'skn', region: 'rao3', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร' },
+  samutsongkhram: { subdomain: 'skm', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม' },
+  phetchaburi: { subdomain: 'pbi', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดเพชรบุรี' },
+  prachuapkhirikhan: { subdomain: 'pkn', region: 'rao12', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดประจวบคีรีขันธ์' },
 };
 
 const SAO_REGIONAL_PORTALS = {
+  rao1: {
+    subdomain: 'rao1',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา)',
+    provinces: ['ayutthaya', 'angthong', 'lopburi', 'saraburi', 'nakhonnayok'],
+  },
+  rao3: {
+    subdomain: 'rao3',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม)',
+    provinces: ['nakhonpathom', 'nonthaburi', 'pathumthani', 'samutprakan', 'samutsakhon', 'suphanburi'],
+  },
   rao8: {
     subdomain: 'rao8',
     officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 8 (เชียงใหม่)',
@@ -47,7 +76,12 @@ const SAO_REGIONAL_PORTALS = {
   rao11: {
     subdomain: 'rao11',
     officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์)',
-    provinces: ['nakhonsawan', 'kamphaengphet', 'phichit', 'uthaithani'],
+    provinces: ['nakhonsawan', 'kamphaengphet', 'phichit', 'uthaithani', 'chainat', 'singburi'],
+  },
+  rao12: {
+    subdomain: 'rao12',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 12 (เพชรบุรี)',
+    provinces: ['phetchaburi', 'prachuapkhirikhan', 'ratchaburi', 'kanchanaburi', 'samutsongkhram'],
   },
 };
 
@@ -70,6 +104,25 @@ const PROVINCE_MATCH_RULES = [
   { slug: 'kamphaengphet', re: /กำแพงเพชร/ },
   { slug: 'phichit', re: /พิจิตร/ },
   { slug: 'uthaithani', re: /อุทัยธานี/ },
+  // Central Thailand (18 new provinces)
+  { slug: 'samutprakan', re: /สมุทรปราการ|ปากน้ำ(?!โพ)/ },
+  { slug: 'nonthaburi', re: /นนทบุรี/ },
+  { slug: 'pathumthani', re: /ปทุมธานี/ },
+  { slug: 'ayutthaya', re: /พระนครศรีอยุธยา|อยุธยา/ },
+  { slug: 'angthong', re: /อ่างทอง/ },
+  { slug: 'lopburi', re: /ลพบุรี/ },
+  { slug: 'singburi', re: /สิงห์บุรี/ },
+  { slug: 'chainat', re: /ชัยนาท/ },
+  { slug: 'saraburi', re: /สระบุรี/ },
+  { slug: 'nakhonnayok', re: /นครนายก/ },
+  { slug: 'ratchaburi', re: /ราชบุรี/ },
+  { slug: 'kanchanaburi', re: /กาญจนบุรี/ },
+  { slug: 'suphanburi', re: /สุพรรณบุรี/ },
+  { slug: 'nakhonpathom', re: /นครปฐม/ },
+  { slug: 'samutsakhon', re: /สมุทรสาคร|มหาชัย/ },
+  { slug: 'samutsongkhram', re: /สมุทรสงคราม|แม่กลอง/ },
+  { slug: 'phetchaburi', re: /เพชรบุรี/ },
+  { slug: 'prachuapkhirikhan', re: /ประจวบคีรีขันธ์|ประจวบคิรีขันธ์|จ\.ประจวบ|จังหวัดประจวบ|หัวหิน/ },
 ];
 
 const AUDIT_CATEGORY_RE = /ตรวจ|การเงิน|กฎหมาย|ผลสัมฤทธิ์|จัดซื้อ|รายงาน|วินัย/;
@@ -367,7 +420,7 @@ function parseRssItems(xmlText) {
 
 /**
  * Fetches paced regional Google News Thai RSS batches for NACC (ป.ป.ช.) & SAO (สตง.)
- * so we never trigger 429 rate limits while covering all 18 active provinces.
+ * so we never trigger 429 rate limits while covering all 36 active provinces.
  */
 async function fetchOversightRssBatches(targetSlugs) {
   const targetSet = new Set(targetSlugs);
@@ -388,6 +441,7 @@ async function fetchOversightRssBatches(targetSlugs) {
       .map((slug) => {
         const p = getProvince(slug);
         if (slug === 'bangkok') return '(กรุงเทพมหานคร OR กทม)';
+        if (slug === 'ayutthaya') return '(พระนครศรีอยุธยา OR อยุธยา)';
         return `จังหวัด${p.name_th}`;
       })
       .join(' OR ');
@@ -422,26 +476,18 @@ async function fetchOversightRssBatches(targetSlugs) {
     if (idx < batches.length - 1) await sleep(1600);
   }
 
-  // Also fetch 2 compact SAO press-findings batches (North + Bangkok) to supplement official *.audit.go.th posts
-  const northSlugs = targetSlugs.filter((s) => s !== 'bangkok');
+  // Also fetch compact SAO press-findings batches (6 provinces/request) to supplement official *.audit.go.th posts
+  const nonBkkSlugs = targetSlugs.filter((s) => s !== 'bangkok');
   const saoBatches = [];
-  if (northSlugs.length > 0) {
+  for (let i = 0; i < nonBkkSlugs.length; i += 6) {
+    const chunk = nonBkkSlugs.slice(i, i + 6);
+    const terms = chunk
+      .map((s) => (s === 'ayutthaya' ? '(พระนครศรีอยุธยา OR อยุธยา)' : getProvince(s).name_th))
+      .join(' OR ');
     saoBatches.push({
-      slugs: northSlugs,
-      q: `"สตง." (ตรวจสอบ OR ข้อตรวจพบ OR งบประมาณ OR ปล่อยร้าง OR อปท OR อบจ) (${northSlugs
-        .slice(0, 9)
-        .map((s) => getProvince(s).name_th)
-        .join(' OR ')})`,
+      slugs: chunk,
+      q: `"สตง." (ตรวจสอบ OR ข้อตรวจพบ OR งบประมาณ OR ปล่อยร้าง OR อปท OR อบจ) (${terms})`,
     });
-    if (northSlugs.length > 9) {
-      saoBatches.push({
-        slugs: northSlugs,
-        q: `"สตง." (ตรวจสอบ OR ข้อตรวจพบ OR งบประมาณ OR ปล่อยร้าง OR อปท OR อบจ) (${northSlugs
-          .slice(9)
-          .map((s) => getProvince(s).name_th)
-          .join(' OR ')})`,
-      });
-    }
   }
   if (targetSet.has('bangkok')) {
     saoBatches.push({
@@ -656,7 +702,7 @@ export async function fetchOversightDataBatch(provinceSlugs = ['nan']) {
       for (const rp of regionalPostsByKey.get(cfg.region)) {
         const text = `${rp.title} ${rp.summary}`;
         const matched = matchProvincesInText(text, targetSet);
-        const isRegionalSummary = /ในเขตพื้นที่รับผิดชอบ|แถลงผลการตรวจสอบ|บูรณาการ|ภาค\s*[89]|ภูมิภาคที่/.test(rp.title);
+        const isRegionalSummary = /ในเขตพื้นที่รับผิดชอบ|แถลงผลการตรวจสอบ|บูรณาการ|ภาค\s*\d+|สตภ\.\s*\d+|ภูมิภาคที่/.test(rp.title);
         if (matched.includes(slug) || (matched.length === 0 && isRegionalSummary)) {
           addAudit(rp);
         }
