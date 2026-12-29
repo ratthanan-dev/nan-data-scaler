@@ -1,9 +1,9 @@
 {
   "province": "phitsanulok",
-  "generated_at": "2026-12-28T15:54:50.338Z",
+  "generated_at": "2026-12-29T01:38:51.182Z",
   "stats": {
-    "checked": 799,
-    "inserted": 799,
+    "checked": 798,
+    "inserted": 798,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "phitsanulok_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "phitsanulok_nasa_firms": {
       "ok": true,
@@ -52,6 +52,610 @@
   },
   "datasets_count": 734,
   "datasets_preview": [
+    {
+      "id": "phitsanulok:ckan:f0e7e2a0-8cee-498b-a5b1-bcef531c15a8",
+      "external_id": "f0e7e2a0-8cee-498b-a5b1-bcef531c15a8",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "พื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T03:52:20.265Z",
+      "source_modified_at": "2026-12-28T17:18:28.595Z",
+      "content_hash": "daa45cff35a2807522fc2448e56b0aa5243955ffbe4089e1b4a68729748ef6f7",
+      "search_text": "พื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:33:06.611Z",
+      "source_modified_at": "2026-12-28T17:18:19.294Z",
+      "content_hash": "62922abee54678b136f3330612c1f677b94238f6e1a34e9872dfba538daf3e20",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:e4c5d4da-fd29-4059-bca4-d195a463b356",
+      "external_id": "e4c5d4da-fd29-4059-bca4-d195a463b356",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "ยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T03:54:36.243Z",
+      "source_modified_at": "2026-12-28T17:18:10.086Z",
+      "content_hash": "f87597b15a55da304470e7e3e2b13c6a2273d1f81babefb803f6f95b3c6c6d8f",
+      "search_text": "ยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "MICE"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:d892e0a3-30f3-44f9-9bdf-c04baee21225",
+      "external_id": "d892e0a3-30f3-44f9-9bdf-c04baee21225",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "พื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T03:59:14.394Z",
+      "source_modified_at": "2026-12-28T17:17:24.178Z",
+      "content_hash": "7d6a9ca7803f79a3236f259e3226934cf2846ed9b676cd4306c13aea60e574c7",
+      "search_text": "พื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:eda096e8-a81a-408b-99f9-78017101bd08",
+      "external_id": "eda096e8-a81a-408b-99f9-78017101bd08",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "พื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T03:59:03.953Z",
+      "source_modified_at": "2026-12-28T17:17:13.758Z",
+      "content_hash": "b671fbbe897e2ea179064589cbc0babc9f32db9d889dc3ac31f77dd7693fe1d0",
+      "search_text": "พื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:6954ac4f-ed01-4d07-a866-792b240dd6e3",
+      "external_id": "6954ac4f-ed01-4d07-a866-792b240dd6e3",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "นักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T03:58:33.932Z",
+      "source_modified_at": "2026-12-28T17:17:03.802Z",
+      "content_hash": "ff60558005fe1c1a99c9148c30adaee6fb2281a47c6a259f08b28b2b9880e64f",
+      "search_text": "นักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "MICE"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:d8e5ca28-407c-4a3f-ad9b-df29e85f14d7",
+      "external_id": "d8e5ca28-407c-4a3f-ad9b-df29e85f14d7",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "นักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T03:53:14.941Z",
+      "source_modified_at": "2026-12-28T17:16:55.520Z",
+      "content_hash": "6a5137204154c5593b160f1eb676c98bb85c6488e96d00c1cb104b67539b9c39",
+      "search_text": "นักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "MICE"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:e2ff1be8-0f6a-4293-b78d-4802be85e18a",
+      "external_id": "e2ff1be8-0f6a-4293-b78d-4802be85e18a",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "พื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T03:52:10.165Z",
+      "source_modified_at": "2026-12-28T17:15:37.333Z",
+      "content_hash": "c334aa3add659d6ee932f6f53a30245a78562b71ea10f1adc74b88e764cc0195",
+      "search_text": "พื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "MICE"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:9f3acf97-4fb4-4607-8f89-55d7efadb69c",
+      "external_id": "9f3acf97-4fb4-4607-8f89-55d7efadb69c",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "พื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T03:58:53.868Z",
+      "source_modified_at": "2026-12-28T17:15:13.935Z",
+      "content_hash": "3e1262dede185b56368fb004d246dcf277da24b923e3447b0c39f93a5ec0a7f4",
+      "search_text": "พื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:1e3a81d2-bdf9-41e1-8535-4ac36a526300",
+      "external_id": "1e3a81d2-bdf9-41e1-8535-4ac36a526300",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "พื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T03:58:41.950Z",
+      "source_modified_at": "2026-12-28T17:14:55.583Z",
+      "content_hash": "3fa892492e7f8c572a255fe8bc8d2f3fba9b550a40dccbfd6f7be153e5d6e6cf",
+      "search_text": "พื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:14:04.221Z",
+      "source_modified_at": "2026-12-28T17:14:39.675Z",
+      "content_hash": "6e654c2ffb39caf04ea83cae9b8e1394595333d913e97c0085d8a52581c2158f",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:e35692cc-0ad2-479d-b988-97c2af3469ea",
+      "external_id": "e35692cc-0ad2-479d-b988-97c2af3469ea",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:06:04.704Z",
+      "source_modified_at": "2026-12-28T17:13:26.290Z",
+      "content_hash": "9190f2b762d021428d90533e81538c526c3922a963a09304284b4407492906b6",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:caa2a918-9bd6-43e1-b0c9-7270164eb36e",
+      "external_id": "caa2a918-9bd6-43e1-b0c9-7270164eb36e",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:06:10.188Z",
+      "source_modified_at": "2026-12-28T17:12:03.314Z",
+      "content_hash": "3f7327aa3092c9b81590d579ce38af842baf54a63f526eed92776e9a451578a6",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:4aa5d1ee-749e-45c2-a268-108ecc344e5a",
+      "external_id": "4aa5d1ee-749e-45c2-a268-108ecc344e5a",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:18:29.248Z",
+      "source_modified_at": "2026-12-28T17:10:32.274Z",
+      "content_hash": "dba053c17c149a31e0379a06065bcd836a71159863670532f8aeb2190eacc667",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:53271a47-85da-4e01-a78a-a2cd43524e3b",
+      "external_id": "53271a47-85da-4e01-a78a-a2cd43524e3b",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:06:14.543Z",
+      "source_modified_at": "2026-12-28T17:09:59.526Z",
+      "content_hash": "885213fe4c2363299925e81276c661f907fd1ed4f7fd27d3882dd4f9f8c82ca9",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:32:59.669Z",
+      "source_modified_at": "2026-12-28T17:08:13.341Z",
+      "content_hash": "cff22766f92bcca361b396552cc013cd99fd6293917ee6f080185068b57e782e",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
+    {
+      "id": "phitsanulok:ckan:52580506-1483-4b1e-ae0c-d8e6625b54c4",
+      "external_id": "52580506-1483-4b1e-ae0c-d8e6625b54c4",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_gdcatalog",
+      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "การมีส่วนร่วม",
+        "ชุมชนต้นน้ำ",
+        "ป่าอนุรักษ์",
+        "สสอ.",
+        "หมู่บ้าน"
+      ],
+      "formats": [
+        "XLSX",
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
+      "source_created_at": "2022-05-22T03:56:33.224Z",
+      "source_modified_at": "2026-12-28T17:07:41.708Z",
+      "content_hash": "8eb72a24bf7ebe98ec8f0e85245ab9fa3981a16b36faa10e31e51b93781724dc",
+      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX CSV พิษณุโลก",
+      "raw_metadata": {
+        "ckan_name": "dnp-watershed_villages_2564",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
+    },
     {
       "id": "phitsanulok:ckan:e1c7644b-4d3a-413c-8dbb-aaa262fb556f",
       "external_id": "e1c7644b-4d3a-413c-8dbb-aaa262fb556f",
@@ -81,8 +685,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:351b0d1c-4f8a-41cf-be77-0cc6ed1ec014",
@@ -114,8 +718,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:8ccaed47-5213-426b-9731-6e1e05ad4512",
@@ -149,8 +753,8 @@
           "MICE"
         ]
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:858465f1-17f7-4793-a655-9d4ba1510a8d",
@@ -183,8 +787,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:96db07f0-e7af-4856-b943-d5b26fded9a5",
@@ -216,8 +820,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:82da5161-9737-4ed3-99bb-578d1f5dd96a",
@@ -250,8 +854,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:1c7c1d00-1273-4160-8ed4-abce3c2e1924",
@@ -282,8 +886,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     },
     {
       "id": "phitsanulok:ckan:0870ccfa-eb3d-45cb-8914-e5e3f6f8ffbd",
@@ -317,586 +921,8 @@
           "PM 2.5"
         ]
       },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:521bdc58-b570-4e68-885a-4c7cbb750cd5",
-      "external_id": "521bdc58-b570-4e68-885a-4c7cbb750cd5",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนพื้นที่ที่มีการบริหารจัดการปลูกข้าว",
-      "description": "พื้นที่ที่มีการบริหารจัดการปลูกข้าว ในจังหวัดพิษณุโลก จำแนกตามอำเภอ รายปี",
-      "organization": "สำนักงานเกษตรจังหวัดพิษณุโลก",
-      "category": "agriculture",
-      "tags": [
-        "ปลูกข้าว",
-        "พื้นที่"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/ptv",
-      "source_created_at": "2025-02-25T08:10:50.280Z",
-      "source_modified_at": "2026-12-28T09:13:21.925Z",
-      "content_hash": "717d925516ed4db4264bf13fbf86e55e9d8cd72b2571b75ee4153e216605b9eb",
-      "search_text": "จำนวนพื้นที่ที่มีการบริหารจัดการปลูกข้าว พื้นที่ที่มีการบริหารจัดการปลูกข้าว ในจังหวัดพิษณุโลก จำแนกตามอำเภอ รายปี สำนักงานเกษตรจังหวัดพิษณุโลก agriculture ปลูกข้าว พื้นที่ CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "ptv",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:828c8df3-0620-481d-a90a-893f78641d46",
-      "external_id": "828c8df3-0620-481d-a90a-893f78641d46",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "พื้นที่ที่ได้รับการพัฒนาให้เป็นเขตส่งเสริมเมืองอัจฉริยะ",
-      "description": "พื้นที่ที่ได้รับการพัฒนาให้เป็นเขตส่งเสริมเมืองอัจฉริยะในจังหวัดพิษณุโลก โครงการ \"พิษณุโลก นครอัจฉริยะอย่างยั่งยืน\"",
-      "organization": "สำนักงานส่งเสริมเศรษฐกิจดิจิทัล",
-      "category": "tourism",
-      "tags": [
-        "พัฒนา",
-        "พื้นที่",
-        "เมืองอัจฉริยะ"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y1_02_06_01",
-      "source_created_at": "2023-11-28T07:42:42.000Z",
-      "source_modified_at": "2026-12-28T09:11:24.636Z",
-      "content_hash": "647f685a8229f38f669ab0c58a56dea0a5d4718a21638a0e03777854f33aac88",
-      "search_text": "พื้นที่ที่ได้รับการพัฒนาให้เป็นเขตส่งเสริมเมืองอัจฉริยะ พื้นที่ที่ได้รับการพัฒนาให้เป็นเขตส่งเสริมเมืองอัจฉริยะในจังหวัดพิษณุโลก โครงการ \"พิษณุโลก นครอัจฉริยะอย่างยั่งยืน\" สำนักงานส่งเสริมเศรษฐกิจดิจิทัล tourism พัฒนา พื้นที่ เมืองอัจฉริยะ XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y1_02_06_01",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:029104e3-d298-47de-b48e-930f2f27edfb",
-      "external_id": "029104e3-d298-47de-b48e-930f2f27edfb",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "พื้นที่แหล่งเสื่อมโทรม/ชุมชนแออัด",
-      "description": "ข้อมูลพื้นที่แหล่งเสื่อมโทรม/ชุมชนแออัด ในจังหวัดพิษณุโลก แต่ละปี",
-      "organization": "ที่ทำการปกครองจังหวัดพิษณุโลก",
-      "category": "tourism",
-      "tags": [
-        "ชุมชนแออัด",
-        "พื้นที่",
-        "แหล่งเสื่อมโทรม"
-      ],
-      "formats": [
-        "XLSX",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y6_01_01_05",
-      "source_created_at": "2023-09-27T06:45:35.439Z",
-      "source_modified_at": "2026-12-28T08:57:39.782Z",
-      "content_hash": "f3c8a3bb265c468d7ed9daa35ab709fb0cbb3e64221fe3ae8cf5116eee8ad566",
-      "search_text": "พื้นที่แหล่งเสื่อมโทรม/ชุมชนแออัด ข้อมูลพื้นที่แหล่งเสื่อมโทรม/ชุมชนแออัด ในจังหวัดพิษณุโลก แต่ละปี ที่ทำการปกครองจังหวัดพิษณุโลก tourism ชุมชนแออัด พื้นที่ แหล่งเสื่อมโทรม XLSX CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y6_01_01_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:b833ba81-126a-48df-a61f-a80b3bfbcfb6",
-      "external_id": "b833ba81-126a-48df-a61f-a80b3bfbcfb6",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนพื้นที่เพาะปลูกที่นำนวัตกรรมมาใช้เพื่อเพิ่มผลผลิต",
-      "description": "จำนวนพื้นที่เพาะปลูกที่นำนวัตกรรมมาใช้เพื่อเพิ่มผลผลิต จำแนกตามประเภทของพืช",
-      "organization": "สำนักงานเกษตรจังหวัดพิษณุโลก",
-      "category": "agriculture",
-      "tags": [
-        "นวัตกรรม",
-        "พื้นที่"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/dft",
-      "source_created_at": "2025-02-25T08:27:00.866Z",
-      "source_modified_at": "2026-12-28T08:54:31.309Z",
-      "content_hash": "207bc2650e2d700660740048f41f4eea94981fa57ef1e7c9d86f0420b781aef0",
-      "search_text": "จำนวนพื้นที่เพาะปลูกที่นำนวัตกรรมมาใช้เพื่อเพิ่มผลผลิต จำนวนพื้นที่เพาะปลูกที่นำนวัตกรรมมาใช้เพื่อเพิ่มผลผลิต จำแนกตามประเภทของพืช สำนักงานเกษตรจังหวัดพิษณุโลก agriculture นวัตกรรม พื้นที่ CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "dft",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:ee6a45f6-1d7a-4a23-9d52-06906ae4df65",
-      "external_id": "ee6a45f6-1d7a-4a23-9d52-06906ae4df65",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "ผู้หญิงที่ตั้งครรภ์ที่มีอายุไม่เกิน 18 ปี",
-      "description": "จำนวนผู้หญิงที่ตั้งครรภ์ที่มีอายุไม่เกิน 18 ปี ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี",
-      "organization": "สำนักงานสาธารณสุขจังหวัดพิษณุโลก",
-      "category": "tourism",
-      "tags": [
-        "ตั้งครรภ์",
-        "ผู้หญิง"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_02_01_03",
-      "source_created_at": "2023-10-16T03:31:16.566Z",
-      "source_modified_at": "2026-12-28T08:19:39.216Z",
-      "content_hash": "f51092b35fc531c8b41f19f75978d792c3c9d079dd12ceabcacc74e9c1b2107b",
-      "search_text": "ผู้หญิงที่ตั้งครรภ์ที่มีอายุไม่เกิน 18 ปี จำนวนผู้หญิงที่ตั้งครรภ์ที่มีอายุไม่เกิน 18 ปี ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี สำนักงานสาธารณสุขจังหวัดพิษณุโลก tourism ตั้งครรภ์ ผู้หญิง XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_02_01_03",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:4f65fbef-cac6-4500-a323-459549297c63",
-      "external_id": "4f65fbef-cac6-4500-a323-459549297c63",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้สูงอายุพิการที่ขาดแคลนกายอุปกรณ์",
-      "description": "จำนวนผู้สูงอายุพิการที่ขาดแคลนกายอุปกรณ์ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี",
-      "organization": "สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดพิษณุโลก",
-      "category": "health",
-      "tags": [
-        "ขาดแคลน",
-        "ผู้สูงอายุ",
-        "พิการ",
-        "อุปกรณ์"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_04_04_07",
-      "source_created_at": "2023-10-12T07:48:29.498Z",
-      "source_modified_at": "2026-12-28T08:17:29.999Z",
-      "content_hash": "b022d25fab86438168a7fc27db22b59d357f6216698902fcc8c9ca9e0dec8daa",
-      "search_text": "จำนวนผู้สูงอายุพิการที่ขาดแคลนกายอุปกรณ์ จำนวนผู้สูงอายุพิการที่ขาดแคลนกายอุปกรณ์ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดพิษณุโลก health ขาดแคลน ผู้สูงอายุ พิการ อุปกรณ์ XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_04_04_07",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:27cb2f1e-9dce-44f5-b348-6f308b09ca18",
-      "external_id": "27cb2f1e-9dce-44f5-b348-6f308b09ca18",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้สูงอายุที่เป็นผู้ป่วยเรื้อรัง ติดเตียง/ติดบ้าน",
-      "description": "จำนวนผู้สูงอายุที่เป็นผู้ป่วยเรื้อรัง ติดเตียง/ติดบ้าน ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี",
-      "organization": "สำนักงานสาธารณสุขจังหวัดพิษณุโลก",
-      "category": "health",
-      "tags": [
-        "ติดบ้าน",
-        "ติดเตียง",
-        "ผู้ป่วยเรื้อรัง",
-        "ผู้สูงอายุ"
-      ],
-      "formats": [
-        "CSV",
-        "XLS"
-      ],
-      "license": "Creative Commons Attributions",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_04_04_02",
-      "source_created_at": "2023-10-12T04:26:43.529Z",
-      "source_modified_at": "2026-12-28T07:52:08.562Z",
-      "content_hash": "aba6319cd9265a25795b3d1aad80255bf847a89b37f70c31081f335160ad5aab",
-      "search_text": "จำนวนผู้สูงอายุที่เป็นผู้ป่วยเรื้อรัง ติดเตียง/ติดบ้าน จำนวนผู้สูงอายุที่เป็นผู้ป่วยเรื้อรัง ติดเตียง/ติดบ้าน ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี สำนักงานสาธารณสุขจังหวัดพิษณุโลก health ติดบ้าน ติดเตียง ผู้ป่วยเรื้อรัง ผู้สูงอายุ CSV XLS พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_04_04_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:f720c327-27db-4817-9b6d-3145e7273eb9",
-      "external_id": "f720c327-27db-4817-9b6d-3145e7273eb9",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้สูงอายุช่วยเหลือตัวเองไม่ได้ ไม่มีคนดูแล ไม่มีรายได้ และสมควรได้รับความช่วยเหลือ",
-      "description": "จำนวนผู้สูงอายุช่วยเหลือตัวเองไม่ได้ ไม่มีคนดูแล ไม่มีรายได้ และสมควรได้รับความช่วยเหลือ ในแต่ละปี ตั้งแต่ปี พ.ศ. 2564 - 2566",
-      "organization": "สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดพิษณุโลก",
-      "category": "health",
-      "tags": [
-        "ช่วยเหลือตัวเองไม่ได้",
-        "ผู้สูงอายุ",
-        "สมควรได้รับความช่วยเหลือ",
-        "ไม่มีคนดูแล",
-        "ไม่มีรายได้"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_04_04_06",
-      "source_created_at": "2023-10-12T07:44:22.922Z",
-      "source_modified_at": "2026-12-28T07:50:08.873Z",
-      "content_hash": "c50e8a29362952b24cd8b6177b66024ae1649a7a2312a95b36ecfcaab7bd864b",
-      "search_text": "จำนวนผู้สูงอายุช่วยเหลือตัวเองไม่ได้ ไม่มีคนดูแล ไม่มีรายได้ และสมควรได้รับความช่วยเหลือ จำนวนผู้สูงอายุช่วยเหลือตัวเองไม่ได้ ไม่มีคนดูแล ไม่มีรายได้ และสมควรได้รับความช่วยเหลือ ในแต่ละปี ตั้งแต่ปี พ.ศ. 2564 - 2566 สำนักงานพัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดพิษณุโลก health ช่วยเหลือตัวเองไม่ได้ ผู้สูงอายุ สมควรได้รับความช่วยเหลือ ไม่มีคนดูแล ไม่มีรายได้ XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_04_04_06",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:a88d2417-83c8-451d-b02e-a75c10fd3bf5",
-      "external_id": "a88d2417-83c8-451d-b02e-a75c10fd3bf5",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้ลงทะเบียนสมัครงาน",
-      "description": "จำนวนผู้ลงทะเบียนสมัครงานจังหวัดพิษณุโลก ข้อมูลล่าสุด ณ มิถุนายน 2569",
-      "organization": "สำนักงานจัดหางานจังหวัดพิษณุโลก",
-      "category": "tourism",
-      "tags": [
-        "จำนวนผู้สมัครงาน",
-        "ต้องการทำงาน",
-        "ผู้ว่างงาน",
-        "ผู้สมัครงาน"
-      ],
-      "formats": [
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y1_03_05_09",
-      "source_created_at": "2024-02-20T03:51:38.380Z",
-      "source_modified_at": "2026-12-28T07:48:38.848Z",
-      "content_hash": "cee027364197cdbf823255484258b3cd8018849c800a38457ed65b600448dc2e",
-      "search_text": "จำนวนผู้ลงทะเบียนสมัครงาน จำนวนผู้ลงทะเบียนสมัครงานจังหวัดพิษณุโลก ข้อมูลล่าสุด ณ มิถุนายน 2569 สำนักงานจัดหางานจังหวัดพิษณุโลก tourism จำนวนผู้สมัครงาน ต้องการทำงาน ผู้ว่างงาน ผู้สมัครงาน XLSX พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y1_03_05_09",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:c3d97cd5-b96b-4004-b2ed-7418d9be9a42",
-      "external_id": "c3d97cd5-b96b-4004-b2ed-7418d9be9a42",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "ข้อมูลผู้ผลิต ผู้ประกอบการ OTOP ที่ลงทะเบียน",
-      "description": "ข้อมูลผู้ผลิต/ผู้ประกอบการ OTOP ในจังหวัดพิษณุโลก ในแต่ละตำบล",
-      "organization": "สำนักงานพัฒนาชุมชนจังหวัดพิษณุโลก",
-      "category": "tourism",
-      "tags": [
-        "OTOP",
-        "otop",
-        "ผู้ประกอบการ",
-        "ผู้ผลิต"
-      ],
-      "formats": [
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y1_04_01_031",
-      "source_created_at": "2024-02-21T03:56:40.561Z",
-      "source_modified_at": "2026-12-28T07:47:31.597Z",
-      "content_hash": "98287585411796a0cd4337ac1548856913085b692b712f8e489031ab41ec9264",
-      "search_text": "ข้อมูลผู้ผลิต ผู้ประกอบการ OTOP ที่ลงทะเบียน ข้อมูลผู้ผลิต/ผู้ประกอบการ OTOP ในจังหวัดพิษณุโลก ในแต่ละตำบล สำนักงานพัฒนาชุมชนจังหวัดพิษณุโลก tourism OTOP otop ผู้ประกอบการ ผู้ผลิต XLSX พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y1_04_01_031",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:26930ebc-884b-4756-a6c5-d9d7f592f4f5",
-      "external_id": "26930ebc-884b-4756-a6c5-d9d7f592f4f5",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้ป่วยโรคความดันโลหิตสูงทั้งสิ้น",
-      "description": "จำนวนผู้ป่วยโรคความดันโลหิตสูงทั้งสิ้น ข้อมูลล่าสุด ณ วันที่ 4 ธันวาคม 2569 อ้างอิง : https://hdc.moph.go.th/plk/public/standard-report-detail/6b9af46d0cc1830d3bd34589c1081c68?subcatalogId=6a1fdf282fd28180eed7d1cfe0155e11",
-      "organization": "สำนักงานสาธารณสุขจังหวัดพิษณุโลก",
-      "category": "health",
-      "tags": [
-        "ความดันโลหิตสูง",
-        "จำนวนผู้ป่วย",
-        "ผู้ป่วยโรคความดันโลหิต",
-        "โรคความดันโลหิตสูง"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_04_02_03",
-      "source_created_at": "2023-10-12T08:56:09.719Z",
-      "source_modified_at": "2026-12-28T07:44:42.945Z",
-      "content_hash": "c24f2af6dd0eb180d0af9289278e5b7b6a16e9e1408a027eb1e8aeed586abe34",
-      "search_text": "จำนวนผู้ป่วยโรคความดันโลหิตสูงทั้งสิ้น จำนวนผู้ป่วยโรคความดันโลหิตสูงทั้งสิ้น ข้อมูลล่าสุด ณ วันที่ 4 ธันวาคม 2569 อ้างอิง : https://hdc.moph.go.th/plk/public/standard-report-detail/6b9af46d0cc1830d3bd34589c1081c68?subcatalogId=6a1fdf282fd28180eed7d1cfe0155e11 สำนักงานสาธารณสุขจังหวัดพิษณุโลก health ความดันโลหิตสูง จำนวนผู้ป่วย ผู้ป่วยโรคความดันโลหิต โรคความดันโลหิตสูง XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_04_02_03",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:aa59bfaf-9431-4da8-91c7-d6d36b8ba4a8",
-      "external_id": "aa59bfaf-9431-4da8-91c7-d6d36b8ba4a8",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้ป่วยโรคโควิด-19",
-      "description": "จำนวนผู้ป่วยโรคโควิด-19 ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี",
-      "organization": "สำนักงานสาธารณสุขจังหวัดพิษณุโลก",
-      "category": "health",
-      "tags": [
-        "V(130201) ชุมชนสุขภาพดี",
-        "V(130501) โรคอุบัติใหม่และโรคอุบัติซ้ำ",
-        "การส่งเสริมสุขภาพ",
-        "เปลี่ยนแปลงภูมิอากาศ"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/covid-19",
-      "source_created_at": "2024-02-27T08:28:55.115Z",
-      "source_modified_at": "2026-12-28T07:37:44.461Z",
-      "content_hash": "b038551b18a818761012c4bb119130f0d89b25ae92162d0ea8546c854ebd29c4",
-      "search_text": "จำนวนผู้ป่วยโรคโควิด-19 จำนวนผู้ป่วยโรคโควิด-19 ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี สำนักงานสาธารณสุขจังหวัดพิษณุโลก health V(130201) ชุมชนสุขภาพดี V(130501) โรคอุบัติใหม่และโรคอุบัติซ้ำ การส่งเสริมสุขภาพ เปลี่ยนแปลงภูมิอากาศ CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "covid-19",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:17205cd6-0b87-4b10-bc7a-97829d17c05a",
-      "external_id": "17205cd6-0b87-4b10-bc7a-97829d17c05a",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้ป่วยโรคเบาหวานทั้งสิ้น",
-      "description": "จำนวนผู้ป่วยโรคเบาหวานทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี ข้อมูลล่าสุด ณ วันที่ 4 ธันวาคม 2569 อ้างอิง : https://hdc.moph.go.th/plk/public/standard-report-detail/cefa42b9223ec4d1969c5ce18d762bdd?subcatalogId=6a1fdf282fd28180eed7d1cfe0155e11",
-      "organization": "สำนักงานสาธารณสุขจังหวัดพิษณุโลก",
-      "category": "health",
-      "tags": [
-        "จำนวนผู้ป่วยโรคเบาหวาน",
-        "ผู้ป่วย",
-        "ผู้ป่วยโรคเบาหวาน",
-        "เบาหวาน",
-        "โรคเบาหวาน"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_04_02_02",
-      "source_created_at": "2023-10-12T08:53:56.034Z",
-      "source_modified_at": "2026-12-28T07:30:06.318Z",
-      "content_hash": "682d230f015ebb61e63e2d167c8e0fb21236df2724a90f0f05c623e06dc740dd",
-      "search_text": "จำนวนผู้ป่วยโรคเบาหวานทั้งสิ้น จำนวนผู้ป่วยโรคเบาหวานทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี ข้อมูลล่าสุด ณ วันที่ 4 ธันวาคม 2569 อ้างอิง : https://hdc.moph.go.th/plk/public/standard-report-detail/cefa42b9223ec4d1969c5ce18d762bdd?subcatalogId=6a1fdf282fd28180eed7d1cfe0155e11 สำนักงานสาธารณสุขจังหวัดพิษณุโลก health จำนวนผู้ป่วยโรคเบาหวาน ผู้ป่วย ผู้ป่วยโรคเบาหวาน เบาหวาน โรคเบาหวาน XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_04_02_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:dec9c47f-c2be-4bff-8636-ad2029b7f4b0",
-      "external_id": "dec9c47f-c2be-4bff-8636-ad2029b7f4b0",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้ประกันตนตามมาตรา 33 มาตรา 39 และมาตรา 40",
-      "description": "จำนวนผู้ประกันตนตามมาตรา 33 มาตรา 39 และมาตรา 40 ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี",
-      "organization": "สำนักงานประกันสังคมจังหวัดพิษณุโลก",
-      "category": "tourism",
-      "tags": [
-        "ผู้ประกันตน",
-        "มาตรา 33",
-        "มาตรา 39",
-        "มาตรา 40"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_05_02_04",
-      "source_created_at": "2023-10-12T06:07:21.468Z",
-      "source_modified_at": "2026-12-28T07:27:08.988Z",
-      "content_hash": "073ef3411fb6209dc314d13534916a3bc33a66b91a61633d4227591bfb99cf78",
-      "search_text": "จำนวนผู้ประกันตนตามมาตรา 33 มาตรา 39 และมาตรา 40 จำนวนผู้ประกันตนตามมาตรา 33 มาตรา 39 และมาตรา 40 ทั้งหมดของจังหวัดพิษณุโลก ในแต่ละปี สำนักงานประกันสังคมจังหวัดพิษณุโลก tourism ผู้ประกันตน มาตรา 33 มาตรา 39 มาตรา 40 XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_05_02_04",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:1b3f9758-10fa-4d15-b9d3-03833f4ecd7f",
-      "external_id": "1b3f9758-10fa-4d15-b9d3-03833f4ecd7f",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้ประกอบการ SMEs",
-      "description": "ข้อมูล SME ของจังหวัดพิษณุโลก จำแนกตามประเภทและขนาด ปี 2566 - 2568",
-      "organization": "สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม จังหวัดพิษณุโลก",
-      "category": "tourism",
-      "tags": [
-        "SME",
-        "ผู้ประกอบการ"
-      ],
-      "formats": [
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y1_03_03_01_1",
-      "source_created_at": "2024-02-21T03:58:43.730Z",
-      "source_modified_at": "2026-12-28T07:23:15.789Z",
-      "content_hash": "09a3d8f1f4e8febfa5d8b4a317bfad77b83eaf4d47bf6fed40527ee0737d9b7e",
-      "search_text": "จำนวนผู้ประกอบการ SMEs ข้อมูล SME ของจังหวัดพิษณุโลก จำแนกตามประเภทและขนาด ปี 2566 - 2568 สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม จังหวัดพิษณุโลก tourism SME ผู้ประกอบการ XLSX พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y1_03_03_01_1",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:9037842d-87c2-4c34-8a2f-9fe2e3001054",
-      "external_id": "9037842d-87c2-4c34-8a2f-9fe2e3001054",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "ผู้ขอจดทะเบียนเป็นผู้ค้าข้าว",
-      "description": "ข้อมูลผู้ขอจดทะเบียนเป็นผู้ค้าข้าวของจังหวัดพิษณุโลก",
-      "organization": "สำนักงานพาณิชย์จังหวัดพิษณุโลก",
-      "category": "agriculture",
-      "tags": [
-        "ผู้ประกอบการค้าข้าว"
-      ],
-      "formats": [
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y3_05_01_011",
-      "source_created_at": "2024-02-21T08:59:47.613Z",
-      "source_modified_at": "2026-12-28T07:17:58.963Z",
-      "content_hash": "d3aeff4486f437710a94b54b0cc33b79ce4b0a950aecb861d55b318423a8bfde",
-      "search_text": "ผู้ขอจดทะเบียนเป็นผู้ค้าข้าว ข้อมูลผู้ขอจดทะเบียนเป็นผู้ค้าข้าวของจังหวัดพิษณุโลก สำนักงานพาณิชย์จังหวัดพิษณุโลก agriculture ผู้ประกอบการค้าข้าว CSV XLSX พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y3_05_01_011",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
-    },
-    {
-      "id": "phitsanulok:ckan:1ea52809-bce0-425b-85c3-ede8b8eacf2d",
-      "external_id": "1ea52809-bce0-425b-85c3-ede8b8eacf2d",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_gdcatalog",
-      "title": "จำนวนผู้เสียชีวิตจากอุบัติเหตุ",
-      "description": "จำนวนผู้เสียชีวิตจากอุบัติเหตุทั้งหมดในจังหวัดพิษณุโลก รายปี",
-      "organization": "ตำรวจภูธรจังหวัด",
-      "category": "tourism",
-      "tags": [
-        "จำนวน",
-        "ผู้เสียชีวิต",
-        "ผู้เสียชีวิตจากอุบัติเหตุ",
-        "อุบัติเหตุ"
-      ],
-      "formats": [
-        "XLS",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phitsanulok.gdcatalog.go.th/dataset/y4_02_01_05",
-      "source_created_at": "2023-10-12T04:04:08.282Z",
-      "source_modified_at": "2026-12-28T05:26:17.217Z",
-      "content_hash": "8728614e72a449a1753e094c947ebafb9e911df8c98b8eaac5a2834606e2b259",
-      "search_text": "จำนวนผู้เสียชีวิตจากอุบัติเหตุ จำนวนผู้เสียชีวิตจากอุบัติเหตุทั้งหมดในจังหวัดพิษณุโลก รายปี ตำรวจภูธรจังหวัด tourism จำนวน ผู้เสียชีวิต ผู้เสียชีวิตจากอุบัติเหตุ อุบัติเหตุ XLS CSV พิษณุโลก",
-      "raw_metadata": {
-        "ckan_name": "y4_02_01_05",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:54:31.275Z",
-      "updated_at": "2026-12-28T15:54:31.275Z"
+      "fetched_at": "2026-12-29T01:38:13.612Z",
+      "updated_at": "2026-12-29T01:38:13.612Z"
     }
   ],
   "env_readings": [
@@ -910,22 +936,22 @@
       "district": "ต.ในเมือง อ.เมือง",
       "latitude": 16.820833,
       "longitude": 100.258056,
-      "primary_value": 42,
+      "primary_value": 55,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 42,
-        "pm10": 65,
-        "aqi": 113,
+        "pm25": 55,
+        "pm10": 81,
+        "aqi": 147,
         "o3": null,
-        "co": 2.1,
-        "no2": 74,
+        "co": 1.8,
+        "no2": 47,
         "so2": null,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ในเมือง อ.เมือง, พิษณุโลก"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:air_quality:open_meteo:phitsanulok_center",
@@ -937,19 +963,19 @@
       "district": "อ.เมืองพิษณุโลก",
       "latitude": 16.800003,
       "longitude": 100.30002,
-      "primary_value": 43,
+      "primary_value": 31.2,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 43,
-        "pm10": 43.2,
-        "us_aqi": 67,
-        "ozone": 74,
-        "no2": 44.7,
+        "pm25": 31.2,
+        "pm10": 31.3,
+        "us_aqi": 85,
+        "ozone": 47,
+        "no2": 26.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:1161345",
@@ -975,8 +1001,8 @@
         "tambon": "ท่านางงาม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:665",
@@ -994,7 +1020,7 @@
       "metrics": {
         "waterlevel_msl": 38.57,
         "waterlevel_m": null,
-        "storage_percent": 75.93,
+        "storage_percent": 75.91,
         "situation_level": 4,
         "river": "แม่น้ำยม",
         "diff_wl_bank": 1.97,
@@ -1002,8 +1028,8 @@
         "tambon": "ชุมแสงสงคราม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:2941",
@@ -1015,22 +1041,22 @@
       "district": "อ.บางระกำ",
       "latitude": 16.75792,
       "longitude": 100.11558,
-      "primary_value": 36.74,
+      "primary_value": 36.82,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 36.74,
+        "waterlevel_msl": 36.82,
         "waterlevel_m": null,
-        "storage_percent": 73.49,
+        "storage_percent": 74.46,
         "situation_level": 4,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 2.19,
+        "diff_wl_bank": 2.11,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางระกำ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:504897",
@@ -1042,22 +1068,22 @@
       "district": "อ.บางระกำ",
       "latitude": 16.76212,
       "longitude": 100.1212,
-      "primary_value": 36.72,
+      "primary_value": 36.81,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 36.72,
+        "waterlevel_msl": 36.81,
         "waterlevel_m": null,
-        "storage_percent": 71.71,
+        "storage_percent": 72.87,
         "situation_level": 4,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 2.19,
+        "diff_wl_bank": 2.1,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางระกำ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:667",
@@ -1069,22 +1095,22 @@
       "district": "อ.บางกระทุ่ม",
       "latitude": 16.58046,
       "longitude": 100.23858,
-      "primary_value": 31.8,
+      "primary_value": 31.82,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 31.8,
+        "waterlevel_msl": 31.82,
         "waterlevel_m": null,
-        "storage_percent": 24.84,
+        "storage_percent": 25.02,
         "situation_level": 2,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 8.05,
+        "diff_wl_bank": 8.04,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โคกสลุด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:661",
@@ -1096,22 +1122,22 @@
       "district": "อ.นครไทย",
       "latitude": 17.10701,
       "longitude": 100.84587,
-      "primary_value": 198,
+      "primary_value": 198.01,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 198,
+        "waterlevel_msl": 198.01,
         "waterlevel_m": null,
-        "storage_percent": 22.5,
+        "storage_percent": 22.74,
         "situation_level": 2,
         "river": "น้ำแควน้อย",
-        "diff_wl_bank": 4.19,
+        "diff_wl_bank": 4.18,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นครไทย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:3295",
@@ -1123,22 +1149,22 @@
       "district": "อ.วังทอง",
       "latitude": 16.84712,
       "longitude": 100.5121,
-      "primary_value": 43.35,
+      "primary_value": 43.33,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 43.35,
+        "waterlevel_msl": 43.33,
         "waterlevel_m": null,
-        "storage_percent": 22.01,
+        "storage_percent": 21.83,
         "situation_level": 2,
         "river": "น้ำเข็ก",
-        "diff_wl_bank": 8.86,
+        "diff_wl_bank": 8.88,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังนกแอ่น",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:675",
@@ -1156,7 +1182,7 @@
       "metrics": {
         "waterlevel_msl": 40.65,
         "waterlevel_m": null,
-        "storage_percent": 21.02,
+        "storage_percent": 21.01,
         "situation_level": 2,
         "river": "แม่น้ำวังทอง",
         "diff_wl_bank": 8.59,
@@ -1164,8 +1190,8 @@
         "tambon": "วังทอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:632505",
@@ -1191,8 +1217,8 @@
         "tambon": "สวนเมี่ยง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:664",
@@ -1204,22 +1230,22 @@
       "district": "อ.บางระกำ",
       "latitude": 16.70818,
       "longitude": 100.17179,
-      "primary_value": 31.66,
+      "primary_value": 31.73,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 31.66,
+        "waterlevel_msl": 31.73,
         "waterlevel_m": null,
-        "storage_percent": 19.16,
+        "storage_percent": 19.73,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 9.54,
+        "diff_wl_bank": 9.47,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางระกำ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:1161348",
@@ -1231,22 +1257,22 @@
       "district": "อ.บางระกำ",
       "latitude": 16.65577,
       "longitude": 100.19103,
-      "primary_value": 36.84,
+      "primary_value": 36.91,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 36.84,
+        "waterlevel_msl": 36.91,
         "waterlevel_m": null,
-        "storage_percent": 64.66,
+        "storage_percent": 65.08,
         "situation_level": 3,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 5.88,
+        "diff_wl_bank": 5.81,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังอิทก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:668",
@@ -1258,22 +1284,22 @@
       "district": "อ.บางกระทุ่ม",
       "latitude": 16.60887,
       "longitude": 100.36977,
-      "primary_value": 34.06,
+      "primary_value": 34.05,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 34.06,
+        "waterlevel_msl": 34.05,
         "waterlevel_m": null,
-        "storage_percent": 56.22,
+        "storage_percent": 56.13,
         "situation_level": 3,
         "river": "คลองโกรงเกรง",
-        "diff_wl_bank": 4.13,
+        "diff_wl_bank": 4.14,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นครป่าหมาก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:671",
@@ -1285,13 +1311,13 @@
       "district": "อ.พรหมพิราม",
       "latitude": 16.95387,
       "longitude": 100.12127,
-      "primary_value": 40.72,
+      "primary_value": 40.71,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 40.72,
+        "waterlevel_msl": 40.71,
         "waterlevel_m": null,
-        "storage_percent": 53.3,
+        "storage_percent": 53.2,
         "situation_level": 3,
         "river": "คลองเมม",
         "diff_wl_bank": 3.7,
@@ -1299,8 +1325,8 @@
         "tambon": "ท่าช้าง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:3003",
@@ -1326,8 +1352,8 @@
         "tambon": "นครไทย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T17:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:740723",
@@ -1353,8 +1379,8 @@
         "tambon": "ท่าตาล",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:10:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:1121243",
@@ -1366,22 +1392,22 @@
       "district": "อ.ชาติตระการ",
       "latitude": 17.253153,
       "longitude": 100.62827,
-      "primary_value": 185.71,
+      "primary_value": 185.72,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 185.71,
+        "waterlevel_msl": 185.72,
         "waterlevel_m": null,
-        "storage_percent": 45.59,
+        "storage_percent": 45.79,
         "situation_level": 3,
         "river": "น้ำภาค",
-        "diff_wl_bank": 2.74,
+        "diff_wl_bank": 2.73,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าสะแก",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:2993",
@@ -1393,22 +1419,22 @@
       "district": "อ.พรหมพิราม",
       "latitude": 17.03078,
       "longitude": 100.18005,
-      "primary_value": 40.46,
+      "primary_value": 40.31,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 40.46,
+        "waterlevel_msl": 40.31,
         "waterlevel_m": null,
-        "storage_percent": 45.2,
+        "storage_percent": 44.15,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 7.77,
+        "diff_wl_bank": 7.92,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "พรหมพิราม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:1483127",
@@ -1420,22 +1446,22 @@
       "district": "อ.นครไทย",
       "latitude": 17.185375,
       "longitude": 100.68031,
-      "primary_value": 181.23,
+      "primary_value": 181.21,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 181.23,
+        "waterlevel_msl": 181.21,
         "waterlevel_m": null,
-        "storage_percent": 43.78,
+        "storage_percent": 43.66,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 9.6,
+        "diff_wl_bank": 9.62,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หนองกะท้าว",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:527828",
@@ -1461,8 +1487,8 @@
         "tambon": "ชมพู",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:water_level:thaiwater:657",
@@ -1474,209 +1500,121 @@
       "district": "อ.เมืองพิษณุโลก",
       "latitude": 16.86469,
       "longitude": 100.24476,
-      "primary_value": 37.52,
+      "primary_value": 37.58,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 37.52,
+        "waterlevel_msl": 37.58,
         "waterlevel_m": null,
-        "storage_percent": 38.86,
+        "storage_percent": 39.31,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 7.8,
+        "diff_wl_bank": 7.75,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปากโทก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:1121247",
+      "id": "phitsanulok:rainfall:thaiwater:1483127",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "MOU394",
-      "station_name": "ที่ทำการอุทยานแห่งชาติภูสอยดาว",
-      "district": "อ.ชาติตระการ",
-      "latitude": 17.6966,
-      "longitude": 100.947,
+      "station_id": "MOU384",
+      "station_name": "สะพานพระร่วงข้ามน้ำแควน้อย",
+      "district": "อ.นครไทย",
+      "latitude": 17.185375,
+      "longitude": 100.68031,
       "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
         "rain_1h": 0,
-        "tambon": "บ่อภาค",
+        "tambon": "หนองกะท้าว",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:1722",
+      "id": "phitsanulok:rainfall:thaiwater:656",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1036",
-      "station_name": "บ้านน้ำตอน",
-      "district": "อ.นครไทย",
-      "latitude": 17.242213,
-      "longitude": 100.873726,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "นาบัว",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:1723",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0104",
-      "station_name": "บ้านน้ำกุ่ม",
-      "district": "อ.นครไทย",
-      "latitude": 17.347783,
-      "longitude": 100.858115,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "น้ำกุ่ม",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:1724",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0562",
-      "station_name": "บ้านโป่งสอ",
-      "district": "อ.นครไทย",
-      "latitude": 17.397498,
-      "longitude": 100.883799,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "น้ำกุ่ม",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:1725",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0563",
-      "station_name": "บ้านป่ารวก",
-      "district": "อ.นครไทย",
-      "latitude": 17.1799,
-      "longitude": 101.009,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "บ่อโพธิ์",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:1727",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0331",
-      "station_name": "บ้านชมภูเหนือ",
-      "district": "อ.เนินมะปราง",
-      "latitude": 16.696366,
-      "longitude": 100.656815,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ชมพู",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:1728",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0899",
-      "station_name": "บ้านทุ่งนาดี",
-      "district": "อ.เนินมะปราง",
-      "latitude": 16.461441,
-      "longitude": 100.732394,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังยาง",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:3666",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "48378",
-      "station_name": "พิษณุโลก",
+      "station_id": "WCTK",
+      "station_name": "โครงการชลประทานพิษณุโลก",
       "district": "อ.เมืองพิษณุโลก",
-      "latitude": 16.79481,
-      "longitude": 100.2793,
+      "latitude": 16.81502,
+      "longitude": 100.25992,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
-        "tambon": "อรัญญิก",
-        "agency": "อต."
+        "rain_1h": 0,
+        "tambon": "ในเมือง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T12:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:500125",
+      "id": "phitsanulok:rainfall:thaiwater:657",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1125",
-      "station_name": "บ้านน้ำพาย",
+      "station_id": "NAN012",
+      "station_name": "เมืองพิษณุโลก",
+      "district": "อ.เมืองพิษณุโลก",
+      "latitude": 16.86469,
+      "longitude": 100.24476,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ปากโทก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:658",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "DIV004",
+      "station_name": "คลองผันน้ำยม-น่าน4",
+      "district": "อ.เมืองพิษณุโลก",
+      "latitude": 16.67167,
+      "longitude": 100.24581,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "งิ้วงาม",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:661",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "KWN001",
+      "station_name": "นครไทย",
       "district": "อ.นครไทย",
-      "latitude": 17.125555,
-      "longitude": 100.862292,
+      "latitude": 17.10701,
+      "longitude": 100.84587,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
@@ -1684,65 +1622,197 @@
         "rain_24h": 0,
         "rain_1h": 0,
         "tambon": "นครไทย",
-        "agency": "ทน."
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:500152",
+      "id": "phitsanulok:rainfall:thaiwater:664",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1549",
-      "station_name": "บ้านปากรอง",
-      "district": "อ.ชาติตระการ",
-      "latitude": 17.302652,
-      "longitude": 100.671239,
+      "station_id": "YOM008",
+      "station_name": "บางระกำ",
+      "district": "อ.บางระกำ",
+      "latitude": 16.70818,
+      "longitude": 100.17179,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ชาติตระการ",
-        "agency": "ทน."
+        "tambon": "บางระกำ",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:501113",
+      "id": "phitsanulok:rainfall:thaiwater:665",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1072",
-      "station_name": "บ้านแก่งลาด",
-      "district": "อ.นครไทย",
-      "latitude": 16.959094,
-      "longitude": 100.928315,
+      "station_id": "VLGE13",
+      "station_name": "ชุมแสงสงคราม",
+      "district": "อ.บางระกำ",
+      "latitude": 16.8586,
+      "longitude": 100.05965,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ห้วยเฮี้ย",
-        "agency": "ทน."
+        "tambon": "ชุมแสงสงคราม",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:501119",
+      "id": "phitsanulok:rainfall:thaiwater:667",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1078",
-      "station_name": "บ้านหินประกาย",
+      "station_id": "NAN006",
+      "station_name": "บางกระทุ่ม",
+      "district": "อ.บางกระทุ่ม",
+      "latitude": 16.58046,
+      "longitude": 100.23858,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "โคกสลุด",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:668",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "VLGE12",
+      "station_name": "สะพานนครป่าหมากร่วมใจ",
+      "district": "อ.บางกระทุ่ม",
+      "latitude": 16.60887,
+      "longitude": 100.36977,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นครป่าหมาก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:669",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PPRM",
+      "station_name": "อบต.พรหมพิราม",
+      "district": "อ.พรหมพิราม",
+      "latitude": 17.02166,
+      "longitude": 100.19216,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "พรหมพิราม",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:671",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "DIV002",
+      "station_name": "คลองผันน้ำยม-น่าน2",
+      "district": "อ.พรหมพิราม",
+      "latitude": 16.95387,
+      "longitude": 100.12127,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ท่าช้าง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:672",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WTBT",
+      "station_name": "อบต.วัดโบสถ์",
+      "district": "อ.วัดโบสถ์",
+      "latitude": 16.95813,
+      "longitude": 100.33734,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วัดโบสถ์",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:675",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NAN013",
+      "station_name": "วังทอง",
       "district": "อ.วังทอง",
-      "latitude": 16.928188,
-      "longitude": 100.534279,
+      "latitude": 16.8222,
+      "longitude": 100.43159,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วังทอง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phitsanulok:rainfall:thaiwater:676",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NAN005",
+      "station_name": "แม่น้ำเข็ก (ว้งทอง)",
+      "district": "อ.วังทอง",
+      "latitude": 16.85502,
+      "longitude": 100.66681,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
@@ -1750,76 +1820,32 @@
         "rain_24h": 0,
         "rain_1h": 0,
         "tambon": "วังนกแอ่น",
-        "agency": "ทน."
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phitsanulok:rainfall:thaiwater:501121",
+      "id": "phitsanulok:rainfall:thaiwater:677",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1080",
-      "station_name": "บ้านซำรู้",
-      "district": "อ.นครไทย",
-      "latitude": 16.939047,
-      "longitude": 100.816776,
+      "station_id": "NMPR",
+      "station_name": "ทต.เนินมะปราง",
+      "district": "อ.เนินมะปราง",
+      "latitude": 16.57068,
+      "longitude": 100.6494,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ห้วยเฮี้ย",
-        "agency": "ทน."
+        "tambon": "เนินมะปราง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:501122",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1081",
-      "station_name": "บ้านห้วยกอก",
-      "district": "อ.นครไทย",
-      "latitude": 16.911726,
-      "longitude": 100.870513,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ห้วยเฮี้ย",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:rainfall:thaiwater:501126",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1085",
-      "station_name": "บ้านนาล้อม",
-      "district": "อ.ชาติตระการ",
-      "latitude": 17.282266,
-      "longitude": 100.535536,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ป่าแดง",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:dam_storage:thaiwater:36",
@@ -1846,33 +1872,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phitsanulok:weather:tmd:48378",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48378",
-      "station_name": "สถานีอุตุนิยมวิทยา พิษณุโลก",
-      "district": "สถานีพิษณุโลก",
-      "latitude": 16.79481,
-      "longitude": 100.2793,
-      "primary_value": 16.5,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 16.5,
-        "max_temp_c": 29.8,
-        "min_temp_c": 16.5,
-        "relative_humidity_pct": 83,
-        "pressure_hpa": 1018.91,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phitsanulok:hotspot:firms_viirs:phitsanulok",
@@ -1984,7 +1984,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -2002,7 +2002,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_62d127ae1c0469505131f755",
@@ -2018,7 +2018,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_bbbb29e220a0b342105fb766",
@@ -2034,7 +2034,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_e0d83a618f4cb221892a3eff",
@@ -2050,7 +2050,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_e01b54dcc5fe9712aee3c530",
@@ -2066,7 +2066,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_3b293a4ff22edabd8cbba82d",
@@ -2082,7 +2082,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_ad31398db8f250b9d999a0ad",
@@ -2098,23 +2098,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
-    },
-    {
-      "id": "phitsanulok_news_03819d511da40204a7ea44c8",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_news_rss",
-      "title": "พิษณุโลก - อบจ.เปิดมหกรรมการแข่งขันกีฬาจังหวัดพิษณุโลก \"อบจ.พิษณุโลกเกมส์\" รอบชิงชนะเลิศระดับจังหวัดพิษณุโลก - topnews.co.th",
-      "summary": "พิษณุโลก - อบจ.เปิดมหกรรมการแข่งขันกีฬาจังหวัดพิษณุโลก \"อบจ.พิษณุโลกเกมส์\" รอบชิงชนะเลิศระดับจังหวัดพิษณุโลก topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CaFdCeXBtTm5lNjBvYkhqWDNmMS1Qc1BJSTAwblNLWG9kRzZaMWloLTQ0ZGdkcmswamFvV3gwVjJzVUlKUGVnWXRUWHFfbm8?oc=5",
-      "agency": "topnews.co.th",
-      "published_at": "2026-12-23T13:28:33.000Z",
-      "tags": [
-        "พิษณุโลก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_6d2174f982d8e39ceec13990",
@@ -2130,7 +2114,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
+    },
+    {
+      "id": "phitsanulok_news_03819d511da40204a7ea44c8",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_news_rss",
+      "title": "พิษณุโลก - อบจ.เปิดมหกรรมการแข่งขันกีฬาจังหวัดพิษณุโลก \"อบจ.พิษณุโลกเกมส์\" รอบชิงชนะเลิศระดับจังหวัดพิษณุโลก - www.topnews.co.th",
+      "summary": "พิษณุโลก - อบจ.เปิดมหกรรมการแข่งขันกีฬาจังหวัดพิษณุโลก \"อบจ.พิษณุโลกเกมส์\" รอบชิงชนะเลิศระดับจังหวัดพิษณุโลก www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CaFdCeXBtTm5lNjBvYkhqWDNmMS1Qc1BJSTAwblNLWG9kRzZaMWloLTQ0ZGdkcmswamFvV3gwVjJzVUlKUGVnWXRUWHFfbm8?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-23T13:28:33.000Z",
+      "tags": [
+        "พิษณุโลก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_570c023fd648bf2681412d53",
@@ -2146,7 +2146,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_86185d101a23955caf1a5b50",
@@ -2162,39 +2162,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_fdbd0f60f66f79cb9cb1f470",
       "province_slug": "phitsanulok",
       "source_id": "phitsanulok_news_rss",
-      "title": "พิษณุโลก - 10 หน่วยงาน จับมือตั้งศูนย์ AFC แก้ปัญหาผลผลิตล้นตลาด เชื่อมเกษตรกรสู่ห้าง-โรงงานแปรรูป - www.topnews.co.th",
-      "summary": "พิษณุโลก - 10 หน่วยงาน จับมือตั้งศูนย์ AFC แก้ปัญหาผลผลิตล้นตลาด เชื่อมเกษตรกรสู่ห้าง-โรงงานแปรรูป www.topnews.co.th",
+      "title": "พิษณุโลก - 10 หน่วยงาน จับมือตั้งศูนย์ AFC แก้ปัญหาผลผลิตล้นตลาด เชื่อมเกษตรกรสู่ห้าง-โรงงานแปรรูป - topnews.co.th",
+      "summary": "พิษณุโลก - 10 หน่วยงาน จับมือตั้งศูนย์ AFC แก้ปัญหาผลผลิตล้นตลาด เชื่อมเกษตรกรสู่ห้าง-โรงงานแปรรูป topnews.co.th",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52WHZpVG9oMzZqZVBWMTBmTHZXU0twSnBkVHc2OW13MzA4S0J3S1hDalI0emFpYlllZldVMW5uUFdpdWVxaUNaWjNFNzFEc00?oc=5",
-      "agency": "www.topnews.co.th",
+      "agency": "topnews.co.th",
       "published_at": "2026-12-23T13:19:42.000Z",
       "tags": [
         "พิษณุโลก",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
-    },
-    {
-      "id": "phitsanulok_news_c57989258f287dd35365ac1c",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_news_rss",
-      "title": "ผู้ว่าฯนำประกอบพิธีประเพณีปักธงชัย อ.นครไทย จ.พิษณุโลก ปี 2569 - Phitsanulok Hotnews",
-      "summary": "ผู้ว่าฯนำประกอบพิธีประเพณีปักธงชัย อ.นครไทย จ.พิษณุโลก ปี 2569 Phitsanulok Hotnews",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WMm10eWlVaWNjalZHT1hLNXIwblo2U0ZYM01GdVE3eU0tLUxlX0I5MUlwTmtQNERyVV95ZzZkS1lEbjlGVl9qMF9RVkkxQTE2VzA1NzktMjV2N0Q2SmNsRHB3?oc=5",
-      "agency": "Phitsanulok Hotnews",
-      "published_at": "2026-11-24T08:00:00.000Z",
-      "tags": [
-        "พิษณุโลก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_e7dd660354c9bc8e5c3b2fde",
@@ -2210,7 +2194,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_c075bdf6eabc6c41e49f70cd",
@@ -2226,7 +2210,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
+    },
+    {
+      "id": "phitsanulok_news_052ef6b639583272a2583d0d",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_news_rss",
+      "title": "สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดพิษณุโลกและสำนักงานประชาสัมพันธ์ที่ 4ร่วมมือเสริมสร้างพลังภาคีเครือข่ายระหว่างองค์กร และเตรียมพร้อมสำหรับการเลือกตั้งสมาชิกสภาผู้แทนราษฎร และการออกเสียงประชามติ ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดพิษณุโลกและสำนักงานประชาสัมพันธ์ที่ 4ร่วมมือเสริมสร้างพลังภาคีเครือข่ายระหว่างองค์กร และเตรียมพร้อมสำหรับการเลือกตั้งสมาชิกสภาผู้แทนราษฎร และการออกเสียงประชามติ ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaUQtcEUtMUZiR0k5aWRuZ0JTOE5MbXV2d1Y1d1hxTnBQOG5iNFUzb0dGVkRGZms4VVo0RHg4NFFmZmNpX3M0RHhLUVNYT1ltb0xlUnlCZXpxRENrOVNVZThLT2FJTEdwbTVZSlBDNUM2QmlJRVQw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-02-06T08:17:53.000Z",
+      "tags": [
+        "พิษณุโลก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:50.590Z"
+    },
+    {
+      "id": "phitsanulok_news_9113d2dde4005cb0b2c12110",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_news_rss",
+      "title": "ผู้ว่าฯพิษณุโลก ปล่อยแถวคุมเข้มปีใหม่ 2570 ป้องกันอาชญากรรม-อาวุธปืน-ยาเสพติด สร้างความอุ่นใจประชาชน - topnews.co.th",
+      "summary": "ผู้ว่าฯพิษณุโลก ปล่อยแถวคุมเข้มปีใหม่ 2570 ป้องกันอาชญากรรม-อาวุธปืน-ยาเสพติด สร้างความอุ่นใจประชาชน topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WSHBTM0pnY1Z0ZzRsM1ZtSTZ0cnZUdG1PYXEtUmhkOFdlelVZemVkamRyQ0RCQlZNdEdDUEt0dU9QRDNJUEZWREJRaUw5Yzg?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-21T13:47:26.000Z",
+      "tags": [
+        "พิษณุโลก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_842ea57b80041a19320a8624",
@@ -2242,23 +2258,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
-    },
-    {
-      "id": "phitsanulok_news_9113d2dde4005cb0b2c12110",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_news_rss",
-      "title": "ผู้ว่าฯพิษณุโลก ปล่อยแถวคุมเข้มปีใหม่ 2570 ป้องกันอาชญากรรม-อาวุธปืน-ยาเสพติด สร้างความอุ่นใจประชาชน - www.topnews.co.th",
-      "summary": "ผู้ว่าฯพิษณุโลก ปล่อยแถวคุมเข้มปีใหม่ 2570 ป้องกันอาชญากรรม-อาวุธปืน-ยาเสพติด สร้างความอุ่นใจประชาชน www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WSHBTM0pnY1Z0ZzRsM1ZtSTZ0cnZUdG1PYXEtUmhkOFdlelVZemVkamRyQ0RCQlZNdEdDUEt0dU9QRDNJUEZWREJRaUw5Yzg?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-21T13:47:26.000Z",
-      "tags": [
-        "พิษณุโลก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_303088de64b331957f566a10",
@@ -2274,7 +2274,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
+    },
+    {
+      "id": "phitsanulok_news_c57989258f287dd35365ac1c",
+      "province_slug": "phitsanulok",
+      "source_id": "phitsanulok_news_rss",
+      "title": "ผู้ว่าฯนำประกอบพิธีประเพณีปักธงชัย อ.นครไทย จ.พิษณุโลก ปี 2569 - Phitsanulok Hotnews",
+      "summary": "ผู้ว่าฯนำประกอบพิธีประเพณีปักธงชัย อ.นครไทย จ.พิษณุโลก ปี 2569 Phitsanulok Hotnews",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WMm10eWlVaWNjalZHT1hLNXIwblo2U0ZYM01GdVE3eU0tLUxlX0I5MUlwTmtQNERyVV95ZzZkS1lEbjlGVl9qMF9RVkkxQTE2VzA1NzktMjV2N0Q2SmNsRHB3?oc=5",
+      "agency": "Phitsanulok Hotnews",
+      "published_at": "2026-11-24T08:00:00.000Z",
+      "tags": [
+        "พิษณุโลก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     },
     {
       "id": "phitsanulok_news_3872fc865f8070207c98b161",
@@ -2290,23 +2306,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
-    },
-    {
-      "id": "phitsanulok_news_a8b73aa8221f8f3a992490dd",
-      "province_slug": "phitsanulok",
-      "source_id": "phitsanulok_news_rss",
-      "title": "อบจ.พิษณุโลก ร่วมปลูกต้นไม้เฉลิมพระเกียรติฯ บึงทุ่งโสกา อ.เมืองพิษณุโลก เพิ่มพื้นที่สีเขียว มุ่งฟื้นฟูระบบนิเวศยั่งยืน - topnews.co.th",
-      "summary": "อบจ.พิษณุโลก ร่วมปลูกต้นไม้เฉลิมพระเกียรติฯ บึงทุ่งโสกา อ.เมืองพิษณุโลก เพิ่มพื้นที่สีเขียว มุ่งฟื้นฟูระบบนิเวศยั่งยืน topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00MmNrbTh6Z1R0b0JCU2VZNGZHZjhTeVVYUnpmRFhvSnZvdVJ3a21xM18xVTU5Z1l2SkxQRks0T05kQnZ6d01hT0VRRTFOejA?oc=5",
-      "agency": "topnews.co.th",
-      "published_at": "2026-07-27T07:00:00.000Z",
-      "tags": [
-        "พิษณุโลก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:49.912Z"
+      "fetched_at": "2026-12-29T01:38:50.590Z"
     }
   ]
 }

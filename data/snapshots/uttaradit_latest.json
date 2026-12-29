@@ -1,6 +1,6 @@
 {
   "province": "uttaradit",
-  "generated_at": "2026-12-28T15:54:31.274Z",
+  "generated_at": "2026-12-29T01:38:13.611Z",
   "stats": {
     "checked": 493,
     "inserted": 493,
@@ -30,7 +30,7 @@
     },
     "uttaradit_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "uttaradit_nasa_firms": {
       "ok": true,
@@ -38,7 +38,7 @@
     },
     "uttaradit_gdcatalog": {
       "ok": true,
-      "count": 431
+      "count": 432
     },
     "uttaradit_data_go_th": {
       "ok": true,
@@ -50,8 +50,590 @@
       "count": 25
     }
   },
-  "datasets_count": 431,
+  "datasets_count": 432,
   "datasets_preview": [
+    {
+      "id": "uttaradit:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:40:25.392Z",
+      "source_modified_at": "2026-12-28T17:16:39.374Z",
+      "content_hash": "521ece922fc58e32638be56f450a86e05355c05b15d21bbcfbb4f4913e1bc07d",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:ebd49443-0e6b-4b1b-9437-06546c23c5b3",
+      "external_id": "ebd49443-0e6b-4b1b-9437-06546c23c5b3",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:36.087Z",
+      "source_modified_at": "2026-12-28T17:16:29.530Z",
+      "content_hash": "5561b8093c899ec1d5494b14572b83912699f18d875fe239a9100f04208af116",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:12bd0255-1b2c-4627-bf38-36761de4138a",
+      "external_id": "12bd0255-1b2c-4627-bf38-36761de4138a",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:16:40.162Z",
+      "source_modified_at": "2026-12-28T17:16:10.144Z",
+      "content_hash": "2757641d584de18263fc65bb1bf749b427aca71f5966c08b5cf4975474002e17",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:7849132f-a025-4613-8044-c51899dcfad4",
+      "external_id": "7849132f-a025-4613-8044-c51899dcfad4",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:16:43.988Z",
+      "source_modified_at": "2026-12-28T17:15:20.350Z",
+      "content_hash": "a6ec1ea29aec37aba34a633d38a05dbf2911c00a98b9aa69759a571f1dc3ed80",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-03-11T15:40:29.579Z",
+      "source_modified_at": "2026-12-28T17:14:20.921Z",
+      "content_hash": "3ca80f6ff91f18a8cda51b2fd5f7d85e95ae40df2caaf879ca93bc48a6fbc014",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:d4583d08-6614-4b9f-b548-e2f7d603d6b9",
+      "external_id": "d4583d08-6614-4b9f-b548-e2f7d603d6b9",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T02:01:11.132Z",
+      "source_modified_at": "2026-12-28T17:13:19.941Z",
+      "content_hash": "6bb58c698cbebce79a2ea35458d54cfa03fd5fe6c10eeea120c6536526086a4a",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:b2612a06-c82e-4bc4-92ca-112db9e020f7",
+      "external_id": "b2612a06-c82e-4bc4-92ca-112db9e020f7",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T02:01:01.058Z",
+      "source_modified_at": "2026-12-28T17:13:06.325Z",
+      "content_hash": "e6fd648ae28ce61d6d30e009e5c32833395a7689d2acd7863991c024d95b500f",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:8f62499a-e5c9-4d84-963b-5f449151d4ef",
+      "external_id": "8f62499a-e5c9-4d84-963b-5f449151d4ef",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T02:01:44.580Z",
+      "source_modified_at": "2026-12-28T17:12:52.996Z",
+      "content_hash": "90428f1004ea5e45da9286c345cfeda557c34b1d4f84d800d7186f2205911ffe",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนรุกขชาติ PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:929fd456-eaac-4d2f-b14f-19cb2964bfcd",
+      "external_id": "929fd456-eaac-4d2f-b14f-19cb2964bfcd",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T01:55:08.194Z",
+      "source_modified_at": "2026-12-28T17:12:39.176Z",
+      "content_hash": "cd1f7a366c2ee48bbefe75f45666578af6ae4081c18aea3c03db10ccbe7e8ce3",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:e5e3cae6-7b4d-4785-845c-541775aa52de",
+      "external_id": "e5e3cae6-7b4d-4785-845c-541775aa52de",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T01:57:07.011Z",
+      "source_modified_at": "2026-12-28T17:12:20.550Z",
+      "content_hash": "b1dc9f01f98854c8326b14dc0b3390659e0234f6b24dc7356c98723561d2f6bc",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:846d0c49-3086-40de-931f-4c744d931d9b",
+      "external_id": "846d0c49-3086-40de-931f-4c744d931d9b",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T01:56:15.600Z",
+      "source_modified_at": "2026-12-28T17:10:49.885Z",
+      "content_hash": "b6174047d14e73cbfe87128f558edf62b53edfe12d1243df16402042736b0387",
+      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:ff9b7bec-c364-4989-aeaa-f112cd23471a",
+      "external_id": "ff9b7bec-c364-4989-aeaa-f112cd23471a",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T01:55:18.456Z",
+      "source_modified_at": "2026-12-28T17:08:18.395Z",
+      "content_hash": "166ea990dc0f8847dcf12202682484f0c3a5654bc231d9f98916879232cabf41",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ วนอุทยาน PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:533e3318-8dfd-4760-806f-dc85d62b1730",
+      "external_id": "533e3318-8dfd-4760-806f-dc85d62b1730",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T02:01:23.633Z",
+      "source_modified_at": "2026-12-28T17:07:43.403Z",
+      "content_hash": "79dd41c1a90e143b0b30173b2026783f23503c88251b3ac3312fbae391b19a6f",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:4ea28ed3-3809-4441-969e-addb91dfd352",
+      "external_id": "4ea28ed3-3809-4441-969e-addb91dfd352",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T02:01:34.332Z",
+      "source_modified_at": "2026-12-28T17:07:13.254Z",
+      "content_hash": "b477f730d5718bd96b248aee44324b344cd0b89e8250b25c5ac5bc21bfabab7a",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนพฤกษศาสตร์ PDF XLSX อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:40:32.155Z",
+      "source_modified_at": "2026-12-28T17:06:40.761Z",
+      "content_hash": "e3163775c2ce727c9c476f83d775c188e80636ddddffafa01f4a1a8927141892",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:c4f56310-0e09-4a83-9838-36bdf9ad163e",
+      "external_id": "c4f56310-0e09-4a83-9838-36bdf9ad163e",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:16:36.335Z",
+      "source_modified_at": "2026-12-28T17:06:08.155Z",
+      "content_hash": "bf1fa81ae642b125377b755be17ef5db3a87e630f9ac6f9d06d49a3f6581af99",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
+    {
+      "id": "uttaradit:ckan:5597beb4-3436-4437-9e18-6796deaa5a65",
+      "external_id": "5597beb4-3436-4437-9e18-6796deaa5a65",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_gdcatalog",
+      "title": "ราคาทุเรียนเฉลี่ย",
+      "description": "ราคาทุเรียนเฉลี่ยจังหวัดอุตรดิตถ์",
+      "organization": "สำนักงานพาณิชย์จังหวัดอุตรดิตถ์",
+      "category": "tourism",
+      "tags": [
+        "ทุเรียน",
+        "ราคาทุเรียน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/durain_plus",
+      "source_created_at": "2026-08-21T08:38:32.651Z",
+      "source_modified_at": "2026-12-28T08:18:53.229Z",
+      "content_hash": "af33c2f3c8a1ad3c09d2e96bd61c513acccc437fe51946c31617948d85b83077",
+      "search_text": "ราคาทุเรียนเฉลี่ย ราคาทุเรียนเฉลี่ยจังหวัดอุตรดิตถ์ สำนักงานพาณิชย์จังหวัดอุตรดิตถ์ tourism ทุเรียน ราคาทุเรียน CSV อุตรดิตถ์",
+      "raw_metadata": {
+        "ckan_name": "durain_plus",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
+    },
     {
       "id": "uttaradit:ckan:411d87a2-5acf-47d3-b2da-666339a239a7",
       "external_id": "411d87a2-5acf-47d3-b2da-666339a239a7",
@@ -84,8 +666,8 @@
           "ไฟป่า และฝุ่นละอองขนาดเล็ก (PM2.5)"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:d1f6ef0e-ec69-4a97-a61c-e49e0fa80994",
@@ -116,8 +698,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:a6960805-5dbc-4c8e-a027-86ac5c298797",
@@ -153,558 +735,8 @@
           "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:c4f56310-0e09-4a83-9838-36bdf9ad163e",
-      "external_id": "c4f56310-0e09-4a83-9838-36bdf9ad163e",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:16:36.335Z",
-      "source_modified_at": "2026-12-27T17:15:56.363Z",
-      "content_hash": "ea6415cf0a6a7a0d9b135305b14442cc973560c7cc44e226cac05836571506fd",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
-      "category": "agriculture",
-      "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:40:32.155Z",
-      "source_modified_at": "2026-12-27T17:15:05.637Z",
-      "content_hash": "d1dd9e936e94e6895b53ef9fe55a6dbc02928aa192e3ae6a5a11a369f7bc3849",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:4ea28ed3-3809-4441-969e-addb91dfd352",
-      "external_id": "4ea28ed3-3809-4441-969e-addb91dfd352",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T02:01:34.332Z",
-      "source_modified_at": "2026-12-27T17:14:53.356Z",
-      "content_hash": "c662bd363c81d025c95812a9fdbf1c97aa4ec1970dd0e6434a4741c7dbda6f32",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนพฤกษศาสตร์ PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:533e3318-8dfd-4760-806f-dc85d62b1730",
-      "external_id": "533e3318-8dfd-4760-806f-dc85d62b1730",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T02:01:23.633Z",
-      "source_modified_at": "2026-12-27T17:14:41.341Z",
-      "content_hash": "88d3f27b0a4e717cf3c512eb3b31232a0a5fe578edc7f4e5f1baeda5ee387aa5",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:ff9b7bec-c364-4989-aeaa-f112cd23471a",
-      "external_id": "ff9b7bec-c364-4989-aeaa-f112cd23471a",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T01:55:18.456Z",
-      "source_modified_at": "2026-12-27T17:14:29.021Z",
-      "content_hash": "195ee1ef63a359590295590affeece24fb77c022e151c346f773b08026de19c5",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ วนอุทยาน PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:846d0c49-3086-40de-931f-4c744d931d9b",
-      "external_id": "846d0c49-3086-40de-931f-4c744d931d9b",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "SDG12",
-        "SDG12.b",
-        "จำนวนนักท่องเที่ยว",
-        "นักท่องเที่ยวชาวไทย",
-        "นักท่องเที่ยวต่างชาติ",
-        "สถิตินักท่องเที่ยว"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-stat-tourism",
-      "source_created_at": "2022-05-22T01:56:15.600Z",
-      "source_modified_at": "2026-12-27T17:14:11.323Z",
-      "content_hash": "45ffe3c5431b53caad1515c8b75b4d63b63e3056183344eeb103d54061a7c193",
-      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-stat-tourism",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:e5e3cae6-7b4d-4785-845c-541775aa52de",
-      "external_id": "e5e3cae6-7b4d-4785-845c-541775aa52de",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T01:57:07.011Z",
-      "source_modified_at": "2026-12-27T17:12:35.717Z",
-      "content_hash": "3bdbec2c9b22f05107b7a8dab54e142a0b15f081b5b2bf7d19bb6427b769c463",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:929fd456-eaac-4d2f-b14f-19cb2964bfcd",
-      "external_id": "929fd456-eaac-4d2f-b14f-19cb2964bfcd",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T01:55:08.194Z",
-      "source_modified_at": "2026-12-27T17:11:13.441Z",
-      "content_hash": "248ac8f46a2693f963e3604841710ce7d778c5adc78d82da566201d97031f48b",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:8f62499a-e5c9-4d84-963b-5f449151d4ef",
-      "external_id": "8f62499a-e5c9-4d84-963b-5f449151d4ef",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T02:01:44.580Z",
-      "source_modified_at": "2026-12-27T17:11:01.978Z",
-      "content_hash": "2990bc89506ef457b5386574fc7e5ae0cd8cec9ede869eefcd86b584c05f6cef",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนรุกขชาติ PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:b2612a06-c82e-4bc4-92ca-112db9e020f7",
-      "external_id": "b2612a06-c82e-4bc4-92ca-112db9e020f7",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
-      ],
-      "formats": [
-        "XLS"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T02:01:01.058Z",
-      "source_modified_at": "2026-12-27T17:10:45.948Z",
-      "content_hash": "bbb8d5f1d5fa1464ace20f92fa5c0678dd8eeed89a2124a5350ccfee39c19dc3",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:d4583d08-6614-4b9f-b548-e2f7d603d6b9",
-      "external_id": "d4583d08-6614-4b9f-b548-e2f7d603d6b9",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T02:01:11.132Z",
-      "source_modified_at": "2026-12-27T17:10:30.616Z",
-      "content_hash": "a312f33f507eea9211da360b6c2cb07d3e62438e48c76bc6421fc4a64c1a3dbf",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "ปริมาณการผลิตข้าว",
-      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าว",
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ปริมาณการผลิตข้าว"
-      ],
-      "formats": [
-        "PDF",
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/oae-dataoae1104",
-      "source_created_at": "2025-03-11T15:40:29.579Z",
-      "source_modified_at": "2026-12-27T17:10:10.794Z",
-      "content_hash": "157055616e634098da2787feac960cfb9941fecf7c3b1722fc6bf546ce8500f0",
-      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "oae-dataoae1104",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:7849132f-a025-4613-8044-c51899dcfad4",
-      "external_id": "7849132f-a025-4613-8044-c51899dcfad4",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:16:43.988Z",
-      "source_modified_at": "2026-12-27T17:08:48.066Z",
-      "content_hash": "c833c161ff59322068826bf91699ee451c1496c4315bb40b65a33c4b2b8655c8",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:12bd0255-1b2c-4627-bf38-36761de4138a",
-      "external_id": "12bd0255-1b2c-4627-bf38-36761de4138a",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:16:40.162Z",
-      "source_modified_at": "2026-12-27T17:07:02.717Z",
-      "content_hash": "3ee4fe2f50f785525cc5844e3c006fdd25b5bcb648ed2995e273c498213e543b",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:ebd49443-0e6b-4b1b-9437-06546c23c5b3",
-      "external_id": "ebd49443-0e6b-4b1b-9437-06546c23c5b3",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:22:36.087Z",
-      "source_modified_at": "2026-12-27T17:04:31.728Z",
-      "content_hash": "5d62f3b57031d7edc75147e4ff31cfaf6ef37e0fbff6ef5486ea909c832faed4",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:40:25.392Z",
-      "source_modified_at": "2026-12-27T17:03:00.807Z",
-      "content_hash": "c92127cdbce1e17e2050f1de2e1e51773cca3074802b58a2d1552b12bd73a6fa",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:e208bb11-0d8c-49f4-ac06-8e2a6ef82a60",
@@ -735,8 +767,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:18b41495-355f-4104-92f7-ba2104f5ff24",
@@ -766,8 +798,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:239be3d9-73bf-4ac6-b693-937edeccb881",
@@ -797,8 +829,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:b909d484-274a-44a5-96c1-4b27b121c76b",
@@ -828,8 +860,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     },
     {
       "id": "uttaradit:ckan:16cb7baa-4911-40ba-81ba-b8c8ca07f43d",
@@ -860,40 +892,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
-    },
-    {
-      "id": "uttaradit:ckan:342593d9-d5c5-44d1-a8b9-c269c66d6619",
-      "external_id": "342593d9-d5c5-44d1-a8b9-c269c66d6619",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_gdcatalog",
-      "title": "มูลค่าขายทุเรียนต่อปี",
-      "description": "มูลค่าขายทุเรียนต่อปีจังหวัดอุตรดิตถ์",
-      "organization": "สำนักงานเกษตรจังหวัดอุตรดิตถ์",
-      "category": "tourism",
-      "tags": [
-        "ทุเรียน",
-        "มูลค่าขายทุเรียน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://uttaradit.gdcatalog.go.th/dataset/09_durian_kaset",
-      "source_created_at": "2026-05-25T04:12:38.263Z",
-      "source_modified_at": "2026-12-25T02:23:11.519Z",
-      "content_hash": "7d54a91573d8a863cf7092caa9a74f112d464d9da1db2f3fd0ffb3dfd047a93c",
-      "search_text": "มูลค่าขายทุเรียนต่อปี มูลค่าขายทุเรียนต่อปีจังหวัดอุตรดิตถ์ สำนักงานเกษตรจังหวัดอุตรดิตถ์ tourism ทุเรียน มูลค่าขายทุเรียน CSV อุตรดิตถ์",
-      "raw_metadata": {
-        "ckan_name": "09_durian_kaset",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:55.650Z",
-      "updated_at": "2026-12-28T15:53:55.650Z"
+      "fetched_at": "2026-12-29T01:37:40.520Z",
+      "updated_at": "2026-12-29T01:37:40.520Z"
     }
   ],
   "env_readings": [
@@ -907,13 +907,13 @@
       "district": "ต.ท่าอิฐ อ.เมือง",
       "latitude": 17.631352,
       "longitude": 100.09896,
-      "primary_value": 30,
+      "primary_value": 32.7,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 30,
-        "pm10": 51,
-        "aqi": 70,
+        "pm25": 32.7,
+        "pm10": 56,
+        "aqi": 81,
         "o3": null,
         "co": null,
         "no2": null,
@@ -921,8 +921,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ท่าอิฐ อ.เมือง, อุตรดิตถ์"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:air_quality:open_meteo:uttaradit_center",
@@ -934,19 +934,19 @@
       "district": "อ.เมืองอุตรดิตถ์",
       "latitude": 17.599998,
       "longitude": 100.100006,
-      "primary_value": 22.4,
+      "primary_value": 26.5,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 22.4,
-        "pm10": 22.6,
-        "us_aqi": 54,
-        "ozone": 57,
-        "no2": 34.5,
+        "pm25": 26.5,
+        "pm10": 26.5,
+        "us_aqi": 68,
+        "ozone": 51,
+        "no2": 20.4,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:632511",
@@ -958,22 +958,22 @@
       "district": "อ.น้ำปาด",
       "latitude": 17.74103,
       "longitude": 100.67928,
-      "primary_value": 136.75,
+      "primary_value": 136.76,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 136.75,
+        "waterlevel_msl": 136.76,
         "waterlevel_m": null,
-        "storage_percent": 8.48,
+        "storage_percent": 8.67,
         "situation_level": 1,
         "river": "น้ำปาด",
-        "diff_wl_bank": 4.75,
+        "diff_wl_bank": 4.74,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แสนตอ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1113288",
@@ -985,22 +985,22 @@
       "district": "อ.เมืองอุตรดิตถ์",
       "latitude": 17.66514,
       "longitude": 100.29809,
-      "primary_value": 66.32,
+      "primary_value": 67.31,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 66.32,
+        "waterlevel_msl": 67.31,
         "waterlevel_m": null,
-        "storage_percent": 74.69,
+        "storage_percent": 80.59,
         "situation_level": 4,
         "river": "น้ำแควน้อย",
-        "diff_wl_bank": 4.24,
+        "diff_wl_bank": 3.25,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แสนตอ",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1101566",
@@ -1026,8 +1026,8 @@
         "tambon": "บ้านด่านนาขาม",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:478",
@@ -1045,7 +1045,7 @@
       "metrics": {
         "waterlevel_msl": 154.06,
         "waterlevel_m": null,
-        "storage_percent": 23.26,
+        "storage_percent": 23.24,
         "situation_level": 2,
         "river": "น้ำปาด",
         "diff_wl_bank": 5.4,
@@ -1053,8 +1053,8 @@
         "tambon": "บ้านฝาย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1113286",
@@ -1066,22 +1066,22 @@
       "district": "อ.ทองแสนขัน",
       "latitude": 17.458919,
       "longitude": 100.273598,
-      "primary_value": 62.13,
+      "primary_value": 62.1,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 62.13,
+        "waterlevel_msl": 62.1,
         "waterlevel_m": null,
-        "storage_percent": 16.67,
+        "storage_percent": 16.36,
         "situation_level": 2,
         "river": "คลองตรอน",
-        "diff_wl_bank": 7.18,
+        "diff_wl_bank": 7.21,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ป่าคาย",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T22:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1161339",
@@ -1107,8 +1107,8 @@
         "tambon": "หาดงิ้ว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:482",
@@ -1120,49 +1120,22 @@
       "district": "อ.พิชัย",
       "latitude": 17.29433,
       "longitude": 100.08282,
-      "primary_value": 48.33,
+      "primary_value": 48.29,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 48.33,
+        "waterlevel_msl": 48.29,
         "waterlevel_m": null,
-        "storage_percent": 59.18,
+        "storage_percent": 58.64,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 3.21,
+        "diff_wl_bank": 3.25,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ในเมือง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "uttaradit:water_level:thaiwater:483",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "DIV003",
-      "station_name": "คลองผันน้ำยม-น่าน3",
-      "district": "อ.พิชัย",
-      "latitude": 17.29251,
-      "longitude": 100.07764,
-      "primary_value": 48.65,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 48.65,
-        "waterlevel_m": null,
-        "storage_percent": 54.8,
-        "situation_level": 3,
-        "river": "คลองละมุง",
-        "diff_wl_bank": 5.03,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "คอรุม",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:472",
@@ -1174,103 +1147,49 @@
       "district": "อ.เมืองอุตรดิตถ์",
       "latitude": 17.61011,
       "longitude": 100.09943,
-      "primary_value": 53.96,
+      "primary_value": 54.39,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 53.96,
+        "waterlevel_msl": 54.39,
         "waterlevel_m": null,
-        "storage_percent": 51.36,
+        "storage_percent": 56.48,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 4.06,
+        "diff_wl_bank": 3.63,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ป่าเซ่า",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "uttaradit:water_level:thaiwater:3065",
+      "id": "uttaradit:water_level:thaiwater:483",
       "province_slug": "uttaradit",
       "source_id": "uttaradit_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "N.60",
-      "station_name": "บ้านเด่นสำโรง",
-      "district": "อ.ตรอน",
-      "latitude": 17.41833,
-      "longitude": 100.13092,
-      "primary_value": 50.6,
+      "station_id": "DIV003",
+      "station_name": "คลองผันน้ำยม-น่าน3",
+      "district": "อ.พิชัย",
+      "latitude": 17.29251,
+      "longitude": 100.07764,
+      "primary_value": 48.6,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 50.6,
+        "waterlevel_msl": 48.6,
         "waterlevel_m": null,
-        "storage_percent": 49.66,
+        "storage_percent": 54.43,
         "situation_level": 3,
-        "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 5.9,
+        "river": "คลองละมุง",
+        "diff_wl_bank": 5.07,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หาดสองแคว",
-        "agency": "ชป."
+        "tambon": "คอรุม",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "uttaradit:water_level:thaiwater:3107",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "N.12A",
-      "station_name": "บ้านหาดไผ่",
-      "district": "อ.ท่าปลา",
-      "latitude": 17.73687,
-      "longitude": 100.53158,
-      "primary_value": 74.43,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 74.43,
-        "waterlevel_m": null,
-        "storage_percent": 49.61,
-        "situation_level": 3,
-        "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 7.03,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ผาเลือด",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "uttaradit:water_level:thaiwater:1113282",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "SKD04",
-      "station_name": "บ้านหาดสองแคว (N.60)",
-      "district": "อ.ตรอน",
-      "latitude": 17.418528,
-      "longitude": 100.130819,
-      "primary_value": 50.4,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 50.4,
-        "waterlevel_m": null,
-        "storage_percent": 48.65,
-        "situation_level": 3,
-        "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 6.52,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หาดสองแคว",
-        "agency": "กฟผ."
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:3095",
@@ -1282,22 +1201,76 @@
       "district": "อ.เมืองอุตรดิตถ์",
       "latitude": 17.61015,
       "longitude": 100.09948,
-      "primary_value": 53.64,
+      "primary_value": 54.38,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 53.64,
+        "waterlevel_msl": 54.38,
         "waterlevel_m": null,
-        "storage_percent": 47.15,
+        "storage_percent": 54.06,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 5.66,
+        "diff_wl_bank": 4.92,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ป่าเซ่า",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "uttaradit:water_level:thaiwater:3065",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.60",
+      "station_name": "บ้านเด่นสำโรง",
+      "district": "อ.ตรอน",
+      "latitude": 17.41833,
+      "longitude": 100.13092,
+      "primary_value": 50.85,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 50.85,
+        "waterlevel_m": null,
+        "storage_percent": 51.79,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 5.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หาดสองแคว",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "uttaradit:water_level:thaiwater:1113282",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKD04",
+      "station_name": "บ้านหาดสองแคว (N.60)",
+      "district": "อ.ตรอน",
+      "latitude": 17.418528,
+      "longitude": 100.130819,
+      "primary_value": 50.79,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 50.79,
+        "waterlevel_m": null,
+        "storage_percent": 51.71,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 6.13,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หาดสองแคว",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1121242",
@@ -1309,22 +1282,22 @@
       "district": "อ.ตรอน",
       "latitude": 17.463362,
       "longitude": 100.23722,
-      "primary_value": 61.41,
+      "primary_value": 61.32,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 61.41,
+        "waterlevel_msl": 61.32,
         "waterlevel_m": null,
-        "storage_percent": 40.56,
+        "storage_percent": 39.44,
         "situation_level": 3,
         "river": "คลองตรอน",
-        "diff_wl_bank": 4.78,
+        "diff_wl_bank": 4.87,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "น้ำอ่าง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1113284",
@@ -1336,13 +1309,13 @@
       "district": "อ.น้ำปาด",
       "latitude": 17.718473,
       "longitude": 100.577058,
-      "primary_value": 80.4,
+      "primary_value": 80.41,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 80.4,
+        "waterlevel_msl": 80.41,
         "waterlevel_m": null,
-        "storage_percent": 37.68,
+        "storage_percent": 37.71,
         "situation_level": 3,
         "river": "น้ำปาด",
         "diff_wl_bank": 4.01,
@@ -1350,8 +1323,8 @@
         "tambon": "แสนตอ",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:1113280",
@@ -1363,22 +1336,22 @@
       "district": "อ.เมืองอุตรดิตถ์",
       "latitude": 17.668222,
       "longitude": 100.21413,
-      "primary_value": 57.56,
+      "primary_value": 57.55,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 57.56,
+        "waterlevel_msl": 57.55,
         "waterlevel_m": null,
-        "storage_percent": 34.97,
+        "storage_percent": 34.93,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 11.39,
+        "diff_wl_bank": 11.4,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ผาจุก",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:water_level:thaiwater:3134",
@@ -1390,22 +1363,49 @@
       "district": "อ.ฟากท่า",
       "latitude": 17.99702,
       "longitude": 100.87909,
-      "primary_value": 210.03,
+      "primary_value": 210.02,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 210.03,
+        "waterlevel_msl": 210.02,
         "waterlevel_m": null,
-        "storage_percent": 33,
+        "storage_percent": 32.83,
         "situation_level": 3,
         "river": "น้ำปาด",
-        "diff_wl_bank": 4.02,
+        "diff_wl_bank": 4.03,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ฟากท่า",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "uttaradit:water_level:thaiwater:3107",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.12A",
+      "station_name": "บ้านหาดไผ่",
+      "district": "อ.ท่าปลา",
+      "latitude": 17.73687,
+      "longitude": 100.53158,
+      "primary_value": 72.02,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 72.02,
+        "waterlevel_m": null,
+        "storage_percent": 32.33,
+        "situation_level": 3,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 9.44,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ผาเลือด",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1101567",
@@ -1417,39 +1417,17 @@
       "district": "อ.ลับแล",
       "latitude": 17.702343,
       "longitude": 100.02168,
-      "primary_value": 1.2,
+      "primary_value": 1,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 1.2,
+        "rain_24h": 1,
         "rain_1h": 0,
         "tambon": "แม่พูล",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "uttaradit:rainfall:thaiwater:1101566",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "FOP055",
-      "station_name": "คลองกั้ง",
-      "district": "อ.เมืองอุตรดิตถ์",
-      "latitude": 17.71633,
-      "longitude": 100.124115,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "บ้านด่านนาขาม",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1118543",
@@ -1461,17 +1439,39 @@
       "district": "อ.น้ำปาด",
       "latitude": 17.57251,
       "longitude": 100.67628,
-      "primary_value": 0.1,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.1,
+        "rain_24h": 0.2,
         "rain_1h": null,
         "tambon": "น้ำไผ่",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "uttaradit:rainfall:thaiwater:477",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NMPT",
+      "station_name": "ทต.น้ำปาด",
+      "district": "อ.น้ำปาด",
+      "latitude": 17.72534,
+      "longitude": 100.6814,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "แสนตอ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1119639",
@@ -1492,8 +1492,8 @@
         "tambon": "ผักขวง",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1352",
@@ -1510,12 +1510,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "น้ำริด",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1353",
@@ -1532,12 +1532,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านด่านนาขาม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1354",
@@ -1554,12 +1554,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านด่านนาขาม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1355",
@@ -1576,12 +1576,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านด่านนาขาม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1356",
@@ -1598,12 +1598,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ขุนฝาง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1357",
@@ -1620,12 +1620,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ขุนฝาง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1358",
@@ -1642,12 +1642,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "จริม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1359",
@@ -1664,12 +1664,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "น้ำหมัน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1360",
@@ -1686,12 +1686,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "น้ำหมัน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1362",
@@ -1708,12 +1708,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "นางพญา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:rainfall:thaiwater:1363",
@@ -1730,12 +1730,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "น้ำไผ่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:dam_storage:thaiwater:12",
@@ -1762,33 +1762,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "uttaradit:weather:tmd:48351",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48351",
-      "station_name": "สถานีอุตุนิยมวิทยา อุตรดิตถ์",
-      "district": "สถานีอุตรดิตถ์",
-      "latitude": 17.61667,
-      "longitude": 100.1,
-      "primary_value": 15.9,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15.9,
-        "max_temp_c": 29.7,
-        "min_temp_c": 15.8,
-        "relative_humidity_pct": 92,
-        "pressure_hpa": 1019.11,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 3,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "uttaradit:hotspot:firms_viirs:uttaradit",
@@ -1900,7 +1874,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -1918,7 +1892,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_6503f69838364e26184bae92",
@@ -1934,7 +1908,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_a1a7ff4202788a68699269c9",
@@ -1950,7 +1924,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_429c8f5060be4610e2c61e8d",
@@ -1966,7 +1940,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_57c95eee4d0a7f595f6228c3",
@@ -1982,7 +1956,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_858cb76c73326190b540b0af",
@@ -1998,7 +1972,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_efb4a74cbe26a30c8157fffc",
@@ -2014,183 +1988,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
-      "id": "uttaradit_news_914e6f667edf39320ee804f1",
+      "id": "uttaradit_news_023b0cfe16657727a638b358",
       "province_slug": "uttaradit",
       "source_id": "uttaradit_news_rss",
-      "title": "จังหวัดอุตรดิตถ์ เปิด “ถนนคนเดินแปดวา” ส่งเสริมเศรษฐกิจชุมชน เพิ่มพื้นที่สร้างสรรค์และการท่องเที่ยวใจกลางเมือง - NBT CONNEXT",
-      "summary": "จังหวัดอุตรดิตถ์ เปิด “ถนนคนเดินแปดวา” ส่งเสริมเศรษฐกิจชุมชน เพิ่มพื้นที่สร้างสรรค์และการท่องเที่ยวใจกลางเมือง NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00T3VVeVRFcE9vbjJJRmhDUy1rS0NHUGg1QVJoNlpYdzNNQzJCLXl4YnlPM2taaXNZNmVpV045YUtQa2pGazdYbkNaZW56NW9iLUk0dXpvWEpLN0NMYUMxM29YZXhjaUFYVWdkTA?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-10-11T07:00:00.000Z",
+      "title": "รองพ่อเมืองอุตรดิตถ์เปิดกิจกรรม “เล่าตำนาน นั่งรถรางเที่ยวลับแล” - แนวหน้า",
+      "summary": "รองพ่อเมืองอุตรดิตถ์เปิดกิจกรรม “เล่าตำนาน นั่งรถรางเที่ยวลับแล” แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iVnBmUmlEd25qMnU1VjlwOTYzdjhUb2d5cWJvd1BqNWV0MWhyVXNoazFMMU9CNjNvN0g5UERlLXE5UnlRZXNKT2tBM2NMMTR1U203dHJsb3AzQQ?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-11-29T23:04:49.000Z",
       "tags": [
         "อุตรดิตถ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_fc2daddbb9c40d0b64148fa6",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "POLITICS: ครม.ไฟเขียว โยกย้ายข้าราชการระดับสูงกระทรวงมหาดไทย 23 ราย ตั้งผู้ว่าฯ 18 จังหวัด ขยับรองผู้ว่าฯ–รองอธิบดี ขึ้นนั่งผู้ว่าฯ วันนี้ (10 พ.ย. 69) ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งตามที่กระทรวงมหาดไทยเสนอ ดังนี้ 1. ให้นายปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 2. ให้นายวรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 3. ให้นายปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร 4. ให้นายสันติ รังษีจุ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดอุตรดิตถ์ และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน 5. ให - Facebook",
-      "summary": "POLITICS: ครม.ไฟเขียว โยกย้ายข้าราชการระดับสูงกระทรวงมหาดไทย 23 ราย ตั้งผู้ว่าฯ 18 จังหวัด ขยับรองผู้ว่าฯ–รองอธิบดี ขึ้นนั่งผู้ว่าฯ วันนี้ (10 พ.ย. 69) ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งตามที่กระทรวงมหาดไทยเสนอ ดังนี้ 1. ให้นายปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 2. ให้นายวรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำน",
-      "url": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOZXVMbkYxX09WRmRVNUpFcWdsbHAtaENwRUpRS3MxOVN0QWo4dEQ4ZjFzMmdtbWdHTFFYZVViZGYxNl93TmhnbkJxM3RiQ0tzU25hRVBnbkxDUEU2b2IyZ2ZqdUdQS19UdlgzdHE4SE1HbXVrS25mTXoxUVZvSWxzVTdDR205Z3ZZMDg5WUZNdlE0Rkg2T3hlanlWTG0wa0l6ZTBhZ3M3QmFxVmVObEJxZ1Y0YV9fUEhWOEl0aHoyaE5wMzJTUS1pekdCYW5XcmF3ZjBZTHlzdUgtaERqTmVMLW5YRUtoTGc0dEl2RUZ3cFNwNUU2eXdOR18zYUJpVV9UVkxBTjJYdDc5dG54Q3RlSTJpOWJDTVc1dFpYRlMteE5RQTFELWN3RUx6bXR1c2p2M3RVZjdxaDF1SGhoWVYxUF9zTmMtY3VJcGpoeE5BNjUxYlZCSUNqZEdyMFJjcjZXY2tFbUJpT293R21mVk91bzdyVFJzc1pMcF9YaU03RjhqQXA2OG15NkU3SWNyQ3NhaHJycnpWVERjYndYeFJfaWxmWmMtYmtjZno4TVhwa3lkV2dZQ0ZOS0tvREdLVWFUeE5uS05sOVFqcHNBYTJLNVJkUEZOM09SYTNsTlhVT3NlRVlwSUhnUWRuZU9CWG1VX1BlazhrN01ZZUJoZExSaW1paUNoVExQVXZCZmRfZk9GQVh1dGRUam9KakU1RGJEMzlOVzVJcmc0STZLbjlqcXVfM1lKbG1GY1ZCaDRhZ2N6VlFlc0RwWmhxVDkzMmxvRW9QdEFMWmRIaWMybHlyLXdCZ0tLT3EzbDBJbk1Yd1BjeWRQdmxYVTNJdVVxZWZYbFE4WE16dHg1cm5JZFJvNDhybWN5YnJGeGNtWE8tRjlYcjF2OTdwUnYzY3BYa291UThybmtVUzFiYjJOYUhvbFlMbi00WEg5bkljd3JiTWMzcXA0U3BnTlVSR0UxNTRyZXBVOHJjVzhuaURvcHczMnRzQVVyMGFCVVhWa2NlQVZSM2FFOFU0Z0ZaWTBXVXpIM29yaG9oUDVuX00zUjA5cDVmVVdGUE5BMlFnR19zNnBNbXFZakVwVW9GaVkxV2wydHNkeklac25COGxtS3R4UXlqbGhLY1VaT1hpdGZZZEp6Y0RSY3FyU0F2SjVuY29VNnc?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-11-09T08:00:00.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_1b2959cb50f29033c2be1826",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "มรภ.อุตรดิตถ์ เปิดตลาดกลางมะขามบ้านเสี้ยว อุตรดิตถ์ เชื่อมเครือข่าย สร้างมาตรฐาน เพิ่มโอกาสทางการค้า ยกระดับมะขามชุมชน - เทคโนโลยีชาวบ้าน - ข่าวสด",
-      "summary": "มรภ.อุตรดิตถ์ เปิดตลาดกลางมะขามบ้านเสี้ยว อุตรดิตถ์ เชื่อมเครือข่าย สร้างมาตรฐาน เพิ่มโอกาสทางการค้า ยกระดับมะขามชุมชน - เทคโนโลยีชาวบ้าน ข่าวสด",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJWGhQMDJYU3FKWmhKdW9rOXlrbDU2ejNaVkZWSGkycEZ4VXByamRKSm04R0pIemdOUkJqc0J4QWxPT25CV203bU5Rc3NNa1U1Tk5GdEtIdzV2dXlaY29rYWJlMll2bnRzdUc0bXVVa1o4X24zd1hNOW5n?oc=5",
-      "agency": "ข่าวสด",
-      "published_at": "2026-12-21T07:51:34.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_fe0b86c080f8cb259268d8aa",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "จังหวัดอุตรดิตถ์ ประชุมเตรียมความพร้อมรับเสด็จ สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี ทรงปฏิบัติพระราชกรณียกิจในพื้นที่จังหวัดอุตรดิตถ์ - NBT CONNEXT",
-      "summary": "จังหวัดอุตรดิตถ์ ประชุมเตรียมความพร้อมรับเสด็จ สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี ทรงปฏิบัติพระราชกรณียกิจในพื้นที่จังหวัดอุตรดิตถ์ NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wZ2M3STZMNEFKTTROTkJjaEk4bWhYU3Vrb0hhaWhpTkptZWlhZXNwWXB0RXVLeXAwRTYwZTZkY0RBcGZUajNINWJ0dVhnLVJfVGFqMWpxTWhXaEgzTi00S2lhcjdIRDI0cjVMbg?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-01T04:16:21.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_0b56fa5c188c1437eca4e7c6",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "UPDATE: ครม. มีมติแต่งตั้ง-โยกย้ายข้าราชการระดับสูง สังกัดกระทรวงมหาดไทย ล็อตใหญ่ 23 ราย สลับเก้าอี้ผู้ว่าฯ-ผู้ตรวจราชการกระทรวง วันนี้ (10 พฤศจิกายน) ที่ทำเนียบรัฐบาล ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้ง โยกย้ายผู้บริหารระดับสูง สังกัดกระทรวงมหาดไทย จำนวน 23 ราย ดังนี้ 1. ให้ ปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 2. ให้ วรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 3. ให้ ปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร 4. ให้ สันติ รังษีจุ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดอุตรดิตถ์ และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดลำพูน 5. ให้ พชรเสฏฐ์ บุญศิริสาริศา พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดอุตรดิตถ์ 6. ให้ ชัชดาพร บุญพีระณัฐ รองอธิบดีกรมป้องกันและบรรเทาสาธารณภัย ด - Facebook",
-      "summary": "UPDATE: ครม. มีมติแต่งตั้ง-โยกย้ายข้าราชการระดับสูง สังกัดกระทรวงมหาดไทย ล็อตใหญ่ 23 ราย สลับเก้าอี้ผู้ว่าฯ-ผู้ตรวจราชการกระทรวง วันนี้ (10 พฤศจิกายน) ที่ทำเนียบรัฐบาล ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้ง โยกย้ายผู้บริหารระดับสูง สังกัดกระทรวงมหาดไทย จำนวน 23 ราย ดังนี้ 1. ให้ ปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 2. ให้ วรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 3. ให้ ปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระท",
-      "url": "https://news.google.com/rss/articles/CBMirwdBVV95cUxOSXJSUlhkRUpNbDczMmZTbWZScEp4c2doWkp2TzluaVc5bFQ4cWF0RF9yOFFRUGNnRUVGRHR0VWVFMHcyaTNEWGNDOV9KRG9kX1pKSzNURVdieHRkQk9jSTZXQzZYWS1zWFhsMGRhN0NmTGhnTF9BNkZvUC12OWoxZUphYkRNUzRwWVg0UHNrcmJCX2ZLNklCZE9pVkE3aHp0N3hxTXBNSXZiTzd0Nm1mX0VBbl9lSzM5LW5ReEZSZEZaM1VHbkV0NU1DemxnZlpFZGdvaTdJM1dXMlU4UXY2RGdLdWNld0IxZ3pzakMxWWR5dzhVWmppUGNrVlBmeWhmcUdOWldiR2N2NWw0QlIzeDFZdWpRTU5mNDNBZ3ZBdnY4T2JhZ2Q3MmZ4dkFIS1B6ZWZCZzRxZEpXa3VjWTN2NlRvY05pYjl3Z0t0cFR5QmdHUmdYUTFYX0ZxSkd1QS1MNTBsS05DSDBPanNqdTJxd3RiSGdnR0lOem9wZFM3Wl8zRzVRSFlMMlVhcHZrVURKaXVwcXEwZmx4dWl3OWhpM2xXNEJtaEItU3hZMXhrOUhNWjJrSmpPbFFDOGFKMXduRHc2ejNDUXE3b0Q2cTd3ZHBZOGpBMW4zNU1QWXhUODliZEZ0UDRHeHFXcEl4NTlfZ2Z6VjA1TU9MUzJKQTFxSGJxVkk3Y3dLOXJKbGFNVTZaRzlxUFJCTDk2eU1UZWI0OUg5b3ZiU1cxdnlSbVFEdU53OVNsRVI5VHhuMHdRVk9kclZ3SENRcW1XMjJacGhQZlkwNV82QTRQUGt5YV9OU2Z1SHZQSlEtdU5tZVJCT0EwMGIxekx3NWw4eFNxQXFQZTBOS0stUVBpRFd6djZIUlRDUTJvVnVEVVdXYUU3UEhhdmxxU0tORk1UdENkRUJFZDZqejFTNUFiTFp5R0tES2lBZ3dPclNVLTdsVzZ6S0YxbmstWWJXQjNCdC04c09OSjhVX21HS19DNjdFb0pYTDZCVnRybHVZT0R6cE1zZGNJQWxtVk9lbkVnUmtfYko3QjE1VTVxVlNPN3ZVc3dWVC1DYXpzU0lQMGJwZ285TUR5TzRKMGtNNnM0bFVEZS1zbUxlNGROYV9uTTc1a2NaMTBJN3hzRFZjb1o5MTNFdG5FT2R3M01RRjd2UnhIUVAzRGxTTW1tRTNpejB4VkZJVEdDUFhfcF9CZ0JIRjQ3VnB3ZkZURWl4VmkwR2lYUnBwdHlENWFTQU1HVDFRZEg4?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-11-09T08:00:00.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_fc8c417ed99609b1a7a647c3",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "เข้าพบ ปปช.จังหวัดอุตรดิตถ์ - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "เข้าพบ ปปช.จังหวัดอุตรดิตถ์ สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sMXpURzViNmtPX0xtYXN3X0hzazZVU0pKR2J0cUQ0a3FIYUM2ZkdrNW1McmlNTk9PU0JoNFo0aGttU3FVU2F0R3dSbkRvSUk1ejJsVTBZNkFaNFdTbXJ5ZllGcW1GU25sTmpOZVNPb3FxZw?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-19T07:00:00.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_931393a67169a41775ba7619",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "จังหวัดอุตรดิตถ์ประชุมพิจารณาเสนอขอพระราชทานเครื่องราชอิสริยาภรณ์ดิเรกคุณาภรณ์ ประจำปี 2570 เชิดชูผู้ทำคุณประโยชน์และบริจาคทรัพย์สินเพื่อกิจการสาธารณสุข - NBT CONNEXT",
-      "summary": "จังหวัดอุตรดิตถ์ประชุมพิจารณาเสนอขอพระราชทานเครื่องราชอิสริยาภรณ์ดิเรกคุณาภรณ์ ประจำปี 2570 เชิดชูผู้ทำคุณประโยชน์และบริจาคทรัพย์สินเพื่อกิจการสาธารณสุข NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xQ1VSVGI3Y0cyRkY3dDdqc2x1bmR6eGlVVjFTRGlsSmhnVmcwQXdhOXRoYTVyX2hfbGVmQURpR0xJdjNaUTFBQUlUei1IUV8zejVXY09xRkxCWHdnb1lDZ041bXphQnhQUHNKbw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-03T19:07:23.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_686935827e62509e192b425e",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "เข้าร่วมงานวันนวมินทรมหาราช - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "เข้าร่วมงานวันนวมินทรมหาราช สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DcmdaZ3FWZWhTV2FaRzQ3TFc5MzZxbS1YbXlySHR6TzNRVk5YSlVGWW1VR2lqRHY2UW9UMThJdGtkQmpqckhLNTNYTy1oUC1CVGlNckExSG44REJldG9URG5aWC1iMHlZSUV0SjVVRGIzUQ?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-13T07:00:00.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_e31c71e8811ff02226754c6d",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "อุตรดิตถ์เดินหน้าเตรียมความพร้อมก่อสร้างซุ้มถวายดอกไม้จันทน์ขนาดกลาง รองรับประชาชนร่วมพระราชพิธีถวายพระเพลิงพระบรมศพฯ - NBT CONNEXT",
-      "summary": "อุตรดิตถ์เดินหน้าเตรียมความพร้อมก่อสร้างซุ้มถวายดอกไม้จันทน์ขนาดกลาง รองรับประชาชนร่วมพระราชพิธีถวายพระเพลิงพระบรมศพฯ NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CVlY2SzBMSWxfMVR4UHZUcnhYN2U0ZTczcXRHVWRSTkZfOUhwbkozX3ZRdjFiWWJGM2VaaTFUY1ZPZnBOczBOOXBMYVZ1bTh6VjNyeU1Xc0s0LUVNLVk3eUtiUVhMZU4xOEctcg?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-04T06:51:23.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_0a97722ee13f837a1553852c",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "ผอ.สนง.กกต.จว.อุตรดิตถ์ เข้าพบ ผบก.ภ.จว.อุตรดิตถ์ - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "ผอ.สนง.กกต.จว.อุตรดิตถ์ เข้าพบ ผบก.ภ.จว.อุตรดิตถ์ สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KYndyRi1WdWxYLTNiTkEtc3FiXzBHbTFjLXp3WTBRaTBEc1NUM190V2FIWDN5YURjUHhHOUdWU2VDNmNwQXBValJ0S19FSmlnTThnWldlaUROMEFFV2ZtUlNEUXZ0bDhKMm5oNG1MRUZRUQ?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-06T07:00:00.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
-    },
-    {
-      "id": "uttaradit_news_eccab2e73222b6add1162901",
-      "province_slug": "uttaradit",
-      "source_id": "uttaradit_news_rss",
-      "title": "สังเกตการณ์การรับสมัคร ส.ทต.ตรอน เขตเลือกตั้งที่ 2 - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "สังเกตการณ์การรับสมัคร ส.ทต.ตรอน เขตเลือกตั้งที่ 2 สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OR0hTYllJal9xQTlxUGV4eG5QcjNSY2ZwN01nYVYxM29TTWhuWVMyR1RGaUpIaExJbjZ3M2N4a0RHS3ozbkNUQlZISmprWTBReWpCcEdkR1FTdzh4LVBsbkVTakk0OU56WVFZSE9icHg5UQ?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-11-08T14:14:41.000Z",
-      "tags": [
-        "อุตรดิตถ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_8dfbd1116ba00bb4d89ad7cd",
@@ -2206,7 +2020,151 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_914e6f667edf39320ee804f1",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "จังหวัดอุตรดิตถ์ เปิด “ถนนคนเดินแปดวา” ส่งเสริมเศรษฐกิจชุมชน เพิ่มพื้นที่สร้างสรรค์และการท่องเที่ยวใจกลางเมือง - NBT CONNEXT",
+      "summary": "จังหวัดอุตรดิตถ์ เปิด “ถนนคนเดินแปดวา” ส่งเสริมเศรษฐกิจชุมชน เพิ่มพื้นที่สร้างสรรค์และการท่องเที่ยวใจกลางเมือง NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00T3VVeVRFcE9vbjJJRmhDUy1rS0NHUGg1QVJoNlpYdzNNQzJCLXl4YnlPM2taaXNZNmVpV045YUtQa2pGazdYbkNaZW56NW9iLUk0dXpvWEpLN0NMYUMxM29YZXhjaUFYVWdkTA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-10-11T07:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_fc2daddbb9c40d0b64148fa6",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "POLITICS: ครม.ไฟเขียว โยกย้ายข้าราชการระดับสูงกระทรวงมหาดไทย 23 ราย ตั้งผู้ว่าฯ 18 จังหวัด ขยับรองผู้ว่าฯ–รองอธิบดี ขึ้นนั่งผู้ว่าฯ วันนี้ (10 พ.ย. 69) ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งตามที่กระทรวงมหาดไทยเสนอ ดังนี้ 1. ให้นายปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 2. ให้นายวรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 3. ให้นายปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร 4. ให้นายสันติ รังษีจุ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดอุตรดิตถ์ และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน 5. ให - Facebook",
+      "summary": "POLITICS: ครม.ไฟเขียว โยกย้ายข้าราชการระดับสูงกระทรวงมหาดไทย 23 ราย ตั้งผู้ว่าฯ 18 จังหวัด ขยับรองผู้ว่าฯ–รองอธิบดี ขึ้นนั่งผู้ว่าฯ วันนี้ (10 พ.ย. 69) ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งตามที่กระทรวงมหาดไทยเสนอ ดังนี้ 1. ให้นายปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 2. ให้นายวรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำน",
+      "url": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOZXVMbkYxX09WRmRVNUpFcWdsbHAtaENwRUpRS3MxOVN0QWo4dEQ4ZjFzMmdtbWdHTFFYZVViZGYxNl93TmhnbkJxM3RiQ0tzU25hRVBnbkxDUEU2b2IyZ2ZqdUdQS19UdlgzdHE4SE1HbXVrS25mTXoxUVZvSWxzVTdDR205Z3ZZMDg5WUZNdlE0Rkg2T3hlanlWTG0wa0l6ZTBhZ3M3QmFxVmVObEJxZ1Y0YV9fUEhWOEl0aHoyaE5wMzJTUS1pekdCYW5XcmF3ZjBZTHlzdUgtaERqTmVMLW5YRUtoTGc0dEl2RUZ3cFNwNUU2eXdOR18zYUJpVV9UVkxBTjJYdDc5dG54Q3RlSTJpOWJDTVc1dFpYRlMteE5RQTFELWN3RUx6bXR1c2p2M3RVZjdxaDF1SGhoWVYxUF9zTmMtY3VJcGpoeE5BNjUxYlZCSUNqZEdyMFJjcjZXY2tFbUJpT293R21mVk91bzdyVFJzc1pMcF9YaU03RjhqQXA2OG15NkU3SWNyQ3NhaHJycnpWVERjYndYeFJfaWxmWmMtYmtjZno4TVhwa3lkV2dZQ0ZOS0tvREdLVWFUeE5uS05sOVFqcHNBYTJLNVJkUEZOM09SYTNsTlhVT3NlRVlwSUhnUWRuZU9CWG1VX1BlazhrN01ZZUJoZExSaW1paUNoVExQVXZCZmRfZk9GQVh1dGRUam9KakU1RGJEMzlOVzVJcmc0STZLbjlqcXVfM1lKbG1GY1ZCaDRhZ2N6VlFlc0RwWmhxVDkzMmxvRW9QdEFMWmRIaWMybHlyLXdCZ0tLT3EzbDBJbk1Yd1BjeWRQdmxYVTNJdVVxZWZYbFE4WE16dHg1cm5JZFJvNDhybWN5YnJGeGNtWE8tRjlYcjF2OTdwUnYzY3BYa291UThybmtVUzFiYjJOYUhvbFlMbi00WEg5bkljd3JiTWMzcXA0U3BnTlVSR0UxNTRyZXBVOHJjVzhuaURvcHczMnRzQVVyMGFCVVhWa2NlQVZSM2FFOFU0Z0ZaWTBXVXpIM29yaG9oUDVuX00zUjA5cDVmVVdGUE5BMlFnR19zNnBNbXFZakVwVW9GaVkxV2wydHNkeklac25COGxtS3R4UXlqbGhLY1VaT1hpdGZZZEp6Y0RSY3FyU0F2SjVuY29VNnc?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-09T08:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_fe0b86c080f8cb259268d8aa",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "จังหวัดอุตรดิตถ์ ประชุมเตรียมความพร้อมรับเสด็จ สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี ทรงปฏิบัติพระราชกรณียกิจในพื้นที่จังหวัดอุตรดิตถ์ - NBT CONNEXT",
+      "summary": "จังหวัดอุตรดิตถ์ ประชุมเตรียมความพร้อมรับเสด็จ สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี ทรงปฏิบัติพระราชกรณียกิจในพื้นที่จังหวัดอุตรดิตถ์ NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wZ2M3STZMNEFKTTROTkJjaEk4bWhYU3Vrb0hhaWhpTkptZWlhZXNwWXB0RXVLeXAwRTYwZTZkY0RBcGZUajNINWJ0dVhnLVJfVGFqMWpxTWhXaEgzTi00S2lhcjdIRDI0cjVMbg?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-01T04:16:21.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_0b56fa5c188c1437eca4e7c6",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "UPDATE: ครม. มีมติแต่งตั้ง-โยกย้ายข้าราชการระดับสูง สังกัดกระทรวงมหาดไทย ล็อตใหญ่ 23 ราย สลับเก้าอี้ผู้ว่าฯ-ผู้ตรวจราชการกระทรวง วันนี้ (10 พฤศจิกายน) ที่ทำเนียบรัฐบาล ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้ง โยกย้ายผู้บริหารระดับสูง สังกัดกระทรวงมหาดไทย จำนวน 23 ราย ดังนี้ 1. ให้ ปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 2. ให้ วรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 3. ให้ ปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร 4. ให้ สันติ รังษีจุ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดอุตรดิตถ์ และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดลำพูน 5. ให้ พชรเสฏฐ์ บุญศิริสาริศา พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัดอุตรดิตถ์ 6. ให้ ชัชดาพร บุญพีระณัฐ รองอธิบดีกรมป้องกันและบรรเทาสาธารณภัย ด - Facebook",
+      "summary": "UPDATE: ครม. มีมติแต่งตั้ง-โยกย้ายข้าราชการระดับสูง สังกัดกระทรวงมหาดไทย ล็อตใหญ่ 23 ราย สลับเก้าอี้ผู้ว่าฯ-ผู้ตรวจราชการกระทรวง วันนี้ (10 พฤศจิกายน) ที่ทำเนียบรัฐบาล ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้ง โยกย้ายผู้บริหารระดับสูง สังกัดกระทรวงมหาดไทย จำนวน 23 ราย ดังนี้ 1. ให้ ปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 2. ให้ วรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง สำนักงานปลัดกระทรวง 3. ให้ ปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระท",
+      "url": "https://news.google.com/rss/articles/CBMirwdBVV95cUxOSXJSUlhkRUpNbDczMmZTbWZScEp4c2doWkp2TzluaVc5bFQ4cWF0RF9yOFFRUGNnRUVGRHR0VWVFMHcyaTNEWGNDOV9KRG9kX1pKSzNURVdieHRkQk9jSTZXQzZYWS1zWFhsMGRhN0NmTGhnTF9BNkZvUC12OWoxZUphYkRNUzRwWVg0UHNrcmJCX2ZLNklCZE9pVkE3aHp0N3hxTXBNSXZiTzd0Nm1mX0VBbl9lSzM5LW5ReEZSZEZaM1VHbkV0NU1DemxnZlpFZGdvaTdJM1dXMlU4UXY2RGdLdWNld0IxZ3pzakMxWWR5dzhVWmppUGNrVlBmeWhmcUdOWldiR2N2NWw0QlIzeDFZdWpRTU5mNDNBZ3ZBdnY4T2JhZ2Q3MmZ4dkFIS1B6ZWZCZzRxZEpXa3VjWTN2NlRvY05pYjl3Z0t0cFR5QmdHUmdYUTFYX0ZxSkd1QS1MNTBsS05DSDBPanNqdTJxd3RiSGdnR0lOem9wZFM3Wl8zRzVRSFlMMlVhcHZrVURKaXVwcXEwZmx4dWl3OWhpM2xXNEJtaEItU3hZMXhrOUhNWjJrSmpPbFFDOGFKMXduRHc2ejNDUXE3b0Q2cTd3ZHBZOGpBMW4zNU1QWXhUODliZEZ0UDRHeHFXcEl4NTlfZ2Z6VjA1TU9MUzJKQTFxSGJxVkk3Y3dLOXJKbGFNVTZaRzlxUFJCTDk2eU1UZWI0OUg5b3ZiU1cxdnlSbVFEdU53OVNsRVI5VHhuMHdRVk9kclZ3SENRcW1XMjJacGhQZlkwNV82QTRQUGt5YV9OU2Z1SHZQSlEtdU5tZVJCT0EwMGIxekx3NWw4eFNxQXFQZTBOS0stUVBpRFd6djZIUlRDUTJvVnVEVVdXYUU3UEhhdmxxU0tORk1UdENkRUJFZDZqejFTNUFiTFp5R0tES2lBZ3dPclNVLTdsVzZ6S0YxbmstWWJXQjNCdC04c09OSjhVX21HS19DNjdFb0pYTDZCVnRybHVZT0R6cE1zZGNJQWxtVk9lbkVnUmtfYko3QjE1VTVxVlNPN3ZVc3dWVC1DYXpzU0lQMGJwZ285TUR5TzRKMGtNNnM0bFVEZS1zbUxlNGROYV9uTTc1a2NaMTBJN3hzRFZjb1o5MTNFdG5FT2R3M01RRjd2UnhIUVAzRGxTTW1tRTNpejB4VkZJVEdDUFhfcF9CZ0JIRjQ3VnB3ZkZURWl4VmkwR2lYUnBwdHlENWFTQU1HVDFRZEg4?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-11-09T08:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_fc8c417ed99609b1a7a647c3",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "เข้าพบ ปปช.จังหวัดอุตรดิตถ์ - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เข้าพบ ปปช.จังหวัดอุตรดิตถ์ สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sMXpURzViNmtPX0xtYXN3X0hzazZVU0pKR2J0cUQ0a3FIYUM2ZkdrNW1McmlNTk9PU0JoNFo0aGttU3FVU2F0R3dSbkRvSUk1ejJsVTBZNkFaNFdTbXJ5ZllGcW1GU25sTmpOZVNPb3FxZw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-19T07:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_931393a67169a41775ba7619",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "จังหวัดอุตรดิตถ์ประชุมพิจารณาเสนอขอพระราชทานเครื่องราชอิสริยาภรณ์ดิเรกคุณาภรณ์ ประจำปี 2570 เชิดชูผู้ทำคุณประโยชน์และบริจาคทรัพย์สินเพื่อกิจการสาธารณสุข - NBT CONNEXT",
+      "summary": "จังหวัดอุตรดิตถ์ประชุมพิจารณาเสนอขอพระราชทานเครื่องราชอิสริยาภรณ์ดิเรกคุณาภรณ์ ประจำปี 2570 เชิดชูผู้ทำคุณประโยชน์และบริจาคทรัพย์สินเพื่อกิจการสาธารณสุข NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xQ1VSVGI3Y0cyRkY3dDdqc2x1bmR6eGlVVjFTRGlsSmhnVmcwQXdhOXRoYTVyX2hfbGVmQURpR0xJdjNaUTFBQUlUei1IUV8zejVXY09xRkxCWHdnb1lDZ041bXphQnhQUHNKbw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-03T19:07:23.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_686935827e62509e192b425e",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "เข้าร่วมงานวันนวมินทรมหาราช - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เข้าร่วมงานวันนวมินทรมหาราช สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DcmdaZ3FWZWhTV2FaRzQ3TFc5MzZxbS1YbXlySHR6TzNRVk5YSlVGWW1VR2lqRHY2UW9UMThJdGtkQmpqckhLNTNYTy1oUC1CVGlNckExSG44REJldG9URG5aWC1iMHlZSUV0SjVVRGIzUQ?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-13T07:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_0a97722ee13f837a1553852c",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "ผอ.สนง.กกต.จว.อุตรดิตถ์ เข้าพบ ผบก.ภ.จว.อุตรดิตถ์ - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ผอ.สนง.กกต.จว.อุตรดิตถ์ เข้าพบ ผบก.ภ.จว.อุตรดิตถ์ สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KYndyRi1WdWxYLTNiTkEtc3FiXzBHbTFjLXp3WTBRaTBEc1NUM190V2FIWDN5YURjUHhHOUdWU2VDNmNwQXBValJ0S19FSmlnTThnWldlaUROMEFFV2ZtUlNEUXZ0bDhKMm5oNG1MRUZRUQ?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-06T07:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_eccab2e73222b6add1162901",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "สังเกตการณ์การรับสมัคร ส.ทต.ตรอน เขตเลือกตั้งที่ 2 - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "สังเกตการณ์การรับสมัคร ส.ทต.ตรอน เขตเลือกตั้งที่ 2 สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OR0hTYllJal9xQTlxUGV4eG5QcjNSY2ZwN01nYVYxM29TTWhuWVMyR1RGaUpIaExJbjZ3M2N4a0RHS3ozbkNUQlZISmprWTBReWpCcEdkR1FTdzh4LVBsbkVTakk0OU56WVFZSE9icHg5UQ?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-11-08T14:14:41.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     },
     {
       "id": "uttaradit_news_e2016085df212fff27a86eaf",
@@ -2222,7 +2180,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:54:30.832Z"
+      "fetched_at": "2026-12-29T01:38:13.058Z"
+    },
+    {
+      "id": "uttaradit_news_80283986513cadbfad212554",
+      "province_slug": "uttaradit",
+      "source_id": "uttaradit_news_rss",
+      "title": "จังหวัดอุตรดิตถ์ จัดกิจกรรมจิตอาสาพัฒนา ณ บึงทับกระดาน ถวายพระราชกุศลเนื่องในวันที่ระลึก รัชกาลที่ 7 - NBT CONNEXT",
+      "summary": "จังหวัดอุตรดิตถ์ จัดกิจกรรมจิตอาสาพัฒนา ณ บึงทับกระดาน ถวายพระราชกุศลเนื่องในวันที่ระลึก รัชกาลที่ 7 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93d1diTlVuX0doS01Rd3J6aXpnQk95d0VDUkJqeUE1emV3TW9ELXNDUkhGeU5mR2xnMGZTRTBNckxWQXRXaDJnUjI1SUVtTDZONFgzRjRibDBUOU5teGJsNEc0NFcyaHZMWTRITA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-05-26T07:00:00.000Z",
+      "tags": [
+        "อุตรดิตถ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:38:13.058Z"
     }
   ]
 }

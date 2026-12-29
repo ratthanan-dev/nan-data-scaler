@@ -1,9 +1,9 @@
 {
   "province": "phetchabun",
-  "generated_at": "2026-12-28T15:56:15.010Z",
+  "generated_at": "2026-12-29T01:40:07.106Z",
   "stats": {
-    "checked": 371,
-    "inserted": 371,
+    "checked": 368,
+    "inserted": 368,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "phetchabun_tmd_weather": {
       "ok": true,
-      "count": 3
+      "count": 0
     },
     "phetchabun_nasa_firms": {
       "ok": true,
-      "count": 42
+      "count": 64
     },
     "phetchabun_gdcatalog": {
       "ok": true,
@@ -53,304 +53,51 @@
   "datasets_count": 308,
   "datasets_preview": [
     {
-      "id": "phetchabun:ckan:2dc22ec0-42ed-4990-aee6-7ccce4ff2d0f",
-      "external_id": "2dc22ec0-42ed-4990-aee6-7ccce4ff2d0f",
+      "id": "phetchabun:ckan:b853e2a1-7ca4-437b-9276-80a9bfa2175e",
+      "external_id": "b853e2a1-7ca4-437b-9276-80a9bfa2175e",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
       "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
       "category": "environment",
       "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
       ],
       "formats": [
-        "PDF",
-        "XLSX"
+        "XLS"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T03:58:44.117Z",
-      "source_modified_at": "2026-12-27T17:57:07.620Z",
-      "content_hash": "7503f54078b77e4f08f0c47d29e8fd04d9b0a31f39d27f442ad239f2aec746e6",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX เพชรบูรณ์",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T03:58:35.284Z",
+      "source_modified_at": "2026-12-28T17:56:47.954Z",
+      "content_hash": "ec14b33869fd752cffa34e796d72608b28dd2dc30469d58c107634e9f8c2cdc6",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS เพชรบูรณ์",
       "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:33:07.829Z",
-      "source_modified_at": "2026-12-27T17:57:03.552Z",
-      "content_hash": "d58924de02329369d8dc8ca29c10a7cc2a705432f4c4a4eda2c3665e1eecc0f7",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาการเกษตรและประมง"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:e76ff79f-2ce1-4c8f-9417-370eb2b7ded0",
-      "external_id": "e76ff79f-2ce1-4c8f-9417-370eb2b7ded0",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "การมีส่วนร่วม",
-        "ชุมชนต้นน้ำ",
-        "ป่าอนุรักษ์",
-        "สสอ.",
-        "หมู่บ้าน"
-      ],
-      "formats": [
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
-      "source_created_at": "2022-05-22T03:56:34.608Z",
-      "source_modified_at": "2026-12-27T17:56:59.906Z",
-      "content_hash": "2464cfaca54c262bac8be3f4723e216dac2b995359196c4fa95e4ab218b07e4c",
-      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-watershed_villages_2564",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:7f359d14-e0e2-4f71-9162-a6e53f1e0db1",
-      "external_id": "7f359d14-e0e2-4f71-9162-a6e53f1e0db1",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:18:29.917Z",
-      "source_modified_at": "2026-12-27T17:56:52.619Z",
-      "content_hash": "63fb6b6e8fcb7f30daf10e2c8748b7331c584bdd8a1a86b33e3a5e968f4031d2",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาการเกษตรและประมง"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:70ec8499-9874-427b-a62d-b2ccb692adbe",
-      "external_id": "70ec8499-9874-427b-a62d-b2ccb692adbe",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:06:17.545Z",
-      "source_modified_at": "2026-12-27T17:56:46.005Z",
-      "content_hash": "d8421216d69b7589398bfda3c3c86fa180c6268116d8266245d9c4245bd0c64f",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "ckan_name": "dnp-dataset11_02",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
-      "id": "phetchabun:ckan:c9d78390-91a1-4c7e-9f90-4e8c3c4f50da",
-      "external_id": "c9d78390-91a1-4c7e-9f90-4e8c3c4f50da",
+      "id": "phetchabun:ckan:1e092900-2f18-442d-9f2c-5bd7cc5170ba",
+      "external_id": "1e092900-2f18-442d-9f2c-5bd7cc5170ba",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:06:13.423Z",
-      "source_modified_at": "2026-12-27T17:56:27.368Z",
-      "content_hash": "6f11dc0079ded8c9d23dc04def57c607577f36648fca76c4620b810d38fbbcae",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:2c2aeb38-347c-4819-949a-eae844983292",
-      "external_id": "2c2aeb38-347c-4819-949a-eae844983292",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:06:21.309Z",
-      "source_modified_at": "2026-12-27T17:56:10.334Z",
-      "content_hash": "455be07224562f2b8f273a12d7696dbd7a6f861aeccc51dec13467087daf77b5",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "ปริมาณการผลิตข้าว",
-      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าว",
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ปริมาณการผลิตข้าว"
-      ],
-      "formats": [
-        "PDF",
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/oae-dataoae1104",
-      "source_created_at": "2025-02-17T14:14:05.708Z",
-      "source_modified_at": "2026-12-27T17:55:55.417Z",
-      "content_hash": "709cee33ce556ec376e280a600d1d1c7b47cbf801906d0a1e2922ef225f5a83f",
-      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "oae-dataoae1104",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาการเกษตรและประมง"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:c6d86792-8198-49cb-b79b-a8075c311797",
-      "external_id": "c6d86792-8198-49cb-b79b-a8075c311797",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
       "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
       "category": "environment",
       "tags": [
         "พื้นที่",
-        "วนอุทยาน"
+        "สวนพฤกษศาสตร์"
       ],
       "formats": [
         "PDF",
@@ -358,21 +105,199 @@
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T03:52:21.988Z",
-      "source_modified_at": "2026-12-27T17:55:39.903Z",
-      "content_hash": "8d1874c10e8f72153fa6fb0695152cf1d4be63273d869b7b8039e911908b2138",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ วนอุทยาน PDF XLSX เพชรบูรณ์",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T03:59:05.720Z",
+      "source_modified_at": "2026-12-28T17:56:44.297Z",
+      "content_hash": "9099ee5b85948acc8467f4e05e387604411383eefe7733e120866c4a13861a2f",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนพฤกษศาสตร์ PDF XLSX เพชรบูรณ์",
       "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
+        "ckan_name": "dnp-dataset31_07",
         "data_type": "ข้อมูลระเบียน",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:3acce288-2675-46fd-b86b-3c4962c51df6",
+      "external_id": "3acce288-2675-46fd-b86b-3c4962c51df6",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T03:59:16.577Z",
+      "source_modified_at": "2026-12-28T17:56:40.641Z",
+      "content_hash": "ad9e58ab2bc9d49b1482a1c1d3e6b7c0ef1b97f434785ba97f5512e15db8c730",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนรุกขชาติ PDF XLSX เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:33:15.116Z",
+      "source_modified_at": "2026-12-28T17:56:37.128Z",
+      "content_hash": "1c9f068c345e113ae9bb8dda14b6865f4973813059261453181f9103b9c1eb02",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาการเกษตรและประมง"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:495c6de8-d25e-48ef-9ee6-1e417518170c",
+      "external_id": "495c6de8-d25e-48ef-9ee6-1e417518170c",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T03:54:52.832Z",
+      "source_modified_at": "2026-12-28T17:56:33.525Z",
+      "content_hash": "726fc5ae6e4f1acc1aa1bf55902d828b7587e42611b0fb82e059c3b580146879",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:34cf85fd-312c-45eb-9286-7ac2a56c6ac9",
+      "external_id": "34cf85fd-312c-45eb-9286-7ac2a56c6ac9",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T03:58:56.131Z",
+      "source_modified_at": "2026-12-28T17:56:10.348Z",
+      "content_hash": "79820fd8f91adae05c597a06ae19dc2d9407d8911131c3ba56c6eec7584067de",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:e0cb8d24-702f-453f-b11d-ec43079783b7",
+      "external_id": "e0cb8d24-702f-453f-b11d-ec43079783b7",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T03:52:12.321Z",
+      "source_modified_at": "2026-12-28T17:56:06.613Z",
+      "content_hash": "292bcf68fd53b0a354ee31db302a8d6195adefce6828605efe83f465a5ef073f",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ อุทยานแห่งชาติ PDF XLSX เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:091fe79a-32e9-4ca5-ae78-7e7f2907393a",
@@ -400,8 +325,8 @@
       "update_frequency": "",
       "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-stat-tourism",
       "source_created_at": "2022-05-22T03:53:34.406Z",
-      "source_modified_at": "2026-12-27T17:55:35.818Z",
-      "content_hash": "ff41ec25084f1e19d6ade278290c75c784a96d26e7294d59d731b8347a9d15fe",
+      "source_modified_at": "2026-12-28T17:56:01.589Z",
+      "content_hash": "9f6135e1e331c6a3c2891ac69a3fcb0635b7cfb6a49792d5687c12ab8a66ec6c",
       "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF เพชรบูรณ์",
       "raw_metadata": {
         "ckan_name": "dnp-stat-tourism",
@@ -411,21 +336,21 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
-      "id": "phetchabun:ckan:e0cb8d24-702f-453f-b11d-ec43079783b7",
-      "external_id": "e0cb8d24-702f-453f-b11d-ec43079783b7",
+      "id": "phetchabun:ckan:c6d86792-8198-49cb-b79b-a8075c311797",
+      "external_id": "c6d86792-8198-49cb-b79b-a8075c311797",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
       "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
       "category": "environment",
       "tags": [
         "พื้นที่",
-        "อุทยานแห่งชาติ"
+        "วนอุทยาน"
       ],
       "formats": [
         "PDF",
@@ -433,233 +358,308 @@
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T03:52:12.321Z",
-      "source_modified_at": "2026-12-27T17:55:04.034Z",
-      "content_hash": "2126e22ba46c104c4fb822d98e1bc32ad6c51ffae054e8a6b6bbaf81c6a2fd7f",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ อุทยานแห่งชาติ PDF XLSX เพชรบูรณ์",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T03:52:21.988Z",
+      "source_modified_at": "2026-12-28T17:55:35.323Z",
+      "content_hash": "1c707af2c093f3512dcb3ff4cd1fdad21ffea0fac3b65290938553c6e3f8d109",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ วนอุทยาน PDF XLSX เพชรบูรณ์",
       "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
+        "ckan_name": "dnp-areaofpark",
         "data_type": "ข้อมูลระเบียน",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
-      "id": "phetchabun:ckan:34cf85fd-312c-45eb-9286-7ac2a56c6ac9",
-      "external_id": "34cf85fd-312c-45eb-9286-7ac2a56c6ac9",
+      "id": "phetchabun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T03:58:56.131Z",
-      "source_modified_at": "2026-12-27T17:54:57.970Z",
-      "content_hash": "4b9f3745bccc89475bdc77ffb39951d6580095737e1cd1c443e17a5f76be3747",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:495c6de8-d25e-48ef-9ee6-1e417518170c",
-      "external_id": "495c6de8-d25e-48ef-9ee6-1e417518170c",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T03:54:52.832Z",
-      "source_modified_at": "2026-12-27T17:54:52.992Z",
-      "content_hash": "f09327654bdfca531dc91cd35a9af567e9322fe6dcbbd5033bce955b0d672c54",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
       "category": "agriculture",
       "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
       ],
       "formats": [
-        "CSV"
+        "PDF",
+        "CSV",
+        "XLSX"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:33:15.116Z",
-      "source_modified_at": "2026-12-27T17:54:22.353Z",
-      "content_hash": "8b67b5824374450f853106dcc1ae4f92f543234a4d1d8042be1d30eb10eb9715",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV เพชรบูรณ์",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:14:05.708Z",
+      "source_modified_at": "2026-12-28T17:55:31.284Z",
+      "content_hash": "6c171b4a02b7d46883e5c45fb6fe092efbfd30beeafa6655f2983e10de570aa3",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX เพชรบูรณ์",
       "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
+        "ckan_name": "oae-dataoae1104",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
-      "id": "phetchabun:ckan:3acce288-2675-46fd-b86b-3c4962c51df6",
-      "external_id": "3acce288-2675-46fd-b86b-3c4962c51df6",
+      "id": "phetchabun:ckan:2c2aeb38-347c-4819-949a-eae844983292",
+      "external_id": "2c2aeb38-347c-4819-949a-eae844983292",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
       "category": "environment",
       "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
       ],
       "formats": [
-        "PDF",
-        "XLSX"
+        "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T03:59:16.577Z",
-      "source_modified_at": "2026-12-27T17:54:18.408Z",
-      "content_hash": "e56c2ccabc2c54a09dc41b887452f4f93d5a45928f791dc30031e42d1f03f389",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนรุกขชาติ PDF XLSX เพชรบูรณ์",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:06:21.309Z",
+      "source_modified_at": "2026-12-28T17:55:15.456Z",
+      "content_hash": "d6311a9aac6bb3d1e70a3055acb39fcb7b674ebfe6f3a39c604755b7addfc255",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV เพชรบูรณ์",
       "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:1e092900-2f18-442d-9f2c-5bd7cc5170ba",
-      "external_id": "1e092900-2f18-442d-9f2c-5bd7cc5170ba",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T03:59:05.720Z",
-      "source_modified_at": "2026-12-27T17:54:13.756Z",
-      "content_hash": "7041e8c57c492380e1526e156a2ccc10a3bcececa7f9729a65a6575a42155e39",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment พื้นที่ สวนพฤกษศาสตร์ PDF XLSX เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
-    },
-    {
-      "id": "phetchabun:ckan:b853e2a1-7ca4-437b-9276-80a9bfa2175e",
-      "external_id": "b853e2a1-7ca4-437b-9276-80a9bfa2175e",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
-      ],
-      "formats": [
-        "XLS"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T03:58:35.284Z",
-      "source_modified_at": "2026-12-27T17:54:09.864Z",
-      "content_hash": "a635cfdd63055a3ec2984dd85abec5a215c4234b1cca06d58d25918ce9daa46f",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS เพชรบูรณ์",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:c9d78390-91a1-4c7e-9f90-4e8c3c4f50da",
+      "external_id": "c9d78390-91a1-4c7e-9f90-4e8c3c4f50da",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:06:13.423Z",
+      "source_modified_at": "2026-12-28T17:54:59.857Z",
+      "content_hash": "f69aab0194e45e4376cb11122b54bade3a9449c268f79cbcb84b6a9832cff203",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:70ec8499-9874-427b-a62d-b2ccb692adbe",
+      "external_id": "70ec8499-9874-427b-a62d-b2ccb692adbe",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:06:17.545Z",
+      "source_modified_at": "2026-12-28T17:54:44.282Z",
+      "content_hash": "d6cfa4147467f25631e1f5dfc6962bdb1ca95635fb33d57031fcb2b5cd2fa665",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:7f359d14-e0e2-4f71-9162-a6e53f1e0db1",
+      "external_id": "7f359d14-e0e2-4f71-9162-a6e53f1e0db1",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:18:29.917Z",
+      "source_modified_at": "2026-12-28T17:54:28.937Z",
+      "content_hash": "84e057280002b54c21f94a7d0a2908df388ba2f83fa7a62ee188d21be092df7b",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาการเกษตรและประมง"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:e76ff79f-2ce1-4c8f-9417-370eb2b7ded0",
+      "external_id": "e76ff79f-2ce1-4c8f-9417-370eb2b7ded0",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "การมีส่วนร่วม",
+        "ชุมชนต้นน้ำ",
+        "ป่าอนุรักษ์",
+        "สสอ.",
+        "หมู่บ้าน"
+      ],
+      "formats": [
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
+      "source_created_at": "2022-05-22T03:56:34.608Z",
+      "source_modified_at": "2026-12-28T17:54:22.131Z",
+      "content_hash": "0da5fb72d707570023b42bfdc930bd0f53315ddf1ab457a9cf483a3ca37c5fda",
+      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-watershed_villages_2564",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:33:07.829Z",
+      "source_modified_at": "2026-12-28T17:54:15.499Z",
+      "content_hash": "5fde2da8ce3fb51ef467da5afd639ea0a219f48eec9648fab2f981064b4f0178",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาการเกษตรและประมง"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
+    },
+    {
+      "id": "phetchabun:ckan:2dc22ec0-42ed-4990-aee6-7ccce4ff2d0f",
+      "external_id": "2dc22ec0-42ed-4990-aee6-7ccce4ff2d0f",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phetchabun.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T03:58:44.117Z",
+      "source_modified_at": "2026-12-28T17:54:10.816Z",
+      "content_hash": "f788d4754dced1910490c343a336b1e5e0c3a7d52e7c769f0186632c95b3740a",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX เพชรบูรณ์",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:4d4d801c-d1c4-4b4b-bf99-9a227bbb7124",
@@ -693,8 +693,8 @@
           "สาขายุติธรรม ความมั่นคง การเมืองและการปกครอง"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:db004533-16c0-4e72-8ba7-4b6a42014dec",
@@ -729,8 +729,8 @@
           "สาธารณภัย"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:50cff4ef-e1de-4fcc-aff0-087b95df69b0",
@@ -765,8 +765,8 @@
           "สาขาการค้าและราคา"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:6d3c0c9f-ad27-4892-9179-92e5320dd165",
@@ -803,8 +803,8 @@
           "ส่งเสริมและพัฒนาการท่องเที่ยวเพื่อสร้างสรรค์มูลค่าเพิ่ม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:26aa99ba-711d-4c5f-a674-7c34a9a17041",
@@ -841,8 +841,8 @@
           "สาขาสวัสดิการสังคม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:6ecf3af3-09a7-4998-8d15-61cca98428f1",
@@ -881,8 +881,8 @@
           "สาขาอุตสาหกรรม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:023181f1-8b4b-4ec3-ba60-f1cd5acfd38b",
@@ -916,8 +916,8 @@
           "ส่งเสริมและพัฒนาการท่องเที่ยวเพื่อสร้างสรรค์มูลค่าเพิ่ม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     },
     {
       "id": "phetchabun:ckan:59695c20-038e-40d3-8978-6366268b9129",
@@ -955,8 +955,8 @@
           "สาขาสวัสดิการสังคม"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:42.688Z",
-      "updated_at": "2026-12-28T15:55:42.688Z"
+      "fetched_at": "2026-12-29T01:39:38.767Z",
+      "updated_at": "2026-12-29T01:39:38.767Z"
     }
   ],
   "env_readings": [
@@ -970,22 +970,22 @@
       "district": "ต.ในเมือง อ.เมือง",
       "latitude": 16.418417,
       "longitude": 101.156556,
-      "primary_value": 30.2,
+      "primary_value": 32.7,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 30.2,
-        "pm10": 50,
-        "aqi": 71,
-        "o3": 24,
-        "co": 0.4,
-        "no2": 14,
+        "pm25": 32.7,
+        "pm10": 53,
+        "aqi": 81,
+        "o3": 13,
+        "co": 0.3,
+        "no2": 8,
         "so2": 4,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ในเมือง อ.เมือง, เพชรบูรณ์"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:air_quality:open_meteo:phetchabun_center",
@@ -997,19 +997,19 @@
       "district": "อ.เมืองเพชรบูรณ์",
       "latitude": 16.400002,
       "longitude": 101.20001,
-      "primary_value": 22.3,
+      "primary_value": 15.7,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 22.3,
-        "pm10": 22.6,
-        "us_aqi": 55,
-        "ozone": 27,
-        "no2": 40.4,
+        "pm25": 15.7,
+        "pm10": 15.8,
+        "us_aqi": 60,
+        "ozone": 43,
+        "no2": 18.7,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:8270289",
@@ -1021,22 +1021,22 @@
       "district": "อ.หล่มเก่า",
       "latitude": 16.94808,
       "longitude": 101.21521,
-      "primary_value": 164.85,
+      "primary_value": 164.86,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 164.85,
+        "waterlevel_msl": 164.86,
         "waterlevel_m": null,
-        "storage_percent": 0.93,
+        "storage_percent": 0.98,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 6.06,
+        "diff_wl_bank": 6.05,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หินฮาว",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:693",
@@ -1048,22 +1048,22 @@
       "district": "อ.หล่มสัก",
       "latitude": 16.78151,
       "longitude": 101.2467,
-      "primary_value": 140.32,
+      "primary_value": 140.33,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 140.32,
+        "waterlevel_msl": 140.33,
         "waterlevel_m": null,
-        "storage_percent": 28.09,
+        "storage_percent": 28.12,
         "situation_level": 2,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 4.15,
+        "diff_wl_bank": 4.14,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หล่มสัก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2799",
@@ -1075,22 +1075,22 @@
       "district": "อ.วิเชียรบุรี",
       "latitude": 15.5783,
       "longitude": 101.08861,
-      "primary_value": 54.88,
+      "primary_value": 54.86,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 54.88,
+        "waterlevel_msl": 54.86,
         "waterlevel_m": null,
-        "storage_percent": 21.68,
+        "storage_percent": 21.49,
         "situation_level": 2,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 7.91,
+        "diff_wl_bank": 7.93,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สระประดู่",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2915",
@@ -1116,8 +1116,8 @@
         "tambon": "หนองแม่นา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2985",
@@ -1143,35 +1143,8 @@
         "tambon": "ตาดกลอย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:700",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PAS003",
-      "station_name": "หนองไผ่",
-      "district": "อ.หนองไผ่",
-      "latitude": 16.11497,
-      "longitude": 101.09709,
-      "primary_value": 90.72,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 90.72,
-        "waterlevel_m": null,
-        "storage_percent": 46.89,
-        "situation_level": 3,
-        "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 2.82,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "นาเฉลียง",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1178947",
@@ -1197,8 +1170,35 @@
         "tambon": "ระวิง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:700",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "PAS003",
+      "station_name": "หนองไผ่",
+      "district": "อ.หนองไผ่",
+      "latitude": 16.11497,
+      "longitude": 101.09709,
+      "primary_value": 90.69,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 90.69,
+        "waterlevel_m": null,
+        "storage_percent": 46.15,
+        "situation_level": 3,
+        "river": "แม่น้ำป่าสัก",
+        "diff_wl_bank": 2.85,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "นาเฉลียง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1178949",
@@ -1224,8 +1224,8 @@
         "tambon": "สระกรวด",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:691",
@@ -1237,22 +1237,22 @@
       "district": "อ.เมืองเพชรบูรณ์",
       "latitude": 16.44786,
       "longitude": 101.17017,
-      "primary_value": 111.48,
+      "primary_value": 111.46,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 111.48,
+        "waterlevel_msl": 111.46,
         "waterlevel_m": null,
-        "storage_percent": 33.74,
+        "storage_percent": 33.5,
         "situation_level": 3,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 5.64,
+        "diff_wl_bank": 5.67,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สะเดียง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2576",
@@ -1264,22 +1264,22 @@
       "district": "อ.หล่มสัก",
       "latitude": 16.78157,
       "longitude": 101.24669,
-      "primary_value": 140.66,
+      "primary_value": 140.67,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 140.66,
+        "waterlevel_msl": 140.67,
         "waterlevel_m": null,
-        "storage_percent": 33.07,
+        "storage_percent": 33.23,
         "situation_level": 3,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 4.27,
+        "diff_wl_bank": 4.26,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ตาลเดี่ยว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2881",
@@ -1305,143 +1305,8 @@
         "tambon": "ในเมือง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316434",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.20",
-      "station_name": "คลองท่าเสา",
-      "district": "อ.หนองไผ่",
-      "latitude": 15.893215,
-      "longitude": 101.09118,
-      "primary_value": 81.13,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 81.13,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 81.13,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เพชรละคร",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316430",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.16",
-      "station_name": "คลองปู่เจ้า",
-      "district": "อ.เมืองเพชรบูรณ์",
-      "latitude": 16.146186,
-      "longitude": 101.08415,
-      "primary_value": 93.23,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 93.23,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 93.23,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ห้วยสะแก",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316433",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.19",
-      "station_name": "คลองกองทูล",
-      "district": "อ.หนองไผ่",
-      "latitude": 15.937227,
-      "longitude": 101.094117,
-      "primary_value": 80.81,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 80.81,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 80.81,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "กองทูล",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316429",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.15",
-      "station_name": "วัดท่าแร่",
-      "district": "อ.หล่มสัก",
-      "latitude": 16.744616,
-      "longitude": 101.228165,
-      "primary_value": 138.42,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 138.42,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 138.42,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "หนองไขว่",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316431",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.17",
-      "station_name": "คลองน้ำจู",
-      "district": "อ.หนองไผ่",
-      "latitude": 16.04515,
-      "longitude": 101.122846,
-      "primary_value": 89.53,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 89.53,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 89.53,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "วังโบสถ์",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1316420",
@@ -1467,8 +1332,143 @@
         "tambon": "ชอนไพร",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316434",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.20",
+      "station_name": "คลองท่าเสา",
+      "district": "อ.หนองไผ่",
+      "latitude": 15.893215,
+      "longitude": 101.09118,
+      "primary_value": 81.13,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 81.13,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 81.13,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เพชรละคร",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316433",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.19",
+      "station_name": "คลองกองทูล",
+      "district": "อ.หนองไผ่",
+      "latitude": 15.937227,
+      "longitude": 101.094117,
+      "primary_value": 80.81,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 80.81,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 80.81,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "กองทูล",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316431",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.17",
+      "station_name": "คลองน้ำจู",
+      "district": "อ.หนองไผ่",
+      "latitude": 16.04515,
+      "longitude": 101.122846,
+      "primary_value": 89.53,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 89.53,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 89.53,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "วังโบสถ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316429",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.15",
+      "station_name": "วัดท่าแร่",
+      "district": "อ.หล่มสัก",
+      "latitude": 16.744616,
+      "longitude": 101.228165,
+      "primary_value": 138.39,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 138.39,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 138.39,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "หนองไขว่",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316430",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.16",
+      "station_name": "คลองปู่เจ้า",
+      "district": "อ.เมืองเพชรบูรณ์",
+      "latitude": 16.146186,
+      "longitude": 101.08415,
+      "primary_value": 93.23,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 93.23,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 93.23,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ห้วยสะแก",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:501335",
@@ -1480,17 +1480,17 @@
       "district": "อ.วังโป่ง",
       "latitude": 16.375355,
       "longitude": 100.869106,
-      "primary_value": 17,
+      "primary_value": 16,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกปานกลาง",
       "metrics": {
-        "rain_24h": 17,
-        "rain_1h": 0,
+        "rain_24h": 16,
+        "rain_1h": null,
         "tambon": "ซับเปิบ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:1121271",
@@ -1511,107 +1511,63 @@
         "tambon": "ศิลา",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1137",
+      "id": "phetchabun:rainfall:thaiwater:690",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0452",
-      "station_name": "บ้านตาดข่า (บ้านห้วยผักกูด)",
-      "district": "อ.หล่มเก่า",
-      "latitude": 17.05156,
-      "longitude": 101.463759,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ตาดกลอย",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:rainfall:thaiwater:1729",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0672",
-      "station_name": "บ้านโนนเสาธง",
+      "station_id": "KHPB",
+      "station_name": "อบจ.เพชรบูรณ์",
       "district": "อ.เมืองเพชรบูรณ์",
-      "latitude": 16.349317,
-      "longitude": 101.259669,
+      "latitude": 16.44121,
+      "longitude": 101.14906,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ตะเบาะ",
-        "agency": "ทน."
+        "tambon": "ในเมือง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1730",
+      "id": "phetchabun:rainfall:thaiwater:691",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0319",
-      "station_name": "บ้านเขาขาด",
+      "station_id": "PAS002",
+      "station_name": "เมืองเพชรบูรณ์",
       "district": "อ.เมืองเพชรบูรณ์",
-      "latitude": 16.294286,
-      "longitude": 101.263461,
+      "latitude": 16.44786,
+      "longitude": 101.17017,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ตะเบาะ",
-        "agency": "ทน."
+        "tambon": "สะเดียง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1733",
+      "id": "phetchabun:rainfall:thaiwater:692",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0944",
-      "station_name": "บ้านวังทอง",
-      "district": "อ.เมืองเพชรบูรณ์",
-      "latitude": 16.27904,
-      "longitude": 101.009996,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังชมภู",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:rainfall:thaiwater:1734",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0316",
-      "station_name": "บ้านวังลาด",
+      "station_id": "CNDN",
+      "station_name": "อบต.ชนแดน",
       "district": "อ.ชนแดน",
-      "latitude": 16.17415,
-      "longitude": 100.911551,
+      "latitude": 16.17908,
+      "longitude": 100.90167,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
@@ -1619,264 +1575,230 @@
         "rain_24h": 0,
         "rain_1h": 0,
         "tambon": "ชนแดน",
-        "agency": "ทน."
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1735",
+      "id": "phetchabun:rainfall:thaiwater:693",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0107",
-      "station_name": "บ้านวังหินเหนือ  (บ้านโป่งเจ็ดหัว)",
-      "district": "อ.วังโป่ง",
-      "latitude": 16.389681,
-      "longitude": 100.775831,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังหิน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:rainfall:thaiwater:1736",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0108",
-      "station_name": "บ้านโป่งตะแบก",
-      "district": "อ.ชนแดน",
-      "latitude": 16.274916,
-      "longitude": 100.910896,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "พุทธบาท",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:rainfall:thaiwater:1737",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0357",
-      "station_name": "บ้านน้ำพุ",
-      "district": "อ.ชนแดน",
-      "latitude": 16.210173,
-      "longitude": 100.972217,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "พุทธบาท",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phetchabun:rainfall:thaiwater:1739",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0298",
-      "station_name": "บ้านเนินสะอาด",
+      "station_id": "PAS001",
+      "station_name": "หล่มสัก",
       "district": "อ.หล่มสัก",
-      "latitude": 16.676328,
-      "longitude": 101.124304,
+      "latitude": 16.78151,
+      "longitude": 101.2467,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "บุ่งน้ำเต้า",
-        "agency": "ทน."
+        "tambon": "หล่มสัก",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1743",
+      "id": "phetchabun:rainfall:thaiwater:695",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0671",
-      "station_name": "บ้านซำบุ่น",
+      "station_id": "LMKO",
+      "station_name": "อบต.หล่มเก่า",
       "district": "อ.หล่มเก่า",
-      "latitude": 17.069559,
-      "longitude": 101.331859,
+      "latitude": 16.88067,
+      "longitude": 101.23835,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ศิลา",
-        "agency": "ทน."
+        "tambon": "หล่มเก่า",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1745",
+      "id": "phetchabun:rainfall:thaiwater:696",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0453",
-      "station_name": "บ้านกลาง",
+      "station_id": "TAKL",
+      "station_name": "อบต.ตาดกลอย",
       "district": "อ.หล่มเก่า",
-      "latitude": 17.088518,
-      "longitude": 101.374042,
+      "latitude": 17.0035,
+      "longitude": 101.36601,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ศิลา",
-        "agency": "ทน."
+        "tambon": "ตาดกลอย",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1746",
+      "id": "phetchabun:rainfall:thaiwater:698",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0946",
-      "station_name": "บ้านวังสงวน",
-      "district": "อ.หนองไผ่",
-      "latitude": 16.097585,
-      "longitude": 101.20711,
+      "station_id": "WCBR",
+      "station_name": "ทม.วิเชียรบุรี",
+      "district": "อ.วิเชียรบุรี",
+      "latitude": 15.65728,
+      "longitude": 101.12476,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "บ่อไทย",
-        "agency": "ทน."
+        "tambon": "ท่าโรง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:rainfall:thaiwater:1747",
+      "id": "phetchabun:rainfall:thaiwater:699",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0556",
-      "station_name": "บ้านซับฟาน",
-      "district": "อ.หนองไผ่",
-      "latitude": 16.083702,
-      "longitude": 100.967105,
+      "station_id": "SITP",
+      "station_name": "อบต.ศรีเทพ",
+      "district": "อ.ศรีเทพ",
+      "latitude": 15.43789,
+      "longitude": 101.16249,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": 0,
-        "tambon": "ยางงาม",
-        "agency": "ทน."
+        "tambon": "ศรีเทพ",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:weather:tmd:48379",
+      "id": "phetchabun:rainfall:thaiwater:700",
       "province_slug": "phetchabun",
-      "source_id": "phetchabun_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48379",
-      "station_name": "สถานีอุตุนิยมวิทยา เพชรบูรณ์",
-      "district": "สถานีเพชรบูรณ์",
-      "latitude": 16.43333,
-      "longitude": 101.15,
-      "primary_value": 14,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
+      "source_id": "phetchabun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PAS003",
+      "station_name": "หนองไผ่",
+      "district": "อ.หนองไผ่",
+      "latitude": 16.11497,
+      "longitude": 101.09709,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
       "metrics": {
-        "temperature_c": 14,
-        "max_temp_c": 28.4,
-        "min_temp_c": 13.5,
-        "relative_humidity_pct": 89,
-        "pressure_hpa": 1018.74,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นาเฉลียง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:weather:tmd:48374",
+      "id": "phetchabun:rainfall:thaiwater:701",
       "province_slug": "phetchabun",
-      "source_id": "phetchabun_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48374",
-      "station_name": "สถานีอุตุนิยมวิทยา หล่มสัก",
-      "district": "สถานีหล่มสัก",
-      "latitude": 16.77361,
-      "longitude": 101.24944,
-      "primary_value": 14.7,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
+      "source_id": "phetchabun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NGPI",
+      "station_name": "อบต.หนองไผ่",
+      "district": "อ.หนองไผ่",
+      "latitude": 15.98164,
+      "longitude": 101.07372,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
       "metrics": {
-        "temperature_c": 14.7,
-        "max_temp_c": 28,
-        "min_temp_c": 14.4,
-        "relative_humidity_pct": 83,
-        "pressure_hpa": 1020.71,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หนองไผ่",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "phetchabun:weather:tmd:48413",
+      "id": "phetchabun:rainfall:thaiwater:702",
       "province_slug": "phetchabun",
-      "source_id": "phetchabun_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48413",
-      "station_name": "สถานีอุตุนิยมวิทยา วิเชียรบุรี",
-      "district": "สถานีวิเชียรบุรี",
-      "latitude": 15.657,
-      "longitude": 101.108,
-      "primary_value": 15,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
+      "source_id": "phetchabun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BSMP",
+      "station_name": "อบต.บึงสามพัน",
+      "district": "อ.บึงสามพัน",
+      "latitude": 15.77805,
+      "longitude": 101.02094,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
       "metrics": {
-        "temperature_c": 15,
-        "max_temp_c": 28.4,
-        "min_temp_c": 14.8,
-        "relative_humidity_pct": 83,
-        "pressure_hpa": 1019.51,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บึงสามพัน",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:rainfall:thaiwater:704",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WGPO",
+      "station_name": "ลานกีฬา อบต.วังโป่ง",
+      "district": "อ.วังโป่ง",
+      "latitude": 16.36589,
+      "longitude": 100.83071,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วังโป่ง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phetchabun:rainfall:thaiwater:705",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "KOKO",
+      "station_name": "อบต.ทุ่งสมอ",
+      "district": "อ.เขาค้อ",
+      "latitude": 16.70502,
+      "longitude": 101.04407,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ทุ่งสมอ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phetchabun:hotspot:firms_viirs:phetchabun",
@@ -1888,11 +1810,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดเพชรบูรณ์",
       "latitude": 16.419,
       "longitude": 101.1592,
-      "primary_value": 42,
+      "primary_value": 64,
       "primary_unit": "จุด/24ชม.",
       "status_label": "หนาแน่นสูง",
       "metrics": {
-        "hotspot_count_24h": 42,
+        "hotspot_count_24h": 64,
         "high_confidence_count": 0,
         "max_frp_mw": 8.72,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -1987,8 +1909,8 @@
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T18:49:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -2006,7 +1928,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_2ac2a7268a01e9e85db0869d",
@@ -2022,7 +1944,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_4ae68e1eebd44748058e5b68",
@@ -2038,7 +1960,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_71358c901e3770a04522b934",
@@ -2054,7 +1976,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_074f0a4cc96dded7787f47a7",
@@ -2070,7 +1992,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_8944ac4670d9287ff6de5e2e",
@@ -2086,7 +2008,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_d346e8d60ceb608e3d78fb3d",
@@ -2102,23 +2024,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
-    },
-    {
-      "id": "phetchabun_news_f38819d3b88c57d82acd0c52",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "เพชรบูรณ์ พร้อมเป็นเจ้าภาพ ‘กรีฑาสูงอายุฯ ครั้งที่ 31’ ชิงถ้วยพระราชทานฯ คาดทัพนักกีฬาทั่วโลกกว่า 2 พันคนร่วม เงินสะพัด 40 ล้าน - topnews.co.th",
-      "summary": "เพชรบูรณ์ พร้อมเป็นเจ้าภาพ ‘กรีฑาสูงอายุฯ ครั้งที่ 31’ ชิงถ้วยพระราชทานฯ คาดทัพนักกีฬาทั่วโลกกว่า 2 พันคนร่วม เงินสะพัด 40 ล้าน topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15QkJjbmNDdmRZV0RCOTBzWGVhRWdrTENrZS1mV2d5cGFiV0kyanJNRUgwTE45UUhsbkQ5bzItSGJRQmJhamVneGQ0Ml83VmM?oc=5",
-      "agency": "topnews.co.th",
-      "published_at": "2026-12-23T06:31:57.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_de5d642c2f9a8343ea3ab446",
@@ -2134,7 +2040,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_5418850899dd246c9c178cb2",
@@ -2150,7 +2056,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
+    },
+    {
+      "id": "phetchabun_news_f38819d3b88c57d82acd0c52",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "เพชรบูรณ์ พร้อมเป็นเจ้าภาพ ‘กรีฑาสูงอายุฯ ครั้งที่ 31’ ชิงถ้วยพระราชทานฯ คาดทัพนักกีฬาทั่วโลกกว่า 2 พันคนร่วม เงินสะพัด 40 ล้าน - topnews.co.th",
+      "summary": "เพชรบูรณ์ พร้อมเป็นเจ้าภาพ ‘กรีฑาสูงอายุฯ ครั้งที่ 31’ ชิงถ้วยพระราชทานฯ คาดทัพนักกีฬาทั่วโลกกว่า 2 พันคนร่วม เงินสะพัด 40 ล้าน topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15QkJjbmNDdmRZV0RCOTBzWGVhRWdrTENrZS1mV2d5cGFiV0kyanJNRUgwTE45UUhsbkQ5bzItSGJRQmJhamVneGQ0Ml83VmM?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-23T06:31:57.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_2a059be0e19383c0808bb4fe",
@@ -2166,7 +2088,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
+    },
+    {
+      "id": "phetchabun_news_aaaa8bfbe259549fcc88b2f1",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "(ศธจ.เพชรบูรณ์) “ประชุมรับการตรวจราชการและติดตามประเมินผลการจัดการศึกษาของกระทรวงศึกษาธิการ กรณีปกติ รอบที่ 2 ประจำปีงบประมาณ 2569 จังหวัดเพชรบูรณ์” - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "(ศธจ.เพชรบูรณ์) “ประชุมรับการตรวจราชการและติดตามประเมินผลการจัดการศึกษาของกระทรวงศึกษาธิการ กรณีปกติ รอบที่ 2 ประจำปีงบประมาณ 2569 จังหวัดเพชรบูรณ์” สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNYlByYmV0ZDhEbUEwb1BpTXphMWh0SFp5UXVYUzl1NE93WW1aRTl2R2FuMXJYdk0yUi1UdGh1R1dDbll2UXg3anNGMVlCQzVZaU5nOURSb1RXdFd0aUhEbHdsa05jMHJXcGxfbUFYNEdiQ3JmVFhjRDV5Nk52TUJQN2pyWWNPRjgwOWpIRFJEdWtEdnVsaWotWF9KaVF5Tkk3VEpTczg4X1VQUVdUTkZmQ0s1bF9aTC13QjVZU2dsSDlCU0JMQmFqVFotQV9qS1g4VDZ2cVBkcGtfd0lINkxnNDA1LWRHaldhWXhhRWV0UHRTcXVqWjRtbktuWEZCMjVUSzdUY2FSTUhLU2xwWXAxUU9HUEdjeTc4STNERHhZNjNrTEg1MDB0dXdwS0FwaHFQ?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-08-19T07:00:00.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_4589ed1e5c81da0b47f0fb1f",
@@ -2182,7 +2120,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_8db8c51a5497d627dccaa63c",
@@ -2198,7 +2136,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_280bc4caf565f4e5095dfd75",
@@ -2214,7 +2152,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_4b6d4bd0375a120a2733a54f",
@@ -2230,7 +2168,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_d514d5f20e0131d46166d388",
@@ -2246,7 +2184,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_848ed2449b0f6b2a058de7be",
@@ -2262,7 +2200,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_63db188286fc1825264e0754",
@@ -2278,7 +2216,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     },
     {
       "id": "phetchabun_news_7d60bbc71173b68f0bc62261",
@@ -2294,23 +2232,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
-    },
-    {
-      "id": "phetchabun_news_d8f2879f360ceebcb6ba6e7d",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "(ศธจ.เพชรบูรณ์) ร่วม “กิจกรรมสภากาแฟ ครั้งที่ 12 พบปะหารือข้อราชการ แลกเปลี่ยนความคิดเห็น เดินหน้าพัฒนาจังหวัดแบบบูรณาการ จังหวัดเพชรบูรณ์” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "(ศธจ.เพชรบูรณ์) ร่วม “กิจกรรมสภากาแฟ ครั้งที่ 12 พบปะหารือข้อราชการ แลกเปลี่ยนความคิดเห็น เดินหน้าพัฒนาจังหวัดแบบบูรณาการ จังหวัดเพชรบูรณ์” สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVUZHd2JLUHZzaTBfUGg2ZXM2XzVObzBNOEFNYWFIUVVoTVJ0YjluUXUyZGlQZ2lBV1UtQmtELWJvNVl5emdyOUJfY3UzMGU1VVdLZERpdXdKbDRwbEFDVFNUOEhpdzhXeTYxSXBEMHpicWx0SHBpVGNhdm53Z19HcnFBd1U2QzZiWnRuSDJKU3dSMmU2X3haQXhYc1lnLUxYYUdtWmYzRm1rOUl3NjFFOVhPb3ctTU5pVWoyRm1DckxtTG9YVTNuZUV1Rk5hSllIS2ptcHBZc2dodW95bFlycUt1TkZUSl9odFBhc2Y4TFVmRG9UQTE3cndVM0dUcDBTZkJzeUJrTTBoQk95R1lkLVlLUGhnaUV0eVQ1dE1rMUdvbEJGdFd5V05HTWZmNURpSWpz?oc=5",
-      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-09-22T07:00:00.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:56:14.356Z"
+      "fetched_at": "2026-12-29T01:40:06.500Z"
     }
   ]
 }

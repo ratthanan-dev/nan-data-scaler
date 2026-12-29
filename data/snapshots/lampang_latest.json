@@ -1,9 +1,9 @@
 {
   "province": "lampang",
-  "generated_at": "2026-12-28T15:51:43.432Z",
+  "generated_at": "2026-12-29T01:35:35.165Z",
   "stats": {
-    "checked": 496,
-    "inserted": 496,
+    "checked": 494,
+    "inserted": 494,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "lampang_tmd_weather": {
       "ok": true,
-      "count": 3
+      "count": 0
     },
     "lampang_nasa_firms": {
       "ok": true,
@@ -38,7 +38,7 @@
     },
     "lampang_gdcatalog": {
       "ok": true,
-      "count": 424
+      "count": 425
     },
     "lampang_data_go_th": {
       "ok": true,
@@ -50,8 +50,558 @@
       "count": 25
     }
   },
-  "datasets_count": 424,
+  "datasets_count": 425,
   "datasets_preview": [
+    {
+      "id": "lampang:ckan:8a293ad4-defd-4964-bb6e-9a4891b31554",
+      "external_id": "8a293ad4-defd-4964-bb6e-9a4891b31554",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T01:55:53.517Z",
+      "source_modified_at": "2026-12-28T17:16:34.566Z",
+      "content_hash": "3b721192ab25ed1a66b7e737e4469ffeda1616f0df9335485e1a5c37fa3e35ce",
+      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:9708f4ea-5277-43e6-bfcb-c39fda29dad9",
+      "external_id": "9708f4ea-5277-43e6-bfcb-c39fda29dad9",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T02:01:18.805Z",
+      "source_modified_at": "2026-12-28T17:15:17.741Z",
+      "content_hash": "b351a547088b442a976bcd71e40310cafc690b87836be2a08bf76d9597a483c9",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:19cfdeae-2018-4823-9e36-3eb55d1925d7",
+      "external_id": "19cfdeae-2018-4823-9e36-3eb55d1925d7",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T01:55:14.848Z",
+      "source_modified_at": "2026-12-28T17:15:05.470Z",
+      "content_hash": "d2cd4920af038512aa84ad754e50d90bfd35ac1d6739f96aa43d9f9a3288d212",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:40:09.733Z",
+      "source_modified_at": "2026-12-28T17:14:51.610Z",
+      "content_hash": "531c73f91ef08b98f8d0cd8e69292cb6cdfa8d40eaf6a269e639d414bfbed0c5",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:2ed01478-160e-4e9e-893a-422abdc43469",
+      "external_id": "2ed01478-160e-4e9e-893a-422abdc43469",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:16:09.441Z",
+      "source_modified_at": "2026-12-28T17:14:38.142Z",
+      "content_hash": "a427aa6a115348b6ccc370900b0b960f27cec96d5d4dc1d4e6e151b205c70bc4",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:f68d5b6c-c406-41e6-a106-819b6d97272c",
+      "external_id": "f68d5b6c-c406-41e6-a106-819b6d97272c",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:24.113Z",
+      "source_modified_at": "2026-12-28T17:13:41.557Z",
+      "content_hash": "f5e90bdea660a905404eb39936cd2c2b8becb2a793d4e8700b88c7d2b70c8f96",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:c89ac3c8-e3f7-4d7e-a0e1-b3442b149f8b",
+      "external_id": "c89ac3c8-e3f7-4d7e-a0e1-b3442b149f8b",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:16:12.851Z",
+      "source_modified_at": "2026-12-28T17:13:18.799Z",
+      "content_hash": "33ba87ee7f6b03b352ab9b1c0656bc4ca431c3e8951887c6a420e5d11354ffcc",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-03-11T15:40:14.534Z",
+      "source_modified_at": "2026-12-28T17:12:12.202Z",
+      "content_hash": "30fd75f4d292917dccccb1ea906bd439fcbcadf65b0fa56d94005226e0834db7",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:96665c43-bbf5-49bd-bb94-47e6fe7843e2",
+      "external_id": "96665c43-bbf5-49bd-bb94-47e6fe7843e2",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:16:17.265Z",
+      "source_modified_at": "2026-12-28T17:10:56.818Z",
+      "content_hash": "7f9e49735dde1a0ddbc17f3b2feea9e803029c00e249e0ab9bfb6aa98f1e4ec6",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:a286b59b-9401-4d02-a362-2a70daa35d7c",
+      "external_id": "a286b59b-9401-4d02-a362-2a70daa35d7c",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T01:56:47.417Z",
+      "source_modified_at": "2026-12-28T17:09:36.690Z",
+      "content_hash": "93341a6898ca118ceb80e684b88a921b977917d0217334a3cb7d48b620ed3e09",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:62f08e2e-25a7-4651-9c6c-e48e40ed1ea5",
+      "external_id": "62f08e2e-25a7-4651-9c6c-e48e40ed1ea5",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T02:01:06.283Z",
+      "source_modified_at": "2026-12-28T17:07:06.504Z",
+      "content_hash": "4841dc8af17c03074ef60c4c48d538c5b8ff689622f61d7680af870f2122bed3",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:89553577-9b50-4b01-ad20-1d559b2f0c50",
+      "external_id": "89553577-9b50-4b01-ad20-1d559b2f0c50",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T02:01:30.831Z",
+      "source_modified_at": "2026-12-28T17:06:35.528Z",
+      "content_hash": "9b4a478f939c20d6b1d2b0c13d12dd4729e13ff1596f03a1dd1d6172feb7e4b8",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:709a79ca-de18-4750-81d6-023cd0876578",
+      "external_id": "709a79ca-de18-4750-81d6-023cd0876578",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T01:55:03.521Z",
+      "source_modified_at": "2026-12-28T17:06:02.602Z",
+      "content_hash": "e8381f906ae998be29047a91f3f07e1fae3fe547d8eac03d0456258b5051add0",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:ecd26e6a-9c31-48eb-a647-34760a5eb641",
+      "external_id": "ecd26e6a-9c31-48eb-a647-34760a5eb641",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T02:00:58.503Z",
+      "source_modified_at": "2026-12-28T17:05:25.593Z",
+      "content_hash": "dd12366f26947c7e9bc18853b0362efc252611fc12f4b0ab308d564cdfe93be0",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:e6a345fa-c9c0-4af6-b132-b6a0c1b4dbd0",
+      "external_id": "e6a345fa-c9c0-4af6-b132-b6a0c1b4dbd0",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T02:01:40.162Z",
+      "source_modified_at": "2026-12-28T17:04:53.162Z",
+      "content_hash": "ab9c1e76582322b770f2282ab49f82e3def74f05a4c8f024ffc049b711b3897c",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
+    {
+      "id": "lampang:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "lampang",
+      "source_id": "lampang_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lampang.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:40:16.962Z",
+      "source_modified_at": "2026-12-28T17:04:06.879Z",
+      "content_hash": "17f692c12d08799ba98b66ba722add87eee49d47d318ee19cbfa612d91f5920b",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV ลำปาง",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
+    },
     {
       "id": "lampang:ckan:e8e5571f-d094-4d0f-900e-199c270a2609",
       "external_id": "e8e5571f-d094-4d0f-900e-199c270a2609",
@@ -87,558 +637,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
-      "category": "agriculture",
-      "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:40:16.962Z",
-      "source_modified_at": "2026-12-27T17:16:03.513Z",
-      "content_hash": "1d59632b86c52d35d6e99ac12abdf09084ec8919d4f8cf1c755eb6585a15fe77",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:e6a345fa-c9c0-4af6-b132-b6a0c1b4dbd0",
-      "external_id": "e6a345fa-c9c0-4af6-b132-b6a0c1b4dbd0",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T02:01:40.162Z",
-      "source_modified_at": "2026-12-27T17:15:56.227Z",
-      "content_hash": "066c906e627bbbc452ee1a6eb64658138cdf5cc6bec2307e14f8c1a9ce1ab0ba",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:ecd26e6a-9c31-48eb-a647-34760a5eb641",
-      "external_id": "ecd26e6a-9c31-48eb-a647-34760a5eb641",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
-      ],
-      "formats": [
-        "XLS"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T02:00:58.503Z",
-      "source_modified_at": "2026-12-27T17:15:43.612Z",
-      "content_hash": "d59ac5523100499870c8012d96982ecf5e3a1fc6dbb1123f707cf93a31e42f58",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:709a79ca-de18-4750-81d6-023cd0876578",
-      "external_id": "709a79ca-de18-4750-81d6-023cd0876578",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T01:55:03.521Z",
-      "source_modified_at": "2026-12-27T17:15:34.939Z",
-      "content_hash": "cecc3906ab6f55ce97900118c4181b1ebc95416c1379674f0a83d6dcf59fee7e",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:89553577-9b50-4b01-ad20-1d559b2f0c50",
-      "external_id": "89553577-9b50-4b01-ad20-1d559b2f0c50",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T02:01:30.831Z",
-      "source_modified_at": "2026-12-27T17:15:19.914Z",
-      "content_hash": "bbf98bdab7b1c994e2f40e02bb5c11a6e041f332078776dba3f76c68cf80660f",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:62f08e2e-25a7-4651-9c6c-e48e40ed1ea5",
-      "external_id": "62f08e2e-25a7-4651-9c6c-e48e40ed1ea5",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T02:01:06.283Z",
-      "source_modified_at": "2026-12-27T17:15:08.663Z",
-      "content_hash": "304580340183dd9e0edf0f6581bdbf7d40d0f8d25f8ac88d3d6f4b3d25113aac",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:a286b59b-9401-4d02-a362-2a70daa35d7c",
-      "external_id": "a286b59b-9401-4d02-a362-2a70daa35d7c",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T01:56:47.417Z",
-      "source_modified_at": "2026-12-27T17:14:56.807Z",
-      "content_hash": "2c4605196686b2701c6ace90a54eaabb76e22557a864d5f706e2868af330abce",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:96665c43-bbf5-49bd-bb94-47e6fe7843e2",
-      "external_id": "96665c43-bbf5-49bd-bb94-47e6fe7843e2",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:16:17.265Z",
-      "source_modified_at": "2026-12-27T17:13:46.862Z",
-      "content_hash": "889257555f8eb3ec04c2d9296f875b37909af8638c827022e202bea9bd2f3b9f",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "ปริมาณการผลิตข้าว",
-      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าว",
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ปริมาณการผลิตข้าว"
-      ],
-      "formats": [
-        "PDF",
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/oae-dataoae1104",
-      "source_created_at": "2025-03-11T15:40:14.534Z",
-      "source_modified_at": "2026-12-27T17:12:47.920Z",
-      "content_hash": "4e1b30c15ae5b404604d86ba9d3dd3acebb2c912d6ffab76d87ad934bb2f3000",
-      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "oae-dataoae1104",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:c89ac3c8-e3f7-4d7e-a0e1-b3442b149f8b",
-      "external_id": "c89ac3c8-e3f7-4d7e-a0e1-b3442b149f8b",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:16:12.851Z",
-      "source_modified_at": "2026-12-27T17:11:42.731Z",
-      "content_hash": "86628bc47e0d2535afd60dc5bbb36bc88f66cb6fde5e9f95fa1b1f5bdc1cb40d",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:f68d5b6c-c406-41e6-a106-819b6d97272c",
-      "external_id": "f68d5b6c-c406-41e6-a106-819b6d97272c",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:22:24.113Z",
-      "source_modified_at": "2026-12-27T17:10:35.927Z",
-      "content_hash": "530d07eaf50d4f97d0fc252dbd2e6ddf74b12bc91aa05f46056496cb76311e4f",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:2ed01478-160e-4e9e-893a-422abdc43469",
-      "external_id": "2ed01478-160e-4e9e-893a-422abdc43469",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:16:09.441Z",
-      "source_modified_at": "2026-12-27T17:10:03.762Z",
-      "content_hash": "6af21c429a4e2137875594e271fa278470f9e46f08adb726b5321cb687508129",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:40:09.733Z",
-      "source_modified_at": "2026-12-27T17:08:38.428Z",
-      "content_hash": "cc4f49f184bda3fe8fc4cbe46dbf717380b6a5410e5437203c659f2e931df001",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:19cfdeae-2018-4823-9e36-3eb55d1925d7",
-      "external_id": "19cfdeae-2018-4823-9e36-3eb55d1925d7",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T01:55:14.848Z",
-      "source_modified_at": "2026-12-27T17:08:13.804Z",
-      "content_hash": "9a33f41bd59560d895258708b1c075ec46593bc6c57a1b8dd8ea00e1dc5705a4",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:9708f4ea-5277-43e6-bfcb-c39fda29dad9",
-      "external_id": "9708f4ea-5277-43e6-bfcb-c39fda29dad9",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T02:01:18.805Z",
-      "source_modified_at": "2026-12-27T17:07:41.776Z",
-      "content_hash": "bdb16ecf20f7e8f83ab67f48c0dc08a6b38552a17ed3799e76d6c6a466fe31e4",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
-    },
-    {
-      "id": "lampang:ckan:8a293ad4-defd-4964-bb6e-9a4891b31554",
-      "external_id": "8a293ad4-defd-4964-bb6e-9a4891b31554",
-      "province_slug": "lampang",
-      "source_id": "lampang_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "SDG12",
-        "SDG12.b",
-        "จำนวนนักท่องเที่ยว",
-        "นักท่องเที่ยวชาวไทย",
-        "นักท่องเที่ยวต่างชาติ",
-        "สถิตินักท่องเที่ยว"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lampang.gdcatalog.go.th/dataset/dnp-stat-tourism",
-      "source_created_at": "2022-05-22T01:55:53.517Z",
-      "source_modified_at": "2026-12-27T17:07:10.644Z",
-      "content_hash": "4728e43b79d200e52b394d527bfe8f0767b2c461293218a9496e5568490f4f91",
-      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF ลำปาง",
-      "raw_metadata": {
-        "ckan_name": "dnp-stat-tourism",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:01e0f9ff-ed85-4af8-a635-c3d3dbf3bcd6",
@@ -673,8 +673,8 @@
           "แผนพัฒนาสถิติระดับจังหวัดลำปาง พ.ศ.2566-2570 ประเด็นพัฒนาที่ 4"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:b657a390-d8fe-4964-8dce-40e992488eea",
@@ -707,8 +707,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:d7829e17-5e04-4e80-b351-2164bc208f40",
@@ -740,8 +740,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:83595f25-79ea-47a5-9ffc-b3fb6fd1ed75",
@@ -775,8 +775,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:fd03b4cf-bbe0-46c9-bd25-6233f2c19c60",
@@ -808,8 +808,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:5fa07b0f-ac61-4abf-957b-dd17830a55cd",
@@ -844,8 +844,8 @@
           "ผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:b28001b1-6253-4718-9754-f104ef7c348a",
@@ -881,8 +881,8 @@
           "ยาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     },
     {
       "id": "lampang:ckan:29d6144f-d77a-433a-a451-eb5688911dae",
@@ -920,38 +920,11 @@
           "ยาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:06.573Z",
-      "updated_at": "2026-12-28T15:51:06.573Z"
+      "fetched_at": "2026-12-29T01:35:01.547Z",
+      "updated_at": "2026-12-29T01:35:01.547Z"
     }
   ],
   "env_readings": [
-    {
-      "id": "lampang:air_quality:air4thai:40t",
-      "province_slug": "lampang",
-      "source_id": "lampang_air4thai",
-      "metric_type": "air_quality",
-      "station_id": "40t",
-      "station_name": "การประปาส่วนภูมิภาคแม่เมาะ",
-      "district": "ต.แม่เมาะ อ.แม่เมาะ",
-      "latitude": 18.2826333,
-      "longitude": 99.6598166,
-      "primary_value": 24.9,
-      "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
-      "metrics": {
-        "pm25": 24.9,
-        "pm10": null,
-        "aqi": 50,
-        "o3": null,
-        "co": null,
-        "no2": null,
-        "so2": null,
-        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
-        "area": "ต.แม่เมาะ อ.แม่เมาะ, ลำปาง"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
     {
       "id": "lampang:air_quality:air4thai:37t",
       "province_slug": "lampang",
@@ -962,13 +935,13 @@
       "district": "ต.พระบาท อ.เมือง",
       "latitude": 18.2783333,
       "longitude": 99.5064666,
-      "primary_value": 24.7,
+      "primary_value": 30,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 24.7,
+        "pm25": 30,
         "pm10": null,
-        "aqi": 49,
+        "aqi": 70,
         "o3": null,
         "co": null,
         "no2": null,
@@ -976,8 +949,35 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.พระบาท อ.เมือง, ลำปาง"
       },
-      "observed_at": "2026-12-28T11:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lampang:air_quality:air4thai:40t",
+      "province_slug": "lampang",
+      "source_id": "lampang_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "40t",
+      "station_name": "การประปาส่วนภูมิภาคแม่เมาะ",
+      "district": "ต.แม่เมาะ อ.แม่เมาะ",
+      "latitude": 18.2826333,
+      "longitude": 99.6598166,
+      "primary_value": 28.6,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 28.6,
+        "pm10": null,
+        "aqi": 65,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.แม่เมาะ อ.แม่เมาะ, ลำปาง"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:air_quality:air4thai:38t",
@@ -989,22 +989,22 @@
       "district": "ต.สบป้าด อ.แม่เมาะ",
       "latitude": 18.2508166,
       "longitude": 99.76395,
-      "primary_value": 23.5,
+      "primary_value": 28.5,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 23.5,
+        "pm25": 28.5,
         "pm10": null,
-        "aqi": 46,
-        "o3": 45,
+        "aqi": 64,
+        "o3": 3,
         "co": 0.4,
-        "no2": 5,
-        "so2": 1,
+        "no2": 2,
+        "so2": 0,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.สบป้าด อ.แม่เมาะ, ลำปาง"
       },
-      "observed_at": "2026-12-28T11:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:air_quality:air4thai:39t",
@@ -1016,13 +1016,13 @@
       "district": "ต.บ้านดง อ.แม่เมาะ",
       "latitude": 18.4267833,
       "longitude": 99.7576333,
-      "primary_value": 23.2,
+      "primary_value": 28,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 23.2,
+        "pm25": 28,
         "pm10": null,
-        "aqi": 46,
+        "aqi": 62,
         "o3": null,
         "co": null,
         "no2": null,
@@ -1030,8 +1030,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บ้านดง อ.แม่เมาะ, ลำปาง"
       },
-      "observed_at": "2026-12-28T11:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:air_quality:open_meteo:lampang_center",
@@ -1043,46 +1043,73 @@
       "district": "อ.เมืองลำปาง",
       "latitude": 18.300003,
       "longitude": 99.5,
-      "primary_value": 26.4,
+      "primary_value": 24.8,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 26.4,
-        "pm10": 26.5,
-        "us_aqi": 109,
-        "ozone": 97,
-        "no2": 21.2,
+        "pm25": 24.8,
+        "pm10": 24.9,
+        "us_aqi": 70,
+        "ozone": 77,
+        "no2": 15.2,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lampang:water_level:thaiwater:3172",
+      "id": "lampang:water_level:thaiwater:1476461",
       "province_slug": "lampang",
       "source_id": "lampang_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "W.21",
-      "station_name": "บ้านท่าเดื่อ",
+      "station_id": "MOU325",
+      "station_name": "สะพานพัฒนามิตรภาพแม่น้ำตุ๋ย",
       "district": "อ.เมืองลำปาง",
-      "latitude": 18.34301,
-      "longitude": 99.537178,
-      "primary_value": 231.51,
+      "latitude": 18.474373,
+      "longitude": 99.46628,
+      "primary_value": 265.96,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 231.51,
+        "waterlevel_msl": 265.96,
         "waterlevel_m": null,
-        "storage_percent": 9.61,
+        "storage_percent": 9.99,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 7,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ้านเอื้อม",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lampang:water_level:thaiwater:2579",
+      "province_slug": "lampang",
+      "source_id": "lampang_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "W.25",
+      "station_name": "บ้านร่องเคาะ",
+      "district": "อ.วังเหนือ",
+      "latitude": 19.037258,
+      "longitude": 99.616501,
+      "primary_value": 381.63,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 381.63,
+        "waterlevel_m": null,
+        "storage_percent": 9.86,
         "situation_level": 1,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 6.49,
+        "diff_wl_bank": 4.27,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ต้นธงชัย",
+        "tambon": "ร่องเคาะ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:454",
@@ -1094,22 +1121,49 @@
       "district": "อ.เกาะคา",
       "latitude": 18.15915,
       "longitude": 99.38407,
-      "primary_value": 209.75,
+      "primary_value": 209.81,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 209.75,
+        "waterlevel_msl": 209.81,
         "waterlevel_m": null,
-        "storage_percent": 8.74,
+        "storage_percent": 9.85,
         "situation_level": 1,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 4.7,
+        "diff_wl_bank": 4.64,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังพร้าว",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lampang:water_level:thaiwater:1121234",
+      "province_slug": "lampang",
+      "source_id": "lampang_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU323",
+      "station_name": "สะพานน้ำวัง",
+      "district": "อ.วังเหนือ",
+      "latitude": 19.232492,
+      "longitude": 99.63247,
+      "primary_value": 442.59,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 442.59,
+        "waterlevel_m": null,
+        "storage_percent": 9.2,
+        "situation_level": 1,
+        "river": "แม่น้ำวัง",
+        "diff_wl_bank": 2.64,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ทุ่งฮั้ว",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:1422302",
@@ -1121,22 +1175,22 @@
       "district": "อ.เถิน",
       "latitude": 17.641503,
       "longitude": 99.232057,
-      "primary_value": 159.81,
+      "primary_value": 159.84,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 159.81,
+        "waterlevel_msl": 159.84,
         "waterlevel_m": null,
-        "storage_percent": 8.3,
+        "storage_percent": 8.58,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 9.27,
+        "diff_wl_bank": 9.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ล้อมแรด",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T19:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3059",
@@ -1148,22 +1202,22 @@
       "district": "อ.แม่พริก",
       "latitude": 17.36661,
       "longitude": 99.11301,
-      "primary_value": 141.64,
+      "primary_value": 141.65,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 141.64,
+        "waterlevel_msl": 141.65,
         "waterlevel_m": null,
-        "storage_percent": 7.89,
+        "storage_percent": 8.05,
         "situation_level": 1,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 5.95,
+        "diff_wl_bank": 5.94,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่พริก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:1483111",
@@ -1189,8 +1243,8 @@
         "tambon": "แจ้ซ้อน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:504722",
@@ -1216,8 +1270,8 @@
         "tambon": "นาแก้ว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:1476456",
@@ -1229,49 +1283,22 @@
       "district": "อ.แจ้ห่ม",
       "latitude": 18.78448,
       "longitude": 99.56949,
-      "primary_value": 308.55,
+      "primary_value": 308.53,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 308.55,
+        "waterlevel_msl": 308.53,
         "waterlevel_m": null,
-        "storage_percent": 3.46,
+        "storage_percent": 2.7,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 2.54,
+        "diff_wl_bank": 2.56,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่สุก",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:water_level:thaiwater:1121234",
-      "province_slug": "lampang",
-      "source_id": "lampang_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "MOU323",
-      "station_name": "สะพานน้ำวัง",
-      "district": "อ.วังเหนือ",
-      "latitude": 19.232492,
-      "longitude": 99.63247,
-      "primary_value": 442.38,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
-      "metrics": {
-        "waterlevel_msl": 442.38,
-        "waterlevel_m": null,
-        "storage_percent": 1.96,
-        "situation_level": 1,
-        "river": "แม่น้ำวัง",
-        "diff_wl_bank": 2.85,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ทุ่งฮั้ว",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3102",
@@ -1283,22 +1310,22 @@
       "district": "อ.เถิน",
       "latitude": 17.64149,
       "longitude": 99.23201,
-      "primary_value": 159.86,
+      "primary_value": 159.85,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 159.86,
+        "waterlevel_msl": 159.85,
         "waterlevel_m": null,
-        "storage_percent": 22.15,
+        "storage_percent": 22.02,
         "situation_level": 2,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 5.94,
+        "diff_wl_bank": 5.95,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ล้อมแรด",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3049",
@@ -1310,22 +1337,49 @@
       "district": "อ.เถิน",
       "latitude": 17.33189,
       "longitude": 99.46181,
-      "primary_value": 101.73,
+      "primary_value": 101.74,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 101.73,
+        "waterlevel_msl": 101.74,
         "waterlevel_m": null,
-        "storage_percent": 20.8,
+        "storage_percent": 20.98,
         "situation_level": 2,
         "river": "ห้วยแม่มอก",
-        "diff_wl_bank": 4.53,
+        "diff_wl_bank": 4.52,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เวียงมอก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lampang:water_level:thaiwater:3215",
+      "province_slug": "lampang",
+      "source_id": "lampang_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "W.17",
+      "station_name": "บ้านหนองนาว",
+      "district": "อ.แจ้ห่ม",
+      "latitude": 18.722178,
+      "longitude": 99.567146,
+      "primary_value": 291.1,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 291.1,
+        "waterlevel_m": null,
+        "storage_percent": 18.27,
+        "situation_level": 2,
+        "river": "ห้วยเก้า",
+        "diff_wl_bank": 3.4,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แจ้ห่ม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:1481122",
@@ -1351,35 +1405,8 @@
         "tambon": "บ้านร้อง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:water_level:thaiwater:3215",
-      "province_slug": "lampang",
-      "source_id": "lampang_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "W.17",
-      "station_name": "บ้านหนองนาว",
-      "district": "อ.แจ้ห่ม",
-      "latitude": 18.722178,
-      "longitude": 99.567146,
-      "primary_value": 291.07,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 291.07,
-        "waterlevel_m": null,
-        "storage_percent": 17.55,
-        "situation_level": 2,
-        "river": "ห้วยเก้า",
-        "diff_wl_bank": 3.43,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "แจ้ห่ม",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3171",
@@ -1391,22 +1418,22 @@
       "district": "อ.เมืองลำปาง",
       "latitude": 18.310881,
       "longitude": 99.45784,
-      "primary_value": 229.35,
+      "primary_value": 229.33,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 229.35,
+        "waterlevel_msl": 229.33,
         "waterlevel_m": null,
-        "storage_percent": 16.29,
+        "storage_percent": 16.04,
         "situation_level": 2,
         "river": "น้ำแม่ตุ๋ย",
-        "diff_wl_bank": 6.67,
+        "diff_wl_bank": 6.69,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ่อแฮ้ว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:463",
@@ -1418,22 +1445,22 @@
       "district": "อ.เถิน",
       "latitude": 17.75171,
       "longitude": 99.23061,
-      "primary_value": 170.34,
+      "primary_value": 170.36,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 170.34,
+        "waterlevel_msl": 170.36,
         "waterlevel_m": null,
-        "storage_percent": 14.46,
+        "storage_percent": 14.65,
         "situation_level": 2,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 8.15,
+        "diff_wl_bank": 8.13,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่ถอด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3281",
@@ -1445,22 +1472,22 @@
       "district": "อ.แจ้ห่ม",
       "latitude": 18.596006,
       "longitude": 99.621964,
-      "primary_value": 286.34,
+      "primary_value": 286.37,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 286.34,
+        "waterlevel_msl": 286.37,
         "waterlevel_m": null,
-        "storage_percent": 11.14,
+        "storage_percent": 12.02,
         "situation_level": 2,
         "river": "ห้วยแม่คิ",
-        "diff_wl_bank": 3.03,
+        "diff_wl_bank": 3,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เมืองมาย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3213",
@@ -1472,76 +1499,49 @@
       "district": "อ.งาว",
       "latitude": 18.709379,
       "longitude": 99.957626,
-      "primary_value": 265.74,
+      "primary_value": 265.75,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 265.74,
+        "waterlevel_msl": 265.75,
         "waterlevel_m": null,
-        "storage_percent": 11.04,
+        "storage_percent": 11.25,
         "situation_level": 2,
         "river": "น้ำแม่หวด",
-        "diff_wl_bank": 4.19,
+        "diff_wl_bank": 4.18,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านโป่ง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-27T23:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T23:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lampang:water_level:thaiwater:1476461",
+      "id": "lampang:water_level:thaiwater:3172",
       "province_slug": "lampang",
       "source_id": "lampang_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "MOU325",
-      "station_name": "สะพานพัฒนามิตรภาพแม่น้ำตุ๋ย",
+      "station_id": "W.21",
+      "station_name": "บ้านท่าเดื่อ",
       "district": "อ.เมืองลำปาง",
-      "latitude": 18.474373,
-      "longitude": 99.46628,
-      "primary_value": 265.98,
+      "latitude": 18.34301,
+      "longitude": 99.537178,
+      "primary_value": 231.55,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 265.98,
+        "waterlevel_msl": 231.55,
         "waterlevel_m": null,
-        "storage_percent": 10.25,
-        "situation_level": 2,
-        "river": null,
-        "diff_wl_bank": 6.98,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "บ้านเอื้อม",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:water_level:thaiwater:2579",
-      "province_slug": "lampang",
-      "source_id": "lampang_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "W.25",
-      "station_name": "บ้านร่องเคาะ",
-      "district": "อ.วังเหนือ",
-      "latitude": 19.037258,
-      "longitude": 99.616501,
-      "primary_value": 381.64,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 381.64,
-        "waterlevel_m": null,
-        "storage_percent": 10.07,
+        "storage_percent": 10.17,
         "situation_level": 2,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 4.26,
+        "diff_wl_bank": 6.45,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ร่องเคาะ",
+        "tambon": "ต้นธงชัย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:3154",
@@ -1553,22 +1553,22 @@
       "district": "อ.เกาะคา",
       "latitude": 18.19154,
       "longitude": 99.39688,
-      "primary_value": 216.49,
+      "primary_value": 216.51,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 216.49,
+        "waterlevel_msl": 216.51,
         "waterlevel_m": null,
-        "storage_percent": 44.16,
+        "storage_percent": 44.44,
         "situation_level": 3,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 3.97,
+        "diff_wl_bank": 3.95,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าผา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:water_level:thaiwater:1645475",
@@ -1586,7 +1586,7 @@
       "metrics": {
         "waterlevel_msl": 228.54,
         "waterlevel_m": null,
-        "storage_percent": 41.33,
+        "storage_percent": 41.38,
         "situation_level": 3,
         "river": null,
         "diff_wl_bank": 2.5,
@@ -1594,8 +1594,8 @@
         "tambon": "แม่ตีบ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:501373",
@@ -1607,39 +1607,61 @@
       "district": "อ.เถิน",
       "latitude": 17.700725,
       "longitude": 99.163618,
-      "primary_value": 34.5,
+      "primary_value": 21,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกปานกลาง",
       "metrics": {
-        "rain_24h": 34.5,
-        "rain_1h": 0,
+        "rain_24h": 21,
+        "rain_1h": null,
         "tambon": "แม่ถอด",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lampang:rainfall:thaiwater:1345",
+      "id": "lampang:rainfall:thaiwater:1476459",
       "province_slug": "lampang",
       "source_id": "lampang_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0647",
-      "station_name": "บ้านป่าเห่ว",
-      "district": "อ.เมืองปาน",
-      "latitude": 18.685728,
-      "longitude": 99.471365,
-      "primary_value": 0.5,
+      "station_id": "MOU324",
+      "station_name": "สะพานน้ำแม่ต๋ำ",
+      "district": "อ.เสริมงาม",
+      "latitude": 18.045229,
+      "longitude": 99.239555,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.5,
+        "rain_24h": 0.2,
         "rain_1h": 0,
-        "tambon": "บ้านขอ",
-        "agency": "ทน."
+        "tambon": "ทุ่งงาม",
+        "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lampang:rainfall:thaiwater:1118524",
+      "province_slug": "lampang",
+      "source_id": "lampang_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TE03",
+      "station_name": "โรงพยาบาลส่งเสริมสุขภาพตำบล ท่ามะเกว๋น หมู่ 3",
+      "district": "อ.เถิน",
+      "latitude": 17.67808,
+      "longitude": 99.30872,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": null,
+        "tambon": "แม่ปะ",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:685651",
@@ -1660,30 +1682,52 @@
         "tambon": "บ้านหวด",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lampang:rainfall:thaiwater:468",
+      "id": "lampang:rainfall:thaiwater:1121232",
       "province_slug": "lampang",
       "source_id": "lampang_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "HCTT",
-      "station_name": "อบต.หนองหล่ม",
-      "district": "อ.ห้างฉัตร",
-      "latitude": 18.33624,
-      "longitude": 99.39992,
+      "station_id": "MOU320",
+      "station_name": "ที่ทำการเขตห้ามล่าสัตว์ป่าดอยพระบาท",
+      "district": "อ.เมืองปาน",
+      "latitude": 18.616037,
+      "longitude": 99.49938,
       "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
         "rain_1h": 0,
-        "tambon": "หนองหล่ม",
+        "tambon": "ทุ่งกว๋าว",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lampang:rainfall:thaiwater:467",
+      "province_slug": "lampang",
+      "source_id": "lampang_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "SPPT",
+      "station_name": "อบต.นายาง",
+      "district": "อ.สบปราบ",
+      "latitude": 17.90977,
+      "longitude": 99.30969,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "นายาง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1121235",
@@ -1704,30 +1748,30 @@
         "tambon": "หัวเมือง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lampang:rainfall:thaiwater:1118524",
+      "id": "lampang:rainfall:thaiwater:468",
       "province_slug": "lampang",
       "source_id": "lampang_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "TE03",
-      "station_name": "โรงพยาบาลส่งเสริมสุขภาพตำบล ท่ามะเกว๋น หมู่ 3",
-      "district": "อ.เถิน",
-      "latitude": 17.67808,
-      "longitude": 99.30872,
-      "primary_value": 0.1,
+      "station_id": "HCTT",
+      "station_name": "อบต.หนองหล่ม",
+      "district": "อ.ห้างฉัตร",
+      "latitude": 18.33624,
+      "longitude": 99.39992,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.1,
-        "rain_1h": null,
-        "tambon": "แม่ปะ",
-        "agency": "ปภ."
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "หนองหล่ม",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1101062",
@@ -1748,30 +1792,8 @@
         "tambon": "นาสัก",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:rainfall:thaiwater:1101061",
-      "province_slug": "lampang",
-      "source_id": "lampang_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TE14",
-      "station_name": "ศาลาเอนกประสงค์ ม.5",
-      "district": "อ.แม่เมาะ",
-      "latitude": 18.32295,
-      "longitude": 99.85181,
-      "primary_value": 0.1,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0.1,
-        "rain_1h": null,
-        "tambon": "นาสัก",
-        "agency": "ปภ."
-      },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1314",
@@ -1792,8 +1814,8 @@
         "tambon": "บ้านเอื้อม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T15:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1315",
@@ -1810,12 +1832,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านเอื้อม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1316",
@@ -1832,12 +1854,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านค่า",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1317",
@@ -1854,12 +1876,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เสริมขวา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1318",
@@ -1876,12 +1898,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เสริมซ้าย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:rainfall:thaiwater:1320",
@@ -1898,34 +1920,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เสริมกลาง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:rainfall:thaiwater:1322",
-      "province_slug": "lampang",
-      "source_id": "lampang_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0888",
-      "station_name": "บ้านใหม่พัฒนา",
-      "district": "อ.งาว",
-      "latitude": 19.034013,
-      "longitude": 99.786146,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "บ้านร้อง",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:dam_storage:thaiwater:35",
@@ -1952,7 +1952,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:dam_storage:thaiwater:34",
@@ -1979,7 +1979,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:dam_storage:thaiwater:230",
@@ -2006,85 +2006,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:weather:tmd:48328",
-      "province_slug": "lampang",
-      "source_id": "lampang_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48328",
-      "station_name": "สถานีอุตุนิยมวิทยา ลำปาง",
-      "district": "สถานีลำปาง",
-      "latitude": 18.28333,
-      "longitude": 99.51667,
-      "primary_value": 14.2,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 14.2,
-        "max_temp_c": 28.1,
-        "min_temp_c": 14.2,
-        "relative_humidity_pct": 94,
-        "pressure_hpa": 1020.12,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:weather:tmd:48324",
-      "province_slug": "lampang",
-      "source_id": "lampang_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48324",
-      "station_name": "สถานีอุตุนิยมวิทยา เถิน",
-      "district": "สถานีเถิน",
-      "latitude": 17.63661,
-      "longitude": 99.24475,
-      "primary_value": 14.5,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 14.5,
-        "max_temp_c": 28.3,
-        "min_temp_c": 14.3,
-        "relative_humidity_pct": 94,
-        "pressure_hpa": 1019.23,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lampang:weather:tmd:48334",
-      "province_slug": "lampang",
-      "source_id": "lampang_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48334",
-      "station_name": "สถานีอุตุนิยมวิทยา ลำปาง สกษ.",
-      "district": "สถานีลำปาง สกษ.",
-      "latitude": 18.31667,
-      "longitude": 99.28333,
-      "primary_value": 15.9,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15.9,
-        "max_temp_c": 28.6,
-        "min_temp_c": 15.3,
-        "relative_humidity_pct": 92,
-        "pressure_hpa": 1020,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lampang:hotspot:firms_viirs:lampang",
@@ -2196,7 +2118,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-28T06:20:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -2214,7 +2136,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_aee7917073e4c98eb5d5efb5",
@@ -2230,7 +2152,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_60c192f7875ba0c6cb6deae7",
@@ -2246,7 +2168,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_491adf471549249d32e34fc1",
@@ -2262,7 +2184,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_de7cf68632aae2b13f48889c",
@@ -2278,7 +2200,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_59843b51cb781f48d00b6f76",
@@ -2294,7 +2216,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_1a0698287dc983321b1713a0",
@@ -2310,7 +2232,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_556e2e45ee3b18e9dab995d0",
@@ -2326,23 +2248,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
-    },
-    {
-      "id": "lampang_news_5249341eafb666df097c4ddf",
-      "province_slug": "lampang",
-      "source_id": "lampang_news_rss",
-      "title": "กิจกรรมวันรวมพลังเด็กดี V-Star ครั้งที่ 19 จังหวัดลำปาง : ข่าวประชาสัมพันธ์ - DMC.tv",
-      "summary": "กิจกรรมวันรวมพลังเด็กดี V-Star ครั้งที่ 19 จังหวัดลำปาง : ข่าวประชาสัมพันธ์ DMC.tv",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XTy1NNWNVQ1c1eG10MWNlcUpZdS02NGxnMzZzT2NlTUo4cVJWLTg1ZEpnclVFQWVscXRsdHdrd21PMjhRSU1R?oc=5",
-      "agency": "DMC.tv",
-      "published_at": "2026-12-11T14:22:30.000Z",
-      "tags": [
-        "ลำปาง",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_03569ddfe2115f960acea8f2",
@@ -2358,7 +2264,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_f1250cf31eb6ec9ecf13711b",
@@ -2374,7 +2280,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_74c663f6f526e35ba66d3f59",
@@ -2390,7 +2296,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_8fd684b5dc502ac688874be2",
@@ -2406,7 +2312,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_87c363d1564600e308cfb4ee",
@@ -2422,7 +2328,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_1344262527c0d2f5fd6bd8be",
@@ -2438,7 +2344,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_df892ac3e7e86e67ea91ea71",
@@ -2454,23 +2360,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
-    },
-    {
-      "id": "lampang_news_1d22628aa14a2407dd53731e",
-      "province_slug": "lampang",
-      "source_id": "lampang_news_rss",
-      "title": "อบจ.ลำปาง เปิด “กาดนั่งก้อม โฉมใหม่” ปรับโฉมตลาดชุมชน เติมสีสันวิถีล้านนา กระตุ้นเศรษฐกิจฐานราก - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "อบจ.ลำปาง เปิด “กาดนั่งก้อม โฉมใหม่” ปรับโฉมตลาดชุมชน เติมสีสันวิถีล้านนา กระตุ้นเศรษฐกิจฐานราก สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aeXRxRXc4VnZFUnIzR0F6YTZnRjVSZTE2bDlvQndVYlpsZmZTcm9MSkJmbHZBbnNsYk9wTlcxazE4SnQwLXFIY2tESVJ6a1AtRmhiR2JEVnFvakVFblpCdEFIQTI1RkVVajlrMnE0MGNiZ3ByQTNXdC1PNA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-12-05T08:00:00.000Z",
-      "tags": [
-        "ลำปาง",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_23c9bbc11cdb5a1d95ccb189",
@@ -2486,7 +2376,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_d5ac5aef1bfdb4668a246a42",
@@ -2502,7 +2392,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     },
     {
       "id": "lampang_news_49450c48ccd7db84b44f57e4",
@@ -2518,7 +2408,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:51:42.991Z"
+      "fetched_at": "2026-12-29T01:35:34.523Z"
+    },
+    {
+      "id": "lampang_news_8fa866a34bae30260607a1c5",
+      "province_slug": "lampang",
+      "source_id": "lampang_news_rss",
+      "title": "จังหวัดลำปางร่วมประชุม บกปภ.ช. ติดตามสถานการณ์อุทกภัย เร่งช่วยเหลือ เยียวยา และฟื้นฟูพื้นที่ประสบภัย - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "จังหวัดลำปางร่วมประชุม บกปภ.ช. ติดตามสถานการณ์อุทกภัย เร่งช่วยเหลือ เยียวยา และฟื้นฟูพื้นที่ประสบภัย สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVVpFQkpnYk94LUNkNDN5RzdWZms2WmFpVzVnYU0yRGw4VkZORTd6TFZ4QjY2aGtsRXdZRVBLbkE5dTZpQjR6MWxQWktqdDBVZjFINE1YdUUwMFJjMlVfcDB1WnNWUjA0alpZN19uSmttUDlmUnRtaEh2WQ?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-10-12T07:00:00.000Z",
+      "tags": [
+        "ลำปาง",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:35:34.523Z"
+    },
+    {
+      "id": "lampang_news_cf2825bb45af991b80c92bc7",
+      "province_slug": "lampang",
+      "source_id": "lampang_news_rss",
+      "title": "ลำปางจัดแข่งขันตีก๋องปู่จานครลำปาง รวมพลัง 13 อำเภอ สืบสานภูมิปัญญาดนตรีพื้นบ้านล้านนา รอบชิงชนะเลิศ 23 พฤศจิกายนนี้ ชิงรางวัลชนะเลิศ 100,000 บาท - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "ลำปางจัดแข่งขันตีก๋องปู่จานครลำปาง รวมพลัง 13 อำเภอ สืบสานภูมิปัญญาดนตรีพื้นบ้านล้านนา รอบชิงชนะเลิศ 23 พฤศจิกายนนี้ ชิงรางวัลชนะเลิศ 100,000 บาท สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCUFM2R3pRSmc0dnFLbi1GWVhwbEdMdnBJODEwS3RyUWZUcFJ6bVpPb3phWFMxdTY0MGRJS2laa010NzZYam5xS2I5VnpVeldLb24zVElKdGRONVhWR3lxNHJRYk9iSHQxd3VSREJJQmF6REVmZU1yNVlhVQ?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "tags": [
+        "ลำปาง",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:35:34.523Z"
     }
   ]
 }

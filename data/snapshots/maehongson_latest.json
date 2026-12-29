@@ -1,9 +1,9 @@
 {
   "province": "maehongson",
-  "generated_at": "2026-12-28T15:53:55.650Z",
+  "generated_at": "2026-12-29T01:37:40.519Z",
   "stats": {
-    "checked": 465,
-    "inserted": 465,
+    "checked": 463,
+    "inserted": 463,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "maehongson_tmd_weather": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "maehongson_nasa_firms": {
       "ok": true,
-      "count": 26
+      "count": 33
     },
     "maehongson_gdcatalog": {
       "ok": true,
@@ -52,6 +52,556 @@
   },
   "datasets_count": 407,
   "datasets_preview": [
+    {
+      "id": "maehongson:ckan:8785fd19-204d-42ff-b42d-87852c19e7db",
+      "external_id": "8785fd19-204d-42ff-b42d-87852c19e7db",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T02:01:37.903Z",
+      "source_modified_at": "2026-12-28T17:16:16.413Z",
+      "content_hash": "50a387787c40e9a59e1648c9fbfacc0bfd7e57e47001900569bc46c0990d951c",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:40:02.296Z",
+      "source_modified_at": "2026-12-28T17:16:07.828Z",
+      "content_hash": "057eaad4bf70e3a1e8acf0cfb9cd7876db4f00a075beee5c9967d4f5eebe7125",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:40:08.568Z",
+      "source_modified_at": "2026-12-28T17:15:56.693Z",
+      "content_hash": "fe853feb54ce03998a56c11973be99824fe72c47dee62ca27e0d3b4b2991ad68",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:3a6be5ae-c768-4c92-bae6-7013d1743fcf",
+      "external_id": "3a6be5ae-c768-4c92-bae6-7013d1743fcf",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T01:55:01.130Z",
+      "source_modified_at": "2026-12-28T17:15:44.392Z",
+      "content_hash": "254c5031f8b448f063c58df451cdf06644acba42a86998465797743af1124318",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:49105570-268b-4272-81f9-e4dd2a6a3dee",
+      "external_id": "49105570-268b-4272-81f9-e4dd2a6a3dee",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T01:55:42.944Z",
+      "source_modified_at": "2026-12-28T17:15:29.308Z",
+      "content_hash": "4788db9d6badecba14f371ef62ef97717f65afa8cc5ea25d447e4674be9439cd",
+      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:e28e6320-f5ea-4fcd-882b-6ded42c532d1",
+      "external_id": "e28e6320-f5ea-4fcd-882b-6ded42c532d1",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T01:56:38.223Z",
+      "source_modified_at": "2026-12-28T17:14:04.933Z",
+      "content_hash": "c932a52e8d8e6b91e6a3ab1ce7f7b6ac9e35d7873182f4bc676a00782d71ba85",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:06609b79-094b-4cb7-8343-b1853780c85e",
+      "external_id": "06609b79-094b-4cb7-8343-b1853780c85e",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T02:01:03.832Z",
+      "source_modified_at": "2026-12-28T17:12:53.346Z",
+      "content_hash": "080483077b681146ac51cdfcdcb79872797e63a3498e9189a3c0bf607600e4c0",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:1360e802-af02-42de-944a-11ac81c9319b",
+      "external_id": "1360e802-af02-42de-944a-11ac81c9319b",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T02:00:57.260Z",
+      "source_modified_at": "2026-12-28T17:12:38.040Z",
+      "content_hash": "3f776577a2bf222259a5531fe64336e88ad750c9ce7f2d050028c5b7887dfe31",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:f76c4231-bdc8-426b-a765-71ebdc2c1ea5",
+      "external_id": "f76c4231-bdc8-426b-a765-71ebdc2c1ea5",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T01:55:12.995Z",
+      "source_modified_at": "2026-12-28T17:12:25.526Z",
+      "content_hash": "abb33fe8e0ecd57ba6e3449ec4614ce96d6ddee881f3580558b21c221150165d",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:905f4221-30fa-4c70-a3f3-1da436444fa6",
+      "external_id": "905f4221-30fa-4c70-a3f3-1da436444fa6",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T02:01:28.372Z",
+      "source_modified_at": "2026-12-28T17:12:07.037Z",
+      "content_hash": "64df2f30895dc47eca4abbbc20792498346d0c1d2bbcad50c2b717419b7048ff",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:68bf6216-c6ba-448b-8a75-5da33971a187",
+      "external_id": "68bf6216-c6ba-448b-8a75-5da33971a187",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T02:01:16.202Z",
+      "source_modified_at": "2026-12-28T17:11:54.385Z",
+      "content_hash": "5fd63cc52dc19ab710cbd8f7ead58965bb30ab0cc25c4adce3fc533cd1f25bab",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:15:18.053Z",
+      "source_modified_at": "2026-12-28T17:11:39.200Z",
+      "content_hash": "377d9cf30141825136113c1da23a556f4737d90da2f9f4808d4eb787a34c0bdd",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:347a172f-1359-41b3-9887-acd01e823552",
+      "external_id": "347a172f-1359-41b3-9887-acd01e823552",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:16:05.887Z",
+      "source_modified_at": "2026-12-28T17:10:21.235Z",
+      "content_hash": "ff00ac8eadcd843ddac62363afec9a02992a6f9c9cc934a7ba82248bedc6afd5",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:c39291a0-6c06-44a1-8444-cd6914e1ec60",
+      "external_id": "c39291a0-6c06-44a1-8444-cd6914e1ec60",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:15:59.034Z",
+      "source_modified_at": "2026-12-28T17:08:54.503Z",
+      "content_hash": "405ff6563cae0d2e9f0463399a3a240a559009ffed3779cc4436f3eb5857e88c",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:4d0f9106-f69a-4725-8a61-d9d5a886848b",
+      "external_id": "4d0f9106-f69a-4725-8a61-d9d5a886848b",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:20.207Z",
+      "source_modified_at": "2026-12-28T17:06:52.691Z",
+      "content_hash": "403a528627a8401e26fe7e41f1d9c2af3235c4a94de7a9b9eca7cd3347d483f9",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
+    {
+      "id": "maehongson:ckan:ccee6eb5-c3e1-4621-b582-a2d645a33d3b",
+      "external_id": "ccee6eb5-c3e1-4621-b582-a2d645a33d3b",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://maehongson.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:16:02.272Z",
+      "source_modified_at": "2026-12-28T17:05:55.674Z",
+      "content_hash": "f206505ffc7bf36acfedbf32386c2af9d27dabe65e2277b890b86d8322b20376",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV แม่ฮ่องสอน",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
+    },
     {
       "id": "maehongson:ckan:25b0ff33-4247-4ea4-8616-ccfad35d0055",
       "external_id": "25b0ff33-4247-4ea4-8616-ccfad35d0055",
@@ -86,558 +636,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:ccee6eb5-c3e1-4621-b582-a2d645a33d3b",
-      "external_id": "ccee6eb5-c3e1-4621-b582-a2d645a33d3b",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:16:02.272Z",
-      "source_modified_at": "2026-12-27T17:15:43.880Z",
-      "content_hash": "00fc87004e1bd1a334e88803b3d8023fb8ce7b91b94a0392f7694d2b6e10b139",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:4d0f9106-f69a-4725-8a61-d9d5a886848b",
-      "external_id": "4d0f9106-f69a-4725-8a61-d9d5a886848b",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:22:20.207Z",
-      "source_modified_at": "2026-12-27T17:14:49.108Z",
-      "content_hash": "342823efede183a371aaf5b797efe8f7664fd2a3279e11865c67f9e9d2301039",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:c39291a0-6c06-44a1-8444-cd6914e1ec60",
-      "external_id": "c39291a0-6c06-44a1-8444-cd6914e1ec60",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:15:59.034Z",
-      "source_modified_at": "2026-12-27T17:14:25.114Z",
-      "content_hash": "156f23fe4a5099ba93a64298846e72a286d2aca1cd65a82dfabfb0a2e6b88daf",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:347a172f-1359-41b3-9887-acd01e823552",
-      "external_id": "347a172f-1359-41b3-9887-acd01e823552",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:16:05.887Z",
-      "source_modified_at": "2026-12-27T17:13:26.692Z",
-      "content_hash": "c4e7aa52fefa2c1dcac219474dd7cb6245688b4d5ae1cbc6151c727db5c87870",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "ปริมาณการผลิตข้าว",
-      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าว",
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ปริมาณการผลิตข้าว"
-      ],
-      "formats": [
-        "PDF",
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/oae-dataoae1104",
-      "source_created_at": "2025-02-17T14:15:18.053Z",
-      "source_modified_at": "2026-12-27T17:12:27.210Z",
-      "content_hash": "16a603e6df49948ae7518c09c8c73e3015136267bfeded93978eb01362356990",
-      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "oae-dataoae1104",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:68bf6216-c6ba-448b-8a75-5da33971a187",
-      "external_id": "68bf6216-c6ba-448b-8a75-5da33971a187",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T02:01:16.202Z",
-      "source_modified_at": "2026-12-27T17:11:17.435Z",
-      "content_hash": "8271df2c658fccffda5a894dc7de5d4e2cd2b434b0738f922346b553b4219d18",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:905f4221-30fa-4c70-a3f3-1da436444fa6",
-      "external_id": "905f4221-30fa-4c70-a3f3-1da436444fa6",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T02:01:28.372Z",
-      "source_modified_at": "2026-12-27T17:11:03.226Z",
-      "content_hash": "b8701136f0a641cc41c4471f6bef4bdf68488a163df9bbb4d97edeae423569dd",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:f76c4231-bdc8-426b-a765-71ebdc2c1ea5",
-      "external_id": "f76c4231-bdc8-426b-a765-71ebdc2c1ea5",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T01:55:12.995Z",
-      "source_modified_at": "2026-12-27T17:10:47.228Z",
-      "content_hash": "f5d35e1b145c619189d5e77472acd13943f49011ea56629aff165762850c6d4c",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:1360e802-af02-42de-944a-11ac81c9319b",
-      "external_id": "1360e802-af02-42de-944a-11ac81c9319b",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
-      ],
-      "formats": [
-        "XLS"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T02:00:57.260Z",
-      "source_modified_at": "2026-12-27T17:10:29.385Z",
-      "content_hash": "0ae2125669f6e284ebbf49ee2f6a5bcd3ca906b086f54f7daca896b4a64e96c4",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:06609b79-094b-4cb7-8343-b1853780c85e",
-      "external_id": "06609b79-094b-4cb7-8343-b1853780c85e",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T02:01:03.832Z",
-      "source_modified_at": "2026-12-27T17:10:15.163Z",
-      "content_hash": "8927144947942a407b71b9f207af9880ffaf66ff7df3a2bee8734656305510fc",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:e28e6320-f5ea-4fcd-882b-6ded42c532d1",
-      "external_id": "e28e6320-f5ea-4fcd-882b-6ded42c532d1",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T01:56:38.223Z",
-      "source_modified_at": "2026-12-27T17:09:56.994Z",
-      "content_hash": "d6348d169b8e382bd4d3c75fc9e31010a9f9377a4d275eea3c67414d1dbcfa29",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:49105570-268b-4272-81f9-e4dd2a6a3dee",
-      "external_id": "49105570-268b-4272-81f9-e4dd2a6a3dee",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "SDG12",
-        "SDG12.b",
-        "จำนวนนักท่องเที่ยว",
-        "นักท่องเที่ยวชาวไทย",
-        "นักท่องเที่ยวต่างชาติ",
-        "สถิตินักท่องเที่ยว"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-stat-tourism",
-      "source_created_at": "2022-05-22T01:55:42.944Z",
-      "source_modified_at": "2026-12-27T17:08:16.791Z",
-      "content_hash": "9dc985ed2fc2ae97ce8be5acb8346b5c9ae4bc98ed466807334eee23269224c9",
-      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-stat-tourism",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:3a6be5ae-c768-4c92-bae6-7013d1743fcf",
-      "external_id": "3a6be5ae-c768-4c92-bae6-7013d1743fcf",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T01:55:01.130Z",
-      "source_modified_at": "2026-12-27T17:05:11.572Z",
-      "content_hash": "86a2a9753387443ebeaa8c0f9ba061293c081c86eea8d1722dbb704d5d49655c",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
-      "category": "agriculture",
-      "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:40:08.568Z",
-      "source_modified_at": "2026-12-27T17:04:23.995Z",
-      "content_hash": "7695f728c41c762c5be574493bc27ca9858c987d218eecbf544857572e98a5d1",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:40:02.296Z",
-      "source_modified_at": "2026-12-27T17:03:36.340Z",
-      "content_hash": "23af38ebace4248ed6c0582f3ffaa236514344ed10b53a9c8e030695e565a2f0",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
-    },
-    {
-      "id": "maehongson:ckan:8785fd19-204d-42ff-b42d-87852c19e7db",
-      "external_id": "8785fd19-204d-42ff-b42d-87852c19e7db",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://maehongson.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T02:01:37.903Z",
-      "source_modified_at": "2026-12-26T17:16:38.023Z",
-      "content_hash": "61088d46adcda9f7ff26238d6252714b998692c6d410b0f66b6ecf8a45420c32",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX แม่ฮ่องสอน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:2769c5c8-ab50-47fe-9957-b370638b325c",
@@ -671,8 +671,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:95ac99aa-608a-486e-931c-9eef2d3873d7",
@@ -706,8 +706,8 @@
           "ประเด็นพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:e29b4680-5ca1-4577-992b-d81cc0e7f1ed",
@@ -741,8 +741,8 @@
           "ข้าว ข้าวโพดเลี้ยงสัตว์ ไก่เนื้อ ไก่ไข่"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:f8257295-8093-409e-8555-89516c90e4d2",
@@ -774,8 +774,8 @@
           "ประเด็นพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:2ab42856-2740-43b7-adb6-f9226543f047",
@@ -809,8 +809,8 @@
           "การพัฒนาโครงสร้างพื้นฐาน ถนน ไฟฟ้า และพลังงานทางเลือก"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:8e743099-fbd7-457b-8e4a-44b6f37a7452",
@@ -845,8 +845,8 @@
           "การพัฒนาโครงสร้างพื้นฐาน ถนน ไฟฟ้า และพลังงานทางเลือก"
         ]
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:ac6d2f68-a761-41d6-8297-1470a0496761",
@@ -878,8 +878,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     },
     {
       "id": "maehongson:ckan:ce989aeb-2f35-40c1-abed-90d3283003ec",
@@ -909,38 +909,11 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:53:22.057Z",
-      "updated_at": "2026-12-28T15:53:22.057Z"
+      "fetched_at": "2026-12-29T01:37:07.927Z",
+      "updated_at": "2026-12-29T01:37:07.927Z"
     }
   ],
   "env_readings": [
-    {
-      "id": "maehongson:air_quality:air4thai:o29",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_air4thai",
-      "metric_type": "air_quality",
-      "station_id": "o29",
-      "station_name": "ที่ว่าการอำเภอแม่สะเรียง",
-      "district": "ต.แม่สะเรียง อ.แม่สะเรียง",
-      "latitude": 18.158912,
-      "longitude": 97.93271,
-      "primary_value": 28.3,
-      "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
-      "metrics": {
-        "pm25": 28.3,
-        "pm10": null,
-        "aqi": 64,
-        "o3": null,
-        "co": null,
-        "no2": null,
-        "so2": null,
-        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
-        "area": "ต.แม่สะเรียง อ.แม่สะเรียง, แม่ฮ่องสอน"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
     {
       "id": "maehongson:air_quality:air4thai:o64",
       "province_slug": "maehongson",
@@ -951,13 +924,13 @@
       "district": "ต.เวียงใต้ อ.ปาย",
       "latitude": 19.369637,
       "longitude": 98.43596,
-      "primary_value": 26.6,
+      "primary_value": 26.8,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 26.6,
+        "pm25": 26.8,
         "pm10": 36,
-        "aqi": 57,
+        "aqi": 58,
         "o3": null,
         "co": null,
         "no2": null,
@@ -965,8 +938,35 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.เวียงใต้ อ.ปาย, แม่ฮ่องสอน"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:air_quality:air4thai:o29",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "o29",
+      "station_name": "ที่ว่าการอำเภอแม่สะเรียง",
+      "district": "ต.แม่สะเรียง อ.แม่สะเรียง",
+      "latitude": 18.158912,
+      "longitude": 97.93271,
+      "primary_value": 24.9,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ดี",
+      "metrics": {
+        "pm25": 24.9,
+        "pm10": null,
+        "aqi": 50,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.แม่สะเรียง อ.แม่สะเรียง, แม่ฮ่องสอน"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:air_quality:air4thai:58t",
@@ -978,13 +978,13 @@
       "district": "ต.จองคำ อ.เมือง",
       "latitude": 19.30455,
       "longitude": 97.97165,
-      "primary_value": 22.5,
+      "primary_value": 23.6,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 22.5,
-        "pm10": 29,
-        "aqi": 44,
+        "pm25": 23.6,
+        "pm10": 30,
+        "aqi": 47,
         "o3": null,
         "co": null,
         "no2": null,
@@ -992,8 +992,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.จองคำ อ.เมือง, แม่ฮ่องสอน"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:air_quality:open_meteo:maehongson_center",
@@ -1005,19 +1005,19 @@
       "district": "อ.เมืองแม่ฮ่องสอน",
       "latitude": 19.300003,
       "longitude": 98,
-      "primary_value": 18.6,
+      "primary_value": 9.2,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 18.6,
-        "pm10": 18.8,
-        "us_aqi": 66,
-        "ozone": 76,
-        "no2": 12.2,
+        "pm25": 9.2,
+        "pm10": 9.2,
+        "us_aqi": 57,
+        "ozone": 60,
+        "no2": 10.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:11567355",
@@ -1043,8 +1043,35 @@
         "tambon": "แม่คง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:water_level:thaiwater:8269791",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MOU158",
+      "station_name": "สะพานน้ำแม่เงา",
+      "district": "อ.สบเมย",
+      "latitude": 17.86577,
+      "longitude": 97.9671,
+      "primary_value": 140.36,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 140.36,
+        "waterlevel_m": null,
+        "storage_percent": 10.94,
+        "situation_level": 2,
+        "river": null,
+        "diff_wl_bank": 2.3,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่สวด",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:560",
@@ -1070,35 +1097,8 @@
         "tambon": "ปางหมู",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:water_level:thaiwater:8269791",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "MOU158",
-      "station_name": "สะพานน้ำแม่เงา",
-      "district": "อ.สบเมย",
-      "latitude": 17.86577,
-      "longitude": 97.9671,
-      "primary_value": 140.34,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 140.34,
-        "waterlevel_m": null,
-        "storage_percent": 10.36,
-        "situation_level": 2,
-        "river": null,
-        "diff_wl_bank": 2.32,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "แม่สวด",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:8269790",
@@ -1124,89 +1124,35 @@
         "tambon": "แม่สวด",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "maehongson:water_level:thaiwater:1317236",
+      "id": "maehongson:water_level:thaiwater:1317230",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSW.15",
-      "station_name": "ปางหมู",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.333435,
-      "longitude": 97.950063,
-      "primary_value": 193.17,
+      "station_id": "TSW.09",
+      "station_name": "บ้านท่าสองแคว",
+      "district": "อ.แม่ลาน้อย",
+      "latitude": 18.339649,
+      "longitude": 97.918308,
+      "primary_value": 249.07,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 193.17,
+        "waterlevel_msl": 249.07,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 193.17,
+        "diff_wl_bank": 249.07,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ปางหมู",
+        "tambon": "แม่ลาน้อย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:water_level:thaiwater:1317231",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSW.10",
-      "station_name": "บ้านพะมอลอ",
-      "district": "อ.แม่สะเรียง",
-      "latitude": 18.178425,
-      "longitude": 97.924056,
-      "primary_value": 204.53,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 204.53,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 204.53,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บ้านกาศ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:water_level:thaiwater:1317234",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSW.13",
-      "station_name": "บ้านสบสา",
-      "district": "อ.ปาย",
-      "latitude": 19.221192,
-      "longitude": 98.422328,
-      "primary_value": 444.9,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 444.9,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 444.9,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เมืองแปง",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:1317232",
@@ -1232,62 +1178,35 @@
         "tambon": "แม่คะตวน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "maehongson:water_level:thaiwater:1317230",
+      "id": "maehongson:water_level:thaiwater:1317236",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSW.09",
-      "station_name": "บ้านท่าสองแคว",
-      "district": "อ.แม่ลาน้อย",
-      "latitude": 18.339649,
-      "longitude": 97.918308,
-      "primary_value": 249.05,
+      "station_id": "TSW.15",
+      "station_name": "ปางหมู",
+      "district": "อ.เมืองแม่ฮ่องสอน",
+      "latitude": 19.333435,
+      "longitude": 97.950063,
+      "primary_value": 193.17,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 249.05,
+        "waterlevel_msl": 193.17,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 249.05,
+        "diff_wl_bank": 193.17,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "แม่ลาน้อย",
+        "tambon": "ปางหมู",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:water_level:thaiwater:1317235",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSW.14",
-      "station_name": "ห้วยน้ำของ",
-      "district": "อ.ปางมะผ้า",
-      "latitude": 19.535209,
-      "longitude": 98.113684,
-      "primary_value": 334.83,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 334.83,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 334.83,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "นาปู่ป้อม",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:3294",
@@ -1313,30 +1232,133 @@
         "tambon": "ผาบ่อง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-27T23:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T23:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "maehongson:rainfall:thaiwater:1597",
+      "id": "maehongson:water_level:thaiwater:1317235",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.14",
+      "station_name": "ห้วยน้ำของ",
+      "district": "อ.ปางมะผ้า",
+      "latitude": 19.535209,
+      "longitude": 98.113684,
+      "primary_value": 334.84,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 334.84,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 334.84,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "นาปู่ป้อม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:water_level:thaiwater:1317231",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.10",
+      "station_name": "บ้านพะมอลอ",
+      "district": "อ.แม่สะเรียง",
+      "latitude": 18.178425,
+      "longitude": 97.924056,
+      "primary_value": 204.53,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 204.53,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 204.53,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บ้านกาศ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:water_level:thaiwater:1317234",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.13",
+      "station_name": "บ้านสบสา",
+      "district": "อ.ปาย",
+      "latitude": 19.221192,
+      "longitude": 98.422328,
+      "primary_value": 444.9,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 444.9,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 444.9,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เมืองแปง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:rainfall:thaiwater:1123983",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0632",
-      "station_name": "บ้านทุ่งมะส้าน",
+      "station_id": "STN2146",
+      "station_name": "บ้านทุ่งมะกอก",
       "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.457811,
-      "longitude": 98.001028,
+      "latitude": 19.079844,
+      "longitude": 97.926357,
       "primary_value": 0.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": 0,
-        "tambon": "หมอกจำแป่",
+        "rain_1h": null,
+        "tambon": "ห้วยโป่ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:rainfall:thaiwater:1556819",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU161",
+      "station_name": "ที่ทำการเขตรักษาพันธุ์สัตว์ป่าดอยเวียงหล้า",
+      "district": "อ.ขุนยวม",
+      "latitude": 18.901009,
+      "longitude": 97.8988,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "ขุนยวม",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:642743",
@@ -1357,8 +1379,30 @@
         "tambon": "นาปู่ป้อม",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:rainfall:thaiwater:11567352",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "DNP096",
+      "station_name": "หน่วยพิทักษ์อุทยานแห่งชาติที่ ถผ.4 (ปางตอง)",
+      "district": "อ.เมืองแม่ฮ่องสอน",
+      "latitude": 19.50019,
+      "longitude": 97.90555,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "หมอกจำแป่",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1587",
@@ -1375,12 +1419,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยโป่ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1588",
@@ -1397,12 +1441,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยปูลิง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1590",
@@ -1419,12 +1463,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยโป่ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1591",
@@ -1441,12 +1485,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ผาบ่อง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1592",
@@ -1463,12 +1507,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ปางหมู",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1593",
@@ -1485,12 +1529,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ปางหมู",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1594",
@@ -1507,12 +1551,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "หมอกจำแป่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1595",
@@ -1529,12 +1573,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "หมอกจำแป่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1596",
@@ -1551,12 +1595,34 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "หมอกจำแป่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "maehongson:rainfall:thaiwater:1597",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0632",
+      "station_name": "บ้านทุ่งมะส้าน",
+      "district": "อ.เมืองแม่ฮ่องสอน",
+      "latitude": 19.457811,
+      "longitude": 98.001028,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "หมอกจำแป่",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1598",
@@ -1573,130 +1639,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "หมอกจำแป่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:rainfall:thaiwater:1599",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0630",
-      "station_name": "บ้านห้วยผึ้ง",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.559252,
-      "longitude": 98.006172,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "หมอกจำแป่",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:rainfall:thaiwater:1600",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0112",
-      "station_name": "บ้านแม่สุริน",
-      "district": "อ.ขุนยวม",
-      "latitude": 18.916115,
-      "longitude": 97.943995,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ขุนยวม",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:rainfall:thaiwater:1601",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0629",
-      "station_name": "บ้านเมืองปอน",
-      "district": "อ.ขุนยวม",
-      "latitude": 18.745995,
-      "longitude": 97.927225,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "เมืองปอน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:weather:tmd:48300",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48300",
-      "station_name": "สถานีอุตุนิยมวิทยา แม่ฮ่องสอน",
-      "district": "สถานีแม่ฮ่องสอน",
-      "latitude": 19.29897,
-      "longitude": 97.97578,
-      "primary_value": 17.2,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 17.2,
-        "max_temp_c": 30.7,
-        "min_temp_c": 17.1,
-        "relative_humidity_pct": 96,
-        "pressure_hpa": 1018.73,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "maehongson:weather:tmd:48325",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48325",
-      "station_name": "สถานีอุตุนิยมวิทยา แม่สะเรียง",
-      "district": "สถานีแม่สะเรียง",
-      "latitude": 18.16667,
-      "longitude": 97.93333,
-      "primary_value": 15.6,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15.6,
-        "max_temp_c": 31.3,
-        "min_temp_c": 15.1,
-        "relative_humidity_pct": 98,
-        "pressure_hpa": 1019.23,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "maehongson:hotspot:firms_viirs:maehongson",
@@ -1708,11 +1656,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดแม่ฮ่องสอน",
       "latitude": 19.302,
       "longitude": 97.9654,
-      "primary_value": 26,
+      "primary_value": 33,
       "primary_unit": "จุด/24ชม.",
-      "status_label": "ปานกลาง",
+      "status_label": "หนาแน่นสูง",
       "metrics": {
-        "hotspot_count_24h": 26,
+        "hotspot_count_24h": 33,
         "high_confidence_count": 0,
         "max_frp_mw": 37.25,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -1765,6 +1713,22 @@
             "acq_time": "0618"
           },
           {
+            "lat": 19.56296,
+            "lon": 98.16302,
+            "frp": 5.85,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "1849"
+          },
+          {
+            "lat": 18.75076,
+            "lon": 98.19495,
+            "frp": 5.52,
+            "confidence": "nominal",
+            "acq_date": "2026-12-28",
+            "acq_time": "1849"
+          },
+          {
             "lat": 18.94839,
             "lon": 98.22257,
             "frp": 5.34,
@@ -1773,42 +1737,26 @@
             "acq_time": "1908"
           },
           {
-            "lat": 18.91966,
-            "lon": 97.94081,
-            "frp": 4.93,
+            "lat": 18.75028,
+            "lon": 98.19879,
+            "frp": 5.14,
             "confidence": "nominal",
             "acq_date": "2026-12-28",
-            "acq_time": "0620"
+            "acq_time": "1849"
           },
           {
-            "lat": 18.84674,
-            "lon": 98.34881,
-            "frp": 4.91,
+            "lat": 18.74614,
+            "lon": 98.19828,
+            "frp": 5.14,
             "confidence": "nominal",
             "acq_date": "2026-12-28",
-            "acq_time": "0618"
-          },
-          {
-            "lat": 18.9682,
-            "lon": 98.54672,
-            "frp": 4.54,
-            "confidence": "nominal",
-            "acq_date": "2026-12-27",
-            "acq_time": "0637"
-          },
-          {
-            "lat": 18.73389,
-            "lon": 98.38141,
-            "frp": 4.05,
-            "confidence": "nominal",
-            "acq_date": "2026-12-27",
-            "acq_time": "1908"
+            "acq_time": "1849"
           }
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-28T06:20:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T18:49:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -1826,23 +1774,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
-    },
-    {
-      "id": "maehongson_news_0c0781b60b54427f6435221d",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_news_rss",
-      "title": "จ.แม่ฮ่องสอน เปิดงานกาแฟ ชูอัตลักษณ์คุณภาพอาราบิก้า - แนวหน้า",
-      "summary": "จ.แม่ฮ่องสอน เปิดงานกาแฟ ชูอัตลักษณ์คุณภาพอาราบิก้า แนวหน้า",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xVndSeVcxSnFvZVM0dHZZSUpDczBTWWhZbGtUb1ZwcE5uR19HTWpEbXo3dUx2TEJXTzd6VHVFekt4cFhZZ2ZHN1A2aFhURHdja28tUHFKbTdwQQ?oc=5",
-      "agency": "แนวหน้า",
-      "published_at": "2026-12-27T23:02:49.000Z",
-      "tags": [
-        "แม่ฮ่องสอน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_77df2822b09c00c352f34744",
@@ -1858,7 +1790,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
+    },
+    {
+      "id": "maehongson_news_0c0781b60b54427f6435221d",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_news_rss",
+      "title": "จ.แม่ฮ่องสอน เปิดงานกาแฟ ชูอัตลักษณ์คุณภาพอาราบิก้า - แนวหน้า",
+      "summary": "จ.แม่ฮ่องสอน เปิดงานกาแฟ ชูอัตลักษณ์คุณภาพอาราบิก้า แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xVndSeVcxSnFvZVM0dHZZSUpDczBTWWhZbGtUb1ZwcE5uR19HTWpEbXo3dUx2TEJXTzd6VHVFekt4cFhZZ2ZHN1A2aFhURHdja28tUHFKbTdwQQ?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-27T23:02:49.000Z",
+      "tags": [
+        "แม่ฮ่องสอน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_231ae6833489a88906a42ec3",
@@ -1874,7 +1822,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_800c56345cde22a9434d515a",
@@ -1890,23 +1838,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
-    },
-    {
-      "id": "maehongson_news_1bd3152f0b7545e0a8c0ebc0",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_news_rss",
-      "title": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย - แนวหน้า",
-      "summary": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย แนวหน้า",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbVlpdU5OVXQ4TGpaY2dtYmZzVWVlU24yNUt4V0tHdW13Y3YtX3d2aXJXcjVfRTBqYk9ua3d0SHJpTE01YUZxeHZfUjBNWnhBNUQ5MzNDekh2QQ?oc=5",
-      "agency": "แนวหน้า",
-      "published_at": "2026-12-27T23:02:51.000Z",
-      "tags": [
-        "แม่ฮ่องสอน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_8d484b741f0bd7fc649af3b7",
@@ -1922,7 +1854,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
+    },
+    {
+      "id": "maehongson_news_1bd3152f0b7545e0a8c0ebc0",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_news_rss",
+      "title": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย - แนวหน้า",
+      "summary": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbVlpdU5OVXQ4TGpaY2dtYmZzVWVlU24yNUt4V0tHdW13Y3YtX3d2aXJXcjVfRTBqYk9ua3d0SHJpTE01YUZxeHZfUjBNWnhBNUQ5MzNDekh2QQ?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-27T23:02:51.000Z",
+      "tags": [
+        "แม่ฮ่องสอน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_b2b97a8d19c7442b9c1ac962",
@@ -1938,7 +1886,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_915da27eb35f73a89b9a3f9f",
@@ -1954,7 +1902,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_f12972e45477d905ccffb26c",
@@ -1970,7 +1918,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_78de7806080fadffaada4e0a",
@@ -1986,7 +1934,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_43cfebfcd1fa7508c8b2e93c",
@@ -2002,7 +1950,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_24f6ac282fabdd04c10d9a27",
@@ -2018,7 +1966,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_542dd31d52aa6291841162f0",
@@ -2034,7 +1982,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_b9b8673e98d1d5174f3debbf",
@@ -2050,23 +1998,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
-    },
-    {
-      "id": "maehongson_news_7bfcefb5e81d398de8931af6",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_news_rss",
-      "title": "ผู้ว่าราชการจังหวัดแม่ฮ่องสอน เยี่ยมให้กำลังใจผู้บริจาคโลหิต ตลอดจนบุคลากรทางการแพทย์และเจ้าหน้าที่ผู้ปฏิบัติงาน ในกิจกรรมร่วมเป็นหนึ่งของการให้ “หนึ่งคนให้ หลายคนรับ” เพื่อจัดหาโลหิตไปบริการแก่ผู้ป่วยตามโรงพยาบาลต่างๆ ในพื้นที่จังหวัดแม่ฮ่องสอน - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "ผู้ว่าราชการจังหวัดแม่ฮ่องสอน เยี่ยมให้กำลังใจผู้บริจาคโลหิต ตลอดจนบุคลากรทางการแพทย์และเจ้าหน้าที่ผู้ปฏิบัติงาน ในกิจกรรมร่วมเป็นหนึ่งของการให้ “หนึ่งคนให้ หลายคนรับ” เพื่อจัดหาโลหิตไปบริการแก่ผู้ป่วยตามโรงพยาบาลต่างๆ ในพื้นที่จังหวัดแม่ฮ่องสอน สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxX2tUM1lsWkhhRlU2SXNoS0ZUVHhycWpiMmlOTmhqYVEwN0t1LW8ydHRiUERaMUxLdVU5d3JDSlhTRVg5WWNLS28wNTh4bFVXV2VwRm04NFpjVnNtZ0g5STRTaTRHeExvaXQtb1RUaEQwS3JETWxUcDh6NA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-10-15T07:13:22.000Z",
-      "tags": [
-        "แม่ฮ่องสอน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_dabec61ba0a3f1000b6a5fdb",
@@ -2082,7 +2014,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_97e564f29029cf47c355796e",
@@ -2098,7 +2030,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_ccbd9e980799732139304a9a",
@@ -2114,7 +2046,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     },
     {
       "id": "maehongson_news_67f1f23f48e21819d21b1eef",
@@ -2130,7 +2062,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:53:55.122Z"
+      "fetched_at": "2026-12-29T01:37:39.927Z"
+    },
+    {
+      "id": "maehongson_news_38b775bb038aee1ad8dd2687",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_news_rss",
+      "title": "จังหวัดแม่ฮ่องสอน จัดการประชุมขับเคลื่อนการดำเนินงานด้านความมั่นคงตามนโยบายรัฐบาล ครั้งที่ 1/2569 เพื่อสรุปสาระสำคัญของการประชุมเชิงปฏิบัติการ (Workshop) การขับเคลื่อนการดำเนินงานด้านความมั่นคงตามนโยบายรัฐบาล - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "จังหวัดแม่ฮ่องสอน จัดการประชุมขับเคลื่อนการดำเนินงานด้านความมั่นคงตามนโยบายรัฐบาล ครั้งที่ 1/2569 เพื่อสรุปสาระสำคัญของการประชุมเชิงปฏิบัติการ (Workshop) การขับเคลื่อนการดำเนินงานด้านความมั่นคงตามนโยบายรัฐบาล สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YaWNFbHhhRWRZSTdUTVZCbndSY21UekxnZE5jbDlma3RCMlFBZ0JkdHE5Rm9McEVwQ0VLZjk0UnRlZlVVWUZyenZxdEFLUTlJTFZtLXByMHdyNGxzSU1WZTFaMlFta2dLWDVHd1U1bndzQ0NDX2s4dnRVWQ?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-06-02T08:25:00.000Z",
+      "tags": [
+        "แม่ฮ่องสอน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:37:39.927Z"
     }
   ]
 }

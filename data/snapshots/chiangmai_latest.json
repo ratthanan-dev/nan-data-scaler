@@ -1,9 +1,9 @@
 {
   "province": "chiangmai",
-  "generated_at": "2026-12-28T15:50:36.594Z",
+  "generated_at": "2026-12-29T01:34:33.489Z",
   "stats": {
-    "checked": 608,
-    "inserted": 608,
+    "checked": 606,
+    "inserted": 606,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "chiangmai_tmd_weather": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "chiangmai_nasa_firms": {
       "ok": true,
-      "count": 46
+      "count": 56
     },
     "chiangmai_gdcatalog": {
       "ok": true,
@@ -82,8 +82,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:edaf3ee1-14c9-4cd3-9eb4-cc4db30129dd",
@@ -114,8 +114,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:7d74043b-d9ea-4e20-a7e2-eb109610ead7",
@@ -146,8 +146,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:4baf3183-3c1e-45cb-8885-dcea238193a8",
@@ -179,8 +179,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:3ab1ab9e-ee77-4f05-bbb9-3ef907bd8d43",
@@ -212,8 +212,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:2744b3a9-d292-462a-a7d8-500e0756658e",
@@ -245,8 +245,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:5c1e7d01-d47e-42c1-83fb-acee78d75379",
@@ -278,8 +278,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:d64a4bdf-877f-488b-a1cd-f3d4cdb30b41",
@@ -310,8 +310,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:c9b458d7-dfd0-4b58-9acf-43c7a5fd7a7e",
@@ -343,8 +343,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:a1420721-4f68-4143-bd10-b7d36a73c490",
@@ -375,8 +375,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:468694b7-3d15-43ad-97b8-acc145adbe75",
@@ -407,8 +407,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:f94e4b9a-584f-4fc5-b488-8d1aa760663b",
@@ -440,8 +440,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:3711c8c7-bfb5-4e00-a16b-44ee5f5bc8cb",
@@ -473,8 +473,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:176a1065-cdb5-402d-94a7-edcf54d87783",
@@ -505,8 +505,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:f99cb444-a46d-4cfd-9331-89de4332579a",
@@ -537,8 +537,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:08b1f42d-d293-4f0f-9fcb-9e1a8baac550",
@@ -570,8 +570,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:42bae202-b9ac-4d1b-84a4-34011f844847",
@@ -603,8 +603,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:0df24393-7699-4b2d-9120-855ee09c71b3",
@@ -636,8 +636,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:c99f0f73-fc93-4b81-944f-074024b3ed53",
@@ -669,8 +669,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:737dc673-b7ad-4086-be15-b8f622cd431e",
@@ -702,8 +702,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:bcb428ef-df7a-465b-b359-cfd3edb504ae",
@@ -735,8 +735,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:1623ca99-36f3-4c75-b2d8-270e4be2289c",
@@ -767,8 +767,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:78146dd3-e2a7-40cc-b9be-7f0cb370b859",
@@ -800,8 +800,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:45f11ac4-511c-4a61-b24c-cfef84e04861",
@@ -833,8 +833,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     },
     {
       "id": "chiangmai:ckan:e1c7225a-9ade-4178-aff8-7779931f53e5",
@@ -866,8 +866,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:50:12.604Z",
-      "updated_at": "2026-12-28T15:50:12.604Z"
+      "fetched_at": "2026-12-29T01:34:15.778Z",
+      "updated_at": "2026-12-29T01:34:15.778Z"
     }
   ],
   "env_readings": [
@@ -881,13 +881,13 @@
       "district": "ต.ช่างเคิ่ง อ.แม่แจ่ม",
       "latitude": 18.498031077863562,
       "longitude": 98.37993945955468,
-      "primary_value": 40.1,
+      "primary_value": 45,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 40.1,
-        "pm10": 54,
-        "aqi": 108,
+        "pm25": 45,
+        "pm10": 60,
+        "aqi": 121,
         "o3": null,
         "co": null,
         "no2": null,
@@ -895,35 +895,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ช่างเคิ่ง อ.แม่แจ่ม, เชียงใหม่"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:air_quality:air4thai:35t",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_air4thai",
-      "metric_type": "air_quality",
-      "station_id": "35t",
-      "station_name": "ศูนย์ราชการจังหวัดเชียงใหม่",
-      "district": "ต.ช้างเผือก อ.เมือง",
-      "latitude": 18.840732,
-      "longitude": 98.96978,
-      "primary_value": 27,
-      "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
-      "metrics": {
-        "pm25": 27,
-        "pm10": null,
-        "aqi": 59,
-        "o3": null,
-        "co": null,
-        "no2": null,
-        "so2": null,
-        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
-        "area": "ต.ช้างเผือก อ.เมือง, เชียงใหม่"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:air_quality:air4thai:o31",
@@ -935,13 +908,13 @@
       "district": "ต.เมืองนะ อ.เชียงดาว",
       "latitude": 19.593889,
       "longitude": 98.961667,
-      "primary_value": 25.1,
+      "primary_value": 29,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 25.1,
-        "pm10": 41,
-        "aqi": 51,
+        "pm25": 29,
+        "pm10": 44,
+        "aqi": 66,
         "o3": null,
         "co": null,
         "no2": null,
@@ -949,8 +922,35 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.เมืองนะ อ.เชียงดาว, เชียงใหม่"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:air_quality:air4thai:35t",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "35t",
+      "station_name": "ศูนย์ราชการจังหวัดเชียงใหม่",
+      "district": "ต.ช้างเผือก อ.เมือง",
+      "latitude": 18.840732,
+      "longitude": 98.96978,
+      "primary_value": 28.7,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 28.7,
+        "pm10": null,
+        "aqi": 65,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ช้างเผือก อ.เมือง, เชียงใหม่"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:air_quality:air4thai:36t",
@@ -962,13 +962,13 @@
       "district": "ต.ศรีภูมิ อ.เมือง",
       "latitude": 18.7909333,
       "longitude": 98.99,
-      "primary_value": 24.1,
+      "primary_value": 27.9,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 24.1,
+        "pm25": 27.9,
         "pm10": null,
-        "aqi": 48,
+        "aqi": 62,
         "o3": null,
         "co": null,
         "no2": null,
@@ -976,8 +976,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ศรีภูมิ อ.เมือง, เชียงใหม่"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:air_quality:air4thai:o24",
@@ -989,13 +989,13 @@
       "district": "ต.สุเทพ อ.เมือง",
       "latitude": 18.804927991545483,
       "longitude": 98.90067742883527,
-      "primary_value": 17.4,
+      "primary_value": 19.6,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 17.4,
+        "pm25": 19.6,
         "pm10": null,
-        "aqi": 32,
+        "aqi": 37,
         "o3": null,
         "co": null,
         "no2": null,
@@ -1003,8 +1003,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.สุเทพ อ.เมือง, เชียงใหม่"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:air_quality:open_meteo:chiangmai_center",
@@ -1016,46 +1016,19 @@
       "district": "อ.เมืองเชียงใหม่",
       "latitude": 18.800003,
       "longitude": 99,
-      "primary_value": 34.5,
+      "primary_value": 37.7,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 34.5,
-        "pm10": 34.6,
-        "us_aqi": 83,
-        "ozone": 68,
-        "no2": 54.4,
+        "pm25": 37.7,
+        "pm10": 37.7,
+        "us_aqi": 79,
+        "ozone": 57,
+        "no2": 39.8,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:water_level:thaiwater:3253",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "P.75",
-      "station_name": "บ้านช่อแล",
-      "district": "อ.แม่แตง",
-      "latitude": 19.14595,
-      "longitude": 99.00747,
-      "primary_value": 337.67,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
-      "metrics": {
-        "waterlevel_msl": 337.67,
-        "waterlevel_m": null,
-        "storage_percent": 9.93,
-        "situation_level": 1,
-        "river": "เหมืองสายล่าง",
-        "diff_wl_bank": 3.63,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ช่อแล",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3277",
@@ -1082,7 +1055,61 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-27T23:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:water_level:thaiwater:3253",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "P.75",
+      "station_name": "บ้านช่อแล",
+      "district": "อ.แม่แตง",
+      "latitude": 19.14595,
+      "longitude": 99.00747,
+      "primary_value": 337.65,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 337.65,
+        "waterlevel_m": null,
+        "storage_percent": 9.43,
+        "situation_level": 1,
+        "river": "เหมืองสายล่าง",
+        "diff_wl_bank": 3.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ช่อแล",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:water_level:thaiwater:11567333",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "DNP077",
+      "station_name": "ที่ทำการอุทยานแห่งชาติแม่ตะไคร้ ",
+      "district": "อ.ดอยสะเก็ด",
+      "latitude": 18.96566,
+      "longitude": 99.2407,
+      "primary_value": 446.45,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 446.45,
+        "waterlevel_m": null,
+        "storage_percent": 8.95,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 1.71,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่าเมี่ยง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3237",
@@ -1108,35 +1135,8 @@
         "tambon": "ป่าเมี่ยง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:water_level:thaiwater:11567333",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "DNP077",
-      "station_name": "ที่ทำการอุทยานแห่งชาติแม่ตะไคร้ ",
-      "district": "อ.ดอยสะเก็ด",
-      "latitude": 18.96566,
-      "longitude": 99.2407,
-      "primary_value": 446.45,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
-      "metrics": {
-        "waterlevel_msl": 446.45,
-        "waterlevel_m": null,
-        "storage_percent": 8.69,
-        "situation_level": 1,
-        "river": null,
-        "diff_wl_bank": 1.72,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ป่าเมี่ยง",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:1121229",
@@ -1148,22 +1148,22 @@
       "district": "อ.จอมทอง",
       "latitude": 18.232069,
       "longitude": 98.439766,
-      "primary_value": 331.65,
+      "primary_value": 331.64,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 331.65,
+        "waterlevel_msl": 331.64,
         "waterlevel_m": null,
-        "storage_percent": 8.34,
+        "storage_percent": 8.18,
         "situation_level": 1,
         "river": "น้ำแม่แจ่ม",
-        "diff_wl_bank": 6.05,
+        "diff_wl_bank": 6.06,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านแปะ",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:418",
@@ -1175,22 +1175,22 @@
       "district": "อ.แม่แตง",
       "latitude": 19.12207,
       "longitude": 98.94447,
-      "primary_value": 329.54,
+      "primary_value": 329.55,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 329.54,
+        "waterlevel_msl": 329.55,
         "waterlevel_m": null,
-        "storage_percent": 6.8,
+        "storage_percent": 6.83,
         "situation_level": 1,
         "river": "แม่น้ำแม่แตง",
-        "diff_wl_bank": 6.27,
+        "diff_wl_bank": 6.26,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สันมหาพน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:434",
@@ -1202,22 +1202,22 @@
       "district": "อ.ฮอด",
       "latitude": 18.17859,
       "longitude": 98.63017,
-      "primary_value": 254.88,
+      "primary_value": 254.87,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 254.88,
+        "waterlevel_msl": 254.87,
         "waterlevel_m": null,
-        "storage_percent": 5.89,
+        "storage_percent": 5.78,
         "situation_level": 1,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 5.95,
+        "diff_wl_bank": 5.96,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หางดง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3251",
@@ -1229,22 +1229,22 @@
       "district": "อ.แม่แตง",
       "latitude": 19.12232,
       "longitude": 98.944366,
-      "primary_value": 332.57,
+      "primary_value": 332.58,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 332.57,
+        "waterlevel_msl": 332.58,
         "waterlevel_m": null,
-        "storage_percent": 4.61,
+        "storage_percent": 4.8,
         "situation_level": 1,
         "river": "แม่น้ำแม่แตง",
-        "diff_wl_bank": 5.23,
+        "diff_wl_bank": 5.22,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สันมหาพน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:1475104",
@@ -1256,22 +1256,22 @@
       "district": "อ.สะเมิง",
       "latitude": 18.7955,
       "longitude": 98.7307,
-      "primary_value": 439.75,
+      "primary_value": 439.74,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 439.75,
+        "waterlevel_msl": 439.74,
         "waterlevel_m": null,
-        "storage_percent": 4.37,
+        "storage_percent": 4.25,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 7.85,
+        "diff_wl_bank": 7.86,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สะเมิงใต้",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:1116838",
@@ -1283,22 +1283,22 @@
       "district": "อ.แม่แจ่ม",
       "latitude": 18.919376,
       "longitude": 98.20057,
-      "primary_value": 1183.69,
+      "primary_value": 1183.71,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 1183.69,
+        "waterlevel_msl": 1183.71,
         "waterlevel_m": null,
-        "storage_percent": 2.82,
+        "storage_percent": 3.44,
         "situation_level": 1,
         "river": "น้ำแม่รวม",
-        "diff_wl_bank": 3.1,
+        "diff_wl_bank": 3.08,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่นาจร",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3269",
@@ -1324,8 +1324,8 @@
         "tambon": "แม่แวน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-27T23:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T23:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:595071",
@@ -1337,22 +1337,22 @@
       "district": "อ.แม่ริม",
       "latitude": 18.885838,
       "longitude": 98.826904,
-      "primary_value": 735.19,
+      "primary_value": 735.2,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 735.19,
+        "waterlevel_msl": 735.2,
         "waterlevel_m": null,
-        "storage_percent": -0.62,
+        "storage_percent": -0.31,
         "situation_level": 1,
         "river": "น้ำแม่สา",
-        "diff_wl_bank": 3.26,
+        "diff_wl_bank": 3.25,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โป่งแยง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:1475122",
@@ -1364,22 +1364,22 @@
       "district": "อ.เชียงดาว",
       "latitude": 19.507914,
       "longitude": 98.95879,
-      "primary_value": 428.43,
+      "primary_value": 428.45,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 428.43,
+        "waterlevel_msl": 428.45,
         "waterlevel_m": null,
-        "storage_percent": -2.06,
+        "storage_percent": -1.5,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 3.61,
+        "diff_wl_bank": 3.59,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทุ่งข้าวพวง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:1121228",
@@ -1391,22 +1391,22 @@
       "district": "อ.อมก๋อย",
       "latitude": 17.799877,
       "longitude": 98.36419,
-      "primary_value": 794.34,
+      "primary_value": 794.35,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 794.34,
+        "waterlevel_msl": 794.35,
         "waterlevel_m": null,
-        "storage_percent": -14.83,
+        "storage_percent": -14.25,
         "situation_level": 1,
         "river": "น้ำแม่ต๋อม",
-        "diff_wl_bank": 1.97,
+        "diff_wl_bank": 1.96,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "อมก๋อย",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3164",
@@ -1418,22 +1418,22 @@
       "district": "อ.จอมทอง",
       "latitude": 18.29126,
       "longitude": 98.64756,
-      "primary_value": 265.08,
+      "primary_value": 265.1,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 265.08,
+        "waterlevel_msl": 265.1,
         "waterlevel_m": null,
-        "storage_percent": 72.55,
+        "storage_percent": 72.74,
         "situation_level": 4,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 2.97,
+        "diff_wl_bank": 2.95,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่สอย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:422",
@@ -1451,7 +1451,7 @@
       "metrics": {
         "waterlevel_msl": 509.45,
         "waterlevel_m": null,
-        "storage_percent": 71.12,
+        "storage_percent": 71.2,
         "situation_level": 4,
         "river": "น้ำฝาง",
         "diff_wl_bank": 1.06,
@@ -1459,8 +1459,8 @@
         "tambon": "แม่สูน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:595072",
@@ -1486,8 +1486,8 @@
         "tambon": "บ้านปง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3288",
@@ -1499,22 +1499,22 @@
       "district": "อ.พร้าว",
       "latitude": 19.133684,
       "longitude": 99.166306,
-      "primary_value": 413.66,
+      "primary_value": 413.65,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 413.66,
+        "waterlevel_msl": 413.65,
         "waterlevel_m": null,
-        "storage_percent": 28.63,
+        "storage_percent": 28.42,
         "situation_level": 2,
         "river": "น้ำแม่ขอด",
-        "diff_wl_bank": 3.44,
+        "diff_wl_bank": 3.45,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โหล่งขอด",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:3283",
@@ -1526,22 +1526,22 @@
       "district": "อ.สันป่าตอง",
       "latitude": 18.541296,
       "longitude": 98.861031,
-      "primary_value": 284.47,
+      "primary_value": 284.49,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 284.47,
+        "waterlevel_msl": 284.49,
         "waterlevel_m": null,
-        "storage_percent": 27.65,
+        "storage_percent": 28.03,
         "situation_level": 2,
         "river": "น้ำแม่ขาน",
-        "diff_wl_bank": 3.82,
+        "diff_wl_bank": 3.8,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าวังพร้าว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:water_level:thaiwater:1475118",
@@ -1553,22 +1553,22 @@
       "district": "อ.พร้าว",
       "latitude": 19.238968,
       "longitude": 99.18048,
-      "primary_value": 398.45,
+      "primary_value": 398.46,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 398.45,
+        "waterlevel_msl": 398.46,
         "waterlevel_m": null,
-        "storage_percent": 26.73,
+        "storage_percent": 27.01,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 2.57,
+        "diff_wl_bank": 2.56,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่ปั๋ง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:rainfall:thaiwater:1316462",
@@ -1589,8 +1589,8 @@
         "tambon": "แม่แตง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:rainfall:thaiwater:1316473",
@@ -1611,8 +1611,8 @@
         "tambon": "สันมหาพน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:rainfall:thaiwater:595072",
@@ -1624,39 +1624,17 @@
       "district": "อ.หางดง",
       "latitude": 18.771976,
       "longitude": 98.862595,
-      "primary_value": 1.8,
+      "primary_value": 1.6,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 1.8,
+        "rain_24h": 1.6,
         "rain_1h": 0,
         "tambon": "บ้านปง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:rainfall:thaiwater:1101563",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "FOP052",
-      "station_name": "ห้วยแม่แจ่ม",
-      "district": "อ.กัลยาณิวัฒนา",
-      "latitude": 19.073114,
-      "longitude": 98.30675,
-      "primary_value": 0.8,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.8,
-        "rain_1h": 0,
-        "tambon": "แจ่มหลวง",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:rainfall:thaiwater:1556816",
@@ -1677,30 +1655,30 @@
         "tambon": "ป่าแป๋",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "chiangmai:rainfall:thaiwater:642737",
+      "id": "chiangmai:rainfall:thaiwater:1101563",
       "province_slug": "chiangmai",
       "source_id": "chiangmai_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "MOU012",
-      "station_name": "หน่วยพิทักษ์อุทยานฯ ที่ ดป.๔ (โครงการบ้านเล็กฯ)",
-      "district": "อ.แม่อาย",
-      "latitude": 20.080585,
-      "longitude": 99.181145,
+      "station_id": "FOP052",
+      "station_name": "ห้วยแม่แจ่ม",
+      "district": "อ.กัลยาณิวัฒนา",
+      "latitude": 19.073114,
+      "longitude": 98.30675,
       "primary_value": 0.6,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.6,
         "rain_1h": 0,
-        "tambon": "แม่สาว",
+        "tambon": "แจ่มหลวง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:rainfall:thaiwater:1265",
@@ -1717,144 +1695,56 @@
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ยางเปียง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "chiangmai:rainfall:thaiwater:642739",
+      "id": "chiangmai:rainfall:thaiwater:1223",
       "province_slug": "chiangmai",
       "source_id": "chiangmai_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "MOU014",
-      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์ดอยผาหลวง",
-      "district": "อ.ฝาง",
-      "latitude": 20.015764,
-      "longitude": 99.161194,
-      "primary_value": 0.4,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.4,
-        "rain_1h": 0,
-        "tambon": "โป่งน้ำร้อน",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:rainfall:thaiwater:570949",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU001",
-      "station_name": "หน่วยศึกษาการพัฒนาการอนุรักษ์ต้นน้ำปิงส่วนที่ 2 จังหวัดเชียงใหม่",
+      "station_id": "STN0182",
+      "station_name": "บ้านกองแหะ",
       "district": "อ.แม่ริม",
-      "latitude": 18.875978,
-      "longitude": 98.79428,
-      "primary_value": 0.2,
+      "latitude": 18.859268,
+      "longitude": 98.809246,
+      "primary_value": 0.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
+        "rain_24h": 0.5,
+        "rain_1h": null,
         "tambon": "โป่งแยง",
-        "agency": "พพภ"
+        "agency": "ทน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "chiangmai:rainfall:thaiwater:385579",
+      "id": "chiangmai:rainfall:thaiwater:1540",
       "province_slug": "chiangmai",
       "source_id": "chiangmai_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "TBW008",
-      "station_name": "ฝ่ายส่งน้ำและบำรุงรักษาที่ 2",
-      "district": "อ.สันทราย",
-      "latitude": 18.88353,
-      "longitude": 99.08182,
-      "primary_value": 0.2,
+      "station_id": "STN0034",
+      "station_name": "บ้านผาใต้",
+      "district": "อ.แม่อาย",
+      "latitude": 20.045812,
+      "longitude": 99.518417,
+      "primary_value": 0.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "เมืองเล็น",
-        "agency": "สสน."
+        "rain_24h": 0.5,
+        "rain_1h": null,
+        "tambon": "ท่าตอน",
+        "agency": "ทน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:rainfall:thaiwater:1556873",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU269",
-      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์แม่อวม",
-      "district": "อ.แม่แจ่ม",
-      "latitude": 18.507107,
-      "longitude": 98.5005,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "ท่าผา",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:rainfall:thaiwater:1556839",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU193",
-      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์ขุนแม่แตง (หน่วยย่อย)",
-      "district": "อ.เวียงแหง",
-      "latitude": 19.5768,
-      "longitude": 98.6722,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "เมืองแหง",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:rainfall:thaiwater:417",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "VLGE04",
-      "station_name": "ป่าสักงาม",
-      "district": "อ.ดอยสะเก็ด",
-      "latitude": 18.9926,
-      "longitude": 99.12811,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "ลวงเหนือ",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:rainfall:thaiwater:595068",
@@ -1871,34 +1761,144 @@
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
-        "rain_1h": 0,
+        "rain_1h": 0.2,
         "tambon": "แม่วิน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "chiangmai:rainfall:thaiwater:415",
+      "id": "chiangmai:rainfall:thaiwater:595071",
       "province_slug": "chiangmai",
       "source_id": "chiangmai_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "CGDO",
-      "station_name": "ทต.แม่นะ",
-      "district": "อ.เชียงดาว",
-      "latitude": 19.34123,
-      "longitude": 98.96134,
+      "station_id": "MOU009",
+      "station_name": "สะพานน้ำแม่สา",
+      "district": "อ.แม่ริม",
+      "latitude": 18.885838,
+      "longitude": 98.826904,
       "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
         "rain_1h": 0,
-        "tambon": "แม่นะ",
-        "agency": "สสน."
+        "tambon": "โป่งแยง",
+        "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:rainfall:thaiwater:642739",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU014",
+      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์ดอยผาหลวง",
+      "district": "อ.ฝาง",
+      "latitude": 20.015764,
+      "longitude": 99.161194,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "โป่งน้ำร้อน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:rainfall:thaiwater:1556833",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU184",
+      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์ห้วยสูน",
+      "district": "อ.ไชยปราการ",
+      "latitude": 19.710876,
+      "longitude": 99.068085,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "หนองบัว",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:rainfall:thaiwater:1556876",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU272",
+      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์แม่สะงะ",
+      "district": "อ.แม่แจ่ม",
+      "latitude": 18.786606,
+      "longitude": 98.495445,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "แม่นาจร",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:rainfall:thaiwater:1556883",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU279",
+      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์แม่ตะมาน",
+      "district": "อ.เชียงดาว",
+      "latitude": 19.3201,
+      "longitude": 98.8308,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "เมืองนะ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "chiangmai:rainfall:thaiwater:642745",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU020",
+      "station_name": "หน่วยจัดการต้นน้ำและพัฒนาชุมชนในพื้นที่ป่าอนุรักษ์แม่ทะลบหลวง",
+      "district": "อ.ไชยปราการ",
+      "latitude": 19.686743,
+      "longitude": 99.22051,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "แม่ทะลบ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:dam_storage:thaiwater:23",
@@ -1925,7 +1925,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:dam_storage:thaiwater:38",
@@ -1952,59 +1952,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:weather:tmd:48302",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48302",
-      "station_name": "สถานีอุตุนิยมวิทยา ดอยอ่างขาง",
-      "district": "สถานีดอยอ่างขาง",
-      "latitude": 19.93139,
-      "longitude": 99.04833,
-      "primary_value": 11.8,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 11.8,
-        "max_temp_c": 18.2,
-        "min_temp_c": 11.5,
-        "relative_humidity_pct": 100,
-        "pressure_hpa": 1020.14,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "chiangmai:weather:tmd:48327",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48327",
-      "station_name": "สถานีอุตุนิยมวิทยา เชียงใหม่",
-      "district": "สถานีเชียงใหม่",
-      "latitude": 18.77111,
-      "longitude": 98.9725,
-      "primary_value": 16.5,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 16.5,
-        "max_temp_c": 30.9,
-        "min_temp_c": 16.5,
-        "relative_humidity_pct": 91,
-        "pressure_hpa": 1019.39,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "chiangmai:hotspot:firms_viirs:chiangmai",
@@ -2016,11 +1964,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดเชียงใหม่",
       "latitude": 18.7883,
       "longitude": 98.9853,
-      "primary_value": 46,
+      "primary_value": 56,
       "primary_unit": "จุด/24ชม.",
       "status_label": "หนาแน่นสูง",
       "metrics": {
-        "hotspot_count_24h": 46,
+        "hotspot_count_24h": 56,
         "high_confidence_count": 0,
         "max_frp_mw": 37.25,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -2105,18 +2053,18 @@
             "acq_time": "0618"
           },
           {
-            "lat": 18.39408,
-            "lon": 98.90295,
-            "frp": 5.7,
+            "lat": 19.56296,
+            "lon": 98.16302,
+            "frp": 5.85,
             "confidence": "nominal",
             "acq_date": "2026-12-28",
-            "acq_time": "0618"
+            "acq_time": "1849"
           }
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-28T06:20:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T18:49:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -2134,7 +2082,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_ac1e1dc50bef94de444ff10b",
@@ -2150,7 +2098,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
+    },
+    {
+      "id": "chiangmai_news_8915a71b65c7dbf6a847837f",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_news_rss",
+      "title": "เชียงใหม่-ปล่อยแถวระดมกวาดล้างอาชญากรรม เทศกาลคริสต์มาส และเทศกาลปีใหม่ พ.ศ. 2570 - www.topnews.co.th",
+      "summary": "เชียงใหม่-ปล่อยแถวระดมกวาดล้างอาชญากรรม เทศกาลคริสต์มาส และเทศกาลปีใหม่ พ.ศ. 2570 www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fSXA4ZWU3elZocGdFMEhFLWVmNzlua1lVMjdmRjVYUXpXcTR0T040WC11Vlh4V0VoeEFMVHFuOWtUOEpRcV9pcUlWQWd2VTA?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-27T05:30:43.000Z",
+      "tags": [
+        "เชียงใหม่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_1251c53ab7fefa8bad390bfd",
@@ -2166,7 +2130,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_cf504e8aa0443ad986280278",
@@ -2182,7 +2146,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_f470a24d28dad15448bea188",
@@ -2198,7 +2162,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_28b3851811c61cd26e8585b8",
@@ -2214,23 +2178,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
-    },
-    {
-      "id": "chiangmai_news_8f7dca5a540fae93114caa62",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_news_rss",
-      "title": "เชียงใหม่ – ผู้ว่าฯ เชียงใหม่ นำพสกนิกรร่วมพิธีวางดอกไม้จันทน์ น้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณแด่พระพันปีหลวง - topnews.co.th",
-      "summary": "เชียงใหม่ – ผู้ว่าฯ เชียงใหม่ นำพสกนิกรร่วมพิธีวางดอกไม้จันทน์ น้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณแด่พระพันปีหลวง topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14bGlqQXFGREY1Q2JkNlRmZS1ENi0zTkdnMGhQcFRlRW16djJpVGlBM2dzckhDTTNnVWNCQk13MmYweGVWSGpraWFhMWhzLW8?oc=5",
-      "agency": "topnews.co.th",
-      "published_at": "2026-12-16T12:50:53.000Z",
-      "tags": [
-        "เชียงใหม่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_de28dfed400ba5067aeede4d",
@@ -2246,7 +2194,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_c62a0bb1f5aa0eda3f7f2c9a",
@@ -2262,7 +2210,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_167d5510f4429c41ba71123f",
@@ -2278,7 +2226,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_382ae5463a49cde29b70d276",
@@ -2294,23 +2242,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
-    },
-    {
-      "id": "chiangmai_news_02c66227ccca1934145ed3e4",
-      "province_slug": "chiangmai",
-      "source_id": "chiangmai_news_rss",
-      "title": "ชวนเที่ยว! งานฤดูหนาว -นางสาวเชียงใหม่ และงาน OTOP ของดีเมืองเชียงใหม่ประจำปี 2570 - banmuang.co.th",
-      "summary": "ชวนเที่ยว! งานฤดูหนาว -นางสาวเชียงใหม่ และงาน OTOP ของดีเมืองเชียงใหม่ประจำปี 2570 banmuang.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaSFktMkhJb0p5VUdsNEpiODJpNU02T1NHNlE3MjJqZlRpUWhxNFdVWnZ5SUpwMDhjSmt5clFQUkY3SEREMUgzb3FzRl9vVUtsYzZ4YkNfVWE?oc=5",
-      "agency": "banmuang.co.th",
-      "published_at": "2026-12-18T04:54:00.000Z",
-      "tags": [
-        "เชียงใหม่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_52a6d5ed89640d6c02aff314",
@@ -2326,7 +2258,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
+    },
+    {
+      "id": "chiangmai_news_02c66227ccca1934145ed3e4",
+      "province_slug": "chiangmai",
+      "source_id": "chiangmai_news_rss",
+      "title": "ชวนเที่ยว! งานฤดูหนาว -นางสาวเชียงใหม่ และงาน OTOP ของดีเมืองเชียงใหม่ประจำปี 2570 - banmuang.co.th",
+      "summary": "ชวนเที่ยว! งานฤดูหนาว -นางสาวเชียงใหม่ และงาน OTOP ของดีเมืองเชียงใหม่ประจำปี 2570 banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaSFktMkhJb0p5VUdsNEpiODJpNU02T1NHNlE3MjJqZlRpUWhxNFdVWnZ5SUpwMDhjSmt5clFQUkY3SEREMUgzb3FzRl9vVUtsYzZ4YkNfVWE?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-12-18T04:54:00.000Z",
+      "tags": [
+        "เชียงใหม่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_abe3db2f5ae8755207c4fcea",
@@ -2342,7 +2290,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_a6a5949367cfdae189cd0e7e",
@@ -2358,7 +2306,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_52218b9d6242a020c8013d7d",
@@ -2374,7 +2322,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_49f766732db672e444149c00",
@@ -2390,7 +2338,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_a09425111578d3f9315e7ef1",
@@ -2406,7 +2354,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_93f4f6baf26d5bfe63c9ff8e",
@@ -2422,7 +2370,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     },
     {
       "id": "chiangmai_news_10dae2f9afa93fbeaef70434",
@@ -2438,7 +2386,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:50:36.056Z"
+      "fetched_at": "2026-12-29T01:34:32.876Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "province": "lamphun",
-  "generated_at": "2026-12-28T15:52:17.617Z",
+  "generated_at": "2026-12-29T01:36:06.846Z",
   "stats": {
     "checked": 427,
     "inserted": 427,
@@ -30,7 +30,7 @@
     },
     "lamphun_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "lamphun_nasa_firms": {
       "ok": true,
@@ -38,7 +38,7 @@
     },
     "lamphun_gdcatalog": {
       "ok": true,
-      "count": 370
+      "count": 371
     },
     "lamphun_data_go_th": {
       "ok": true,
@@ -50,8 +50,558 @@
       "count": 25
     }
   },
-  "datasets_count": 370,
+  "datasets_count": 371,
   "datasets_preview": [
+    {
+      "id": "lamphun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:40:18.099Z",
+      "source_modified_at": "2026-12-28T17:16:31.506Z",
+      "content_hash": "89f453a6ddb9b5cdfe0695dc34c82d3991a683bc82a54720902b93605341bf20",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:15:19.830Z",
+      "source_modified_at": "2026-12-28T17:16:20.429Z",
+      "content_hash": "206a45b129daa3fc2ab869c24175304cc59415dbf962b4369359f3b4e7d2013a",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:646436e4-bddb-4b8e-a2be-0b8db0ec7f0f",
+      "external_id": "646436e4-bddb-4b8e-a2be-0b8db0ec7f0f",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:28.009Z",
+      "source_modified_at": "2026-12-28T17:15:30.109Z",
+      "content_hash": "6401276eb6d9ab3268f984de1051105d467c141c3fd2605b7591efa120261c77",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:f855f733-6ddc-45ca-9d58-86798d022fc0",
+      "external_id": "f855f733-6ddc-45ca-9d58-86798d022fc0",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:16:24.096Z",
+      "source_modified_at": "2026-12-28T17:15:08.562Z",
+      "content_hash": "523fa8b053f1c7c3882dd05a64a9bb9d774c6572f2c89b7e15d0b803d0c61ca6",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:f3806e79-63b6-4589-9321-a223d2081316",
+      "external_id": "f3806e79-63b6-4589-9321-a223d2081316",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:16:20.569Z",
+      "source_modified_at": "2026-12-28T17:14:11.255Z",
+      "content_hash": "bff211a666c852b65bd31389838db2faca7472e9805df51b414cf7f843959c73",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:6de99ab4-599a-462c-bfe8-b74512f1555c",
+      "external_id": "6de99ab4-599a-462c-bfe8-b74512f1555c",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:16:27.737Z",
+      "source_modified_at": "2026-12-28T17:13:11.839Z",
+      "content_hash": "04d91ca73f4d7a612f3ba2fbf39838f2a34476ead4408e9a4146eb815ff6bd9d",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:f4f7a1c7-eb4c-448a-ad7e-886438feb1af",
+      "external_id": "f4f7a1c7-eb4c-448a-ad7e-886438feb1af",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T01:55:05.848Z",
+      "source_modified_at": "2026-12-28T17:12:06.126Z",
+      "content_hash": "e2956fec2db3ee5cdda657b0de67b89671d1e42a76ec315f6e9f04f35a008ec2",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:e1b086b0-fc51-4889-82c5-f247675f4b4f",
+      "external_id": "e1b086b0-fc51-4889-82c5-f247675f4b4f",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T01:55:16.698Z",
+      "source_modified_at": "2026-12-28T17:11:51.756Z",
+      "content_hash": "9a70db7109dd66232553804ced6099dae921e8c29094d948cac38e8dca8970fe",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:aac1370d-7a9d-4004-adfa-6e1a7207c9bf",
+      "external_id": "aac1370d-7a9d-4004-adfa-6e1a7207c9bf",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T01:56:56.825Z",
+      "source_modified_at": "2026-12-28T17:11:32.706Z",
+      "content_hash": "3331f6c6f500343f2fa682be2ee9f5cc756035ded66d4ba6f50de57c4f7bc03d",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:b3d86e65-67a8-4fad-817b-da5b3cc23533",
+      "external_id": "b3d86e65-67a8-4fad-817b-da5b3cc23533",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T02:01:21.130Z",
+      "source_modified_at": "2026-12-28T17:09:49.910Z",
+      "content_hash": "7c738ee2b02307c9177fc38ec41e6f3577e1baa9a50746ac2b988b608609d032",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:e31bcebf-ac2c-4955-b7ba-28d15cec8ec9",
+      "external_id": "e31bcebf-ac2c-4955-b7ba-28d15cec8ec9",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T02:01:08.749Z",
+      "source_modified_at": "2026-12-28T17:09:20.103Z",
+      "content_hash": "c17989864adc1ddedc80a684b539db75857313aa425922036a91efbffb79cb00",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:1fd0128a-53e1-4172-89fd-d4a03bcc3d64",
+      "external_id": "1fd0128a-53e1-4172-89fd-d4a03bcc3d64",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T01:56:04.235Z",
+      "source_modified_at": "2026-12-28T17:08:49.978Z",
+      "content_hash": "1508ff6625c8a018cc3db624d7df30e3f265604c18d12fff025271a3d3217f1a",
+      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:c34de6c0-03e9-408e-a906-95b2de79b97b",
+      "external_id": "c34de6c0-03e9-408e-a906-95b2de79b97b",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T02:01:42.314Z",
+      "source_modified_at": "2026-12-28T17:05:13.252Z",
+      "content_hash": "8fb744b59d9d6a4f7edda74e679326914265bd9322284ddce67b2924e5194ca3",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:866ec8be-d566-4a1b-a036-341118de96e1",
+      "external_id": "866ec8be-d566-4a1b-a036-341118de96e1",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T02:00:59.839Z",
+      "source_modified_at": "2026-12-28T17:04:31.703Z",
+      "content_hash": "a2bc640f02de8461f4f3c772c357ef18b5aeac61051c81df3173698005e0f0f3",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:40:24.305Z",
+      "source_modified_at": "2026-12-28T17:03:50.739Z",
+      "content_hash": "9601c8580263a04047a11970f5598f6c27d661d7c817c26041b77673bdd133b0",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
+    {
+      "id": "lamphun:ckan:2192bdc2-dc29-456a-9a1f-f21137111ae2",
+      "external_id": "2192bdc2-dc29-456a-9a1f-f21137111ae2",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_gdcatalog",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T02:01:32.631Z",
+      "source_modified_at": "2026-12-28T17:02:57.358Z",
+      "content_hash": "1e85c85da33c8552a3f7b9fcfb3b9972d7b12de6a16401fcc5ca5fc9e69b92bb",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX ลำพูน",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
+    },
     {
       "id": "lamphun:ckan:449c29de-139a-4023-8b99-888c2db2b559",
       "external_id": "449c29de-139a-4023-8b99-888c2db2b559",
@@ -86,8 +636,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:93fe04b6-b6bb-4701-94c4-c64c5c714f21",
@@ -123,558 +673,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:2192bdc2-dc29-456a-9a1f-f21137111ae2",
-      "external_id": "2192bdc2-dc29-456a-9a1f-f21137111ae2",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T02:01:32.631Z",
-      "source_modified_at": "2026-12-27T17:15:55.007Z",
-      "content_hash": "f795828bbe9acc88caccf82f41d8ed15bb043fd1b1f77160f9439c890ac56586",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
-      "category": "agriculture",
-      "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:40:24.305Z",
-      "source_modified_at": "2026-12-27T17:15:45.935Z",
-      "content_hash": "19407f28628c9f13d2db9118f9f0ee94e75fbb49b2b827dddc2c6be8f0028ad3",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:866ec8be-d566-4a1b-a036-341118de96e1",
-      "external_id": "866ec8be-d566-4a1b-a036-341118de96e1",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
-      ],
-      "formats": [
-        "XLS"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T02:00:59.839Z",
-      "source_modified_at": "2026-12-27T17:15:34.715Z",
-      "content_hash": "c30ed9d74ff0b04d80e81ca92279f535d08f2991dad8538c1b57512d25fc5005",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:c34de6c0-03e9-408e-a906-95b2de79b97b",
-      "external_id": "c34de6c0-03e9-408e-a906-95b2de79b97b",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T02:01:42.314Z",
-      "source_modified_at": "2026-12-27T17:15:23.332Z",
-      "content_hash": "d99e73172938d88b87d399fffa227e5b1651fd26af8010f385c68fb3f2466eae",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:1fd0128a-53e1-4172-89fd-d4a03bcc3d64",
-      "external_id": "1fd0128a-53e1-4172-89fd-d4a03bcc3d64",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "SDG12",
-        "SDG12.b",
-        "จำนวนนักท่องเที่ยว",
-        "นักท่องเที่ยวชาวไทย",
-        "นักท่องเที่ยวต่างชาติ",
-        "สถิตินักท่องเที่ยว"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-stat-tourism",
-      "source_created_at": "2022-05-22T01:56:04.235Z",
-      "source_modified_at": "2026-12-27T17:15:11.511Z",
-      "content_hash": "86ed02997533e581c31a95f229c51b0677cbd46b8fba95858993e2a5762a92b5",
-      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-stat-tourism",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:e31bcebf-ac2c-4955-b7ba-28d15cec8ec9",
-      "external_id": "e31bcebf-ac2c-4955-b7ba-28d15cec8ec9",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T02:01:08.749Z",
-      "source_modified_at": "2026-12-27T17:13:48.681Z",
-      "content_hash": "7dabe71611e32a0189c6cd6f5c7b44e109f6f961e5abd3cd4e3b5010a1aae2a4",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:b3d86e65-67a8-4fad-817b-da5b3cc23533",
-      "external_id": "b3d86e65-67a8-4fad-817b-da5b3cc23533",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T02:01:21.130Z",
-      "source_modified_at": "2026-12-27T17:13:33.863Z",
-      "content_hash": "53c511fb72943ed0b536d7c98c25fb477d22a2089f60ded1bbb0fb9339371dbd",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:aac1370d-7a9d-4004-adfa-6e1a7207c9bf",
-      "external_id": "aac1370d-7a9d-4004-adfa-6e1a7207c9bf",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T01:56:56.825Z",
-      "source_modified_at": "2026-12-27T17:13:18.740Z",
-      "content_hash": "aa78d16573f17a5db304ecdd79aaa3da3a0c2613fc91670465f7ede673ecba77",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:e1b086b0-fc51-4889-82c5-f247675f4b4f",
-      "external_id": "e1b086b0-fc51-4889-82c5-f247675f4b4f",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T01:55:16.698Z",
-      "source_modified_at": "2026-12-27T17:12:02.294Z",
-      "content_hash": "ff72d41e898fcc703dabdc47d9c0f6cd1398378b75914fe9999f36a9a3f03946",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:f4f7a1c7-eb4c-448a-ad7e-886438feb1af",
-      "external_id": "f4f7a1c7-eb4c-448a-ad7e-886438feb1af",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T01:55:05.848Z",
-      "source_modified_at": "2026-12-27T17:11:46.033Z",
-      "content_hash": "5f3a3cdc0c926f6667360ece317d39a3c580a880c2ec0e2bc40cfe1cf5d85c9d",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:6de99ab4-599a-462c-bfe8-b74512f1555c",
-      "external_id": "6de99ab4-599a-462c-bfe8-b74512f1555c",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:16:27.737Z",
-      "source_modified_at": "2026-12-27T17:11:30.277Z",
-      "content_hash": "097ecf443e89311ee7bb6e015b1b7d9b141c6f081fa01ba0f533ff38a45bc30c",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:f3806e79-63b6-4589-9321-a223d2081316",
-      "external_id": "f3806e79-63b6-4589-9321-a223d2081316",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:16:20.569Z",
-      "source_modified_at": "2026-12-27T17:10:19.811Z",
-      "content_hash": "1cd544005ce3e55a5809de9cea6a7f39c2245bee944894fa53f14f63b1c8aa52",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:f855f733-6ddc-45ca-9d58-86798d022fc0",
-      "external_id": "f855f733-6ddc-45ca-9d58-86798d022fc0",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:16:24.096Z",
-      "source_modified_at": "2026-12-27T17:08:54.986Z",
-      "content_hash": "36a047daa6eae76a29c03b0437ea21760efa8fe6dfee52280c17a9eb519de8a6",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:646436e4-bddb-4b8e-a2be-0b8db0ec7f0f",
-      "external_id": "646436e4-bddb-4b8e-a2be-0b8db0ec7f0f",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:22:28.009Z",
-      "source_modified_at": "2026-12-27T17:07:03.760Z",
-      "content_hash": "847a8b90a7e7272ba7470a25ff94954a02d786eaba22ffff91425e3ccfcfd2f7",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "ปริมาณการผลิตข้าว",
-      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าว",
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ปริมาณการผลิตข้าว"
-      ],
-      "formats": [
-        "PDF",
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/oae-dataoae1104",
-      "source_created_at": "2025-02-17T14:15:19.830Z",
-      "source_modified_at": "2026-12-27T17:06:13.244Z",
-      "content_hash": "67c99fe317a4eab92ee14482be63e9efd9120e5d795d731d6ac54e47a65f2d9a",
-      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "oae-dataoae1104",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
-    },
-    {
-      "id": "lamphun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://lamphun.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:40:18.099Z",
-      "source_modified_at": "2026-12-27T17:02:44.796Z",
-      "content_hash": "677e476e58c1b680e3024f374202f1a97fdfb364d6bc0091fe8b4a43450d0605",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV ลำพูน",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:23f79531-9e09-4eee-ab65-adc5c5443478",
@@ -711,8 +711,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:f6ecbf43-008c-4df9-a225-b15a80a0d7f3",
@@ -752,8 +752,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:2c42522a-31dc-480c-81d2-263d9c460d6e",
@@ -792,8 +792,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:8260e489-cdcf-4358-8caf-d8d0348133ce",
@@ -831,8 +831,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:a315e049-7bd8-4a21-a5ae-8647a214f7be",
@@ -862,8 +862,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:43048be9-cd91-4336-9ca0-bdb75a0c2f83",
@@ -901,8 +901,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     },
     {
       "id": "lamphun:ckan:bfeb88a0-34af-4a1f-ba4a-f024a9d99f62",
@@ -939,38 +939,11 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2026-12-28T15:51:43.433Z",
-      "updated_at": "2026-12-28T15:51:43.433Z"
+      "fetched_at": "2026-12-29T01:35:35.166Z",
+      "updated_at": "2026-12-29T01:35:35.166Z"
     }
   ],
   "env_readings": [
-    {
-      "id": "lamphun:air_quality:air4thai:o28",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_air4thai",
-      "metric_type": "air_quality",
-      "station_id": "o28",
-      "station_name": "บริเวณที่ว่าการอำเภอลี้",
-      "district": "ต.ลี้ อ.ลี้",
-      "latitude": 17.802222,
-      "longitude": 98.949722,
-      "primary_value": 27.6,
-      "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
-      "metrics": {
-        "pm25": 27.6,
-        "pm10": null,
-        "aqi": 61,
-        "o3": null,
-        "co": null,
-        "no2": null,
-        "so2": null,
-        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
-        "area": "ต.ลี้ อ.ลี้, ลำพูน"
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
     {
       "id": "lamphun:air_quality:air4thai:68t",
       "province_slug": "lamphun",
@@ -981,13 +954,13 @@
       "district": "ต.บ้านกลาง อ.เมือง",
       "latitude": 18.567194,
       "longitude": 99.038639,
-      "primary_value": 26.7,
+      "primary_value": 30.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 26.7,
+        "pm25": 30.3,
         "pm10": null,
-        "aqi": 57,
+        "aqi": 72,
         "o3": null,
         "co": null,
         "no2": null,
@@ -995,8 +968,35 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บ้านกลาง อ.เมือง, ลำพูน"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lamphun:air_quality:air4thai:o28",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_air4thai",
+      "metric_type": "air_quality",
+      "station_id": "o28",
+      "station_name": "บริเวณที่ว่าการอำเภอลี้",
+      "district": "ต.ลี้ อ.ลี้",
+      "latitude": 17.802222,
+      "longitude": 98.949722,
+      "primary_value": 28.4,
+      "primary_unit": "µg/m³ (PM2.5)",
+      "status_label": "ปานกลาง",
+      "metrics": {
+        "pm25": 28.4,
+        "pm10": null,
+        "aqi": 64,
+        "o3": null,
+        "co": null,
+        "no2": null,
+        "so2": null,
+        "provider": "Air4Thai (กรมควบคุมมลพิษ)",
+        "area": "ต.ลี้ อ.ลี้, ลำพูน"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:air_quality:open_meteo:lamphun_center",
@@ -1008,19 +1008,19 @@
       "district": "อ.เมืองลำพูน",
       "latitude": 18.599998,
       "longitude": 99,
-      "primary_value": 27.1,
+      "primary_value": 24,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 27.1,
-        "pm10": 27.3,
-        "us_aqi": 70,
-        "ozone": 58,
-        "no2": 37.3,
+        "pm25": 24,
+        "pm10": 24,
+        "us_aqi": 69,
+        "ozone": 53,
+        "no2": 23,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198300",
@@ -1032,22 +1032,22 @@
       "district": "อ.ลี้",
       "latitude": 17.805399,
       "longitude": 98.953316,
-      "primary_value": 439.81,
+      "primary_value": 439.82,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 439.81,
+        "waterlevel_msl": 439.82,
         "waterlevel_m": null,
-        "storage_percent": 4.94,
+        "storage_percent": 5.11,
         "situation_level": 1,
         "river": "น้ำแม่ลี้",
-        "diff_wl_bank": 5.71,
+        "diff_wl_bank": 5.7,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ลี้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:670715",
@@ -1074,7 +1074,7 @@
         "agency": "พพภ"
       },
       "observed_at": "2026-12-26T11:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3186",
@@ -1086,22 +1086,22 @@
       "district": "อ.แม่ทา",
       "latitude": 18.43338,
       "longitude": 99.08508,
-      "primary_value": 366.7,
+      "primary_value": 366.71,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 366.7,
+        "waterlevel_msl": 366.71,
         "waterlevel_m": null,
-        "storage_percent": 23.21,
+        "storage_percent": 23.55,
         "situation_level": 2,
         "river": "น้ำแม่ทา",
-        "diff_wl_bank": 2.25,
+        "diff_wl_bank": 2.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทาสบเส้า",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3149",
@@ -1113,22 +1113,49 @@
       "district": "อ.ลี้",
       "latitude": 18.14145,
       "longitude": 98.89652,
-      "primary_value": 364.34,
+      "primary_value": 364.32,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 364.34,
+        "waterlevel_msl": 364.32,
         "waterlevel_m": null,
-        "storage_percent": 15.83,
+        "storage_percent": 15.47,
         "situation_level": 2,
         "river": "น้ำแม่ลี้",
-        "diff_wl_bank": 4.68,
+        "diff_wl_bank": 4.7,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ศรีวิชัย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lamphun:water_level:thaiwater:1198301",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "PIN011",
+      "station_name": "น้ำก้อ",
+      "district": "อ.ลี้",
+      "latitude": 17.636518,
+      "longitude": 98.77956,
+      "primary_value": 257.97,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 257.97,
+        "waterlevel_m": null,
+        "storage_percent": 13.82,
+        "situation_level": 2,
+        "river": "ห้วยน้ำแม่ก้อ",
+        "diff_wl_bank": 1.83,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ก้อ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3220",
@@ -1154,62 +1181,8 @@
         "tambon": "ป่าซาง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lamphun:water_level:thaiwater:1198301",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PIN011",
-      "station_name": "น้ำก้อ",
-      "district": "อ.ลี้",
-      "latitude": 17.636518,
-      "longitude": 98.77956,
-      "primary_value": 257.96,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 257.96,
-        "waterlevel_m": null,
-        "storage_percent": 13.35,
-        "situation_level": 2,
-        "river": "ห้วยน้ำแม่ก้อ",
-        "diff_wl_bank": 1.84,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ก้อ",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lamphun:water_level:thaiwater:1198297",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PIN007",
-      "station_name": "สะพานแม่น้ำทา",
-      "district": "อ.แม่ทา",
-      "latitude": 18.546852,
-      "longitude": 99.25007,
-      "primary_value": 439.99,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 439.99,
-        "waterlevel_m": null,
-        "storage_percent": 58.77,
-        "situation_level": 3,
-        "river": "น้ำแม่ทา",
-        "diff_wl_bank": 1.61,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ทาปลาดุก",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198299",
@@ -1221,22 +1194,49 @@
       "district": "อ.บ้านโฮ่ง",
       "latitude": 18.310793,
       "longitude": 98.82355,
-      "primary_value": 308.96,
+      "primary_value": 309.02,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 308.96,
+        "waterlevel_msl": 309.02,
         "waterlevel_m": null,
-        "storage_percent": 58.59,
+        "storage_percent": 59.92,
         "situation_level": 3,
         "river": "น้ำแม่ลี้",
-        "diff_wl_bank": 1.88,
+        "diff_wl_bank": 1.82,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านโฮ่ง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lamphun:water_level:thaiwater:1198297",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "PIN007",
+      "station_name": "สะพานแม่น้ำทา",
+      "district": "อ.แม่ทา",
+      "latitude": 18.546852,
+      "longitude": 99.25007,
+      "primary_value": 440,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 440,
+        "waterlevel_m": null,
+        "storage_percent": 59.03,
+        "situation_level": 3,
+        "river": "น้ำแม่ทา",
+        "diff_wl_bank": 1.6,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ทาปลาดุก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:670714",
@@ -1262,8 +1262,8 @@
         "tambon": "บ้านธิ",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3174",
@@ -1289,8 +1289,8 @@
         "tambon": "เหล่ายาว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198298",
@@ -1302,22 +1302,22 @@
       "district": "อ.เมืองลำพูน",
       "latitude": 18.471687,
       "longitude": 98.95513,
-      "primary_value": 303.75,
+      "primary_value": 303.76,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 303.75,
+        "waterlevel_msl": 303.76,
         "waterlevel_m": null,
-        "storage_percent": 36.43,
+        "storage_percent": 36.75,
         "situation_level": 3,
         "river": "น้ำแม่ทา",
-        "diff_wl_bank": 1.96,
+        "diff_wl_bank": 1.95,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เหมืองจี้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1316469",
@@ -1329,22 +1329,22 @@
       "district": "อ.ป่าซาง",
       "latitude": 18.525197,
       "longitude": 98.902161,
-      "primary_value": 285.37,
+      "primary_value": 285.5,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 285.37,
+        "waterlevel_msl": 285.5,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 285.37,
+        "diff_wl_bank": 285.5,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บ้านเรือน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1601345",
@@ -1356,39 +1356,39 @@
       "district": "อ.ทุ่งหัวช้าง",
       "latitude": 18.00469,
       "longitude": 99.00955,
-      "primary_value": 0.2,
+      "primary_value": 0.4,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
+        "rain_24h": 0.4,
+        "rain_1h": 0.2,
         "tambon": "ทุ่งหัวช้าง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lamphun:rainfall:thaiwater:1601337",
+      "id": "lamphun:rainfall:thaiwater:1601334",
       "province_slug": "lamphun",
       "source_id": "lamphun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "RES015",
-      "station_name": "อ่างเก็บน้ำห้วยโป่ง",
+      "station_id": "RES012",
+      "station_name": "อ่างเก็บน้ำห้วยไคร้",
       "district": "อ.แม่ทา",
-      "latitude": 18.34001,
-      "longitude": 98.93681,
+      "latitude": 18.50746,
+      "longitude": 99.22739,
       "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
         "rain_1h": 0,
-        "tambon": "ทาขุมเงิน",
+        "tambon": "ทาปลาดุก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1601335",
@@ -1409,30 +1409,52 @@
         "tambon": "น้ำดิบ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "lamphun:rainfall:thaiwater:1119609",
+      "id": "lamphun:rainfall:thaiwater:1601337",
       "province_slug": "lamphun",
       "source_id": "lamphun_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "TE35",
-      "station_name": "ศาลาเอนกประสงค์บ้านป่าไผ่ ม.1",
-      "district": "อ.ลี้",
-      "latitude": 17.87745,
-      "longitude": 98.9253,
-      "primary_value": 0.1,
+      "station_id": "RES015",
+      "station_name": "อ่างเก็บน้ำห้วยโป่ง",
+      "district": "อ.แม่ทา",
+      "latitude": 18.34001,
+      "longitude": 98.93681,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.1,
-        "rain_1h": null,
-        "tambon": "ป่าไผ่",
-        "agency": "ปภ."
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "ทาขุมเงิน",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lamphun:rainfall:thaiwater:1601343",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "RES021",
+      "station_name": "อ่างเก็บน้ำห้วยแม่ปาง",
+      "district": "อ.ลี้",
+      "latitude": 18.10623,
+      "longitude": 98.84675,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "ศรีวิชัย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1101067",
@@ -1453,8 +1475,30 @@
         "tambon": "ทาปลาดุก",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-28T14:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "lamphun:rainfall:thaiwater:1119609",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TE35",
+      "station_name": "ศาลาเอนกประสงค์บ้านป่าไผ่ ม.1",
+      "district": "อ.ลี้",
+      "latitude": 17.87745,
+      "longitude": 98.9253,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "ป่าไผ่",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1293",
@@ -1471,12 +1515,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทาปลาดุก",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1294",
@@ -1493,12 +1537,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทาสบเส้า",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1296",
@@ -1515,12 +1559,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทาขุมเงิน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1297",
@@ -1537,12 +1581,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทาแม่ลอบ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1298",
@@ -1563,8 +1607,8 @@
         "tambon": "ป่าพลู",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T20:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1299",
@@ -1581,12 +1625,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ป่าพลู",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1300",
@@ -1603,12 +1647,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ป่าพลู",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1302",
@@ -1625,82 +1669,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ลี้",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lamphun:rainfall:thaiwater:1303",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0660",
-      "station_name": "บ้านสันวิไล",
-      "district": "อ.ลี้",
-      "latitude": 17.957377,
-      "longitude": 98.913276,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "แม่ตืน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lamphun:rainfall:thaiwater:1304",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0656",
-      "station_name": "บ้านแม่หว่างพัฒนา",
-      "district": "อ.ลี้",
-      "latitude": 17.674499,
-      "longitude": 99.006732,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "นาทราย",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "lamphun:weather:tmd:48329",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48329",
-      "station_name": "สถานีอุตุนิยมวิทยา ลำพูน",
-      "district": "สถานีลำพูน",
-      "latitude": 18.56667,
-      "longitude": 99.03333,
-      "primary_value": 15.3,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15.3,
-        "max_temp_c": 29.3,
-        "min_temp_c": 15.1,
-        "relative_humidity_pct": 99,
-        "pressure_hpa": 1019.67,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "lamphun:hotspot:firms_viirs:lamphun",
@@ -1812,25 +1786,25 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
     {
-      "id": "lamphun_news_1a362b137c153379efd54182",
+      "id": "lamphun_news_d72d3f9921c726b6258c1914",
       "province_slug": "lamphun",
       "source_id": "lamphun_news_rss",
-      "title": "ผู้ว่าฯลำพูน สั่งตรวจสอบและสำรวจจุดเสี่ยงต่อการเกิดอุบัติเหตุทางถนนเพื่อความปลอดภัยส่งท้านปี 69 ต้อนรับปีใหม่ 70 - banmuang.co.th",
-      "summary": "ผู้ว่าฯลำพูน สั่งตรวจสอบและสำรวจจุดเสี่ยงต่อการเกิดอุบัติเหตุทางถนนเพื่อความปลอดภัยส่งท้านปี 69 ต้อนรับปีใหม่ 70 banmuang.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNS1BORGNQTFZZcmZfREYxUk9HX2toal9ZTjQwSFVwYTd2eFBPZ2NraXNKMkF6X0pMQkdwVWRVUElsMVotTXRwNnZVUVBJUUhUUFlFaF9NX0k?oc=5",
-      "agency": "banmuang.co.th",
-      "published_at": "2026-12-26T04:45:00.000Z",
+      "title": "ผอ.สนง.กกต.จว.ลำพูน เข้าพบ ผู้ว่าราชการจังหวัดลำพูน ในโอกาสเข้ารับตำแหน่ง ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ผอ.สนง.กกต.จว.ลำพูน เข้าพบ ผู้ว่าราชการจังหวัดลำพูน ในโอกาสเข้ารับตำแหน่ง ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53QmI4WVA1b0NMeUUzOTlTX2duYmlISUg5MVdvOEQ0MmdIbWY3QUstVDhSUXhHU2RMLWlicVFfRlJXT2x4aHNMaWl6VjJ6N2tfR2FTVlJGT1pIdGhxOVJoR25yT3lRUDBHNk1lRg?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-05T07:00:00.000Z",
       "tags": [
         "ลำพูน",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_6dcf6988a2b44ba1595a375c",
@@ -1846,71 +1820,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
-    },
-    {
-      "id": "lamphun_news_d72d3f9921c726b6258c1914",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_news_rss",
-      "title": "ผอ.สนง.กกต.จว.ลำพูน เข้าพบ ผู้ว่าราชการจังหวัดลำพูน ในโอกาสเข้ารับตำแหน่ง ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "ผอ.สนง.กกต.จว.ลำพูน เข้าพบ ผู้ว่าราชการจังหวัดลำพูน ในโอกาสเข้ารับตำแหน่ง ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53QmI4WVA1b0NMeUUzOTlTX2duYmlISUg5MVdvOEQ0MmdIbWY3QUstVDhSUXhHU2RMLWlicVFfRlJXT2x4aHNMaWl6VjJ6N2tfR2FTVlJGT1pIdGhxOVJoR25yT3lRUDBHNk1lRg?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-05T07:00:00.000Z",
-      "tags": [
-        "ลำพูน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
-    },
-    {
-      "id": "lamphun_news_de5c9a1b258c3f97cb6da295",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_news_rss",
-      "title": "คณะแพทยศาสตร์ มช. แสดงความยินดี​กับ นายสันติ รังษิรุจิ​ เนื่องในโอกาส​เข้ารับตำแหน่ง​ ผู้ว่าราชการจังหวัดลำพูน​ - chiangmainews.co.th",
-      "summary": "คณะแพทยศาสตร์ มช. แสดงความยินดี​กับ นายสันติ รังษิรุจิ​ เนื่องในโอกาส​เข้ารับตำแหน่ง​ ผู้ว่าราชการจังหวัดลำพูน​ chiangmainews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2MEc4VjEtcG5sMFRhQ2dNQkluVnZ2Uzh6aUtTOGstLWpfelRhLWZPaWEwT2ZtVXRuS2M4XzlhYWJFbHdzUWNsOTZiS0MtYkZhZWx2Si1BUldEaDA?oc=5",
-      "agency": "chiangmainews.co.th",
-      "published_at": "2026-12-18T08:00:00.000Z",
-      "tags": [
-        "ลำพูน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
-    },
-    {
-      "id": "lamphun_news_e352cb6bc0a45a81b0100c06",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_news_rss",
-      "title": "ผู้ว่าฯ ลำพูน เปิดใจหลังถูกโยกนั่งผู้ตรวจมหาดไทย ยันไม่ว่าตำแหน่งไหนก็พร้อมหนุนพัฒนาลำพูน - มติชนออนไลน์",
-      "summary": "ผู้ว่าฯ ลำพูน เปิดใจหลังถูกโยกนั่งผู้ตรวจมหาดไทย ยันไม่ว่าตำแหน่งไหนก็พร้อมหนุนพัฒนาลำพูน มติชนออนไลน์",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNYkZtbEFSdGo5S1NESUcxc014eHpycFNXYVNBRVBNZzEwY1N4c1lwMGdUTGRlSjNfd2J4cEpTMDJtanhyODh2dDU1U3gtelpxQ3diSXZxdUtNWXZt?oc=5",
-      "agency": "มติชนออนไลน์",
-      "published_at": "2026-11-13T08:00:00.000Z",
-      "tags": [
-        "ลำพูน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
-    },
-    {
-      "id": "lamphun_news_c65658bbf26a5c49e0da0c60",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_news_rss",
-      "title": "ปิยพงษ์ ผู้ว่าฯ ลำพูน ถูกเด้งเข้ากรุ สะพัดสังเวยปลัดม็อบ - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-      "summary": "ปิยพงษ์ ผู้ว่าฯ ลำพูน ถูกเด้งเข้ากรุ สะพัดสังเวยปลัดม็อบ เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV3V3dmJPWWdNa0pPaEE5RzdoMUNIdTVCNW5QMlVpQ2dJa29fZGRNWlYxNXNCZWd0WTkyWmFuT3lNSXVxMmJHcTV6d1JOem44UWxGWm5RMlNJc2c?oc=5",
-      "agency": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-      "published_at": "2026-11-10T08:00:00.000Z",
-      "tags": [
-        "ลำพูน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_44e434aa90025232c26ba5fa",
@@ -1926,7 +1836,55 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
+    },
+    {
+      "id": "lamphun_news_1a362b137c153379efd54182",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_news_rss",
+      "title": "ผู้ว่าฯลำพูน สั่งตรวจสอบและสำรวจจุดเสี่ยงต่อการเกิดอุบัติเหตุทางถนนเพื่อความปลอดภัยส่งท้านปี 69 ต้อนรับปีใหม่ 70 - banmuang.co.th",
+      "summary": "ผู้ว่าฯลำพูน สั่งตรวจสอบและสำรวจจุดเสี่ยงต่อการเกิดอุบัติเหตุทางถนนเพื่อความปลอดภัยส่งท้านปี 69 ต้อนรับปีใหม่ 70 banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNS1BORGNQTFZZcmZfREYxUk9HX2toal9ZTjQwSFVwYTd2eFBPZ2NraXNKMkF6X0pMQkdwVWRVUElsMVotTXRwNnZVUVBJUUhUUFlFaF9NX0k?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-12-26T04:45:00.000Z",
+      "tags": [
+        "ลำพูน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:06.317Z"
+    },
+    {
+      "id": "lamphun_news_e352cb6bc0a45a81b0100c06",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_news_rss",
+      "title": "ผู้ว่าฯ ลำพูน เปิดใจหลังถูกโยกนั่งผู้ตรวจมหาดไทย ยันไม่ว่าตำแหน่งไหนก็พร้อมหนุนพัฒนาลำพูน - มติชนออนไลน์",
+      "summary": "ผู้ว่าฯ ลำพูน เปิดใจหลังถูกโยกนั่งผู้ตรวจมหาดไทย ยันไม่ว่าตำแหน่งไหนก็พร้อมหนุนพัฒนาลำพูน มติชนออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNYkZtbEFSdGo5S1NESUcxc014eHpycFNXYVNBRVBNZzEwY1N4c1lwMGdUTGRlSjNfd2J4cEpTMDJtanhyODh2dDU1U3gtelpxQ3diSXZxdUtNWXZt?oc=5",
+      "agency": "มติชนออนไลน์",
+      "published_at": "2026-11-13T08:00:00.000Z",
+      "tags": [
+        "ลำพูน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:06.317Z"
+    },
+    {
+      "id": "lamphun_news_c65658bbf26a5c49e0da0c60",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_news_rss",
+      "title": "ปิยพงษ์ ผู้ว่าฯ ลำพูน ถูกเด้งเข้ากรุ สะพัดสังเวยปลัดม็อบ - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "summary": "ปิยพงษ์ ผู้ว่าฯ ลำพูน ถูกเด้งเข้ากรุ สะพัดสังเวยปลัดม็อบ เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV3V3dmJPWWdNa0pPaEE5RzdoMUNIdTVCNW5QMlVpQ2dJa29fZGRNWlYxNXNCZWd0WTkyWmFuT3lNSXVxMmJHcTV6d1JOem44UWxGWm5RMlNJc2c?oc=5",
+      "agency": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "published_at": "2026-11-10T08:00:00.000Z",
+      "tags": [
+        "ลำพูน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_7eebc9891172f36b4957826b",
@@ -1942,23 +1900,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
-      "id": "lamphun_news_f2e9b1214a5b3e3d26597d2e",
+      "id": "lamphun_news_de5c9a1b258c3f97cb6da295",
       "province_slug": "lamphun",
       "source_id": "lamphun_news_rss",
-      "title": "กาชาดลำพูนประกาศผลสลาก 119 รางวัล! ลุ้นรถยนต์-มอเตอร์ไซค์-เครื่องใช้ไฟฟ้า มูลค่ารวมมหาศาล - 77 ข่าวเด็ด",
-      "summary": "กาชาดลำพูนประกาศผลสลาก 119 รางวัล! ลุ้นรถยนต์-มอเตอร์ไซค์-เครื่องใช้ไฟฟ้า มูลค่ารวมมหาศาล 77 ข่าวเด็ด",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4T01Ua2J5eGZiTkpwb1BkdmVWY1BodG1fZ09vakp3TG5DcEthVXBWVnhsb0NYT2RBMU9nSkljQi1zb3NXVUFyUWJOUzVOTFN0QS1hMUprUVZpZlFOdXlXWnZjcmtSZw?oc=5",
-      "agency": "77 ข่าวเด็ด",
-      "published_at": "2026-12-10T08:00:00.000Z",
+      "title": "คณะแพทยศาสตร์ มช. แสดงความยินดี​กับ นายสันติ รังษิรุจิ​ เนื่องในโอกาส​เข้ารับตำแหน่ง​ ผู้ว่าราชการจังหวัดลำพูน​ - chiangmainews.co.th",
+      "summary": "คณะแพทยศาสตร์ มช. แสดงความยินดี​กับ นายสันติ รังษิรุจิ​ เนื่องในโอกาส​เข้ารับตำแหน่ง​ ผู้ว่าราชการจังหวัดลำพูน​ chiangmainews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2MEc4VjEtcG5sMFRhQ2dNQkluVnZ2Uzh6aUtTOGstLWpfelRhLWZPaWEwT2ZtVXRuS2M4XzlhYWJFbHdzUWNsOTZiS0MtYkZhZWx2Si1BUldEaDA?oc=5",
+      "agency": "chiangmainews.co.th",
+      "published_at": "2026-12-18T08:00:00.000Z",
       "tags": [
         "ลำพูน",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_02ee2d6afad7d7330a218466",
@@ -1974,7 +1932,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_346b27f9402bd673a7ea77f5",
@@ -1990,7 +1948,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_689b74bf3b86ba550f222f43",
@@ -2006,7 +1964,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
+    },
+    {
+      "id": "lamphun_news_f2e9b1214a5b3e3d26597d2e",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_news_rss",
+      "title": "กาชาดลำพูนประกาศผลสลาก 119 รางวัล! ลุ้นรถยนต์-มอเตอร์ไซค์-เครื่องใช้ไฟฟ้า มูลค่ารวมมหาศาล - 77 ข่าวเด็ด",
+      "summary": "กาชาดลำพูนประกาศผลสลาก 119 รางวัล! ลุ้นรถยนต์-มอเตอร์ไซค์-เครื่องใช้ไฟฟ้า มูลค่ารวมมหาศาล 77 ข่าวเด็ด",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4T01Ua2J5eGZiTkpwb1BkdmVWY1BodG1fZ09vakp3TG5DcEthVXBWVnhsb0NYT2RBMU9nSkljQi1zb3NXVUFyUWJOUzVOTFN0QS1hMUprUVZpZlFOdXlXWnZjcmtSZw?oc=5",
+      "agency": "77 ข่าวเด็ด",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "tags": [
+        "ลำพูน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_99a9a6e94482ed36f1a6200f",
@@ -2022,23 +1996,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
-    },
-    {
-      "id": "lamphun_news_7002d2a8fa62b13a2f0f5788",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_news_rss",
-      "title": "บรรยากาศการออกร้าน “มัจฉากาชาด” วันที่ 6 คืนสุดท้าย สุดคึกคัก แถวยาวออกนอกร้านมัจฉากาชาด เพื่อลุ้นรางวัลใหญ่ รถจักรยานยนต์ จำนวน 2 คัน - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "บรรยากาศการออกร้าน “มัจฉากาชาด” วันที่ 6 คืนสุดท้าย สุดคึกคัก แถวยาวออกนอกร้านมัจฉากาชาด เพื่อลุ้นรางวัลใหญ่ รถจักรยานยนต์ จำนวน 2 คัน สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZTEh3NWV0X29RR21Ob0xPc2lGQ2JhZVhaZTNFR29nNERQcERLbHBUdGpIbE1BOTFSRVJLM2hYMG1BVHVZV21VUGtyZHlHTHdNSDJGa1ZDdmdURUhNM2RHUDFnQjd0OXd2SmFlUGFvN2h5b3pjT2FfZGxjdw?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "tags": [
-        "ลำพูน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_6375831b9b4df116462f74c7",
@@ -2054,7 +2012,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
+    },
+    {
+      "id": "lamphun_news_fd86692998824d4d2948f67a",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_news_rss",
+      "title": "รายงานผลการเลือกตั้งสมาชิกสภาผู้แทนราษฎร จังหวัดลำพูน ( อย่างไม่เป็นทางการ ) (ระดับอำเภอ) ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "รายงานผลการเลือกตั้งสมาชิกสภาผู้แทนราษฎร จังหวัดลำพูน ( อย่างไม่เป็นทางการ ) (ระดับอำเภอ) ข่าว/กิจกรรม สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Z1VvTHl0dHBJVzBGS21mdjcwQmVQOXBmZEJhOXZEbDhxUHUzbUZ4TEdtM1JNQVAyQUtFcHBrVHlPWkNZX1RIcmxqRElJZUhaWnBFTEQ4WUE5bS1ReWhSSEphWVJlaTJqOWpReA?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-02-15T08:00:00.000Z",
+      "tags": [
+        "ลำพูน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:06.317Z"
+    },
+    {
+      "id": "lamphun_news_7002d2a8fa62b13a2f0f5788",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_news_rss",
+      "title": "บรรยากาศการออกร้าน “มัจฉากาชาด” วันที่ 6 คืนสุดท้าย สุดคึกคัก แถวยาวออกนอกร้านมัจฉากาชาด เพื่อลุ้นรางวัลใหญ่ รถจักรยานยนต์ จำนวน 2 คัน - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "บรรยากาศการออกร้าน “มัจฉากาชาด” วันที่ 6 คืนสุดท้าย สุดคึกคัก แถวยาวออกนอกร้านมัจฉากาชาด เพื่อลุ้นรางวัลใหญ่ รถจักรยานยนต์ จำนวน 2 คัน สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZTEh3NWV0X29RR21Ob0xPc2lGQ2JhZVhaZTNFR29nNERQcERLbHBUdGpIbE1BOTFSRVJLM2hYMG1BVHVZV21VUGtyZHlHTHdNSDJGa1ZDdmdURUhNM2RHUDFnQjd0OXd2SmFlUGFvN2h5b3pjT2FfZGxjdw?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "tags": [
+        "ลำพูน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_21f7e8b80b7a14876631b6fc",
@@ -2070,7 +2060,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_1375af27520b271997e16c82",
@@ -2086,7 +2076,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_cea439900053d1782d394e7b",
@@ -2102,39 +2092,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     },
     {
       "id": "lamphun_news_f8de552854a6895e75430a0f",
       "province_slug": "lamphun",
       "source_id": "lamphun_news_rss",
-      "title": "โปรดเกล้าฯแล้ว 22 ผู้ว่าฯ ย้าย ผวจ.ลำพูน นั่งผู้ตรวจ 2 รองบุรีรัมย์ ขึ้น สุรินทร์-นครศรีธรรมราช - มติชนออนไลน์",
-      "summary": "โปรดเกล้าฯแล้ว 22 ผู้ว่าฯ ย้าย ผวจ.ลำพูน นั่งผู้ตรวจ 2 รองบุรีรัมย์ ขึ้น สุรินทร์-นครศรีธรรมราช มติชนออนไลน์",
+      "title": "โปรดเกล้าฯแล้ว 22 ผู้ว่าฯ ย้าย ผวจ.ลำพูน นั่งผู้ตรวจ 2 รองบุรีรัมย์ ขึ้น สุรินทร์-นครศรีธรรมราช - Matichon Online",
+      "summary": "โปรดเกล้าฯแล้ว 22 ผู้ว่าฯ ย้าย ผวจ.ลำพูน นั่งผู้ตรวจ 2 รองบุรีรัมย์ ขึ้น สุรินทร์-นครศรีธรรมราช Matichon Online",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vc3lDS0dXRHl1ZTBSWDA4YlZ5WURkTzdpeUZGVFExZHJid3g0ZmxXZDc4T1VQSnczWlJCcENvcXkwOG51cDNnaWhXN2tCdWhLaFJtMFpRN25LblhG?oc=5",
-      "agency": "มติชนออนไลน์",
+      "agency": "Matichon Online",
       "published_at": "2026-11-28T08:00:00.000Z",
       "tags": [
         "ลำพูน",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
-    },
-    {
-      "id": "lamphun_news_cc48d0e0362e1c6287383a23",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_news_rss",
-      "title": "ลำพูนจัดการดำเนินกรรมวิธีรับ–ส่งทหารกองเกินเข้ารับราชการทหารกองประจำการ ผลัดที่ 2 ประจำปี 2569 - banmuang.co.th",
-      "summary": "ลำพูนจัดการดำเนินกรรมวิธีรับ–ส่งทหารกองเกินเข้ารับราชการทหารกองประจำการ ผลัดที่ 2 ประจำปี 2569 banmuang.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS01EMU9BR3NfSFQ5Z0pJR2Mtakc3SzZKM1JKZ2h3SDdiWDctaDNyR2VIeG4wcTd0cC1wM3RUUmVqeDVsSFhoZklDbU1BQXgzRFdaTHIxaGg?oc=5",
-      "agency": "banmuang.co.th",
-      "published_at": "2026-11-02T08:00:00.000Z",
-      "tags": [
-        "ลำพูน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:17.196Z"
+      "fetched_at": "2026-12-29T01:36:06.317Z"
     }
   ]
 }

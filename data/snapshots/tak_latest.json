@@ -1,9 +1,9 @@
 {
   "province": "tak",
-  "generated_at": "2026-12-28T15:55:42.687Z",
+  "generated_at": "2026-12-29T01:39:38.766Z",
   "stats": {
-    "checked": 642,
-    "inserted": 642,
+    "checked": 637,
+    "inserted": 637,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "tak_tmd_weather": {
       "ok": true,
-      "count": 5
+      "count": 0
     },
     "tak_nasa_firms": {
       "ok": true,
-      "count": 20
+      "count": 28
     },
     "tak_gdcatalog": {
       "ok": true,
@@ -84,8 +84,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:4eb7db6f-d3b5-4be3-aa9a-a795823bf4c3",
@@ -118,8 +118,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:22e64d61-789f-48cb-97dd-0fde613354ac",
@@ -154,8 +154,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:4d8bca95-dccd-4ad3-852c-8c09a2af6b8c",
@@ -188,8 +188,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:774f64e2-09a4-466f-9155-368615092e36",
@@ -223,8 +223,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:ff157695-5f44-4f92-83dd-15c803b8fe04",
@@ -258,8 +258,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:99ff1f5f-e8a1-4573-b4a7-f281ebaf2bd8",
@@ -292,8 +292,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:3eb8be8b-d613-4d52-a88b-e8b966958885",
@@ -326,8 +326,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:60fea45c-bc53-4254-bd76-3007a25883b6",
@@ -362,8 +362,8 @@
           "แผนพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:9072a01e-00b6-41c1-bb35-a7479e85aa08",
@@ -398,8 +398,8 @@
           "แผนพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:f3cd6a4a-40c7-4732-a896-475b74f9aa45",
@@ -435,8 +435,8 @@
           "แผนพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:ce289625-1b27-4b87-bcf9-7d21486bcc2a",
@@ -468,8 +468,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:f54a1eb3-75fa-4c03-94b9-a861412fefe7",
@@ -499,8 +499,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -531,8 +531,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -566,8 +566,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:8d79ad3b-120b-4f26-ac54-0ed22ad4cc67",
@@ -600,8 +600,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:8a741ee3-9d01-42f1-a641-f9665ae65528",
@@ -634,8 +634,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:e78e4a72-6566-4f0f-ac82-bd082eac0eb5",
@@ -668,8 +668,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -704,8 +704,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:8e3f20fe-3786-4cec-be77-d07bff1a11de",
@@ -737,8 +737,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:d92d22db-c1ee-4982-b6bd-b880d1b06f77",
@@ -770,8 +770,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:5f6c3351-20bf-4529-b1cb-1d54f46e039d",
@@ -803,8 +803,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:53d04628-4044-4a65-9429-982dbe458318",
@@ -837,8 +837,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:567855e4-f1c3-4ac0-bf7f-86f229f3da0c",
@@ -869,8 +869,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     },
     {
       "id": "tak:ckan:61d99b53-4ddf-4813-a209-a39a21ed1378",
@@ -905,8 +905,8 @@
           "การสร้างความเข้มแข็งของเศรษฐกิจฐานราก"
         ]
       },
-      "fetched_at": "2026-12-28T15:55:16.241Z",
-      "updated_at": "2026-12-28T15:55:16.241Z"
+      "fetched_at": "2026-12-29T01:39:14.198Z",
+      "updated_at": "2026-12-29T01:39:14.198Z"
     }
   ],
   "env_readings": [
@@ -920,13 +920,13 @@
       "district": "ต.แม่ปะ อ.แม่สอด",
       "latitude": 16.734413,
       "longitude": 98.566961,
-      "primary_value": 31.3,
+      "primary_value": 40.1,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 31.3,
+        "pm25": 40.1,
         "pm10": null,
-        "aqi": 76,
+        "aqi": 108,
         "o3": null,
         "co": null,
         "no2": null,
@@ -934,8 +934,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.แม่ปะ อ.แม่สอด, ตาก"
       },
-      "observed_at": "2026-12-28T11:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:air_quality:open_meteo:tak_center",
@@ -947,19 +947,46 @@
       "district": "อ.เมืองตาก",
       "latitude": 16.900002,
       "longitude": 99.100006,
-      "primary_value": 20.8,
+      "primary_value": 13.2,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 20.8,
-        "pm10": 20.9,
-        "us_aqi": 64,
-        "ozone": 72,
-        "no2": 15.2,
+        "pm25": 13.2,
+        "pm10": 13.2,
+        "us_aqi": 63,
+        "ozone": 47,
+        "no2": 10.8,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:water_level:thaiwater:3018",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "W.4A",
+      "station_name": "บ้านวังหมัน",
+      "district": "อ.สามเงา",
+      "latitude": 17.20499,
+      "longitude": 99.09812,
+      "primary_value": 130.31,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 130.31,
+        "waterlevel_m": null,
+        "storage_percent": 9.96,
+        "situation_level": 1,
+        "river": "แม่น้ำวัง",
+        "diff_wl_bank": 6.69,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "วังหมัน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:630",
@@ -971,22 +998,22 @@
       "district": "อ.สามเงา",
       "latitude": 17.26053,
       "longitude": 99.07797,
-      "primary_value": 130.91,
+      "primary_value": 130.89,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 130.91,
+        "waterlevel_msl": 130.89,
         "waterlevel_m": null,
-        "storage_percent": 9.03,
+        "storage_percent": 8.89,
         "situation_level": 1,
         "river": "แม่น้ำวัง",
-        "diff_wl_bank": 10.32,
+        "diff_wl_bank": 10.34,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังหมัน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:8270315",
@@ -998,22 +1025,22 @@
       "district": "อ.อุ้มผาง",
       "latitude": 15.87288,
       "longitude": 98.84571,
-      "primary_value": 412.53,
+      "primary_value": 412.51,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 412.53,
+        "waterlevel_msl": 412.51,
         "waterlevel_m": null,
-        "storage_percent": 6.34,
+        "storage_percent": 5.9,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 3.22,
+        "diff_wl_bank": 3.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่ละมุ้ง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:1422296",
@@ -1025,22 +1052,22 @@
       "district": "อ.บ้านตาก",
       "latitude": 17.041879,
       "longitude": 99.058188,
-      "primary_value": 119.53,
+      "primary_value": 119.42,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 119.53,
+        "waterlevel_msl": 119.42,
         "waterlevel_m": null,
-        "storage_percent": 4.4,
+        "storage_percent": 1.9,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 4.13,
+        "diff_wl_bank": 4.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เกาะตะเภา",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:1422303",
@@ -1052,13 +1079,13 @@
       "district": "อ.สามเงา",
       "latitude": 17.204904,
       "longitude": 99.098093,
-      "primary_value": 130.34,
+      "primary_value": 130.33,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 130.34,
+        "waterlevel_msl": 130.33,
         "waterlevel_m": null,
-        "storage_percent": 0.2,
+        "storage_percent": 0.16,
         "situation_level": 1,
         "river": null,
         "diff_wl_bank": 12.38,
@@ -1066,8 +1093,35 @@
         "tambon": "วังหมัน",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:water_level:thaiwater:1422298",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "BBD05",
+      "station_name": "ห้วยแม่ท้อที่ อ.เมืองตาก",
+      "district": "อ.เมืองตาก",
+      "latitude": 16.840886,
+      "longitude": 99.068334,
+      "primary_value": 105.97,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 105.97,
+        "waterlevel_m": null,
+        "storage_percent": -441.3,
+        "situation_level": 1,
+        "river": null,
+        "diff_wl_bank": 26.25,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่ท้อ",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:1121258",
@@ -1093,89 +1147,62 @@
         "tambon": "แม่กลอง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "tak:water_level:thaiwater:1422298",
+      "id": "tak:water_level:thaiwater:3025",
       "province_slug": "tak",
       "source_id": "tak_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "BBD05",
-      "station_name": "ห้วยแม่ท้อที่ อ.เมืองตาก",
-      "district": "อ.เมืองตาก",
-      "latitude": 16.840886,
-      "longitude": 99.068334,
-      "primary_value": 131.43,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 131.43,
-        "waterlevel_m": null,
-        "storage_percent": 83.75,
-        "situation_level": 4,
-        "river": null,
-        "diff_wl_bank": 0.79,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "แม่ท้อ",
-        "agency": "กฟผ."
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:water_level:thaiwater:1422297",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "BBD04",
-      "station_name": "แม่น้ำปิงที่ อ.เมืองตาก (P.2A)",
-      "district": "อ.เมืองตาก",
-      "latitude": 16.856702,
-      "longitude": 99.125294,
-      "primary_value": 104.77,
+      "station_id": "P.12C",
+      "station_name": "บ้านย่านรี",
+      "district": "อ.สามเงา",
+      "latitude": 17.23818,
+      "longitude": 99.02626,
+      "primary_value": 129.43,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 104.77,
+        "waterlevel_msl": 129.43,
         "waterlevel_m": null,
-        "storage_percent": 25.74,
-        "situation_level": 2,
-        "river": null,
-        "diff_wl_bank": 5.21,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "เทศบาลเมืองตาก",
-        "agency": "กฟผ."
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:water_level:thaiwater:2963",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "P.2A",
-      "station_name": "บ้านท่าแค",
-      "district": "อ.เมืองตาก",
-      "latitude": 16.85642,
-      "longitude": 99.12469,
-      "primary_value": 104.77,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 104.77,
-        "waterlevel_m": null,
-        "storage_percent": 23.39,
+        "storage_percent": 28.84,
         "situation_level": 2,
         "river": "แม่น้ำปิง",
         "diff_wl_bank": 5.01,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "เทศบาลเมืองตาก",
+        "tambon": "ย่านรี",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:water_level:thaiwater:1422294",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "BBD01",
+      "station_name": "แม่น้ำปิงที่ อ.สามเงา (P.12C)",
+      "district": "อ.สามเงา",
+      "latitude": 17.238336,
+      "longitude": 99.026296,
+      "primary_value": 129.7,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 129.7,
+        "waterlevel_m": null,
+        "storage_percent": 23.83,
+        "situation_level": 2,
+        "river": null,
+        "diff_wl_bank": 7.11,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ย่านรี",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:3047",
@@ -1201,8 +1228,8 @@
         "tambon": "ยกกระบัตร",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:1556822",
@@ -1214,49 +1241,49 @@
       "district": "อ.แม่ระมาด",
       "latitude": 16.983826,
       "longitude": 98.52675,
-      "primary_value": 172.9,
+      "primary_value": 172.91,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 172.9,
+        "waterlevel_msl": 172.91,
         "waterlevel_m": null,
-        "storage_percent": 12.01,
+        "storage_percent": 12.39,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 2.3,
+        "diff_wl_bank": 2.29,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่ระมาด",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "tak:water_level:thaiwater:3018",
+      "id": "tak:water_level:thaiwater:638",
       "province_slug": "tak",
       "source_id": "tak_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "W.4A",
-      "station_name": "บ้านวังหมัน",
-      "district": "อ.สามเงา",
-      "latitude": 17.20499,
-      "longitude": 99.09812,
-      "primary_value": 130.32,
+      "station_id": "PIN002",
+      "station_name": "เมืองตาก",
+      "district": "อ.วังเจ้า",
+      "latitude": 16.78657,
+      "longitude": 99.18398,
+      "primary_value": 100.47,
       "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
+      "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 130.32,
+        "waterlevel_msl": 100.47,
         "waterlevel_m": null,
-        "storage_percent": 10.09,
-        "situation_level": 2,
-        "river": "แม่น้ำวัง",
-        "diff_wl_bank": 6.68,
+        "storage_percent": 67.33,
+        "situation_level": 3,
+        "river": "แม่น้ำปิง",
+        "diff_wl_bank": 0.86,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "วังหมัน",
-        "agency": "ชป."
+        "tambon": "ประดาง",
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:1422295",
@@ -1268,76 +1295,22 @@
       "district": "อ.บ้านตาก",
       "latitude": 17.049092,
       "longitude": 99.066017,
-      "primary_value": 120.08,
+      "primary_value": 119.72,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 120.08,
+        "waterlevel_msl": 119.72,
         "waterlevel_m": null,
-        "storage_percent": 52.63,
+        "storage_percent": 43.44,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 1.87,
+        "diff_wl_bank": 2.23,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ตากออก",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:water_level:thaiwater:1422294",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "BBD01",
-      "station_name": "แม่น้ำปิงที่ อ.สามเงา (P.12C)",
-      "district": "อ.สามเงา",
-      "latitude": 17.238336,
-      "longitude": 99.026296,
-      "primary_value": 131.87,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 131.87,
-        "waterlevel_m": null,
-        "storage_percent": 47.01,
-        "situation_level": 3,
-        "river": null,
-        "diff_wl_bank": 4.95,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ย่านรี",
-        "agency": "กฟผ."
-      },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:water_level:thaiwater:628",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PIN001",
-      "station_name": "บ้านตาก",
-      "district": "อ.บ้านตาก",
-      "latitude": 17.04066,
-      "longitude": 99.06628,
-      "primary_value": 119.5,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 119.5,
-        "waterlevel_m": null,
-        "storage_percent": 45.79,
-        "situation_level": 3,
-        "river": "แม่น้ำปิง",
-        "diff_wl_bank": 2.1,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ตากตก",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:2914",
@@ -1363,89 +1336,143 @@
         "tambon": "เชียงทอง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "tak:water_level:thaiwater:638",
+      "id": "tak:water_level:thaiwater:1422297",
       "province_slug": "tak",
       "source_id": "tak_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "PIN002",
-      "station_name": "เมืองตาก",
-      "district": "อ.วังเจ้า",
-      "latitude": 16.78657,
-      "longitude": 99.18398,
-      "primary_value": 99.75,
+      "station_id": "BBD04",
+      "station_name": "แม่น้ำปิงที่ อ.เมืองตาก (P.2A)",
+      "district": "อ.เมืองตาก",
+      "latitude": 16.856702,
+      "longitude": 99.125294,
+      "primary_value": 105.69,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 99.75,
+        "waterlevel_msl": 105.69,
         "waterlevel_m": null,
-        "storage_percent": 40.18,
+        "storage_percent": 38.99,
         "situation_level": 3,
-        "river": "แม่น้ำปิง",
-        "diff_wl_bank": 1.57,
+        "river": null,
+        "diff_wl_bank": 4.28,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ประดาง",
-        "agency": "สสน."
+        "tambon": "เทศบาลเมืองตาก",
+        "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "tak:water_level:thaiwater:3025",
+      "id": "tak:water_level:thaiwater:2963",
       "province_slug": "tak",
       "source_id": "tak_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "P.12C",
-      "station_name": "บ้านย่านรี",
-      "district": "อ.สามเงา",
-      "latitude": 17.23818,
-      "longitude": 99.02626,
-      "primary_value": 129.59,
+      "station_id": "P.2A",
+      "station_name": "บ้านท่าแค",
+      "district": "อ.เมืองตาก",
+      "latitude": 16.85642,
+      "longitude": 99.12469,
+      "primary_value": 105.59,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 129.59,
+        "waterlevel_msl": 105.59,
         "waterlevel_m": null,
-        "storage_percent": 31.11,
+        "storage_percent": 35.93,
         "situation_level": 3,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 4.85,
+        "diff_wl_bank": 4.19,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ย่านรี",
+        "tambon": "เทศบาลเมืองตาก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
-      "id": "tak:water_level:thaiwater:1317222",
+      "id": "tak:water_level:thaiwater:628",
       "province_slug": "tak",
       "source_id": "tak_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSW.01",
-      "station_name": "อ่างเก็บน้ำห้วยแม่สอด",
+      "station_id": "PIN001",
+      "station_name": "บ้านตาก",
+      "district": "อ.บ้านตาก",
+      "latitude": 17.04066,
+      "longitude": 99.06628,
+      "primary_value": 119.02,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 119.02,
+        "waterlevel_m": null,
+        "storage_percent": 33.52,
+        "situation_level": 3,
+        "river": "แม่น้ำปิง",
+        "diff_wl_bank": 2.58,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ตากตก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:water_level:thaiwater:1317227",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.06",
+      "station_name": "บ้านวังผา",
       "district": "อ.แม่สอด",
-      "latitude": 16.709245,
-      "longitude": 98.61583,
-      "primary_value": 247.48,
+      "latitude": 16.830552,
+      "longitude": 98.539078,
+      "primary_value": 170.5,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 247.48,
+        "waterlevel_msl": 170.5,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 247.48,
+        "diff_wl_bank": 170.5,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "พระธาตุผาแดง",
+        "tambon": "แม่กาษา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:water_level:thaiwater:1317224",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.03",
+      "station_name": "ห้วยแม่สอด",
+      "district": "อ.แม่สอด",
+      "latitude": 16.716882,
+      "longitude": 98.558861,
+      "primary_value": 204.07,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 204.07,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 204.07,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "แม่สอด",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:water_level:thaiwater:1316500",
@@ -1471,35 +1498,8 @@
         "tambon": "ท้องฟ้า",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:water_level:thaiwater:1317226",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSW.05",
-      "station_name": "บ้านแม่กึ๊ดสามท่า",
-      "district": "อ.แม่สอด",
-      "latitude": 16.835852,
-      "longitude": 98.59166,
-      "primary_value": 180.57,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 180.57,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 180.57,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "แม่กาษา",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:rainfall:thaiwater:685675",
@@ -1520,8 +1520,8 @@
         "tambon": "แม่หละ",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:rainfall:thaiwater:685678",
@@ -1542,8 +1542,8 @@
         "tambon": "แม่ตื่น",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:rainfall:thaiwater:501299",
@@ -1560,12 +1560,232 @@
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ยกกระบัตร",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:501310",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1277",
+      "station_name": "บ้านตลุกป่าตาล",
+      "district": "อ.เมืองตาก",
+      "latitude": 16.985977,
+      "longitude": 99.273449,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.5,
+        "rain_1h": null,
+        "tambon": "โป่งแดง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:635",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "VLGE45",
+      "station_name": "พิพิธภัณฑ์ธรรมชาติบ้านห้วยปลาหลด",
+      "district": "อ.แม่สอด",
+      "latitude": 16.783789,
+      "longitude": 98.89485,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "ด่านแม่ละเมา",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:638",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PIN002",
+      "station_name": "เมืองตาก",
+      "district": "อ.วังเจ้า",
+      "latitude": 16.78657,
+      "longitude": 99.18398,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "ประดาง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:1121258",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU431",
+      "station_name": "สะพานแม่น้ำแควใหญ่",
+      "district": "อ.อุ้มผาง",
+      "latitude": 16.04928,
+      "longitude": 98.844765,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "แม่กลอง",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:1100923",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TH80",
+      "station_name": "ร.ร บ้านคลองไม้แดง ม.1",
+      "district": "อ.สามเงา",
+      "latitude": 17.30708,
+      "longitude": 99.09194,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "ยกกระบัตร",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:628",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PIN001",
+      "station_name": "บ้านตาก",
+      "district": "อ.บ้านตาก",
+      "latitude": 17.04066,
+      "longitude": 99.06628,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ตากตก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:629",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PMPN",
+      "station_name": "ศูนย์ดูแลผู้สูงอายุ ทต.สามเงา",
+      "district": "อ.สามเงา",
+      "latitude": 17.22486,
+      "longitude": 99.05115,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "สามเงา",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:630",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WAN001",
+      "station_name": "สามเงา",
+      "district": "อ.สามเงา",
+      "latitude": 17.26053,
+      "longitude": 99.07797,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วังหมัน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:632",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TSYG",
+      "station_name": "รร.แม่อมกิ",
+      "district": "อ.ท่าสองยาง",
+      "latitude": 17.75395,
+      "longitude": 97.96277,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่วะหลวง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "tak:rainfall:thaiwater:636",
+      "province_slug": "tak",
+      "source_id": "tak_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PPCT",
+      "station_name": "อบต.พบพระ",
+      "district": "อ.พบพระ",
+      "latitude": 16.41632,
+      "longitude": 98.68712,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "พบพระ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:rainfall:thaiwater:1684",
@@ -1582,12 +1802,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "แม่ท้อ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:rainfall:thaiwater:1685",
@@ -1609,227 +1829,7 @@
         "agency": "ทน."
       },
       "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1686",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0926",
-      "station_name": "บ้านโป่งแค",
-      "district": "อ.เมืองตาก",
-      "latitude": 16.926296,
-      "longitude": 99.409849,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังประจบ",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1688",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0666",
-      "station_name": "บ้านชัยมงคล",
-      "district": "อ.บ้านตาก",
-      "latitude": 17.015963,
-      "longitude": 99.191959,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "สมอโคน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1690",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0664",
-      "station_name": "บ้านสันพระบาท",
-      "district": "อ.บ้านตาก",
-      "latitude": 17.063601,
-      "longitude": 98.980227,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ท้องฟ้า",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1691",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0048",
-      "station_name": "บ้านท้องฟ้า",
-      "district": "อ.บ้านตาก",
-      "latitude": 17.049327,
-      "longitude": 98.976112,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ท้องฟ้า",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1692",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0210",
-      "station_name": "บ้านห้วยพลู",
-      "district": "อ.บ้านตาก",
-      "latitude": 17.074818,
-      "longitude": 98.910903,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ท้องฟ้า",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1693",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0839",
-      "station_name": "บ้านไหล่ท่า",
-      "district": "อ.แม่ระมาด",
-      "latitude": 16.983803,
-      "longitude": 98.526704,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "แม่ระมาด",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1694",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0050",
-      "station_name": "บ้านแม่ระมาดน้อย",
-      "district": "อ.แม่ระมาด",
-      "latitude": 17.021685,
-      "longitude": 98.546123,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ขะเนจื้อ",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1695",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0054",
-      "station_name": "บ้านขะเนจื้อ",
-      "district": "อ.แม่ระมาด",
-      "latitude": 17.04138,
-      "longitude": 98.491642,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ขะเนจื้อ",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1698",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0662",
-      "station_name": "บ้านขุนห้วยแม่ต้าน",
-      "district": "อ.ท่าสองยาง",
-      "latitude": 17.271742,
-      "longitude": 98.237454,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "แม่ต้าน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:rainfall:thaiwater:1699",
-      "province_slug": "tak",
-      "source_id": "tak_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0438",
-      "station_name": "บ้านแม่ละเมา",
-      "district": "อ.แม่สอด",
-      "latitude": 16.805604,
-      "longitude": 98.742616,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "พะวอ",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:dam_storage:thaiwater:1",
@@ -1856,137 +1856,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:weather:tmd:48376",
-      "province_slug": "tak",
-      "source_id": "tak_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48376",
-      "station_name": "สถานีอุตุนิยมวิทยา ตาก",
-      "district": "สถานีตาก",
-      "latitude": 16.87833,
-      "longitude": 99.14333,
-      "primary_value": 17,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 17,
-        "max_temp_c": 29.7,
-        "min_temp_c": 17,
-        "relative_humidity_pct": 98,
-        "pressure_hpa": 1019.7,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:weather:tmd:48375",
-      "province_slug": "tak",
-      "source_id": "tak_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48375",
-      "station_name": "สถานีอุตุนิยมวิทยา แม่สอด",
-      "district": "สถานีแม่สอด",
-      "latitude": 16.65917,
-      "longitude": 98.55083,
-      "primary_value": 15,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15,
-        "max_temp_c": 29.5,
-        "min_temp_c": 14,
-        "relative_humidity_pct": 94,
-        "pressure_hpa": 1016.97,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:weather:tmd:48377",
-      "province_slug": "tak",
-      "source_id": "tak_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48377",
-      "station_name": "สถานีอุตุนิยมวิทยา เขื่อนภูมิพล",
-      "district": "สถานีเขื่อนภูมิพล",
-      "latitude": 17.24389,
-      "longitude": 99.0025,
-      "primary_value": 15.6,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15.6,
-        "max_temp_c": 28.7,
-        "min_temp_c": 15.6,
-        "relative_humidity_pct": 98,
-        "pressure_hpa": 1019.82,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:weather:tmd:48387",
-      "province_slug": "tak",
-      "source_id": "tak_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48387",
-      "station_name": "สถานีอุตุนิยมวิทยา ดอยมูเซอร์ สกษ.",
-      "district": "สถานีดอยมูเซอร์ สกษ.",
-      "latitude": 16.75,
-      "longitude": 98.93333,
-      "primary_value": 13.5,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 13.5,
-        "max_temp_c": 21,
-        "min_temp_c": 12.4,
-        "relative_humidity_pct": 96,
-        "pressure_hpa": 1019.4,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "tak:weather:tmd:48385",
-      "province_slug": "tak",
-      "source_id": "tak_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48385",
-      "station_name": "สถานีอุตุนิยมวิทยา อุ้มผาง",
-      "district": "สถานีอุ้มผาง",
-      "latitude": 16.02472,
-      "longitude": 98.86444,
-      "primary_value": 12,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 12,
-        "max_temp_c": 28.2,
-        "min_temp_c": 11,
-        "relative_humidity_pct": 94,
-        "pressure_hpa": 1019.04,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "tak:hotspot:firms_viirs:tak",
@@ -1998,11 +1868,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดตาก",
       "latitude": 16.884,
       "longitude": 99.1258,
-      "primary_value": 20,
+      "primary_value": 28,
       "primary_unit": "จุด/24ชม.",
       "status_label": "ปานกลาง",
       "metrics": {
-        "hotspot_count_24h": 20,
+        "hotspot_count_24h": 28,
         "high_confidence_count": 0,
         "max_frp_mw": 16.88,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -2097,8 +1967,8 @@
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T18:49:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -2116,7 +1986,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_2cf8ecabd576cc1c5f5dce94",
@@ -2132,23 +2002,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
-    },
-    {
-      "id": "tak_news_4bb9ed5fd79cb9eafab9499e",
-      "province_slug": "tak",
-      "source_id": "tak_news_rss",
-      "title": "“ผู้ว่าฯ ตาก” เปิดศูนย์ช่วยเหลือคนไทยถูกจับในเมียนมา แจ้งญาติไม่ต้องเดินทางไกล ประสานร้องทุกข์ผ่านศูนย์ดำรงธรรมได้ทั่วประเทศ | CH7ON ช่อง 7HD - ch7.com",
-      "summary": "“ผู้ว่าฯ ตาก” เปิดศูนย์ช่วยเหลือคนไทยถูกจับในเมียนมา แจ้งญาติไม่ต้องเดินทางไกล ประสานร้องทุกข์ผ่านศูนย์ดำรงธรรมได้ทั่วประเทศ | CH7ON ช่อง 7HD ch7.com",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03OEczR1Y2dDRvaC1DR3Vod01aVHJVX1cwTm9WYnVkQklGb1BCVmczMl9HUXRGckgxM2VTWVpXcW0zZEtsWUZrdWwzZw?oc=5",
-      "agency": "ch7.com",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "tags": [
-        "ตาก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_dd689632f010291d7d5e2814",
@@ -2164,7 +2018,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_bd0400ab4b848648c7df2fcd",
@@ -2180,7 +2034,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_7fc504ec4ec449acab56a99f",
@@ -2196,7 +2050,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_869225cdaa0f70086c237931",
@@ -2212,7 +2066,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_4e925aff59288f5b8416097b",
@@ -2228,7 +2082,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_10d4e176f7834846bc73622e",
@@ -2244,7 +2098,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_53e48a18b397e18aa7e149ea",
@@ -2260,23 +2114,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
-    },
-    {
-      "id": "tak_news_42e8741c89ae2c9c7f164fa6",
-      "province_slug": "tak",
-      "source_id": "tak_news_rss",
-      "title": "UPDATE: 'กองกำลังนเรศวร' เผยเมียนมาจับคนไทย 827 ราย ส่งเรือนจำ 4 แห่งในรัฐกะเหรี่ยง-รัฐมอญ หลังกวาดล้างสแกมเมอร์เมียวดี ส่งหนังสือทวงถามแล้ว 3 ฉบับไร้คำตอบ จ.ตากเตรียมตั้งศูนย์รับเรื่องญาติ จากกรณีเมื่อวันที่ 27 พฤศจิกายน 2569 เจ้าหน้าที่ส่วนกลางจากกรุงเนปิดอว์ ร่วมกับเจ้าหน้าที่พื้นที่ จ.เมียวดี รัฐกะเหรี่ยง ประเทศเมียนมา ปฏิบัติการกวาดล้างกลุ่มธุรกิจพนันออนไลน์และขบวนการหลอกลวงออนไลน์ (Scammer) บริเวณแกรนด์เมียวดี อ.เมียวดี จ.เมียวดี และควบคุมตัวกลุ่มบุคคลสัญชาติไทยไว้ตรวจสอบและดำเนินคดีตามกฎหมาย กองกำลังนเรศวร เปิดเผยว่า หน่วยงานไม่ได้นิ่งนอนใจและทำหนังสือถึงประธานคณะกรรมการชายแดนส่วนท้องถิ่นเมียนมา-ไทย (อ.เมียวดี จ.เมียวดี) ไปแล้ว 3 ฉบับ ประกอบด้วย ฉบับที่ 1 เมื่อวันที่ 29 พฤศจิกายน 2569 เพื่อสอบถามแนวทางและกรอบเวลาดำเนินการต่อคนไทยที่ถูกควบคุมตัว พร้อมขอให้ช่วยดูแลความเป็นอยู่ ฉบับที่ 2 เมื่อวันที่ 1 ธันวาคม 2569 เพื่อขอให้ประธานคณะกรรมการชายแดนส่วนท้องถิ่นไทย-เมียนมา (อ.แม่สอด จ.ตาก) และเจ้าหน้าที่ที่เกี่ยวข้องของไทยเข้าสังเกตการณ์ความเป็นอยู่ของคนไทย และฉบับที่ 3 เมื่อวันที่ 6 - Facebook",
-      "summary": "UPDATE: 'กองกำลังนเรศวร' เผยเมียนมาจับคนไทย 827 ราย ส่งเรือนจำ 4 แห่งในรัฐกะเหรี่ยง-รัฐมอญ หลังกวาดล้างสแกมเมอร์เมียวดี ส่งหนังสือทวงถามแล้ว 3 ฉบับไร้คำตอบ จ.ตากเตรียมตั้งศูนย์รับเรื่องญาติ จากกรณีเมื่อวันที่ 27 พฤศจิกายน 2569 เจ้าหน้าที่ส่วนกลางจากกรุงเนปิดอว์ ร่วมกับเจ้าหน้าที่พื้นที่ จ.เมียวดี รัฐกะเหรี่ยง ประเทศเมียนมา ปฏิบัติการกวาดล้างกลุ่มธุรกิจพนันออนไลน์และขบวนการหลอกลวงออนไลน์ (Scammer) บริเวณแกรนด์เมียวดี อ.เมียวดี จ.เมียวดี และควบคุมตัวกลุ่มบุคคลสัญชาติไทยไว้ตรวจสอบและดำเนินคดีตามกฎหมาย กองกำลังนเรศวร เปิดเผยว่า หน่วยงานไม่ได้นิ่งนอนใจและทำหนังสือถึงประธานคณะกรรมการชายแดนส่วนท้องถิ",
-      "url": "https://news.google.com/rss/articles/CBMi_AZBVV95cUxNNVlQYTFzc3JET19xR2ZDYW42dVUtVXlYYzJsN3ZwUjdsTDdxem1UWlpHU0dvb0hyMTVpSnRiRnRtei1Sa1lNYW43bWstSVgtcWRGTDliVGJHcEpWUm9uYW01TDBVZ2JaaU14Y3U3dm9LV00zWmpCWU8takpNM2RFTFFsVmFITkdDTjZ0UnMxazh1Z1NzQy1ZSWNaTnZrMUJNLVo4d1B1Tmw1el9XYlRISklVX1NlWVVvM2Y1T2tBTno5YngydC0wN0JNNzhHYjdQSlZkNFVpTnRZdVBnTDJoRW9iUmh5QnNnRjZKeG5SUXFVN05SeU84NjZtRmQ3Ul92cEJnNG1Va2tXUGUtbmZTNHRLZC15UFBXTUhpemFiVERrT2NNUHVTemtLbDR1bFRmazdwbENXZXItelo1WEJNWjBSRmh6T2Z3OFZTUVE1TVI2T2JXc3gtQzlOclFYZXVTNEYzRGRKM3ppcEUwc1BCdnhuVVFGNFVOQXNHbGlqQ3dHTzZvNWU4TDN4RUJQcTRObG1taFRtbXV0RlZEdy1qUlB4cXFTcWxCM0h6ckJfcjJWejFqdHJMX1pqb1pQRDhxZmlGb2FZSV9oVXlDMzJ2RHhtVFdoYVc0X1p3LVNiYmJ2YmFxRGdwLWtEN3h0ZlEtSEJRNlBQQ3UxRk1oa2k0TGJiaUhhM2VSTXNLQUh0c0pJdUkyUktwTTRDWUdzUElDRTNZbExfVzM4cDdTbHNzU1Z4bmU0MlViV3UzUTJ3YUQza0NmTUlKMGNQU1ZfMS1ua2dLeXd3cl9GRHBkMTBEblBFNnJra1JPRm9UQmo1RGp5MVJzelVZd0xpcGxobVYtMjctc09ENnM3cWU0bTVYR2RKNk1xbG44UXdVQTFNMkNmVE84OWdEUkxQUlVUODFkYzNDaEo3SFc0RnVnQ0pSWnJCSTNlZnpsbEFHSENfa2xJUFJUbzlxSVFpcDBrUmh2dHl2V0hIWU15QXhxNnJqdVNNcUJYbTBmNnM4bktDODlCYXVBYUszOV9XMHV4TGMtYmtjUkxEaUphajZhcWhOc1VEQjFlWEVfd3lhV2l4SUtYclpqb1R1Q1Nlem9KM0t1VXhYQkE4ZzlkeGdFNHk0b29VNmFKMDVKalBPanc3SHl0V2tZeHNvZnZ5R1huZXZzVzlqeFJtQURBOV9q?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "tags": [
-        "ตาก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_52992d73ad09924dcd2e409c",
@@ -2292,7 +2130,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_7f9f7e956ab6ba9db6afd28e",
@@ -2308,23 +2146,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
-      "id": "tak_news_5fcac5acd63f12731b9fa0e6",
+      "id": "tak_news_769e339668d43cbc6aa86781",
       "province_slug": "tak",
       "source_id": "tak_news_rss",
-      "title": "ตากเปิดฉากยิ่งใหญ่ “สมโภชเมืองตาก 734 ปี” สืบสานประวัติศาสตร์ เชิดชูอัตลักษณ์และมนต์เสน่ห์เมืองตาก - NBT CONNEXT",
-      "summary": "ตากเปิดฉากยิ่งใหญ่ “สมโภชเมืองตาก 734 ปี” สืบสานประวัติศาสตร์ เชิดชูอัตลักษณ์และมนต์เสน่ห์เมืองตาก NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZRm5uNDZJWFZWa3M1RzJzaVN4Y0k3MkZfMjd6NGljUnRRTVJ5TE5OcVZSMmo5clNEUEFrWkthUmFCbHhDQnZIRWpLZ2hpUDliMzhiNVhuRTdDSDlqa3k2OHNGc21kVFN3bk9GZw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-08-29T07:00:00.000Z",
+      "title": "เมียนมาบุกทลายแหล่งสแกมเมอร์-พนันออนไลน์ฝั่งเมียวดี คุมตัวคนไทย 800-900 คน เรารู้อะไรบ้าง - BBC",
+      "summary": "เมียนมาบุกทลายแหล่งสแกมเมอร์-พนันออนไลน์ฝั่งเมียวดี คุมตัวคนไทย 800-900 คน เรารู้อะไรบ้าง BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kRkRIbmFBQjZRQ1REcUxZRzh1UmZSUTc3SUJUVmNwSVFpdVhjQ1l5ZVN5eEp4ZTVvVHhQQmtMWFVBSFlWZFladmZnbU15YTY0Q21jNm1wd2h1TknSAWBBVV95cUxQT2R2OTF2UVItTy1UVS1tMlVReVBWdzFyWlRUUXZfdTc4YXQ4c0tEbkpybFlTVUdiXzlPR2QzVTcySWdsMG9MaVZNeUZodGVRdXhlb1FqM2V2SndMSW9VOFc?oc=5",
+      "agency": "BBC",
+      "published_at": "2026-11-28T08:00:00.000Z",
       "tags": [
         "ตาก",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_cd99414942fa2a364fe27d6a",
@@ -2340,7 +2178,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
+    },
+    {
+      "id": "tak_news_5fcac5acd63f12731b9fa0e6",
+      "province_slug": "tak",
+      "source_id": "tak_news_rss",
+      "title": "ตากเปิดฉากยิ่งใหญ่ “สมโภชเมืองตาก 734 ปี” สืบสานประวัติศาสตร์ เชิดชูอัตลักษณ์และมนต์เสน่ห์เมืองตาก - NBT CONNEXT",
+      "summary": "ตากเปิดฉากยิ่งใหญ่ “สมโภชเมืองตาก 734 ปี” สืบสานประวัติศาสตร์ เชิดชูอัตลักษณ์และมนต์เสน่ห์เมืองตาก NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZRm5uNDZJWFZWa3M1RzJzaVN4Y0k3MkZfMjd6NGljUnRRTVJ5TE5OcVZSMmo5clNEUEFrWkthUmFCbHhDQnZIRWpLZ2hpUDliMzhiNVhuRTdDSDlqa3k2OHNGc21kVFN3bk9GZw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-08-29T07:00:00.000Z",
+      "tags": [
+        "ตาก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_c19376fd12a23937997712c1",
@@ -2356,7 +2210,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_645e3327dcc3397283ff3a6b",
@@ -2372,7 +2226,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_3a2c42b95b16e80a84a807ba",
@@ -2388,7 +2242,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_3f012049bca061f09569ceae",
@@ -2404,7 +2258,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     },
     {
       "id": "tak_news_d299d920df9898905a498f32",
@@ -2420,7 +2274,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:55:42.241Z"
+      "fetched_at": "2026-12-29T01:39:38.111Z"
+    },
+    {
+      "id": "tak_news_48d81272577b361b41c26def",
+      "province_slug": "tak",
+      "source_id": "tak_news_rss",
+      "title": "BORDER: ‘เจเศรษฐ์’ ลงพื้นที่ จ.ตาก แนวชายแดนไทย - เมียนมา ติดตามปัญหาความมั่นคงชายแดน - สแกมเมอร์ รวมข้อมูล เสนอ นายกฯ ก่อนคุย ’มิน อ่อง หล่าย’ ชง ข้อเรียกร้องเขยิบแนวรบฝั่งเมียนมา มั่นใจ เจรจารัฐต่อรัฐ ป้องกันวิถีกระสุนตกฝั่งไทย ลั่น \"ลูกปืนไม่มีเท้า-ไม่ผ่าน ตม.“ วันนี้ (4 ส.ค. 69) นายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย ลงพื้นที่บ้านวาเล่ย์ ตำบลวาเล่ย์ อำเภอพบพระ และบ้านแม่โกนเกน ตำบลมหาวัน อำเภอแม่สอด จังหวัดตาก เพื่อติดตามปัญหาหารสู้รบตามแนวชายแดนไทย - เมียนมา ที่ส่งผลกระทบกับประชาชนในพื้นที่ และตรวจเยี่ยมให้กำลังใจเจ้าหน้า อส.และชรบ.ในการดูแลความสงบเรียบร้อยตามแนวชายแดนร่วมกับเจ้าหน้าที่ทหารและตำรวจ โดยมีนายชูศักดิ์ รู้ยิ่ง ผู้ว่าราชการจังหวัดตาก นายอำเภอพบพระได้รายงานสถานการณ์ ซึ่งจุดชายแดนบ้านว่าเล่ย์ จะอยู่ติดฝั่งรัฐกะเหรี่ยง ซึ่งปัจจุบันเป็นพื้นที่การดูแลของกองกำลังกะเหรี่ยง KNLA/KNU ทำให้มีสถานการณ์การสู้บกับทหารเมียนมาเป็นระยะ โดยพื้นที่การสู้รบจะห่างชายแดนไทยไปประมาณ 3 กม. นอกจากนี้ นายเจเศรษฐ์ ยังได้ลงพื้นที่ฐานปฏิบัติการบ้านแม่โกนเกน ต.มหาวัน อ.แม่สอด จ - Facebook",
+      "summary": "BORDER: ‘เจเศรษฐ์’ ลงพื้นที่ จ.ตาก แนวชายแดนไทย - เมียนมา ติดตามปัญหาความมั่นคงชายแดน - สแกมเมอร์ รวมข้อมูล เสนอ นายกฯ ก่อนคุย ’มิน อ่อง หล่าย’ ชง ข้อเรียกร้องเขยิบแนวรบฝั่งเมียนมา มั่นใจ เจรจารัฐต่อรัฐ ป้องกันวิถีกระสุนตกฝั่งไทย ลั่น \"ลูกปืนไม่มีเท้า-ไม่ผ่าน ตม.“ วันนี้ (4 ส.ค. 69) นายเจเศรษฐ์ ไทยเศรษฐ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย ลงพื้นที่บ้านวาเล่ย์ ตำบลวาเล่ย์ อำเภอพบพระ และบ้านแม่โกนเกน ตำบลมหาวัน อำเภอแม่สอด จังหวัดตาก เพื่อติดตามปัญหาหารสู้รบตามแนวชายแดนไทย - เมียนมา ที่ส่งผลกระทบกับประชาชนในพื้นที่ และตรวจเยี่ยมให้กำลังใจเจ้าหน้า อส.และชรบ.ในการดูแลความสงบเรียบร้อยตามแนวชายแดนร่วม",
+      "url": "https://news.google.com/rss/articles/CBMipgdBVV95cUxQX3lORGFMRFc1TFdkNVE5dFAxZktkZUk2Z2dWWjZRR2tFM2VJYnR6NWlzTi1hdTA4UUJNQ2NnVHZ5Ykd6UlE5aGFMMlZycXRHUGlNNXRuWktpTGJoaXlwOFZhU1BKVzB6SWVvMTVBN2ZHRHNULTFQZDF3WmZfSG5DaktkbzNyMVdzUWJReXFiQXRjRGgzX2lScWI3UXFxSE5RWHUwaUJWTERDejA2WDMtR1Nua3JuZTRLTWZZUVAwNXRNSGZvRU9MYmdpVG1GQXNibGFZVTV0QU5CTzZseDVvVE8zZ0dwU3NrRDI0SUxBclI0MW00T0tXQ2ZqTGh1YnZoWkdTeS1QRWxYOERCeUVjWnF1U2hMYXlCeFBkenRWNjd3TGF0b1k2VTBUTVMzbURLWmUwUmd2ZC13d093NzVTb0dYMDF0eGRPVUt2ME0tV0ttNEt1cXRHT2xLbFEzZDJhN2tILU9TQ1lMSXlLcEg3QlA0T2VLUHF3UE44c0ZPdXVkOXVoMGhrLXN2QUREVjlXMk9zR2hVWjkzUDVoTFJ6NVBESmVXREtJN3pCTENUMHFlRTdxMXZ6MTQ2blhWTWp5NHVQS3VFbXBBQTJyYi1ER2cwekR0TnhuUDNBSnh5V2cwd09Idjh1RG54UXpQOEtvU3FacF8wcVp4RmlaYlpwZVA0V1l2OWZfaG5xVEZfOFlHeHBIaW5vRzRESWV3eG1TZVQ4QkdSa0M5UXpXWXBoNmVzd2RhTlpZalhKRDlRb1B0aXcybU85dnIxYVVpMWNlM0hNSUdPeU5XbklJVjhLQ1ZtOERoaGFmR1hKWFZKMEZFcHBwSWZDX0U5T3ZMckZSV0lRYzRYVFJlUWIxb2tDM2tVODFMdEZqTGxfN1ZnZUVXQkZMZlE1N2N3azAyN1ZkVlFGeWZHbVZKNWdDalJteHNHVEh4TFpzRG5GeUpfV2tKMUg5d0dxSUlXeU1vejVhNml3QUh4bG9yLXRLNTRNNGhQZ0ZSeWRyNGZGT2FXUDFyTXVQNXgyQWxoem5qNm1mVmROSTU1SHZoRVpOb1B0MVdUMFltY1JEWTlYbHJ0am9CMUFLajJFc2dicF9vb2RSdjdydm9qS3ZKcUQ1akdjZVdncjZtSGlianowUEpndlUtMHV1Z0V6TWk2LUlfVmlMQnlEN2YxSTF3Q3J5LUk2c1J6NWtxcGEyQmlSTXBXMEI2TUd3M0UydDNRREJCZ0ZFWkJZMDR3?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-08-04T07:00:00.000Z",
+      "tags": [
+        "ตาก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:39:38.111Z"
     }
   ]
 }

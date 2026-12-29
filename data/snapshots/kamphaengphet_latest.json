@@ -1,9 +1,9 @@
 {
   "province": "kamphaengphet",
-  "generated_at": "2026-12-28T15:57:15.068Z",
+  "generated_at": "2026-12-29T01:40:59.422Z",
   "stats": {
-    "checked": 402,
-    "inserted": 402,
+    "checked": 401,
+    "inserted": 401,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "kamphaengphet_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "kamphaengphet_nasa_firms": {
       "ok": true,
@@ -53,84 +53,53 @@
   "datasets_count": 338,
   "datasets_preview": [
     {
-      "id": "kamphaengphet:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "id": "kamphaengphet:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
       "province_slug": "kamphaengphet",
       "source_id": "kamphaengphet_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
       "category": "agriculture",
       "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
       ],
       "formats": [
         "CSV"
       ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:31:50.192Z",
-      "source_modified_at": "2026-12-27T17:23:42.175Z",
-      "content_hash": "6f45c6320fe9055463438e1f2f31603368b81c469187698748a01ec2a74705c7",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV กำแพงเพชร",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
-    },
-    {
-      "id": "kamphaengphet:ckan:88603b09-fa21-48be-8ebe-dd1486dc4d1b",
-      "external_id": "88603b09-fa21-48be-8ebe-dd1486dc4d1b",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:17:45.026Z",
-      "source_modified_at": "2026-12-27T17:23:37.956Z",
-      "content_hash": "9f1f062390acfd813b443053ce31d69df6251374c374394eae408d5b519fc66a",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX กำแพงเพชร",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:31:56.657Z",
+      "source_modified_at": "2026-12-28T17:23:49.832Z",
+      "content_hash": "dceff1d77aed4cb81793db2a38cecb3e6d66ff2e17db6722ec7b718d461ec4f1",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV กำแพงเพชร",
       "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
+        "ckan_name": "dld-dld_sh",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
-      "id": "kamphaengphet:ckan:b8f0f86e-55f3-46fe-91d4-a55cf3635d08",
-      "external_id": "b8f0f86e-55f3-46fe-91d4-a55cf3635d08",
+      "id": "kamphaengphet:ckan:298a03cb-b6f7-45d7-ace0-99b9df23c29f",
+      "external_id": "298a03cb-b6f7-45d7-ace0-99b9df23c29f",
       "province_slug": "kamphaengphet",
       "source_id": "kamphaengphet_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
       "organization": "กรมควบคุมมลพิษ",
       "category": "environment",
       "tags": [
-        "กำจัดถูกต้อง",
         "ขยะ",
         "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
         "รายจังหวัด"
       ],
       "formats": [
@@ -138,116 +107,19 @@
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:03:35.820Z",
-      "source_modified_at": "2026-12-27T17:23:31.534Z",
-      "content_hash": "c0111b95cf4e4e7fc85270433d517fc204cd509eae0a243b44060f37edba5a51",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV กำแพงเพชร",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:03:21.351Z",
+      "source_modified_at": "2026-12-28T17:23:45.615Z",
+      "content_hash": "148cd57f231890f2e81d69733283ea2b33446751d06d6a4ed6b754a6222edcf4",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV กำแพงเพชร",
       "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "ckan_name": "pcd-13_8_waste_commu_recover",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
-    },
-    {
-      "id": "kamphaengphet:ckan:48b53e51-6435-401e-a0bd-8535fb888c92",
-      "external_id": "48b53e51-6435-401e-a0bd-8535fb888c92",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:03:05.335Z",
-      "source_modified_at": "2026-12-27T17:23:13.516Z",
-      "content_hash": "26ef15c5243ef3645ed386752df4f0c56ea00ee6acdfa3a27bf11eb13097001b",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV กำแพงเพชร",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
-    },
-    {
-      "id": "kamphaengphet:ckan:f41f3fcd-536f-4b3c-8641-be0fad5eb14f",
-      "external_id": "f41f3fcd-536f-4b3c-8641-be0fad5eb14f",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_gdcatalog",
-      "title": "โครงการติดตั้งสถานีโทรมาตรอัตโนมัติ",
-      "description": "เพื่อตรวจวัดข้อมูลภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำในพื้นที่ป่าต้นน้ำ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "ตำแหน่งที่ตั้ง",
-        "สถานีโทรมาตรอัตโนมัติ"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dnp-waterandweather2",
-      "source_created_at": "2022-05-22T01:58:32.976Z",
-      "source_modified_at": "2026-12-27T17:22:55.897Z",
-      "content_hash": "ecfc3c8e2a2129615d281b3746f68f8f60368bda5359ebe25ee5b9b07bd402b1",
-      "search_text": "โครงการติดตั้งสถานีโทรมาตรอัตโนมัติ เพื่อตรวจวัดข้อมูลภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำในพื้นที่ป่าต้นน้ำ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment ตำแหน่งที่ตั้ง สถานีโทรมาตรอัตโนมัติ CSV กำแพงเพชร",
-      "raw_metadata": {
-        "ckan_name": "dnp-waterandweather2",
-        "data_type": "ข้อมูลภูมิสารสนเทศเชิงพื้นที่",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
-    },
-    {
-      "id": "kamphaengphet:ckan:b1050f8e-3a90-4989-8398-65edfeee0160",
-      "external_id": "b1050f8e-3a90-4989-8398-65edfeee0160",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_gdcatalog",
-      "title": "ข้อมูลสถานีโทรมาตร",
-      "description": "ข้อมูลรายละเอียดที่ตั้งสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม 33 สถานี",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "ตำแหน่งที่ตั้ง",
-        "สถานีโทรมาตรอัตโนมัติ"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dnp-waterandweather1",
-      "source_created_at": "2022-05-22T01:58:26.217Z",
-      "source_modified_at": "2026-12-27T17:22:51.030Z",
-      "content_hash": "c7aedf8ddfc42b7c55d471c993791e49e245faf7a691c64d1f54e84171ba4785",
-      "search_text": "ข้อมูลสถานีโทรมาตร ข้อมูลรายละเอียดที่ตั้งสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม 33 สถานี กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment ตำแหน่งที่ตั้ง สถานีโทรมาตรอัตโนมัติ CSV กำแพงเพชร",
-      "raw_metadata": {
-        "ckan_name": "dnp-waterandweather1",
-        "data_type": "ข้อมูลภูมิสารสนเทศเชิงพื้นที่",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:2ad4fc97-f274-4605-9f04-b61b02b9544b",
@@ -272,8 +144,8 @@
       "update_frequency": "",
       "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
       "source_created_at": "2022-05-22T01:58:39.809Z",
-      "source_modified_at": "2026-12-27T17:22:46.156Z",
-      "content_hash": "da7ba886f0aba03a7aa5b2c35e3205b8f0de1f777394eb2d514d242030106604",
+      "source_modified_at": "2026-12-28T17:23:25.759Z",
+      "content_hash": "698d0f1f4a55225d5d3c4cb25b5b92cd060d2538198cb84bf4e303431d3174d1",
       "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน CSV กำแพงเพชร",
       "raw_metadata": {
         "ckan_name": "dnp-watershed_villages_2564",
@@ -281,22 +153,85 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
-      "id": "kamphaengphet:ckan:298a03cb-b6f7-45d7-ace0-99b9df23c29f",
-      "external_id": "298a03cb-b6f7-45d7-ace0-99b9df23c29f",
+      "id": "kamphaengphet:ckan:b1050f8e-3a90-4989-8398-65edfeee0160",
+      "external_id": "b1050f8e-3a90-4989-8398-65edfeee0160",
       "province_slug": "kamphaengphet",
       "source_id": "kamphaengphet_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "title": "ข้อมูลสถานีโทรมาตร",
+      "description": "ข้อมูลรายละเอียดที่ตั้งสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม 33 สถานี",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "ตำแหน่งที่ตั้ง",
+        "สถานีโทรมาตรอัตโนมัติ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dnp-waterandweather1",
+      "source_created_at": "2022-05-22T01:58:26.217Z",
+      "source_modified_at": "2026-12-28T17:23:18.974Z",
+      "content_hash": "fd3f605cfcad6dda90fb9156e484d334b37fbfa3070685f61d90d957c10ef647",
+      "search_text": "ข้อมูลสถานีโทรมาตร ข้อมูลรายละเอียดที่ตั้งสถานีโทรมาตรอัตโนมัติลุ่มน้ำยม 33 สถานี กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment ตำแหน่งที่ตั้ง สถานีโทรมาตรอัตโนมัติ CSV กำแพงเพชร",
+      "raw_metadata": {
+        "ckan_name": "dnp-waterandweather1",
+        "data_type": "ข้อมูลภูมิสารสนเทศเชิงพื้นที่",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
+    },
+    {
+      "id": "kamphaengphet:ckan:f41f3fcd-536f-4b3c-8641-be0fad5eb14f",
+      "external_id": "f41f3fcd-536f-4b3c-8641-be0fad5eb14f",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_gdcatalog",
+      "title": "โครงการติดตั้งสถานีโทรมาตรอัตโนมัติ",
+      "description": "เพื่อตรวจวัดข้อมูลภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำในพื้นที่ป่าต้นน้ำ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "ตำแหน่งที่ตั้ง",
+        "สถานีโทรมาตรอัตโนมัติ"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dnp-waterandweather2",
+      "source_created_at": "2022-05-22T01:58:32.976Z",
+      "source_modified_at": "2026-12-28T17:23:15.032Z",
+      "content_hash": "a914939511febf7ac49fc1c38e35195538ddabc54053ff7585191008a3da05c0",
+      "search_text": "โครงการติดตั้งสถานีโทรมาตรอัตโนมัติ เพื่อตรวจวัดข้อมูลภูมิอากาศ ปริมาณน้ำฝน และระดับน้ำในพื้นที่ป่าต้นน้ำ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment ตำแหน่งที่ตั้ง สถานีโทรมาตรอัตโนมัติ CSV กำแพงเพชร",
+      "raw_metadata": {
+        "ckan_name": "dnp-waterandweather2",
+        "data_type": "ข้อมูลภูมิสารสนเทศเชิงพื้นที่",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
+    },
+    {
+      "id": "kamphaengphet:ckan:48b53e51-6435-401e-a0bd-8535fb888c92",
+      "external_id": "48b53e51-6435-401e-a0bd-8535fb888c92",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
       "organization": "กรมควบคุมมลพิษ",
       "category": "environment",
       "tags": [
-        "ขยะ",
         "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
+        "ปริมาณขยะมูลฝอย",
         "รายจังหวัด"
       ],
       "formats": [
@@ -304,54 +239,119 @@
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:03:21.351Z",
-      "source_modified_at": "2026-12-27T17:22:39.362Z",
-      "content_hash": "bf11d6bec4005b64eac49bf7938e5258a457f0fec10ba4243c59934bc0800b50",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV กำแพงเพชร",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:03:05.335Z",
+      "source_modified_at": "2026-12-28T17:23:10.420Z",
+      "content_hash": "1967c584ecca15167dccc397563074cc8cead8323703873390d627fedc244ac4",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV กำแพงเพชร",
       "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
-      "id": "kamphaengphet:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "id": "kamphaengphet:ckan:b8f0f86e-55f3-46fe-91d4-a55cf3635d08",
+      "external_id": "b8f0f86e-55f3-46fe-91d4-a55cf3635d08",
       "province_slug": "kamphaengphet",
       "source_id": "kamphaengphet_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
-      "category": "agriculture",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
       "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
       ],
       "formats": [
         "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:31:56.657Z",
-      "source_modified_at": "2026-12-27T17:22:17.084Z",
-      "content_hash": "76e82c7108837409c8c30ae8c50c4b80e425a118002ae394620928dae82a35df",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV กำแพงเพชร",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:03:35.820Z",
+      "source_modified_at": "2026-12-28T17:22:50.251Z",
+      "content_hash": "1b81612755d2b2f8a5d0fc2e70977209d9d77ab749bf2c2278a2abe122f51300",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV กำแพงเพชร",
       "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
+    },
+    {
+      "id": "kamphaengphet:ckan:88603b09-fa21-48be-8ebe-dd1486dc4d1b",
+      "external_id": "88603b09-fa21-48be-8ebe-dd1486dc4d1b",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:17:45.026Z",
+      "source_modified_at": "2026-12-28T17:22:28.059Z",
+      "content_hash": "49ac2cc470c564dacdf1342fb563c4869379b56f5c58f491e0ae98328afc34d3",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX กำแพงเพชร",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
+    },
+    {
+      "id": "kamphaengphet:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://kamphaengphet.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:31:50.192Z",
+      "source_modified_at": "2026-12-28T17:22:20.466Z",
+      "content_hash": "2e72c927884d64953c5b284742c6559ae8f79fe7f86808388a2a41eefb1f78ab",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV กำแพงเพชร",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:c9a0fa56-ceb5-46b9-b6f5-ade273fa9db4",
@@ -382,8 +382,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:16ad6b27-f894-4d42-a61f-ddc6fd8e3b95",
@@ -416,8 +416,8 @@
           "ขจัดความยากจน"
         ]
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:c9885377-9495-4531-b866-40d8a0738247",
@@ -447,8 +447,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -483,8 +483,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:43a1c7e9-e75a-4c4c-bda8-6ce2eb971a35",
@@ -532,8 +532,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:bd43ef9f-df7e-4e9e-866a-f53711f76eb7",
@@ -566,8 +566,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:bae93e98-d9a2-4aa8-a194-eb294b77e3d5",
@@ -601,8 +601,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:679ee999-4920-4a66-b2c6-5955c32f42d7",
@@ -636,8 +636,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:09699232-572d-4d67-991a-3f0c7343b085",
@@ -676,8 +676,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:48697467-db60-4c26-b290-fce2f4cd4d99",
@@ -711,8 +711,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:9ba5d00d-969d-42ab-961f-0c6c6a1b3c8b",
@@ -746,8 +746,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:8bacc24b-f67a-4e64-b86b-896d8a4f1b76",
@@ -786,8 +786,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:fc72e53c-ba7f-4835-ac33-1038d2f3cbfa",
@@ -820,8 +820,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:fc9204d5-71b5-47a5-98ba-4bf8cce50aa9",
@@ -852,8 +852,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:07519895-00ec-4ff4-9789-331695d49383",
@@ -884,8 +884,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     },
     {
       "id": "kamphaengphet:ckan:299b04ca-ac1d-416e-8405-3a55d2109190",
@@ -916,8 +916,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:56:35.078Z",
-      "updated_at": "2026-12-28T15:56:35.078Z"
+      "fetched_at": "2026-12-29T01:40:21.872Z",
+      "updated_at": "2026-12-29T01:40:21.872Z"
     }
   ],
   "env_readings": [
@@ -931,13 +931,13 @@
       "district": "ต.ในเมือง อ.เมือง",
       "latitude": 16.475374,
       "longitude": 99.525425,
-      "primary_value": 31,
+      "primary_value": 39.2,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 31,
-        "pm10": 52,
-        "aqi": 74,
+        "pm25": 39.2,
+        "pm10": 66,
+        "aqi": 105,
         "o3": null,
         "co": null,
         "no2": null,
@@ -945,8 +945,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ในเมือง อ.เมือง, กำแพงเพชร"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:air_quality:open_meteo:kamphaengphet_center",
@@ -958,19 +958,19 @@
       "district": "อ.เมืองกำแพงเพชร",
       "latitude": 16.5,
       "longitude": 99.5,
-      "primary_value": 28.2,
+      "primary_value": 36.2,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 28.2,
-        "pm10": 28.4,
-        "us_aqi": 71,
-        "ozone": 94,
-        "no2": 13.7,
+        "pm25": 36.2,
+        "pm10": 36.3,
+        "us_aqi": 78,
+        "ozone": 68,
+        "no2": 13.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:618",
@@ -996,8 +996,8 @@
         "tambon": "ปางมะค่า",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:2855",
@@ -1023,8 +1023,8 @@
         "tambon": "วังไทร",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:619",
@@ -1051,7 +1051,7 @@
         "agency": "สสน."
       },
       "observed_at": "2026-12-28T10:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:1422301",
@@ -1063,22 +1063,49 @@
       "district": "อ.คลองขลุง",
       "latitude": 16.21715,
       "longitude": 99.720608,
-      "primary_value": 52.72,
+      "primary_value": 52.82,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 52.72,
+        "waterlevel_msl": 52.82,
         "waterlevel_m": null,
-        "storage_percent": 28.48,
+        "storage_percent": 29.91,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 5.18,
+        "diff_wl_bank": 5.08,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "คลองขลุง",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:water_level:thaiwater:616",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "PIN004",
+      "station_name": "ขาณุวรลักษบุรี",
+      "district": "อ.ขาณุวรลักษบุรี",
+      "latitude": 16.06475,
+      "longitude": 99.8603,
+      "primary_value": 40.68,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 40.68,
+        "waterlevel_m": null,
+        "storage_percent": 26.68,
+        "situation_level": 2,
+        "river": "แม่น้ำปิง",
+        "diff_wl_bank": 4.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ป่าพุทรา",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:610",
@@ -1090,22 +1117,22 @@
       "district": "อ.เมืองกำแพงเพชร",
       "latitude": 16.6282,
       "longitude": 99.43257,
-      "primary_value": 81.31,
+      "primary_value": 80.83,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 81.31,
+        "waterlevel_msl": 80.83,
         "waterlevel_m": null,
-        "storage_percent": 25.95,
+        "storage_percent": 15.19,
         "situation_level": 2,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 3.33,
+        "diff_wl_bank": 3.81,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ลานดอกไม้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:1574311",
@@ -1131,35 +1158,8 @@
         "tambon": "ท่าขุนราม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:water_level:thaiwater:2847",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "P.16",
-      "station_name": "บ้านแสนตอ",
-      "district": "อ.ขาณุวรลักษบุรี",
-      "latitude": 16.06467,
-      "longitude": 99.86019,
-      "primary_value": 41.03,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 41.03,
-        "waterlevel_m": null,
-        "storage_percent": 49.39,
-        "situation_level": 3,
-        "river": "แม่น้ำปิง",
-        "diff_wl_bank": 5.42,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "แสนตอ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:2900",
@@ -1171,22 +1171,22 @@
       "district": "อ.เมืองกำแพงเพชร",
       "latitude": 16.47772,
       "longitude": 99.51792,
-      "primary_value": 73.33,
+      "primary_value": 73.45,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 73.33,
+        "waterlevel_msl": 73.45,
         "waterlevel_m": null,
-        "storage_percent": 48.41,
+        "storage_percent": 50.07,
         "situation_level": 3,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 3.74,
+        "diff_wl_bank": 3.62,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ในเมือง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:611",
@@ -1198,22 +1198,49 @@
       "district": "อ.เมืองกำแพงเพชร",
       "latitude": 16.49714,
       "longitude": 99.51958,
-      "primary_value": 75.03,
+      "primary_value": 75.02,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 75.03,
+        "waterlevel_msl": 75.02,
         "waterlevel_m": null,
-        "storage_percent": 48.01,
+        "storage_percent": 47.78,
         "situation_level": 3,
         "river": "คลองหนองเต่า",
-        "diff_wl_bank": 2.68,
+        "diff_wl_bank": 2.7,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หนองปลิง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:water_level:thaiwater:2847",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "P.16",
+      "station_name": "บ้านแสนตอ",
+      "district": "อ.ขาณุวรลักษบุรี",
+      "latitude": 16.06467,
+      "longitude": 99.86019,
+      "primary_value": 40.79,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 40.79,
+        "waterlevel_m": null,
+        "storage_percent": 47.15,
+        "situation_level": 3,
+        "river": "แม่น้ำปิง",
+        "diff_wl_bank": 5.66,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แสนตอ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:2860",
@@ -1225,22 +1252,22 @@
       "district": "อ.คลองขลุง",
       "latitude": 16.21414,
       "longitude": 99.72233,
-      "primary_value": 52.73,
+      "primary_value": 52.72,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 52.73,
+        "waterlevel_msl": 52.72,
         "waterlevel_m": null,
-        "storage_percent": 41.98,
+        "storage_percent": 41.86,
         "situation_level": 3,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 4.92,
+        "diff_wl_bank": 4.93,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "คลองขลุง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:609",
@@ -1252,22 +1279,22 @@
       "district": "อ.เมืองกำแพงเพชร",
       "latitude": 16.47816,
       "longitude": 99.51866,
-      "primary_value": 73.16,
+      "primary_value": 73.14,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 73.16,
+        "waterlevel_msl": 73.14,
         "waterlevel_m": null,
-        "storage_percent": 36.69,
+        "storage_percent": 36.43,
         "situation_level": 3,
         "river": "แม่น้ำปิง",
-        "diff_wl_bank": 5.01,
+        "diff_wl_bank": 5.03,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นครชุม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:1161358",
@@ -1293,116 +1320,8 @@
         "tambon": "โป่งน้ำร้อน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:water_level:thaiwater:616",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PIN004",
-      "station_name": "ขาณุวรลักษบุรี",
-      "district": "อ.ขาณุวรลักษบุรี",
-      "latitude": 16.06475,
-      "longitude": 99.8603,
-      "primary_value": 40.91,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 40.91,
-        "waterlevel_m": null,
-        "storage_percent": 30.25,
-        "situation_level": 3,
-        "river": "แม่น้ำปิง",
-        "diff_wl_bank": 4.42,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ป่าพุทรา",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:water_level:thaiwater:1316521",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TP.97",
-      "station_name": "อุทยานแห่งชาติคลองวังเจ้า",
-      "district": "อ.โกสัมพีนคร",
-      "latitude": 16.505556,
-      "longitude": 99.169833,
-      "primary_value": 204.51,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 204.51,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 204.51,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "โกสัมพี",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:water_level:thaiwater:1316523",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TP.99",
-      "station_name": "วัดเขาแก้วสวรรค์",
-      "district": "อ.เมืองกำแพงเพชร",
-      "latitude": 16.406278,
-      "longitude": 99.349611,
-      "primary_value": 103.01,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 103.01,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 103.01,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "นาบ่อคำ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:water_level:thaiwater:1316518",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TP.26A",
-      "station_name": "บ้านหัวฝาย( P.26A เดิม)",
-      "district": "อ.เมืองกำแพงเพชร",
-      "latitude": 16.447694,
-      "longitude": 99.427861,
-      "primary_value": 83.53,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 83.53,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 83.53,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ท่าขุนราม",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:1316502",
@@ -1428,35 +1347,8 @@
         "tambon": "ท่าไม้",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:water_level:thaiwater:1316516",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TP.106",
-      "station_name": "บ้านคลองน้ำไหลใต้",
-      "district": "อ.คลองลาน",
-      "latitude": 16.121722,
-      "longitude": 99.372972,
-      "primary_value": 113.98,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 113.98,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 113.98,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "คลองลานพัฒนา",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:1316512",
@@ -1468,22 +1360,103 @@
       "district": "อ.คลองขลุง",
       "latitude": 16.229583,
       "longitude": 99.696722,
-      "primary_value": 53.19,
+      "primary_value": 53.18,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 53.19,
+        "waterlevel_msl": 53.18,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 53.19,
+        "diff_wl_bank": 53.18,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ท่าพุทรา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:water_level:thaiwater:1316514",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TP.104",
+      "station_name": "ศูนย์พัฒนาสังคมหน่วยที่ 4",
+      "district": "อ.คลองลาน",
+      "latitude": 16.120139,
+      "longitude": 99.32775,
+      "primary_value": 130.96,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 130.96,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 130.96,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "คลองลานพัฒนา",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:water_level:thaiwater:1316518",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TP.26A",
+      "station_name": "บ้านหัวฝาย( P.26A เดิม)",
+      "district": "อ.เมืองกำแพงเพชร",
+      "latitude": 16.447694,
+      "longitude": 99.427861,
+      "primary_value": 83.53,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 83.53,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 83.53,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่าขุนราม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:water_level:thaiwater:1316516",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TP.106",
+      "station_name": "บ้านคลองน้ำไหลใต้",
+      "district": "อ.คลองลาน",
+      "latitude": 16.121722,
+      "longitude": 99.372972,
+      "primary_value": 113.99,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 113.99,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 113.99,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "คลองลานพัฒนา",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:water_level:thaiwater:1316510",
@@ -1509,8 +1482,57 @@
         "tambon": "โป่งน้ำร้อน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T23:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:water_level:thaiwater:1316515",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TP.105",
+      "station_name": "สำนักสงฆ์มอหินเพลิง",
+      "district": "อ.คลองขลุง",
+      "latitude": 16.151548,
+      "longitude": 99.527517,
+      "primary_value": 79.31,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 79.31,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 79.31,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "วังไทร",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "kamphaengphet:rainfall:thaiwater:617",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "SLBC",
+      "station_name": "อบต.สลกบาตร",
+      "district": "อ.ขาณุวรลักษบุรี",
+      "latitude": 15.97907,
+      "longitude": 99.82462,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "สลกบาตร",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1667",
@@ -1527,12 +1549,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "นาบ่อคำ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1668",
@@ -1549,12 +1571,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "นาบ่อคำ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1669",
@@ -1571,12 +1593,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทรงธรรม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1671",
@@ -1593,12 +1615,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "คลองแม่ลาย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1672",
@@ -1615,12 +1637,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ท่าขุนราม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1673",
@@ -1637,12 +1659,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "คลองน้ำไหล",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1674",
@@ -1659,12 +1681,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "โป่งน้ำร้อน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1675",
@@ -1681,12 +1703,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "คลองลานพัฒนา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1677",
@@ -1703,12 +1725,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "สักงาม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1679",
@@ -1725,12 +1747,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยยั้ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1680",
@@ -1747,12 +1769,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ปางตาไว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1681",
@@ -1769,12 +1791,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ปางตาไว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1682",
@@ -1791,12 +1813,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "โกสัมพี",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:rainfall:thaiwater:1683",
@@ -1813,60 +1835,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "โกสัมพี",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:rainfall:thaiwater:3668",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "48380",
-      "station_name": "กำแพงเพชร",
-      "district": "อ.เมืองกำแพงเพชร",
-      "latitude": 16.48681,
-      "longitude": 99.52697,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": null,
-        "tambon": "ในเมือง",
-        "agency": "อต."
-      },
-      "observed_at": "2026-12-28T12:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "kamphaengphet:weather:tmd:48380",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48380",
-      "station_name": "สถานีอุตุนิยมวิทยา กำแพงเพชร",
-      "district": "สถานีกำแพงเพชร",
-      "latitude": 16.48681,
-      "longitude": 99.52697,
-      "primary_value": 17.4,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 17.4,
-        "max_temp_c": 29,
-        "min_temp_c": 16.6,
-        "relative_humidity_pct": 93,
-        "pressure_hpa": 1019.3,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "kamphaengphet:hotspot:firms_viirs:kamphaengphet",
@@ -1978,7 +1952,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -1996,7 +1970,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_be8d03616f41debb5400be76",
@@ -2012,87 +1986,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
-    },
-    {
-      "id": "kamphaengphet_news_5a8d594da37055037ba3be0a",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_news_rss",
-      "title": "จังหวัดกำแพงเพชรจัดโครงการคลินิกเกษตรเคลื่อนที่ในพระราชานุเคราะห์ สมเด็จพระบรมโอรสาธิราชฯ สยามมกุฎราชกุมาร ครั้งที่ 1 ประจำปี 2570 - topnews.co.th",
-      "summary": "จังหวัดกำแพงเพชรจัดโครงการคลินิกเกษตรเคลื่อนที่ในพระราชานุเคราะห์ สมเด็จพระบรมโอรสาธิราชฯ สยามมกุฎราชกุมาร ครั้งที่ 1 ประจำปี 2570 topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOTzhNang1YnlWQnNqclNIaVNsVW1EcmdEYmMzVzlRQjBlbUNBRERVTF9FLVh1YTF1eXhjeVJoZXpjSDZXbjZvVTBQTkdfZ2M?oc=5",
-      "agency": "topnews.co.th",
-      "published_at": "2026-12-23T11:32:58.000Z",
-      "tags": [
-        "กำแพงเพชร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
-    },
-    {
-      "id": "kamphaengphet_news_745df9bb0d90a40e3f0bda49",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_news_rss",
-      "title": "ผู้ว่าราชการจังหวัดกำแพงเพชร ร่วมพิธีเปิดงาน “OTOP City 2026” พร้อมเยี่ยมให้กำลังใจผู้ประกอบการ OTOP เมืองชากังราว 21 บูธ - กรมประชาสัมพันธ์",
-      "summary": "ผู้ว่าราชการจังหวัดกำแพงเพชร ร่วมพิธีเปิดงาน “OTOP City 2026” พร้อมเยี่ยมให้กำลังใจผู้ประกอบการ OTOP เมืองชากังราว 21 บูธ กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SRFplV1I5dGRBdkJ5WTBzd3FfeUxNWkJRVkw0azBma1AyZWhCRE56XzVEczAzRlYyWGdmaXFpNXM0NjVmRi1ReFdnUHFyVGlfTE1ENm16cUpQOWRfM1hWdmFYZVBnQjdrbjFRMG80T3BQa2t3emc?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-21T14:04:31.000Z",
-      "tags": [
-        "กำแพงเพชร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
-    },
-    {
-      "id": "kamphaengphet_news_0724bb8ae3a16b1619ee7d5a",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_news_rss",
-      "title": "\"รมช.เจเศรษฐ์\" สายตรง “รมช.ภัทรพงศ์” เร่งแก้ น้ำท่วมสะพานขาด จ.กำแพงเพชร พร้อมกางเกณฑ์ \"ประกันภัยพิบัติ\" รูปแบบใหม่ - พรรคภูมิใจไทย : พูดแล้วทำ - ภูมิใจ ไทย",
-      "summary": "\"รมช.เจเศรษฐ์\" สายตรง “รมช.ภัทรพงศ์” เร่งแก้ น้ำท่วมสะพานขาด จ.กำแพงเพชร พร้อมกางเกณฑ์ \"ประกันภัยพิบัติ\" รูปแบบใหม่ - พรรคภูมิใจไทย : พูดแล้วทำ ภูมิใจ ไทย",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JdFliNE5WQ2FnSkk4akhTN0pEdjAyM0JpM1AxTlRYSk1UdnNzekFIdlFDbW41a2duT29tWF96ZHE5UGNIb3dsb2JISQ?oc=5",
-      "agency": "ภูมิใจ ไทย",
-      "published_at": "2026-09-24T07:00:00.000Z",
-      "tags": [
-        "กำแพงเพชร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
-    },
-    {
-      "id": "kamphaengphet_news_d4114d848a2e8db2ee37d645",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_news_rss",
-      "title": "ผู้ว่าฯกำแพงเพชร นำส่วนราชการออกหน่วยบริการเชิงรุก ตามโครงการ \"หน่วยบำบัดทุกข์ บำรุงสุข สร้างรอยยิ้มให้ประชาชน\" ประจำปีงบประมาณ พ.ศ. 2570 - สำนักข่าวบางกอกทูเดย์",
-      "summary": "ผู้ว่าฯกำแพงเพชร นำส่วนราชการออกหน่วยบริการเชิงรุก ตามโครงการ \"หน่วยบำบัดทุกข์ บำรุงสุข สร้างรอยยิ้มให้ประชาชน\" ประจำปีงบประมาณ พ.ศ. 2570 สำนักข่าวบางกอกทูเดย์",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVEVVSWZjcVlDbkRjN2JsUnhGQWhVejB0OW5aa2hsTlZQTWFOMXVRS1lWeUpOOWV0VzlEcU5nN3g0SjRYVDctd0Z4eXhkRUV6bjV6UTJULXBxa2ZmajVWNko0a3lnT1FqYUdpMEwxMkJUbWxqNDhPVDFiZE1vT3NaNW1xWnhZczNzOThwbzNpWmZXSVd0SWg3MWdWamtMbkh2MkRxZkNRYlcwZm1INnA3X1M2V21pSm5GNlJPSGMwVm5mbjBCU1dnRFotbWdyT3dSTG1tekw5LXFJV2lOREs0ajBuQmlwakVsTWZjYXpROGoweHptTXYyZnpUNlNEVHZIeGt4LTdWdFNYbzIzOE15WDU0NW13TjNtRXJLcG9XZG01bnpGSzVZMXc1dGhISnluYTE5VmdUeU9iMnJTMUc3NA?oc=5",
-      "agency": "สำนักข่าวบางกอกทูเดย์",
-      "published_at": "2026-12-23T15:52:12.000Z",
-      "tags": [
-        "กำแพงเพชร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
-    },
-    {
-      "id": "kamphaengphet_news_0e6f1259b7786b45c8a47431",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_news_rss",
-      "title": "กกต.กำแพงเพชร ร่วมพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระบรมราชชนนีพันปีหลวง ในส่วนภูมิภาคจังหวัดกำแพงเพชร - ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดกำแพงเพชร - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "กกต.กำแพงเพชร ร่วมพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระบรมราชชนนีพันปีหลวง ในส่วนภูมิภาคจังหวัดกำแพงเพชร - ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดกำแพงเพชร สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiel9rT0pwTThLSEJpVG1RdkZUVGVqNHNrRm81OTFRNmV6MktnZWRrQTdiODZHWlE0aVhnVEJObGFrR21nNE1obEttUkUzYmYwSnRwX290TFBwcloyNE1LSGc1MzF3a0trZFVwTEhWYWdnelJ3WnAwVl9hN0Q?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "tags": [
-        "กำแพงเพชร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_9ca163d4a4bc02a0c4da768b",
@@ -2108,7 +2002,103 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
+    },
+    {
+      "id": "kamphaengphet_news_745df9bb0d90a40e3f0bda49",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_news_rss",
+      "title": "ผู้ว่าราชการจังหวัดกำแพงเพชร ร่วมพิธีเปิดงาน “OTOP City 2026” พร้อมเยี่ยมให้กำลังใจผู้ประกอบการ OTOP เมืองชากังราว 21 บูธ - กรมประชาสัมพันธ์",
+      "summary": "ผู้ว่าราชการจังหวัดกำแพงเพชร ร่วมพิธีเปิดงาน “OTOP City 2026” พร้อมเยี่ยมให้กำลังใจผู้ประกอบการ OTOP เมืองชากังราว 21 บูธ กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SRFplV1I5dGRBdkJ5WTBzd3FfeUxNWkJRVkw0azBma1AyZWhCRE56XzVEczAzRlYyWGdmaXFpNXM0NjVmRi1ReFdnUHFyVGlfTE1ENm16cUpQOWRfM1hWdmFYZVBnQjdrbjFRMG80T3BQa2t3emc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-21T14:04:31.000Z",
+      "tags": [
+        "กำแพงเพชร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:58.858Z"
+    },
+    {
+      "id": "kamphaengphet_news_0724bb8ae3a16b1619ee7d5a",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_news_rss",
+      "title": "\"รมช.เจเศรษฐ์\" สายตรง “รมช.ภัทรพงศ์” เร่งแก้ น้ำท่วมสะพานขาด จ.กำแพงเพชร พร้อมกางเกณฑ์ \"ประกันภัยพิบัติ\" รูปแบบใหม่ - พรรคภูมิใจไทย : พูดแล้วทำ - ภูมิใจ ไทย",
+      "summary": "\"รมช.เจเศรษฐ์\" สายตรง “รมช.ภัทรพงศ์” เร่งแก้ น้ำท่วมสะพานขาด จ.กำแพงเพชร พร้อมกางเกณฑ์ \"ประกันภัยพิบัติ\" รูปแบบใหม่ - พรรคภูมิใจไทย : พูดแล้วทำ ภูมิใจ ไทย",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JdFliNE5WQ2FnSkk4akhTN0pEdjAyM0JpM1AxTlRYSk1UdnNzekFIdlFDbW41a2duT29tWF96ZHE5UGNIb3dsb2JISQ?oc=5",
+      "agency": "ภูมิใจ ไทย",
+      "published_at": "2026-09-24T07:00:00.000Z",
+      "tags": [
+        "กำแพงเพชร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:58.858Z"
+    },
+    {
+      "id": "kamphaengphet_news_8b8331085b7d7e9f7049d512",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_news_rss",
+      "title": "ตรวจราชการสำนักงานอัยการจังหวัดกำแพงเพชร ติดตามผลปฏิบัติงาน ข้อเสนอแนะในพื้นที่ - Thairath.co.th",
+      "summary": "ตรวจราชการสำนักงานอัยการจังหวัดกำแพงเพชร ติดตามผลปฏิบัติงาน ข้อเสนอแนะในพื้นที่ Thairath.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mUlpHQXF3cl9qaUt2ekJocGpnSVBrZ3ZlNEtydjZYUWVsaVhjZkZIYXVHaklSMm9IMG5UYmJaMkVtVXdBemFnd3FnWEtRcFBiQ0FmYURrOU02VTQ1R3VQVm9tNA?oc=5",
+      "agency": "Thairath.co.th",
+      "published_at": "2026-08-28T07:00:00.000Z",
+      "tags": [
+        "กำแพงเพชร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:58.858Z"
+    },
+    {
+      "id": "kamphaengphet_news_7508313822155e570c154d2b",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_news_rss",
+      "title": "🌊 ทบ.เร่งช่วยเหลือประชาชน หลังน้ำลด ในพื้นที่ จ.กำแพงเพชร ทบ.โดย ร.14 พัน.2 ลงพื้นที่วางกระสอบทรายป้องกันน้ำท่วม พร้อมฟื้นฟูทำความสะอาดบ้านเรือนประชาชนที่ได้รับผลกระทบ 40 ครัวเรือน ในพื้นที่ อ.เมือง จ.กำแพงเพชร ขณะที่สถานการณ์น้ำมีแนวโน้มคลี่คลาย ระดับน้ำลดลงอย่างต่อเนื่อง กองทัพบกพร้อมเคียงข้างประชาชน และติดตามสถานการณ์อย่างใกล้ชิดตลอด 24 ชั่วโมง 🤝🇹🇭 #กองทัพบก #ช่วยเหลือประชาชน #น้ำท่วม #กำแพงเพชร #ทหารเคียงข้างประชาชน #ศูนย์ประชาสัมพันธ์กองทัพบก #ประเทศไทย - Facebook",
+      "summary": "🌊 ทบ.เร่งช่วยเหลือประชาชน หลังน้ำลด ในพื้นที่ จ.กำแพงเพชร ทบ.โดย ร.14 พัน.2 ลงพื้นที่วางกระสอบทรายป้องกันน้ำท่วม พร้อมฟื้นฟูทำความสะอาดบ้านเรือนประชาชนที่ได้รับผลกระทบ 40 ครัวเรือน ในพื้นที่ อ.เมือง จ.กำแพงเพชร ขณะที่สถานการณ์น้ำมีแนวโน้มคลี่คลาย ระดับน้ำลดลงอย่างต่อเนื่อง กองทัพบกพร้อมเคียงข้างประชาชน และติดตามสถานการณ์อย่างใกล้ชิดตลอด 24 ชั่วโมง 🤝🇹🇭 #กองทัพบก #ช่วยเหลือประชาชน #น้ำท่วม #กำแพงเพชร #ทหารเคียงข้างประชาชน #ศูนย์ประชาสัมพันธ์กองทัพบก #ประเทศไทย Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiygdBVV95cUxQVzZpSTVlYWlhUW9ReWlYYUlsak54ZFVXcUNTR01jX3FFSjlkT3pEMEJ0Y2RVSHBleWFzWVB1WmxQcXhReXpOUE5NUWRtX0VjWHVwcXFHQTBmSEc3Nlc4UlpNU3c2aFhlT25LOW15TTE2LXdEQzZwTGhBc3VxOFN0VlE2bUVwU3YxNXNWN2xlS1dYd2I2ek5WTWpQNnA2cElneENBX0J0RUtqTzNXNm5iLUVIZ01xUFJ3QTJaVzljeGkxdDNLWlJFT1cxbnhGVGkxbjV4a3MtNXlpUlM1Ui1IY0MzZEJRM3ZOLVNwWkt4ZzR3UFlCLWU5aXNRUmZZT0p0ekVzYXBGd2RCMXRTcV84TlozX24tcmVET214dXBPNTMtMW5iLVNGUHdNNHV6RmFhZml1S1kyZ2dDREU0Q1pXV2ZUeDdYUk5FMTFORXljVXB4NGl6X2RHcmkyazBzUmtQWC1hd1drUi1oTVZQejJHZFNpb0x0d1g3ZWpJQVFCWVRKcGpsYmpDRURNMWhzM0NtVks2RzFad2U4QzdOeW56UnN3MHowMDFMTmdxVldiUnNOU1l1bUZhVE1aSWNnd3ZRM3Fvb3F6anBnV196OTVmVkxKencySFVNVVc3Z2U2YVJPYk0wYVdRY092MnZvVFhKcWFoYXRDaEZ5X2lHZmdnaklFalE4bGNpQWJOS29ua1hKTmQ3Uld4bkNzLUFwWnV4OU10RzlMaXlNRVpSUFctNTFpZW1EakFqQ05WcTdUMXNvMkpvY1FxWVFPRDhkSmtNN3BXcGQ3UmxLMVBMZTJERDJqN1c5M2duT2lESkRHTC1ZN1c4WXZ3bS1WT1F6ZGhqQ0RTT3NwUnlESHNNejh3NTRDa2g4Q3JJbnpKX3NXbU9KVWZTczUxY3N6SEYtbnlieWRTQ1dvWl9FSUN1NzB1N2RjQUlNZW5KaXJCRkVuaklBTzdBS3RVTmtzeUdRM3lsWUl0VVFfNVg1dVB3OUllQ1NiUnRwRTY0dzY3aDQ4X2xPcnVIdDVYNnc3WEV4U3J0YUtvUkR3anFCOHpKaktiQ0NHeVZGbU1xMFZ1M0FaTGl0Vi05R1RFTzEzQnJ1Q1o5dmkxRDhwNDRkMnNSQ2FKV2NicmFBUE1taEpQTmlfWlV1MGJRY1BUNk5naTdXdzc3dDJpOF9oSVhUMUxISG9RLXpjNlU1MmZ6OUZMN3I0YTFaYWMxZldSNjRzdTQ5amNDLTIxTWExSWpHb1Q3WWlXQUhtYU9MQXE4MmhUVHNJYmNSZ21Nd1JTYWZB?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-10-05T07:00:00.000Z",
+      "tags": [
+        "กำแพงเพชร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:58.858Z"
+    },
+    {
+      "id": "kamphaengphet_news_0e6f1259b7786b45c8a47431",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_news_rss",
+      "title": "กกต.กำแพงเพชร ร่วมพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระบรมราชชนนีพันปีหลวง ในส่วนภูมิภาคจังหวัดกำแพงเพชร - ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดกำแพงเพชร - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กกต.กำแพงเพชร ร่วมพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระบรมราชชนนีพันปีหลวง ในส่วนภูมิภาคจังหวัดกำแพงเพชร - ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดกำแพงเพชร สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiel9rT0pwTThLSEJpVG1RdkZUVGVqNHNrRm81OTFRNmV6MktnZWRrQTdiODZHWlE0aVhnVEJObGFrR21nNE1obEttUkUzYmYwSnRwX290TFBwcloyNE1LSGc1MzF3a0trZFVwTEhWYWdnelJ3WnAwVl9hN0Q?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "tags": [
+        "กำแพงเพชร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:58.858Z"
+    },
+    {
+      "id": "kamphaengphet_news_5a8d594da37055037ba3be0a",
+      "province_slug": "kamphaengphet",
+      "source_id": "kamphaengphet_news_rss",
+      "title": "จังหวัดกำแพงเพชรจัดโครงการคลินิกเกษตรเคลื่อนที่ในพระราชานุเคราะห์ สมเด็จพระบรมโอรสาธิราชฯ สยามมกุฎราชกุมาร ครั้งที่ 1 ประจำปี 2570 - topnews.co.th",
+      "summary": "จังหวัดกำแพงเพชรจัดโครงการคลินิกเกษตรเคลื่อนที่ในพระราชานุเคราะห์ สมเด็จพระบรมโอรสาธิราชฯ สยามมกุฎราชกุมาร ครั้งที่ 1 ประจำปี 2570 topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOTzhNang1YnlWQnNqclNIaVNsVW1EcmdEYmMzVzlRQjBlbUNBRERVTF9FLVh1YTF1eXhjeVJoZXpjSDZXbjZvVTBQTkdfZ2M?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-23T11:32:58.000Z",
+      "tags": [
+        "กำแพงเพชร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_6fd5e2782bf73da0740beda5",
@@ -2124,7 +2114,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_79fdd66fe7856230c9758870",
@@ -2140,7 +2130,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_f512acef1a1e4bad5399296b",
@@ -2156,7 +2146,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_8681807ca9d0157a223abdc0",
@@ -2172,23 +2162,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
-    },
-    {
-      "id": "kamphaengphet_news_7bebf5d29f83b582471dee84",
-      "province_slug": "kamphaengphet",
-      "source_id": "kamphaengphet_news_rss",
-      "title": "ผู้ว่าฯ กำแพงเพชร ร่วมเปิดงาน “โอทอป ซิตี้ สวัสดีค่ะ 2026” เมืองทองธานี - www.topnews.co.th",
-      "summary": "ผู้ว่าฯ กำแพงเพชร ร่วมเปิดงาน “โอทอป ซิตี้ สวัสดีค่ะ 2026” เมืองทองธานี www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TcVp4eHFtU0dYT0xoZWFGNlN0a1MzNTVadmxyVmtEWGhTRnRiRi1BS2stanFuWWlUdWdHRUROaWxTMWxVaGdJalpJRWc4Tmc?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-22T14:19:39.000Z",
-      "tags": [
-        "กำแพงเพชร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_88bbb043def99ea7096c11e6",
@@ -2204,7 +2178,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_ccd5db8aa49f406ebd2ff8b5",
@@ -2220,7 +2194,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_a11a38cb95258f965fdbbb75",
@@ -2236,7 +2210,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_c8084bca05a707212e3e4db1",
@@ -2252,7 +2226,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_3f1dc78d5dc857502464a5ce",
@@ -2268,7 +2242,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_acd5a4c6b819c746071cd710",
@@ -2284,7 +2258,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     },
     {
       "id": "kamphaengphet_news_106d9889f1c83126575adb0a",
@@ -2300,7 +2274,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:57:14.613Z"
+      "fetched_at": "2026-12-29T01:40:58.858Z"
     }
   ]
 }

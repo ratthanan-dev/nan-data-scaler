@@ -1,9 +1,9 @@
 {
   "province": "phrae",
-  "generated_at": "2026-12-28T15:52:49.898Z",
+  "generated_at": "2026-12-29T01:36:38.469Z",
   "stats": {
-    "checked": 366,
-    "inserted": 366,
+    "checked": 365,
+    "inserted": 365,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "phrae_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "phrae_nasa_firms": {
       "ok": true,
@@ -53,486 +53,71 @@
   "datasets_count": 304,
   "datasets_preview": [
     {
-      "id": "phrae:ckan:733c5675-20e6-4f44-b2c9-c5ce4ac03d99",
-      "external_id": "733c5675-20e6-4f44-b2c9-c5ce4ac03d99",
+      "id": "phrae:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
       "province_slug": "phrae",
       "source_id": "phrae_gdcatalog",
-      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "การมีส่วนร่วม",
-        "ชุมชนต้นน้ำ",
-        "ป่าอนุรักษ์",
-        "สสอ.",
-        "หมู่บ้าน"
-      ],
-      "formats": [
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
-      "source_created_at": "2022-05-22T01:44:00.041Z",
-      "source_modified_at": "2026-12-27T17:15:59.570Z",
-      "content_hash": "471ffe2c2bddc80ff198b43a096e4834abad06f29ef428000d718455b718867c",
-      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-watershed_villages_2564",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
       "category": "agriculture",
       "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:39:55.247Z",
-      "source_modified_at": "2026-12-27T17:15:46.215Z",
-      "content_hash": "7d0bee55fdc513e98be3a221fa4db02f1b0d78b238bf50af479aaff2c1459da0",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV แพร่",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:70b3af1c-b877-4f38-a9fa-4697d16d62cf",
-      "external_id": "70b3af1c-b877-4f38-a9fa-4697d16d62cf",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
-      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "farmerone",
-        "ครัวเรือนเกษตรกร",
-        "เกษตรกร"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/oae-farmer-family",
-      "source_created_at": "2026-02-19T08:22:16.405Z",
-      "source_modified_at": "2026-12-27T17:15:36.141Z",
-      "content_hash": "4a90981834b4c2664fb99a5da0b51b61f798c1d6c1cc9a5c7aa5418a0a1602b2",
-      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "oae-farmer-family",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:c5d42577-4b54-4548-bbd3-c849b778b6ad",
-      "external_id": "c5d42577-4b54-4548-bbd3-c849b778b6ad",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
       ],
       "formats": [
         "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:15:52.976Z",
-      "source_modified_at": "2026-12-27T17:15:14.948Z",
-      "content_hash": "b613dc67847fe1c75a55aed9f1a9851def2cf1ec1e56c41d1a4bf974b8691c5f",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV แพร่",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:40:01.086Z",
+      "source_modified_at": "2026-12-28T17:16:26.149Z",
+      "content_hash": "1516513d165b9ae1660dd3d7e57882a1cef616e43569f72b34cd1358bc160008",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV แพร่",
       "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "ckan_name": "dld-dld_sh",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
-      "id": "phrae:ckan:93e6e402-131f-48fb-9ffb-0a7889a62a8d",
-      "external_id": "93e6e402-131f-48fb-9ffb-0a7889a62a8d",
+      "id": "phrae:ckan:f880ae80-7e24-425d-97d8-f6be4d6a09b0",
+      "external_id": "f880ae80-7e24-425d-97d8-f6be4d6a09b0",
       "province_slug": "phrae",
       "source_id": "phrae_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
       "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
       ],
       "formats": [
-        "CSV"
+        "XLS"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:15:50.197Z",
-      "source_modified_at": "2026-12-27T17:14:20.751Z",
-      "content_hash": "77a2ba3242553f3a287f058db9f82bb1eab0fb449d71a1c7c6ca2733a7bacb5d",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV แพร่",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T01:47:47.784Z",
+      "source_modified_at": "2026-12-28T17:16:17.338Z",
+      "content_hash": "0718ae18cfa0bac24b3bf10eb7fe52e07feda7a055e6375070e32019d91ab258",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS แพร่",
       "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "ckan_name": "dnp-dataset11_02",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:e5c273ef-ce5d-4b22-a0c4-6385ba60e93d",
-      "external_id": "e5c273ef-ce5d-4b22-a0c4-6385ba60e93d",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:15:56.091Z",
-      "source_modified_at": "2026-12-27T17:13:24.543Z",
-      "content_hash": "09da9cce0486919a2e88ada744b64fcf96c60f5a6459d8bfd0c0d77e87666e08",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV แพร่",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "ปริมาณการผลิตข้าว",
-      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
-      "organization": "สำนักงานเศรษฐกิจการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าว",
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ปริมาณการผลิตข้าว"
-      ],
-      "formats": [
-        "PDF",
-        "CSV",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/oae-dataoae1104",
-      "source_created_at": "2025-02-17T14:15:16.702Z",
-      "source_modified_at": "2026-12-27T17:12:24.092Z",
-      "content_hash": "0eedec6ddddb711d8a0fc43d489a5fc9af70b20e7f892f05b43d80d2d5dfcb39",
-      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "oae-dataoae1104",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:5cb5b8cf-43db-4c06-b59b-be5e8c19b078",
-      "external_id": "5cb5b8cf-43db-4c06-b59b-be5e8c19b078",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T01:47:58.824Z",
-      "source_modified_at": "2026-12-27T17:11:13.173Z",
-      "content_hash": "09ca5c93b25bb174673a74d7e79ef3972a62fd7bd3dd2a58d98538daf3bf6275",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:3bb9bd6f-7de5-41bd-b38c-34379b041f12",
-      "external_id": "3bb9bd6f-7de5-41bd-b38c-34379b041f12",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T01:48:12.322Z",
-      "source_modified_at": "2026-12-27T17:10:58.282Z",
-      "content_hash": "562622acda1e1de2a8baa5254786a382d4d148bd7ba6f7b6414985b1f5c1591a",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:8261c86b-aeec-48a1-b29d-14b8930a564b",
-      "external_id": "8261c86b-aeec-48a1-b29d-14b8930a564b",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T01:48:34.583Z",
-      "source_modified_at": "2026-12-27T17:10:43.305Z",
-      "content_hash": "a4a07d8172c2131950564a21b3ad6820affa3ada5fa31ba3da4faf8f67dc0a0a",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:65226a0a-ef91-4fc2-b75b-be09b4a0f689",
-      "external_id": "65226a0a-ef91-4fc2-b75b-be09b4a0f689",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T01:40:32.279Z",
-      "source_modified_at": "2026-12-27T17:10:26.733Z",
-      "content_hash": "869a952cde31773976645941445a7dc4564f9886f270dcb61bcf2c11a2b41eda",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:3f227cca-4ee5-4371-8103-9cdbcf6539e6",
-      "external_id": "3f227cca-4ee5-4371-8103-9cdbcf6539e6",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T01:48:22.910Z",
-      "source_modified_at": "2026-12-27T17:10:07.557Z",
-      "content_hash": "9bc77a441e8c8fe922a143179bb88f467df81b694e9cb0282fa8e0dda36de001",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:6de69d6f-35ef-4c5f-bfe5-1f7518904f72",
-      "external_id": "6de69d6f-35ef-4c5f-bfe5-1f7518904f72",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T01:42:35.737Z",
-      "source_modified_at": "2026-12-27T17:09:49.503Z",
-      "content_hash": "bce2a5e3a27383b2040c606457820f1239397aca28de1a6e6a803dd4f3f03d15",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
-    },
-    {
-      "id": "phrae:ckan:caaca123-b763-481e-b7a7-5c602f1f61d4",
-      "external_id": "caaca123-b763-481e-b7a7-5c602f1f61d4",
-      "province_slug": "phrae",
-      "source_id": "phrae_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T01:40:41.933Z",
-      "source_modified_at": "2026-12-27T17:08:06.417Z",
-      "content_hash": "4b814e9f0c16051e8066715ff530688881bb49a2fe5cca02f2d67dbbe06521d5",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX แพร่",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:ae82fb69-c7a8-437a-a5ea-55fc300d87c8",
@@ -560,8 +145,8 @@
       "update_frequency": "",
       "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-stat-tourism",
       "source_created_at": "2022-05-22T01:41:47.036Z",
-      "source_modified_at": "2026-12-27T17:07:43.929Z",
-      "content_hash": "7339c81a1f5d901969ab51069c83616635913cf8d74b5d161986c2fd0483d38f",
+      "source_modified_at": "2026-12-28T17:16:07.667Z",
+      "content_hash": "cbe77c4f0d37d43872965cee17dd025f6462513b83a6413689912e1aec2f6a83",
       "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF แพร่",
       "raw_metadata": {
         "ckan_name": "dnp-stat-tourism",
@@ -569,75 +154,490 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
-      "id": "phrae:ckan:f880ae80-7e24-425d-97d8-f6be4d6a09b0",
-      "external_id": "f880ae80-7e24-425d-97d8-f6be4d6a09b0",
+      "id": "phrae:ckan:caaca123-b763-481e-b7a7-5c602f1f61d4",
+      "external_id": "caaca123-b763-481e-b7a7-5c602f1f61d4",
       "province_slug": "phrae",
       "source_id": "phrae_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
       "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
+      "category": "general",
       "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
+        "พื้นที่",
+        "วนอุทยาน"
       ],
       "formats": [
-        "XLS"
+        "PDF",
+        "XLSX"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T01:47:47.784Z",
-      "source_modified_at": "2026-12-27T17:04:02.113Z",
-      "content_hash": "cf0e1ac5571366751f9330530f6648b0d7163ce15a418daa02c6719fac92fb81",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS แพร่",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T01:40:41.933Z",
+      "source_modified_at": "2026-12-28T17:14:45.182Z",
+      "content_hash": "ba95009d1e504e3e8371a5aef6f1b0ca68ff07515545617dcfaa43534d0e757c",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX แพร่",
       "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:6de69d6f-35ef-4c5f-bfe5-1f7518904f72",
+      "external_id": "6de69d6f-35ef-4c5f-bfe5-1f7518904f72",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T01:42:35.737Z",
+      "source_modified_at": "2026-12-28T17:14:30.873Z",
+      "content_hash": "adb7c885e83c7206bc89d433b8d8bd3cc64df5740813c6027f778f9644e33647",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
-      "id": "phrae:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "id": "phrae:ckan:3f227cca-4ee5-4371-8103-9cdbcf6539e6",
+      "external_id": "3f227cca-4ee5-4371-8103-9cdbcf6539e6",
       "province_slug": "phrae",
       "source_id": "phrae_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T01:48:22.910Z",
+      "source_modified_at": "2026-12-28T17:13:15.373Z",
+      "content_hash": "6f590e092483e1a900ac9321cd02adc9297712df904189bfe696ea06d4c506ef",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:65226a0a-ef91-4fc2-b75b-be09b4a0f689",
+      "external_id": "65226a0a-ef91-4fc2-b75b-be09b4a0f689",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T01:40:32.279Z",
+      "source_modified_at": "2026-12-28T17:13:04.264Z",
+      "content_hash": "8feacc4a6b7fd6a9e9a3b83f4a5bc1134b8b6e6969c49d1e78c8aa4c0eeedbab",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:8261c86b-aeec-48a1-b29d-14b8930a564b",
+      "external_id": "8261c86b-aeec-48a1-b29d-14b8930a564b",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T01:48:34.583Z",
+      "source_modified_at": "2026-12-28T17:12:48.065Z",
+      "content_hash": "1ea82783091765a5517009d7292684df52ecb752d217c0c80bd95ff1a6c44475",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:3bb9bd6f-7de5-41bd-b38c-34379b041f12",
+      "external_id": "3bb9bd6f-7de5-41bd-b38c-34379b041f12",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T01:48:12.322Z",
+      "source_modified_at": "2026-12-28T17:12:35.072Z",
+      "content_hash": "acb889e18ca90f2fc7a6f4d9bee3accc7646ba69553e953ef05eea991a4a1aeb",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:5cb5b8cf-43db-4c06-b59b-be5e8c19b078",
+      "external_id": "5cb5b8cf-43db-4c06-b59b-be5e8c19b078",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T01:47:58.824Z",
+      "source_modified_at": "2026-12-28T17:12:20.728Z",
+      "content_hash": "6aec7db32b4a44597e032d386a60cf4abff0dd8a6c0b418fb77fbd46dbd4c461",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "external_id": "2446c264-3f68-4c79-ac44-dd9db8f07ebf",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "ปริมาณการผลิตข้าว",
+      "description": "ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
       "category": "agriculture",
       "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
+        "ข้าว",
+        "ข้าวนาปรัง",
+        "ข้าวนาปี",
+        "ปริมาณการผลิตข้าว"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/oae-dataoae1104",
+      "source_created_at": "2025-02-17T14:15:16.702Z",
+      "source_modified_at": "2026-12-28T17:12:04.047Z",
+      "content_hash": "ca7727eb94dd263b98bd38556638941cabf8a11e9b49daf4510cdac153784db1",
+      "search_text": "ปริมาณการผลิตข้าว ข้อมูลเนื้อที่เพาะปลูก เนื้อที่เก็บเกี่ยว ผลผลิต ผลผลิตต่อไร่ ข้าว ที่ผ่านการเห็นชอบโดยคณะกรรมการพัฒนาคุณภาพข้อมูลด้านการเกษตรแล้ว สำนักงานเศรษฐกิจการเกษตร agriculture ข้าว ข้าวนาปรัง ข้าวนาปี ปริมาณการผลิตข้าว PDF CSV XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "oae-dataoae1104",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:e5c273ef-ce5d-4b22-a0c4-6385ba60e93d",
+      "external_id": "e5c273ef-ce5d-4b22-a0c4-6385ba60e93d",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
       ],
       "formats": [
         "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://phrae.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:40:01.086Z",
-      "source_modified_at": "2026-12-27T17:03:14.158Z",
-      "content_hash": "4e608a499233349f12dd59093525872c650f6d72ce6f2171d4e357afe132d8cb",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV แพร่",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:15:56.091Z",
+      "source_modified_at": "2026-12-28T17:10:53.792Z",
+      "content_hash": "7a336bb48bec2bf0610ecc40e1ef58a7c64242817559eba9715c192b16978041",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV แพร่",
       "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:93e6e402-131f-48fb-9ffb-0a7889a62a8d",
+      "external_id": "93e6e402-131f-48fb-9ffb-0a7889a62a8d",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:15:50.197Z",
+      "source_modified_at": "2026-12-28T17:09:32.044Z",
+      "content_hash": "94497dfa482de760fa6538eaf4026d5c91d7852eae1498a32bdaea629d341f77",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV แพร่",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:c5d42577-4b54-4548-bbd3-c849b778b6ad",
+      "external_id": "c5d42577-4b54-4548-bbd3-c849b778b6ad",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:15:52.976Z",
+      "source_modified_at": "2026-12-28T17:07:47.351Z",
+      "content_hash": "bd73852f4150ab17012fb4d426a314ee136182c94d73611e53e26fe295bbfd4e",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV แพร่",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:70b3af1c-b877-4f38-a9fa-4697d16d62cf",
+      "external_id": "70b3af1c-b877-4f38-a9fa-4697d16d62cf",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน",
+      "description": "จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร",
+      "organization": "สำนักงานเศรษฐกิจการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "farmerone",
+        "ครัวเรือนเกษตรกร",
+        "เกษตรกร"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/oae-farmer-family",
+      "source_created_at": "2026-02-19T08:22:16.405Z",
+      "source_modified_at": "2026-12-28T17:05:26.249Z",
+      "content_hash": "8318265be6f85c420f49f711870957d717a5edaf615881e4a1745685adf73fa0",
+      "search_text": "ครัวเรือนเกษตรกรและเกษตรกรที่ขึ้นทะเบียน จำนวนครัวเรือนเกษตรกรและจำนวนเกษตรกรที่ขึ้นทะเบียน ในระบบทะเบียนเกษตรกรกลาง (farmer One) รวบรวมโดยสำนักงานเศรษฐกิจการเกษตร สำนักงานเศรษฐกิจการเกษตร agriculture farmerone ครัวเรือนเกษตรกร เกษตรกร PDF XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "oae-farmer-family",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:39:55.247Z",
+      "source_modified_at": "2026-12-28T17:04:06.774Z",
+      "content_hash": "554926963df33c49d3bb6cf2128ed892560ca85d714108c4e6b1d1fa024c2756",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV แพร่",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
+    },
+    {
+      "id": "phrae:ckan:733c5675-20e6-4f44-b2c9-c5ce4ac03d99",
+      "external_id": "733c5675-20e6-4f44-b2c9-c5ce4ac03d99",
+      "province_slug": "phrae",
+      "source_id": "phrae_gdcatalog",
+      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "การมีส่วนร่วม",
+        "ชุมชนต้นน้ำ",
+        "ป่าอนุรักษ์",
+        "สสอ.",
+        "หมู่บ้าน"
+      ],
+      "formats": [
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://phrae.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
+      "source_created_at": "2022-05-22T01:44:00.041Z",
+      "source_modified_at": "2026-12-28T17:02:58.060Z",
+      "content_hash": "8ff98eff72512aae8cac25176641cc14436e699b3e0d4b7d78e81d225b43059c",
+      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX แพร่",
+      "raw_metadata": {
+        "ckan_name": "dnp-watershed_villages_2564",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:aefdaa76-3076-4c0d-bcdf-0e0571411494",
@@ -671,8 +671,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:b66e1077-aebb-4303-aaa8-5e94d8c686e5",
@@ -703,8 +703,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:6fecf121-97b8-4c50-94d3-137aa64a981c",
@@ -735,8 +735,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:8535d571-853e-4bf4-9bf0-5f8fe0d2a803",
@@ -768,8 +768,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:c72ad2c3-c991-4670-b053-5bd85016a6e3",
@@ -801,8 +801,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:5658af11-031c-49f2-a5d1-c2afb8d19740",
@@ -834,8 +834,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
@@ -868,8 +868,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     },
     {
       "id": "phrae:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
@@ -902,8 +902,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-28T15:52:17.619Z",
-      "updated_at": "2026-12-28T15:52:17.619Z"
+      "fetched_at": "2026-12-29T01:36:06.847Z",
+      "updated_at": "2026-12-29T01:36:06.847Z"
     }
   ],
   "env_readings": [
@@ -917,13 +917,13 @@
       "district": "ต.นาจักร อ.เมือง",
       "latitude": 18.1283666,
       "longitude": 100.1624333,
-      "primary_value": 25.7,
+      "primary_value": 29.4,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 25.7,
+        "pm25": 29.4,
         "pm10": null,
-        "aqi": 53,
+        "aqi": 68,
         "o3": null,
         "co": null,
         "no2": null,
@@ -931,8 +931,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.นาจักร อ.เมือง, แพร่"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:air_quality:open_meteo:phrae_center",
@@ -944,19 +944,19 @@
       "district": "อ.เมืองแพร่",
       "latitude": 18.099998,
       "longitude": 100.100006,
-      "primary_value": 21.5,
+      "primary_value": 23.5,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 21.5,
-        "pm10": 21.7,
-        "us_aqi": 55,
-        "ozone": 61,
-        "no2": 35.4,
+        "pm25": 23.5,
+        "pm10": 23.5,
+        "us_aqi": 62,
+        "ozone": 67,
+        "no2": 21,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:1198762",
@@ -983,7 +983,7 @@
         "agency": "สสน."
       },
       "observed_at": "2026-12-27T17:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:3127",
@@ -995,22 +995,22 @@
       "district": "อ.วังชิ้น",
       "latitude": 17.90119,
       "longitude": 99.60566,
-      "primary_value": 94.3,
+      "primary_value": 94.28,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 94.3,
+        "waterlevel_msl": 94.28,
         "waterlevel_m": null,
-        "storage_percent": 9.75,
+        "storage_percent": 9.55,
         "situation_level": 1,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 8.98,
+        "diff_wl_bank": 9,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังชิ้น",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:1481153",
@@ -1022,22 +1022,22 @@
       "district": "อ.วังชิ้น",
       "latitude": 17.801989,
       "longitude": 99.849495,
-      "primary_value": 144.14,
+      "primary_value": 144.15,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 144.14,
+        "waterlevel_msl": 144.15,
         "waterlevel_m": null,
-        "storage_percent": 5.55,
+        "storage_percent": 5.72,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 5.55,
+        "diff_wl_bank": 5.54,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นาพูน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:3163",
@@ -1063,8 +1063,8 @@
         "tambon": "ตำหนักธรรม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-27T23:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:1198761",
@@ -1076,22 +1076,22 @@
       "district": "อ.ลอง",
       "latitude": 18.243488,
       "longitude": 99.97737,
-      "primary_value": 182.27,
+      "primary_value": 182.28,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 182.27,
+        "waterlevel_msl": 182.28,
         "waterlevel_m": null,
-        "storage_percent": 28.58,
+        "storage_percent": 28.78,
         "situation_level": 2,
         "river": "น้ำแม่ต้า",
-        "diff_wl_bank": 3.59,
+        "diff_wl_bank": 3.58,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เวียงต้า",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:489",
@@ -1109,7 +1109,7 @@
       "metrics": {
         "waterlevel_msl": 144.58,
         "waterlevel_m": null,
-        "storage_percent": 28.32,
+        "storage_percent": 28.33,
         "situation_level": 2,
         "river": "แม่น้ำยม",
         "diff_wl_bank": 7.23,
@@ -1117,8 +1117,8 @@
         "tambon": "ป่าแมต",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:3205",
@@ -1144,8 +1144,8 @@
         "tambon": "เตาปูน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T05:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-28T23:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:1140845",
@@ -1157,22 +1157,22 @@
       "district": "อ.สอง",
       "latitude": 18.599714,
       "longitude": 100.1496,
-      "primary_value": 182.7,
+      "primary_value": 182.71,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 182.7,
+        "waterlevel_msl": 182.71,
         "waterlevel_m": null,
-        "storage_percent": 23.69,
+        "storage_percent": 23.79,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 8.15,
+        "diff_wl_bank": 8.14,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เตาปูน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:1198760",
@@ -1199,7 +1199,7 @@
         "agency": "สสน."
       },
       "observed_at": "2026-12-28T13:50:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:493",
@@ -1211,22 +1211,22 @@
       "district": "อ.เด่นชัย",
       "latitude": 18.0208,
       "longitude": 100.0588,
-      "primary_value": 138.18,
+      "primary_value": 138.19,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 138.18,
+        "waterlevel_msl": 138.19,
         "waterlevel_m": null,
-        "storage_percent": 18.62,
+        "storage_percent": 18.73,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 9.44,
+        "diff_wl_bank": 9.43,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เด่นชัย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:499",
@@ -1244,16 +1244,16 @@
       "metrics": {
         "waterlevel_msl": 153.71,
         "waterlevel_m": null,
-        "storage_percent": 15.92,
+        "storage_percent": 15.99,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 5.93,
+        "diff_wl_bank": 5.92,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "น้ำรัด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:740720",
@@ -1265,22 +1265,22 @@
       "district": "อ.วังชิ้น",
       "latitude": 17.775057,
       "longitude": 99.46933,
-      "primary_value": 155.62,
+      "primary_value": 155.61,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 155.62,
+        "waterlevel_msl": 155.61,
         "waterlevel_m": null,
-        "storage_percent": 47.31,
+        "storage_percent": 46.97,
         "situation_level": 3,
         "river": "ห้วยแม่สรอย",
-        "diff_wl_bank": 1.57,
+        "diff_wl_bank": 1.58,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สรอย",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-28T15:30:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:20:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:3157",
@@ -1306,8 +1306,8 @@
         "tambon": "แม่หล่าย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:3146",
@@ -1319,22 +1319,76 @@
       "district": "อ.เมืองแพร่",
       "latitude": 18.1339,
       "longitude": 100.12482,
-      "primary_value": 144.69,
+      "primary_value": 144.68,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 144.69,
+        "waterlevel_msl": 144.68,
         "waterlevel_m": null,
-        "storage_percent": 32.6,
+        "storage_percent": 32.5,
         "situation_level": 3,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 7.01,
+        "diff_wl_bank": 7.02,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ป่าแมต",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T09:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phrae:water_level:thaiwater:1316566",
+      "province_slug": "phrae",
+      "source_id": "phrae_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TY.43",
+      "station_name": "วัดวังเคียน จ.แพร่",
+      "district": "อ.ลอง",
+      "latitude": 18.044664,
+      "longitude": 99.800807,
+      "primary_value": 110.48,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 110.48,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 110.48,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ปากกาง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phrae:water_level:thaiwater:1316583",
+      "province_slug": "phrae",
+      "source_id": "phrae_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TY.50",
+      "station_name": "ห้วยแม่ลาน เทศบาลแม่ลานนา",
+      "district": "อ.ลอง",
+      "latitude": 18.06887,
+      "longitude": 99.84226,
+      "primary_value": 121.9,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 121.9,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 121.9,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ห้วยอ้อ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-28T23:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:1316567",
@@ -1360,35 +1414,8 @@
         "tambon": "ต้าผามอก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phrae:water_level:thaiwater:1316566",
-      "province_slug": "phrae",
-      "source_id": "phrae_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TY.43",
-      "station_name": "วัดวังเคียน จ.แพร่",
-      "district": "อ.ลอง",
-      "latitude": 18.044664,
-      "longitude": 99.800807,
-      "primary_value": 110.49,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 110.49,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 110.49,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ปากกาง",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:water_level:thaiwater:12806986",
@@ -1400,49 +1427,22 @@
       "district": "อ.สอง",
       "latitude": 18.484167,
       "longitude": 100.161389,
-      "primary_value": 173.23,
+      "primary_value": 173.22,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 173.23,
+        "waterlevel_msl": 173.22,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 173.23,
+        "diff_wl_bank": 173.22,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บ้านกลาง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phrae:water_level:thaiwater:1316583",
-      "province_slug": "phrae",
-      "source_id": "phrae_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TY.50",
-      "station_name": "ห้วยแม่ลาน เทศบาลแม่ลานนา",
-      "district": "อ.ลอง",
-      "latitude": 18.06887,
-      "longitude": 99.84226,
-      "primary_value": 121.89,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 121.89,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 121.89,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ห้วยอ้อ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1371",
@@ -1454,17 +1454,17 @@
       "district": "อ.ร้องกวาง",
       "latitude": 18.267415,
       "longitude": 100.333578,
-      "primary_value": 3.5,
+      "primary_value": 3,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 3.5,
-        "rain_1h": 0,
+        "rain_24h": 3,
+        "rain_1h": null,
         "tambon": "น้ำเลา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1373",
@@ -1476,17 +1476,17 @@
       "district": "อ.ร้องกวาง",
       "latitude": 18.386997,
       "longitude": 100.4361,
-      "primary_value": 1,
+      "primary_value": 1.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 1,
-        "rain_1h": 0.5,
+        "rain_24h": 1.5,
+        "rain_1h": null,
         "tambon": "ไผ่โทน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1390",
@@ -1503,12 +1503,12 @@
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "สรอย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:495",
@@ -1529,8 +1529,52 @@
         "tambon": "ห้วยไร่",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phrae:rainfall:thaiwater:1241196",
+      "province_slug": "phrae",
+      "source_id": "phrae_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU351",
+      "station_name": "สะพานผาอิง ",
+      "district": "อ.สอง",
+      "latitude": 18.7548,
+      "longitude": 100.2227,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "สะเอียบ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phrae:rainfall:thaiwater:1601361",
+      "province_slug": "phrae",
+      "source_id": "phrae_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "RES039",
+      "station_name": "อ่างเก็บน้ำห้วยผาคำ",
+      "district": "อ.เมืองแพร่",
+      "latitude": 18.17056,
+      "longitude": 100.09264,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0.2,
+        "tambon": "ป่าแมต",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1601371",
@@ -1551,8 +1595,8 @@
         "tambon": "สรอย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:491",
@@ -1573,8 +1617,30 @@
         "tambon": "ทุ่งแล้ง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-28T15:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T01:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
+    },
+    {
+      "id": "phrae:rainfall:thaiwater:1101187",
+      "province_slug": "phrae",
+      "source_id": "phrae_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TD68",
+      "station_name": "วัดต้าเหล่า",
+      "district": "อ.ลอง",
+      "latitude": 18.27394,
+      "longitude": 99.99326,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "เวียงต้า",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-29T00:50:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1369",
@@ -1591,12 +1657,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ป่าแดง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1372",
@@ -1613,12 +1679,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านเวียง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1375",
@@ -1635,12 +1701,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ้านปิน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1378",
@@ -1657,12 +1723,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เวียงต้า",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1379",
@@ -1679,12 +1745,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "หัวทุ่ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:rainfall:thaiwater:1380",
@@ -1701,104 +1767,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บ่อเหล็กลอง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phrae:rainfall:thaiwater:1381",
-      "province_slug": "phrae",
-      "source_id": "phrae_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0262",
-      "station_name": "บ้านโคนป่าหิน",
-      "district": "อ.ลอง",
-      "latitude": 17.991983,
-      "longitude": 99.862855,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "แม่ปาน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phrae:rainfall:thaiwater:1382",
-      "province_slug": "phrae",
-      "source_id": "phrae_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0333",
-      "station_name": "บ้านปางเคาะ",
-      "district": "อ.เด่นชัย",
-      "latitude": 17.949734,
-      "longitude": 99.962193,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ไทรย้อย",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phrae:rainfall:thaiwater:1383",
-      "province_slug": "phrae",
-      "source_id": "phrae_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0545",
-      "station_name": "บ้านบ่อแก้ว",
-      "district": "อ.เด่นชัย",
-      "latitude": 17.913996,
-      "longitude": 99.896699,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ไทรย้อย",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-28T14:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
-    },
-    {
-      "id": "phrae:weather:tmd:48330",
-      "province_slug": "phrae",
-      "source_id": "phrae_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48330",
-      "station_name": "สถานีอุตุนิยมวิทยา แพร่",
-      "district": "สถานีแพร่",
-      "latitude": 18.16667,
-      "longitude": 100.16667,
-      "primary_value": 15.5,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 15.5,
-        "max_temp_c": 29.7,
-        "min_temp_c": 13.9,
-        "relative_humidity_pct": 99,
-        "pressure_hpa": 1019.41,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-28T00:00:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "observed_at": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     },
     {
       "id": "phrae:hotspot:firms_viirs:phrae",
@@ -1910,7 +1884,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-28T06:18:00.000Z",
-      "fetched_at": "2026-12-28T15:49:37.241Z"
+      "fetched_at": "2026-12-29T01:33:41.695Z"
     }
   ],
   "news": [
@@ -1928,7 +1902,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_a304bc25430b3eb13e0de328",
@@ -1944,7 +1918,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_a11feb4fa0d6bc9ac829d55a",
@@ -1960,7 +1934,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_73674eab4d0d1f56f58fff20",
@@ -1976,23 +1950,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
-    },
-    {
-      "id": "phrae_news_bff87002465ac174a8ac67f6",
-      "province_slug": "phrae",
-      "source_id": "phrae_news_rss",
-      "title": "การยางแห่งประเทศไทยจังหวัดแพร่ เปิดจองกล้ายางพันธุ์ดี ปี 2570 มัดจำต้นละ 10 บาท พร้อมบริการจัดส่งถึงจุดพื้นที่เป้าหมาย จองได้ถึง 27 มกราคมนี้ - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "การยางแห่งประเทศไทยจังหวัดแพร่ เปิดจองกล้ายางพันธุ์ดี ปี 2570 มัดจำต้นละ 10 บาท พร้อมบริการจัดส่งถึงจุดพื้นที่เป้าหมาย จองได้ถึง 27 มกราคมนี้ สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KRDl1SVg2MXZIdkV0MEtUN0RFOVE1cmQwN0J2ZEdtM2pXUXE2Vlkxc3A2RWFheWpfeUh6enQ0R01ycU5OVkw3R0hDYkpFTXVvb213QWVVMHZfZDNLd2xvWGZWVU9STGNXU2Vkb1Y1b2FBdUR2eTdjVC1TUQ?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-12-14T15:45:00.000Z",
-      "tags": [
-        "แพร่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_ff6051c0f8d13d785376a5b1",
@@ -2008,7 +1966,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
+    },
+    {
+      "id": "phrae_news_bff87002465ac174a8ac67f6",
+      "province_slug": "phrae",
+      "source_id": "phrae_news_rss",
+      "title": "การยางแห่งประเทศไทยจังหวัดแพร่ เปิดจองกล้ายางพันธุ์ดี ปี 2570 มัดจำต้นละ 10 บาท พร้อมบริการจัดส่งถึงจุดพื้นที่เป้าหมาย จองได้ถึง 27 มกราคมนี้ - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "การยางแห่งประเทศไทยจังหวัดแพร่ เปิดจองกล้ายางพันธุ์ดี ปี 2570 มัดจำต้นละ 10 บาท พร้อมบริการจัดส่งถึงจุดพื้นที่เป้าหมาย จองได้ถึง 27 มกราคมนี้ สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KRDl1SVg2MXZIdkV0MEtUN0RFOVE1cmQwN0J2ZEdtM2pXUXE2Vlkxc3A2RWFheWpfeUh6enQ0R01ycU5OVkw3R0hDYkpFTXVvb213QWVVMHZfZDNLd2xvWGZWVU9STGNXU2Vkb1Y1b2FBdUR2eTdjVC1TUQ?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-12-14T15:45:00.000Z",
+      "tags": [
+        "แพร่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_68edafab9b305c7ce3603ebc",
@@ -2024,7 +1998,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_cff9b58685a0faedd61c94e2",
@@ -2040,7 +2014,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_3e770e143d8acc5d6a0d9643",
@@ -2056,7 +2030,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_082f88bfcd9405fb4c8e17ec",
@@ -2072,7 +2046,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_93733ac3928ef14f20da306b",
@@ -2088,23 +2062,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
-      "id": "phrae_news_0401fad4d34fe7a016e10308",
+      "id": "phrae_news_41950d0c05feac3f5ba9278f",
       "province_slug": "phrae",
       "source_id": "phrae_news_rss",
-      "title": "จังหวัดแพร่ เร่งสำรวจและช่วยเหลือประชาชน หลังประสบวาตภัยพัดบ้านเรือนเสียหาย 3 อำเภอ 187 หลังคาเรือน ไม่มีผู้บาดเจ็บ - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "จังหวัดแพร่ เร่งสำรวจและช่วยเหลือประชาชน หลังประสบวาตภัยพัดบ้านเรือนเสียหาย 3 อำเภอ 187 หลังคาเรือน ไม่มีผู้บาดเจ็บ สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPQ3VMUk5ncmJBRnlIdXpQYXRrUDBRNEI2aDE3dUxVUHc0ZWwtRE0yM215VFNiQlRlMGZiTlE5NWFILTRwcnpHdmMtY1lqM1hLdFF0OFZDSGNEak1vbGYwa3pqcS1oay1NV0swVU9zMlR3YmIzYndqZGxGZw?oc=5",
+      "title": "จังหวัดแพร่ ประชุมคณะกรมการจังหวัด ติดตามผลการดำเนินงานตามนโยบายรัฐบาล พร้อมเร่งขับเคลื่อนแผนพัฒนาจังหวัด และเตรียมความพร้อมงานพระราชพิธีถวายพระเพลิงพระบรมศพฯ - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "จังหวัดแพร่ ประชุมคณะกรมการจังหวัด ติดตามผลการดำเนินงานตามนโยบายรัฐบาล พร้อมเร่งขับเคลื่อนแผนพัฒนาจังหวัด และเตรียมความพร้อมงานพระราชพิธีถวายพระเพลิงพระบรมศพฯ สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrTFlFREhLQ2w1M2xPYi1aZVRTcFBxZlgzZkJlOFJxYzJremtYLVJKUVBOZGJEQVJMU0JhM0NYcWVJdndzWU8xS0t3ZmFXcm1SV2dFNmlnenpjLTBtc18wQUpfRnV1dEZoSmpOSWo1YjFLbjJmRHk4X2Fxbw?oc=5",
       "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-11-03T08:00:00.000Z",
+      "published_at": "2026-10-26T07:00:00.000Z",
       "tags": [
         "แพร่",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_edca0d81d828cae5e87954d7",
@@ -2120,7 +2094,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_827d114cce2101c1d97baeca",
@@ -2136,7 +2110,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_4564281c9c1e69ba217f051e",
@@ -2152,23 +2126,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
-    },
-    {
-      "id": "phrae_news_8741dd2d92479390fc964740",
-      "province_slug": "phrae",
-      "source_id": "phrae_news_rss",
-      "title": "อบจ.แพร่ โดย กองช่าง ลุยสร้าง “ฝายแกนดินซีเมนต์” กั้นลำห้วยแม่ถาง บ้านนาฝาย อำเภอร้องกวาง ยกระดับกักเก็บน้ำรับมือภัยแล้งและเอลนีโญ หนุนน้ำอุปโภคบริโภคและการเกษตรยั่งยืน - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "อบจ.แพร่ โดย กองช่าง ลุยสร้าง “ฝายแกนดินซีเมนต์” กั้นลำห้วยแม่ถาง บ้านนาฝาย อำเภอร้องกวาง ยกระดับกักเก็บน้ำรับมือภัยแล้งและเอลนีโญ หนุนน้ำอุปโภคบริโภคและการเกษตรยั่งยืน สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aRjhPbFZ6eHdLZ0U2bjhjZ2hYdnlJM1c1RTdjMjVVLTdCclA0RjNXS3BGYzVwTVVBRDlzMGw2NUU3ZjczR0x4bmk0dkd2WVNQRXB3ZUJvYXZtQVFaVG5NYTJnRTE2MlBmUWpfd2dmcEVsQ21CUU9rOTktbw?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-11-04T08:00:00.000Z",
-      "tags": [
-        "แพร่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_4230cd699477c2ed0efbb1eb",
@@ -2184,7 +2142,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_dbb18de9ef47388b39a669f3",
@@ -2200,7 +2158,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
+    },
+    {
+      "id": "phrae_news_3447a7e8a25eca48b22e97b3",
+      "province_slug": "phrae",
+      "source_id": "phrae_news_rss",
+      "title": "เกษตรจังหวัดแพร่ สนองพระราชดำริ โครงการ “ทหารพันธุ์ดี” สนับสนุนปัจจัยการผลิต กองพันทหารม้าที่ 12 กองพลทหารม้าที่ 1 - สำนักงานประชาสัมพันธ์ที่ 3",
+      "summary": "เกษตรจังหวัดแพร่ สนองพระราชดำริ โครงการ “ทหารพันธุ์ดี” สนับสนุนปัจจัยการผลิต กองพันทหารม้าที่ 12 กองพลทหารม้าที่ 1 สำนักงานประชาสัมพันธ์ที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVmdma1JaRklic3RqRmdVZEs4V2J0bGRxVHpuV0JpWVgtLUVBdmZMTzNoVE1xLVg1anhHb25KTEdqeVdYOTQ5bE9vOGowSl95OGFpbkE5NlpQclgyTE5yRUc5cFhQdThLMHVrZVF5Vkg3c3Y0R3ZhTmZ2SQ?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
+      "published_at": "2026-10-31T07:00:00.000Z",
+      "tags": [
+        "แพร่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_d27a249434e7d8b010461032",
@@ -2216,7 +2190,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     },
     {
       "id": "phrae_news_8e21734dd8bb8f8cc137789d",
@@ -2232,7 +2206,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-28T15:52:49.471Z"
+      "fetched_at": "2026-12-29T01:36:37.907Z"
     }
   ]
 }
