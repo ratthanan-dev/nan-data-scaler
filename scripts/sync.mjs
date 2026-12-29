@@ -2,7 +2,7 @@
 /**
  * Incremental batch sync pipeline for Thai Open Government Data Hub.
  * Usage:
- *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|ckan|env|news|geo] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
+ *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|ckan|env|news|geo|oversight|earthquake|traffy] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,19 +11,25 @@ import {
   WAVE2_SLUGS,
   WAVE3_CENTRAL_SLUGS,
   WAVE4_ISAN_SLUGS,
+  WAVE5_EAST_SLUGS,
+  WAVE5_SOUTH_SLUGS,
+  WAVE5_FINAL_SLUGS,
   getProvince,
   getActiveProvinces,
   getNorthActiveProvinces,
   getCentralActiveProvinces,
   getIsanActiveProvinces,
+  getEastActiveProvinces,
+  getSouthActiveProvinces,
   getProvinceDbRows,
   buildDefaultSources,
 } from '../server/connectors/provinces.mjs';
 import { fetchCkanDatasets } from '../server/connectors/ckan.mjs';
 import { fetchEnvironmentReadingsBatch } from '../server/connectors/environment.mjs';
 import { fetchProvincialNews } from '../server/connectors/news.mjs';
-import { buildNanReferenceData } from '../server/connectors/nan_geo.mjs';
-import { buildBangkokCivicData } from '../server/connectors/bangkok_civic.mjs';
+import { buildThaiGeoDataBatch } from '../server/connectors/thai_geo.mjs';
+import { fetchEarthquakeBundle } from '../server/connectors/earthquakes.mjs';
+import { fetchTraffyDataBatch } from '../server/connectors/traffy.mjs';
 import { fetchOversightDataBatch } from '../server/connectors/oversight.mjs';
 
 const args = process.argv.slice(2);
@@ -35,6 +41,8 @@ const hasFlag = (name) => args.includes(`--${name}`);
 
 const provinceArg = getFlag('province', 'nan').trim().toLowerCase();
 const sourceFilter = getFlag('source', 'all').trim().toLowerCase();
+const sourceSet = new Set(sourceFilter.split(',').map((s) => s.trim()).filter(Boolean));
+const wantSource = (...names) => sourceSet.has('all') || names.some((n) => sourceSet.has(n));
 const exportSnapshot = hasFlag('export-snapshot');
 const snapshotOnly = hasFlag('snapshot-only');
 const isFull = hasFlag('full');
@@ -45,6 +53,9 @@ function resolveTargetSlugs(raw) {
   if (raw === 'north') return getNorthActiveProvinces().map((p) => p.slug);
   if (raw === 'central') return getCentralActiveProvinces().map((p) => p.slug);
   if (raw === 'isan' || raw === 'northeast' || raw === 'wave4') return [...WAVE4_ISAN_SLUGS];
+  if (raw === 'east') return getEastActiveProvinces().map((p) => p.slug);
+  if (raw === 'south') return getSouthActiveProvinces().map((p) => p.slug);
+  if (raw === 'wave5' || raw === 'east-south') return [...WAVE5_FINAL_SLUGS];
   if (raw === 'wave2') return [...WAVE2_SLUGS];
   if (raw === 'wave3' || raw === 'central-new') return [...WAVE3_CENTRAL_SLUGS];
   if (raw === 'active' || raw === 'all') return getActiveProvinces().map((p) => p.slug);
@@ -103,7 +114,7 @@ async function main() {
   );
 
   // 2. Shared-fetch batch environmental telemetry (Air4Thai, Open-Meteo, ThaiWater levels/rain/dams, TMD, NASA FIRMS)
-  if (sourceFilter === 'all' || sourceFilter === 'env') {
+  if (wantSource('env')) {
     console.log(`[sync] Batch-fetching live environmental + hotspot + dam telemetry for ${targetSlugs.length} provinces...`);
     try {
       const env = await fetchEnvironmentReadingsBatch(targetSlugs);
@@ -127,6 +138,17 @@ async function main() {
       }
       console.log(`[sync] Env batch fetched: totalReadings=${env.readings.length}`);
       if (db && env.readings.length > 0) {
+        if (!wantSource('earthquake') && env.readings.some((r) => r.metric_type === 'earthquake')) {
+          if (targetSlugs.length >= PROVINCES.length) {
+            await db.deleteWhere('env_readings', 'metric_type=eq.earthquake');
+          } else {
+            const inList = targetSlugs.map((s) => `"${s}"`).join(',');
+            await db.deleteWhere(
+              'env_readings',
+              `metric_type=eq.earthquake&province_slug=in.(${encodeURIComponent(inList)})`
+            );
+          }
+        }
         await db.upsertRows('env_readings', env.readings, { chunkSize: 80 });
       }
     } catch (err) {
@@ -135,8 +157,176 @@ async function main() {
     }
   }
 
-  // 2b. Shared-fetch batch NACC (ป.ป.ช.) & SAO (สตง.) oversight datasets, audit findings, and audited entity registries
-  if (sourceFilter === 'all' || sourceFilter === 'oversight' || sourceFilter === 'sao' || sourceFilter === 'nacc') {
+  // 2a. Shared-fetch batch DOPA 928 districts / 7,436 subdistricts across all requested provinces
+  if (wantSource('geo')) {
+    console.log(`[sync] Batch-building DOPA district/subdistrict reference tables for ${targetSlugs.length} provinces...`);
+    try {
+      const geo = await buildThaiGeoDataBatch(targetSlugs);
+      for (const ds of geo.datasets) {
+        const ps = perProvinceStats.get(ds.province_slug);
+        if (ps) {
+          ps.checked++;
+          ps.inserted++;
+        }
+        totalStats.checked++;
+        totalStats.inserted++;
+        const { embedding, ...rest } = ds;
+        snapshotByProvince.get(ds.province_slug)?.datasets.push(rest);
+      }
+      for (const r of geo.resources) {
+        const slug = r.dataset_id.split(':')[0];
+        snapshotByProvince.get(slug)?.resources.push(r);
+      }
+      for (const [sourceId, res] of Object.entries(geo.sourceResults)) {
+        const matchedSlug = targetSlugs.find((slug) => sourceId.startsWith(`${slug}_`));
+        if (matchedSlug) {
+          perProvinceStatus.get(matchedSlug).set(sourceId, res);
+          if (!res.ok) perProvinceErrors.get(matchedSlug).push(`${sourceId}: ${res.error}`);
+        }
+        if (!res.ok) globalErrors.push(`${sourceId}: ${res.error}`);
+      }
+      console.log(
+        `[sync] Geo batch built: datasets=${geo.datasets.length} districts=${geo.totalDistricts} rows=${geo.tabularRecords.length}`
+      );
+      if (db && geo.datasets.length > 0) {
+        await db.upsertRows('datasets', geo.datasets, { chunkSize: 30 });
+      }
+      if (db && geo.resources.length > 0) {
+        await db.upsertRows('dataset_resources', geo.resources, { chunkSize: 30 });
+      }
+      if (db && geo.tabularRecords.length > 0) {
+        await batchDeleteTabularRecords(db, geo.resources.map((r) => r.id), 25);
+        await db.insertRows('tabular_records', geo.tabularRecords, { chunkSize: 200 });
+      }
+    } catch (err) {
+      globalErrors.push(`geo_batch: ${err.message}`);
+      console.error('[sync] Geo batch error:', err.message);
+    }
+  }
+
+  // 2b. Shared-fetch real-time TMD Earthquakes (env_readings + 80-row dataset on Bangkok/national)
+  if (wantSource('earthquake')) {
+    console.log(`[sync] Batch-fetching real-time TMD earthquakes for ${targetSlugs.length} provinces...`);
+    try {
+      const eq = await fetchEarthquakeBundle(targetSlugs);
+      for (const r of eq.readings) {
+        const ps = perProvinceStats.get(r.province_slug);
+        if (ps) {
+          ps.checked++;
+          ps.inserted++;
+        }
+        totalStats.checked++;
+        totalStats.inserted++;
+        snapshotByProvince.get(r.province_slug)?.env_readings.push(r);
+      }
+      for (const ds of eq.datasets) {
+        const ps = perProvinceStats.get(ds.province_slug);
+        if (ps) {
+          ps.checked++;
+          ps.inserted++;
+        }
+        totalStats.checked++;
+        totalStats.inserted++;
+        const { embedding, ...rest } = ds;
+        snapshotByProvince.get(ds.province_slug)?.datasets.push(rest);
+      }
+      for (const r of eq.resources) {
+        const slug = r.dataset_id.split(':')[0];
+        snapshotByProvince.get(slug)?.resources.push(r);
+      }
+      for (const [sourceId, res] of Object.entries(eq.sourceResults)) {
+        const matchedSlug = targetSlugs.find((slug) => sourceId.startsWith(`${slug}_`));
+        if (matchedSlug) {
+          perProvinceStatus.get(matchedSlug).set(sourceId, res);
+          if (!res.ok) perProvinceErrors.get(matchedSlug).push(`${sourceId}: ${res.error}`);
+        }
+        if (!res.ok) globalErrors.push(`${sourceId}: ${res.error}`);
+      }
+      console.log(
+        `[sync] Earthquake batch fetched: events=${eq.eventCount} readings=${eq.readings.length} datasets=${eq.datasets.length} rows=${eq.tabularRecords.length}`
+      );
+      if (db && eq.eventCount > 0) {
+        if (targetSlugs.length >= PROVINCES.length) {
+          await db.deleteWhere('env_readings', 'metric_type=eq.earthquake');
+        } else {
+          const inList = targetSlugs.map((s) => `"${s}"`).join(',');
+          await db.deleteWhere(
+            'env_readings',
+            `metric_type=eq.earthquake&province_slug=in.(${encodeURIComponent(inList)})`
+          );
+        }
+        if (eq.readings.length > 0) {
+          await db.upsertRows('env_readings', eq.readings, { chunkSize: 80 });
+        }
+      }
+      if (db && eq.datasets.length > 0) {
+        await db.upsertRows('datasets', eq.datasets, { chunkSize: 20 });
+      }
+      if (db && eq.resources.length > 0) {
+        await db.upsertRows('dataset_resources', eq.resources, { chunkSize: 20 });
+      }
+      if (db && eq.tabularRecords.length > 0) {
+        await batchDeleteTabularRecords(db, eq.resources.map((r) => r.id), 25);
+        await db.insertRows('tabular_records', eq.tabularRecords, { chunkSize: 150 });
+      }
+    } catch (err) {
+      globalErrors.push(`earthquake_batch: ${err.message}`);
+      console.error('[sync] Earthquake batch error:', err.message);
+    }
+  }
+
+  // 2c. Shared-fetch Traffy Fondue (Bangkok live + 77-province stats + Phuket + Songkhla/Hat Yai)
+  if (wantSource('traffy')) {
+    const traffyTargets = targetSlugs.filter((s) => s === 'bangkok' || s === 'phuket' || s === 'songkhla');
+    if (traffyTargets.length > 0) {
+      console.log(`[sync] Batch-fetching Traffy Fondue for [${traffyTargets.join(',')}]...`);
+      try {
+        const tf = await fetchTraffyDataBatch(traffyTargets);
+        for (const ds of tf.datasets) {
+          const ps = perProvinceStats.get(ds.province_slug);
+          if (ps) {
+            ps.checked++;
+            ps.inserted++;
+          }
+          totalStats.checked++;
+          totalStats.inserted++;
+          const { embedding, ...rest } = ds;
+          snapshotByProvince.get(ds.province_slug)?.datasets.push(rest);
+        }
+        for (const r of tf.resources) {
+          const slug = r.dataset_id.split(':')[0];
+          snapshotByProvince.get(slug)?.resources.push(r);
+        }
+        for (const [sourceId, res] of Object.entries(tf.sourceResults)) {
+          const matchedSlug = targetSlugs.find((slug) => sourceId.startsWith(`${slug}_`));
+          if (matchedSlug) {
+            perProvinceStatus.get(matchedSlug).set(sourceId, res);
+            if (!res.ok) perProvinceErrors.get(matchedSlug).push(`${sourceId}: ${res.error}`);
+          }
+          if (!res.ok) globalErrors.push(`${sourceId}: ${res.error}`);
+        }
+        console.log(
+          `[sync] Traffy batch fetched: datasets=${tf.datasets.length} resources=${tf.resources.length} rows=${tf.tabularRecords.length}`
+        );
+        if (db && tf.datasets.length > 0) {
+          await db.upsertRows('datasets', tf.datasets, { chunkSize: 20 });
+        }
+        if (db && tf.resources.length > 0) {
+          await db.upsertRows('dataset_resources', tf.resources, { chunkSize: 20 });
+        }
+        if (db && tf.tabularRecords.length > 0) {
+          await batchDeleteTabularRecords(db, tf.resources.map((r) => r.id), 25);
+          await db.insertRows('tabular_records', tf.tabularRecords, { chunkSize: 200 });
+        }
+      } catch (err) {
+        globalErrors.push(`traffy_batch: ${err.message}`);
+        console.error('[sync] Traffy batch error:', err.message);
+      }
+    }
+  }
+
+  // 2d. Shared-fetch batch NACC (ป.ป.ช.) & SAO (สตง.) oversight datasets, audit findings, and audited entity registries
+  if (wantSource('oversight', 'sao', 'nacc')) {
     console.log(`[sync] Batch-fetching SAO (สตง.) & NACC (ป.ป.ช.) oversight data for ${targetSlugs.length} provinces...`);
     try {
       const ov = await fetchOversightDataBatch(targetSlugs);
@@ -189,7 +379,10 @@ async function main() {
     }
   }
 
-  // 3. Per-province geo reference, CKAN catalog (CSV + XLSX + JSON), and News RSS
+  const allSourceUpdates = [];
+  const allSyncRuns = [];
+
+  // 3. Per-province CKAN catalog (CSV + XLSX + JSON) and News RSS
   for (const province of targetSlugs) {
     const pStart = new Date().toISOString();
     const pStats = perProvinceStats.get(province);
@@ -197,64 +390,8 @@ async function main() {
     const pErrors = perProvinceErrors.get(province);
     const snap = snapshotByProvince.get(province);
 
-    // 3a. Administrative reference & civic datasets (Nan 15 DOPA districts / Bangkok 50 districts + Traffy Fondue)
-    if (province === 'nan' && (sourceFilter === 'all' || sourceFilter === 'geo')) {
-      try {
-        console.log('[sync][nan] Building Nan 15 DOPA districts reference table...');
-        const geo = await buildNanReferenceData();
-        pStats.checked += 1;
-        pStats.inserted += geo.datasets.length;
-        totalStats.checked += 1;
-        totalStats.inserted += geo.datasets.length;
-        pStatus.set('nan_civic_geo', geo.sourceResult);
-        snap.datasets.push(...geo.datasets.map(({ embedding, ...rest }) => rest));
-        snap.resources.push(...geo.resources);
-        if (db) {
-          await db.upsertRows('datasets', geo.datasets, { chunkSize: 20 });
-          await db.upsertRows('dataset_resources', geo.resources, { chunkSize: 20 });
-          await batchDeleteTabularRecords(db, geo.resources.map((r) => r.id), 25);
-          await db.insertRows('tabular_records', geo.tabularRecords, { chunkSize: 100 });
-        }
-      } catch (err) {
-        pErrors.push(`nan_civic_geo: ${err.message}`);
-        globalErrors.push(`nan_civic_geo: ${err.message}`);
-      }
-    }
-
-    if (province === 'bangkok' && (sourceFilter === 'all' || sourceFilter === 'geo' || sourceFilter === 'traffy')) {
-      try {
-        console.log('[sync][bangkok] Building Bangkok 50 districts + Traffy Fondue live civic reports...');
-        const bkk = await buildBangkokCivicData();
-        pStats.checked += bkk.datasets.length;
-        pStats.inserted += bkk.datasets.length;
-        totalStats.checked += bkk.datasets.length;
-        totalStats.inserted += bkk.datasets.length;
-        for (const [k, v] of Object.entries(bkk.sourceResults)) {
-          pStatus.set(k, v);
-          if (!v.ok) {
-            pErrors.push(`${k}: ${v.error}`);
-            globalErrors.push(`${k}: ${v.error}`);
-          }
-        }
-        console.log(
-          `[sync][bangkok] Civic built: datasets=${bkk.datasets.length} resources=${bkk.resources.length} rows=${bkk.tabularRecords.length}`
-        );
-        snap.datasets.push(...bkk.datasets.map(({ embedding, ...rest }) => rest));
-        snap.resources.push(...bkk.resources);
-        if (db && bkk.datasets.length > 0) {
-          await db.upsertRows('datasets', bkk.datasets, { chunkSize: 20 });
-          await db.upsertRows('dataset_resources', bkk.resources, { chunkSize: 20 });
-          await batchDeleteTabularRecords(db, bkk.resources.map((r) => r.id), 25);
-          await db.insertRows('tabular_records', bkk.tabularRecords, { chunkSize: 150 });
-        }
-      } catch (err) {
-        pErrors.push(`bangkok_civic: ${err.message}`);
-        globalErrors.push(`bangkok_civic: ${err.message}`);
-      }
-    }
-
     // 3b. CKAN GD Catalog (paginated up to 1000 + incremental + CSV/XLSX/JSON hydration)
-    if (sourceFilter === 'all' || sourceFilter === 'ckan') {
+    if (wantSource('ckan')) {
       try {
         const existingHashes = new Map();
         if (db && !isFull) {
@@ -315,7 +452,7 @@ async function main() {
     }
 
     // 3c. Provincial news RSS
-    if (sourceFilter === 'all' || sourceFilter === 'news') {
+    if (wantSource('news')) {
       try {
         console.log(`[sync][${province}] Fetching news RSS...`);
         const news = await fetchProvincialNews(province, { limit: 25 });
@@ -357,24 +494,20 @@ async function main() {
             updated_at: finishedAt,
           };
         });
-      if (sourceUpdates.length > 0) {
-        await db.upsertRows('data_sources', sourceUpdates, { chunkSize: 20 });
-      }
-      await db.insertRows('sync_runs', [
-        {
-          province_slug: province,
-          source_id: null,
-          trigger_type: process.env.GITHUB_ACTIONS ? 'github_actions' : 'cli',
-          status: pErrors.length > 0 && pStats.inserted === 0 && pStats.skipped === 0 ? 'failed' : 'completed',
-          items_checked: pStats.checked,
-          items_inserted: pStats.inserted,
-          items_updated: pStats.updated,
-          items_skipped: pStats.skipped,
-          error_message: pErrors.length > 0 ? pErrors.join('; ').slice(0, 1000) : null,
-          started_at: pStart,
-          finished_at: finishedAt,
-        },
-      ]);
+      if (sourceUpdates.length > 0) allSourceUpdates.push(...sourceUpdates);
+      allSyncRuns.push({
+        province_slug: province,
+        source_id: null,
+        trigger_type: process.env.GITHUB_ACTIONS ? 'github_actions' : 'cli',
+        status: pErrors.length > 0 && pStats.inserted === 0 && pStats.skipped === 0 ? 'failed' : 'completed',
+        items_checked: pStats.checked,
+        items_inserted: pStats.inserted,
+        items_updated: pStats.updated,
+        items_skipped: pStats.skipped,
+        error_message: pErrors.length > 0 ? pErrors.join('; ').slice(0, 1000) : null,
+        started_at: pStart,
+        finished_at: finishedAt,
+      });
     }
 
     if (exportSnapshot) {
@@ -399,6 +532,17 @@ async function main() {
         )
       );
       console.log(`[sync][${province}] Exported snapshot to ${outPath}`);
+    }
+  }
+
+  if (db) {
+    if (allSourceUpdates.length > 0) {
+      console.log(`[sync] Batch-updating ${allSourceUpdates.length} data_sources statuses...`);
+      await db.upsertRows('data_sources', allSourceUpdates, { chunkSize: 60 });
+    }
+    if (allSyncRuns.length > 0) {
+      console.log(`[sync] Batch-inserting ${allSyncRuns.length} sync_runs logs...`);
+      await db.insertRows('sync_runs', allSyncRuns, { chunkSize: 80 });
     }
   }
 

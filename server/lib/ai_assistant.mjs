@@ -376,19 +376,122 @@ const ACTIVE_PROVINCE_MATCHERS = [
     patterns: [/มุกดาหาร/, /\bmukdahan\b/i],
     removeTerms: ['มุกดาหาร', 'mukdahan'],
   },
+  // Eastern Thailand (7 provinces)
+  {
+    slug: 'chonburi',
+    patterns: [/ชลบุรี/, /พัทยา/, /บางแสน/, /ศรีราชา/, /เขื่อนบางพระ/, /\bchon\s*buri\b/i, /\bpattaya\b/i],
+    removeTerms: ['ชลบุรี', 'พัทยา', 'บางแสน', 'ศรีราชา', 'chonburi', 'chon buri', 'pattaya'],
+  },
+  {
+    slug: 'rayong',
+    patterns: [/ระยอง/, /มาบตาพุด/, /เขื่อนหนองปลาไหล/, /เขื่อนประแสร์/, /\brayong\b/i],
+    removeTerms: ['ระยอง', 'มาบตาพุด', 'rayong'],
+  },
+  {
+    slug: 'chanthaburi',
+    patterns: [/จันทบุรี/, /\bchanthaburi\b/i],
+    removeTerms: ['จันทบุรี', 'chanthaburi'],
+  },
+  {
+    slug: 'trat',
+    patterns: [/ตราด/, /เกาะช้าง/, /\btrat\b/i],
+    removeTerms: ['ตราด', 'เกาะช้าง', 'trat'],
+  },
+  {
+    slug: 'chachoengsao',
+    patterns: [/ฉะเชิงเทรา/, /แปดริ้ว/, /เขื่อนคลองสียัด/, /\bchachoengsao\b/i],
+    removeTerms: ['ฉะเชิงเทรา', 'แปดริ้ว', 'chachoengsao'],
+  },
+  {
+    slug: 'prachinburi',
+    patterns: [/ปราจีนบุรี/, /เขื่อนนฤบดินทรจินดา/, /นฤบดินทรจินดา/, /\bprachin\s*buri\b/i],
+    removeTerms: ['ปราจีนบุรี', 'prachinburi', 'prachin buri'],
+  },
+  {
+    slug: 'sakaeo',
+    patterns: [/สระแก้ว/, /อรัญประเทศ/, /\bsa\s*kaeo\b/i],
+    removeTerms: ['สระแก้ว', 'อรัญประเทศ', 'sakaeo', 'sa kaeo'],
+  },
+  // Southern Thailand (14 provinces)
+  {
+    slug: 'nakhonsithammarat',
+    patterns: [/นครศรีธรรมราช/, /เมืองคอน/, /\bnakhon\s*si\s*thammarat\b/i],
+    removeTerms: ['นครศรีธรรมราช', 'เมืองคอน', 'nakhonsithammarat', 'nakhon si thammarat'],
+  },
+  {
+    slug: 'krabi',
+    patterns: [/จังหวัดกระบี่/, /จ\.กระบี่/, /เมืองกระบี่/, /กระบี่(?!กระบอง)/, /\bkrabi\b/i],
+    removeTerms: ['จังหวัดกระบี่', 'จ.กระบี่', 'เมืองกระบี่', 'กระบี่', 'krabi'],
+  },
+  {
+    slug: 'phangnga',
+    patterns: [/พังงา/, /\bphang\s*nga\b/i],
+    removeTerms: ['พังงา', 'phangnga', 'phang nga'],
+  },
+  {
+    slug: 'phuket',
+    patterns: [/ภูเก็ต/, /\bphuket\b/i],
+    removeTerms: ['ภูเก็ต', 'phuket'],
+  },
+  {
+    slug: 'suratthani',
+    patterns: [/สุราษฎร์ธานี/, /สุราษฎร์/, /เกาะสมุย/, /เขื่อนรัชชประภา/, /รัชชประภา/, /เชี่ยวหลาน/, /\bsurat\s*thani\b/i, /\bsamui\b/i],
+    removeTerms: ['สุราษฎร์ธานี', 'สุราษฎร์', 'เกาะสมุย', 'suratthani', 'surat thani', 'samui'],
+  },
+  {
+    slug: 'ranong',
+    patterns: [/ระนอง/, /\branong\b/i],
+    removeTerms: ['ระนอง', 'ranong'],
+  },
+  {
+    slug: 'chumphon',
+    patterns: [/ชุมพร/, /\bchumphon\b/i],
+    removeTerms: ['ชุมพร', 'chumphon'],
+  },
+  {
+    slug: 'songkhla',
+    patterns: [/สงขลา/, /หาดใหญ่/, /\bsongkhla\b/i, /\bhat\s*yai\b/i],
+    removeTerms: ['สงขลา', 'หาดใหญ่', 'songkhla', 'hat yai', 'hatyai'],
+  },
+  {
+    slug: 'satun',
+    patterns: [/สตูล/, /\bsatun\b/i],
+    removeTerms: ['สตูล', 'satun'],
+  },
+  {
+    slug: 'trang',
+    patterns: [/จังหวัดตรัง/, /จ\.ตรัง/, /เมืองตรัง/, /(?<!ส|ก)ตรัง/, /\btrang\b/i],
+    removeTerms: ['จังหวัดตรัง', 'จ.ตรัง', 'เมืองตรัง', 'ตรัง', 'trang'],
+  },
+  {
+    slug: 'phatthalung',
+    patterns: [/พัทลุง/, /\bphatthalung\b/i],
+    removeTerms: ['พัทลุง', 'phatthalung'],
+  },
+  {
+    slug: 'pattani',
+    patterns: [/ปัตตานี/, /\bpattani\b/i],
+    removeTerms: ['ปัตตานี', 'pattani'],
+  },
+  {
+    slug: 'yala',
+    patterns: [/ยะลา/, /เบตง/, /เขื่อนบางลาง/, /บางลาง/, /\byala\b/i],
+    removeTerms: ['ยะลา', 'เบตง', 'yala'],
+  },
+  {
+    slug: 'narathiwat',
+    patterns: [/นราธิวาส/, /สุไหงโก-?ลก/, /\bnarathiwat\b/i],
+    removeTerms: ['นราธิวาส', 'สุไหงโก-ลก', 'สุไหงโกลก', 'narathiwat'],
+  },
 ];
 
-const UNLAUNCHED_ALIASES = [
-  { slug: 'chonburi', label: 'ชลบุรี', patterns: [/ชลบุรี/, /พัทยา/, /\bchonburi\b/i] },
-  { slug: 'phuket', label: 'ภูเก็ต', patterns: [/ภูเก็ต/, /\bphuket\b/i] },
-  { slug: 'songkhla', label: 'สงขลา', patterns: [/สงขลา/, /หาดใหญ่/, /\bsongkhla\b/i] },
-];
+const UNLAUNCHED_ALIASES = [];
 
 const ACTIVE_SLUGS = new Set(getActiveProvinces().map((p) => p.slug));
 
 const CROSS_PROVINCE_RE =
-  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ทุกจังหวัด|ทั้งประเทศ|56\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
-const BANGKOK_TOPIC_RE = /traffy|fondue|ทราฟฟี่|ฟองดูว์|50\s*เขต/i;
+  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ภาคตะวันออก|EEC|ภาคใต้|อันดามัน|อ่าวไทย|ทุกจังหวัด|ครบทุกจังหวัด|ทั้งประเทศ|77\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
+const BANGKOK_TOPIC_RE = /50\s*เขต|ชัชชาติ|teamchadchart/i;
 
 export function formatProvinceLabel(slug) {
   if (!slug || slug === 'all') return `ไทย (${ACTIVE_SLUGS.size} จังหวัด)`;
@@ -470,10 +573,11 @@ export function resolveProvinceScope(message, requestedProvince = 'all') {
 const INTENT_RULES = [
   ['air_quality', /pm\s*2\.?5|ฝุ่น|หมอกควัน|aqi|คุณภาพอากาศ|มลพิษ/i],
   ['hotspot', /ไฟป่า|จุดความร้อน|hotspot|เผาป่า|การเผา|จุดเผา|firms|ดาวเทียม/i],
-  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|ศรีนครินทร์|วชิราลงกรณ|ป่าสักชลสิทธิ์|ป่าสัก|ขุนด่าน|แก่งกระจาน|ปราณบุรี|กระเสียว|ลำปาว|อุบลรัตน์|สิรินธร|ลำตะคอง|ลำพระเพลิง|มูลบน|ลำแชะ|ลำนางรอง|จุฬาภรณ์|ห้วยหลวง|น้ำอูน|น้ำพุง|\bdam\b/i],
-  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ท่าจีน|แม่กลอง|บางปะกง|ป่าสัก|เพชรบุรี|แม่น้ำโขง|แม่น้ำชี|แม่น้ำมูล|ลำน้ำชี|ลำน้ำมูล|ลุ่มน้ำ|water.?level/i],
+  ['dam_storage', /เขื่อน|อ่างเก็บน้ำ|กักเก็บ|ความจุน้ำ|ภูมิพล|สิริกิติ์|แม่งัด|แม่กวง|กิ่วลม|กิ่วคอหมา|แควน้อย|ทับเสลา|ศรีนครินทร์|วชิราลงกรณ|ป่าสักชลสิทธิ์|ป่าสัก|ขุนด่าน|แก่งกระจาน|ปราณบุรี|กระเสียว|ลำปาว|อุบลรัตน์|สิรินธร|ลำตะคอง|ลำพระเพลิง|มูลบน|ลำแชะ|ลำนางรอง|จุฬาภรณ์|ห้วยหลวง|น้ำอูน|น้ำพุง|บางพระ|หนองปลาไหล|ประแสร์|คลองสียัด|นฤบดินทรจินดา|รัชชประภา|เชี่ยวหลาน|บางลาง|\bdam\b/i],
+  ['water_level', /ระดับน้ำ|น้ำท่วม|แม่น้ำ|ล้นตลิ่ง|น้ำท่า|ตลิ่ง|เจ้าพระยา|ท่าจีน|แม่กลอง|บางปะกง|ป่าสัก|เพชรบุรี|แม่น้ำโขง|แม่น้ำชี|แม่น้ำมูล|ลำน้ำชี|ลำน้ำมูล|ตาปี|ปัตตานี|โก-?ลก|พุมดวง|ตรัง|ปากพนัง|ลุ่มน้ำ|water.?level/i],
   ['rainfall', /น้ำฝน|ปริมาณฝน|ฝนตก|ฝนสะสม|พายุ|\brain/i],
   ['weather', /อุณหภูมิ|สภาพอากาศ|อากาศวันนี้|(?<!ความ)ร้อน|หนาว|อากาศเย็น|ความชื้น|พยากรณ์|weather|temp/i],
+  ['earthquake', /แผ่นดินไหว|อาฟเตอร์ช็อก|รอยเลื่อน|แมกนิจูด|ริกเตอร์|earthquake|seismic|สึนามิ/i],
   ['traffy', /traffy|fondue|ทราฟฟี่|ฟองดูว์|ร้องเรียน|แจ้งปัญหา|ทางเท้า|ไฟเสีย|เสาไฟฟ้า|ป้ายโฆษณา|หลุมบ่อ|ท่อระบาย|ปัญหาเมือง/i],
   ['districts', /กี่อำเภอ|รายชื่ออำเภอ|อำเภอ.*อะไร|อำเภอ.*บ้าง|กี่เขต|50\s*เขต|รายชื่อเขต|เขต.*กทม|เขต.*กรุงเทพ|district/i],
   ['news', /ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|news/i],
@@ -824,8 +928,9 @@ function summarizeRecord(recordData) {
 
 async function retrieveContext(message, scope, intents) {
   const { effectiveProvince, matchedActive } = scope;
+  const needEarthquake = intents.includes('earthquake');
   const needEnv = intents.some((i) =>
-    ['air_quality', 'hotspot', 'dam_storage', 'water_level', 'rainfall', 'weather', 'stats_overview'].includes(i)
+    ['air_quality', 'hotspot', 'dam_storage', 'water_level', 'rainfall', 'weather', 'earthquake', 'stats_overview'].includes(i)
   );
   const needTraffy = intents.includes('traffy');
   const needDistricts = intents.includes('districts');
@@ -851,14 +956,28 @@ async function retrieveContext(message, scope, intents) {
       water: [],
       rain: [],
       weather: [],
+      earthquakes: [],
       rawCount: 0,
     },
+    earthquakes: {
+      datasetId: '',
+      rows: [],
+      provinceRows: [],
+      total: 0,
+    },
     traffy: {
+      liveDatasetId: '',
+      liveLabel: '',
+      liveUrl: '',
       rows: [],
       total: 0,
       filteredBy: '',
       byCategory: {},
       byStatus: {},
+      nationalStatsDatasetId: '',
+      provinceStat: null,
+      topProvinces: [],
+      nationalStatsTotal: 0,
     },
     districts: {
       datasetId: '',
@@ -914,7 +1033,7 @@ async function retrieveContext(message, scope, intents) {
           );
           ctx.env.air = airRows;
           ctx.env.airTopDistinct =
-            effectiveProvince === 'all' ? topDistinctByProvince(airRows, 20) : airRows.slice(0, 6);
+            effectiveProvince === 'all' ? topDistinctByProvince(airRows, 30) : airRows.slice(0, 6);
 
           const hsRows = sortByPrimaryDesc(rows.filter((r) => r.metric_type === 'hotspot'));
           ctx.env.hotspots = hsRows;
@@ -926,6 +1045,29 @@ async function retrieveContext(message, scope, intents) {
           ctx.env.weather = [...rows.filter((r) => r.metric_type === 'weather')].sort(
             (a, b) => (Number(a.primary_value) || 999) - (Number(b.primary_value) || 999)
           );
+          ctx.env.earthquakes = [...rows.filter((r) => r.metric_type === 'earthquake')]
+            .filter((r) => (effectiveProvince === 'all' ? true : r.metrics?.in_thailand === true))
+            .sort((a, b) => (new Date(b.observed_at || 0).getTime() || 0) - (new Date(a.observed_at || 0).getTime() || 0));
+        })
+        .catch(() => {})
+    );
+  }
+
+  if (needEarthquake) {
+    tasks.push(
+      queryTabularRecords({ datasetId: 'bangkok:tmd:earthquakes_latest', q: '', limit: 30 })
+        .then((res) => {
+          const items = res.items || [];
+          const provName = effectiveProvince !== 'all' ? getProvince(effectiveProvince)?.name_th || '' : '';
+          const provinceRows = provName
+            ? items.filter((r) => String(r.row_text || '').includes(provName))
+            : [];
+          ctx.earthquakes = {
+            datasetId: items.length > 0 ? 'bangkok:tmd:earthquakes_latest' : '',
+            rows: items,
+            provinceRows,
+            total: res.total || items.length,
+          };
         })
         .catch(() => {})
     );
@@ -934,49 +1076,112 @@ async function retrieveContext(message, scope, intents) {
   if (needTraffy) {
     tasks.push(
       (async () => {
-        let res = await queryTabularRecords({
-          datasetId: 'bangkok:traffy:live_reports',
-          q: traffyFilter,
-          limit: 20,
-        });
-        let usedFilter = traffyFilter;
-        if (res.items.length === 0 && traffyFilter) {
-          res = await queryTabularRecords({
+        const isRankingOnly =
+          effectiveProvince === 'all' &&
+          /อันดับ|เยอะสุด|มากสุด|น้อยสุด|สูงสุด|เปรียบเทียบ|สถิติ|77\s*จังหวัด|จังหวัดไหน/.test(message);
+
+        const liveFeedMap = {
+          bangkok: {
             datasetId: 'bangkok:traffy:live_reports',
-            q: '',
-            limit: 20,
-          });
-          usedFilter = '';
-        }
+            label: 'รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue ล่าสุด)',
+            url: 'https://fondue.traffy.in.th/bangkok',
+          },
+          phuket: {
+            datasetId: 'phuket:traffy:live_reports',
+            label: 'รายงานแจ้งปัญหาเมืองจังหวัดภูเก็ต (Traffy Fondue ล่าสุด)',
+            url: 'https://fondue.traffy.in.th/phuket',
+          },
+          songkhla: {
+            datasetId: 'songkhla:traffy:live_reports',
+            label: 'ศูนย์รับแจ้งปัญหาและน้ำท่วมหาดใหญ่–สงขลา (Traffy Fondue ล่าสุด)',
+            url: 'https://fondue.traffy.in.th/hatyaiflood',
+          },
+        };
+
+        const targetFeed =
+          liveFeedMap[effectiveProvince] || (effectiveProvince === 'all' && !isRankingOnly ? liveFeedMap.bangkok : null);
+
+        const statsPromise =
+          effectiveProvince !== 'all'
+            ? queryTabularRecords({
+                datasetId: 'bangkok:traffy:national_province_stats',
+                q: getProvince(effectiveProvince)?.name_th || '',
+                limit: 5,
+              }).catch(() => ({ items: [], total: 0 }))
+            : queryTabularRecords({
+                datasetId: 'bangkok:traffy:national_province_stats',
+                q: '',
+                limit: 20,
+              }).catch(() => ({ items: [], total: 0 }));
+
+        const livePromise = targetFeed
+          ? (async () => {
+              let res = await queryTabularRecords({
+                datasetId: targetFeed.datasetId,
+                q: traffyFilter,
+                limit: 20,
+              });
+              let usedFilter = traffyFilter;
+              if (res.items.length === 0 && traffyFilter) {
+                res = await queryTabularRecords({
+                  datasetId: targetFeed.datasetId,
+                  q: '',
+                  limit: 20,
+                });
+                usedFilter = '';
+              }
+              return { res, usedFilter };
+            })().catch(() => ({ res: { items: [], total: 0 }, usedFilter: '' }))
+          : Promise.resolve({ res: { items: [], total: 0 }, usedFilter: '' });
+
+        const [statsRes, liveOut] = await Promise.all([statsPromise, livePromise]);
+        const liveRows = liveOut.res.items || [];
         const byCategory = {};
         const byStatus = {};
-        for (const row of res.items) {
+        for (const row of liveRows) {
           const cat = String(row.record_data?.['ประเภท'] || 'ไม่ระบุ');
           const st = String(row.record_data?.['สถานะ'] || 'ไม่ระบุ');
           byCategory[cat] = (byCategory[cat] || 0) + 1;
           byStatus[st] = (byStatus[st] || 0) + 1;
         }
+
+        const statsItems = statsRes.items || [];
+        const provinceStat =
+          effectiveProvince !== 'all'
+            ? statsItems.find((r) => r.record_data?.province_slug === effectiveProvince)?.record_data ||
+              statsItems[0]?.record_data ||
+              null
+            : null;
+
         ctx.traffy = {
-          rows: res.items,
-          total: res.total,
-          filteredBy: usedFilter,
+          liveDatasetId: targetFeed && liveRows.length > 0 ? targetFeed.datasetId : '',
+          liveLabel: targetFeed ? targetFeed.label : '',
+          liveUrl: targetFeed ? targetFeed.url : '',
+          rows: liveRows,
+          total: liveOut.res.total || 0,
+          filteredBy: liveOut.usedFilter,
           byCategory,
           byStatus,
+          nationalStatsDatasetId: statsItems.length > 0 ? 'bangkok:traffy:national_province_stats' : '',
+          provinceStat,
+          topProvinces: effectiveProvince === 'all' ? statsItems.map((r) => r.record_data) : [],
+          nationalStatsTotal: statsRes.total || statsItems.length,
         };
       })().catch(() => {})
     );
   }
 
   if (needDistricts) {
+    const targetProv = effectiveProvince !== 'all' ? getProvince(effectiveProvince) : null;
     const dsId =
       effectiveProvince === 'bangkok'
         ? 'bangkok:ref:dopa_districts_50'
-        : effectiveProvince === 'nan'
-          ? 'nan:ref:dopa_districts_55'
+        : targetProv
+          ? `${targetProv.slug}:ref:dopa_districts_${targetProv.code}`
           : '';
     if (dsId) {
       tasks.push(
-        queryTabularRecords({ datasetId: dsId, q: '', limit: dsId.includes('bangkok') ? 50 : 20 })
+        queryTabularRecords({ datasetId: dsId, q: '', limit: 60 })
           .then((res) => {
             ctx.districts = { datasetId: dsId, rows: res.items, total: res.total };
           })
@@ -1193,31 +1398,73 @@ function buildCitations(scope, intents, ctx) {
     out.push(item);
   };
 
-  if (intents.includes('traffy') && ctx.traffy.rows.length > 0) {
-    push({
-      id: 'ds:bangkok:traffy:live_reports',
-      kind: 'dataset',
-      title: 'รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue ล่าสุด)',
-      source: 'Traffy Fondue / กรุงเทพมหานคร',
-      province_slug: 'bangkok',
-      dataset_id: 'bangkok:traffy:live_reports',
-      url: 'https://publicapi.traffy.in.th/share/teamchadchart/search',
-      observed_at: ctx.traffy.rows[0]?.created_at || null,
-    });
+  if (intents.includes('earthquake')) {
+    if (ctx.earthquakes?.datasetId) {
+      push({
+        id: `ds:${ctx.earthquakes.datasetId}`,
+        kind: 'dataset',
+        title: 'รายงานแผ่นดินไหวประเทศไทยและภูมิภาคใกล้เคียงล่าสุด (TMD)',
+        source: 'กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา',
+        province_slug: 'bangkok',
+        dataset_id: ctx.earthquakes.datasetId,
+        url: 'https://earthquake.tmd.go.th/',
+        observed_at: ctx.env.earthquakes?.[0]?.observed_at || null,
+      });
+    } else if (ctx.env.earthquakes?.length > 0) {
+      push({
+        id: 'env:tmd_earthquake',
+        kind: 'telemetry',
+        title: 'รายงานแผ่นดินไหวล่าสุด (TMD)',
+        source: 'กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา',
+        province_slug: scope.effectiveProvince,
+        dataset_id: null,
+        url: 'https://earthquake.tmd.go.th/',
+        observed_at: latestObserved(ctx.env.earthquakes),
+      });
+    }
+  }
+
+  if (intents.includes('traffy')) {
+    if (ctx.traffy.liveDatasetId && ctx.traffy.rows.length > 0) {
+      const liveProv = ctx.traffy.liveDatasetId.split(':')[0] || 'bangkok';
+      push({
+        id: `ds:${ctx.traffy.liveDatasetId}`,
+        kind: 'dataset',
+        title: ctx.traffy.liveLabel || 'รายงานแจ้งปัญหาเมือง (Traffy Fondue ล่าสุด)',
+        source: 'Traffy Fondue / สวทช. (NECTEC)',
+        province_slug: liveProv,
+        dataset_id: ctx.traffy.liveDatasetId,
+        url: ctx.traffy.liveUrl || 'https://fondue.traffy.in.th/',
+        observed_at: ctx.traffy.rows[0]?.created_at || null,
+      });
+    }
+    if (ctx.traffy.nationalStatsDatasetId && (ctx.traffy.provinceStat || ctx.traffy.topProvinces?.length > 0)) {
+      push({
+        id: `ds:${ctx.traffy.nationalStatsDatasetId}`,
+        kind: 'dataset',
+        title: 'สถิติ Traffy Fondue ครบ 77 จังหวัดทั่วไทย',
+        source: 'สวทช. (NECTEC) / Traffy Fondue Stat Snapshots',
+        province_slug: 'bangkok',
+        dataset_id: ctx.traffy.nationalStatsDatasetId,
+        url: 'https://fondue.traffy.in.th/',
+        observed_at: null,
+      });
+    }
   }
 
   if (intents.includes('districts') && ctx.districts.datasetId) {
+    const pSlug = ctx.districts.datasetId.split(':')[0];
+    const pObj = getProvince(pSlug);
+    const unit = pSlug === 'bangkok' ? 'เขต' : 'อำเภอ';
+    const provText = pSlug === 'bangkok' ? 'กรุงเทพมหานคร' : pObj ? `จังหวัด${pObj.name_th}` : scope.provinceLabel;
     push({
       id: `ds:${ctx.districts.datasetId}`,
       kind: 'dataset',
-      title:
-        ctx.districts.datasetId === 'bangkok:ref:dopa_districts_50'
-          ? 'รายชื่อ 50 เขต กรุงเทพมหานคร (DOPA)'
-          : 'รายชื่อ 15 อำเภอ จังหวัดน่าน (DOPA)',
+      title: `รายชื่อ ${ctx.districts.total || pObj?.district_count || ''} ${unit} ${provText} (DOPA)`.replace(/\s+/g, ' '),
       source: 'กรมการปกครอง (DOPA)',
-      province_slug: scope.effectiveProvince,
+      province_slug: pSlug || scope.effectiveProvince,
       dataset_id: ctx.districts.datasetId,
-      url: null,
+      url: 'https://stat.bora.dopa.go.th/',
       observed_at: null,
     });
   }
@@ -1431,6 +1678,9 @@ function buildFollowUps(scope, intents) {
     ];
   }
 
+  if (!intents.includes('earthquake')) {
+    candidates.push('วันนี้มีแผ่นดินไหวในไทยและภูมิภาคใกล้เคียงไหม');
+  }
   if (!intents.includes('air_quality') && !intents.includes('hotspot')) {
     candidates.push(
       scope.effectiveProvince === 'all'
@@ -1441,8 +1691,15 @@ function buildFollowUps(scope, intents) {
   if (!intents.includes('dam_storage')) {
     candidates.push('เขื่อนไหนมีปริมาณน้ำมากที่สุดตอนนี้');
   }
-  if (!intents.includes('traffy') && (isBkk || scope.effectiveProvince === 'all')) {
-    candidates.push('ปัญหาเมือง กทม. ล่าสุดใน Traffy Fondue');
+  if (!intents.includes('traffy')) {
+    if (isBkk) candidates.push('ปัญหาเมือง กทม. ล่าสุดใน Traffy Fondue');
+    else if (scope.effectiveProvince === 'phuket') candidates.push('ปัญหาเมืองภูเก็ตใน Traffy Fondue ล่าสุดมีอะไรบ้าง');
+    else if (scope.effectiveProvince === 'songkhla') candidates.push('รายงานแจ้งปัญหาหาดใหญ่–สงขลาใน Traffy Fondue ล่าสุด');
+    else if (scope.effectiveProvince === 'all') candidates.push('สถิติ Traffy Fondue จังหวัดไหนแจ้งเยอะสุด 5 อันดับแรก');
+    else candidates.push(`สถิติ Traffy Fondue ${shortProv}เป็นอย่างไร`);
+  }
+  if (!intents.includes('districts') && scope.effectiveProvince !== 'all') {
+    candidates.push(`${scope.provinceLabel}มีกี่อำเภอ มีอำเภออะไรบ้าง`);
   }
   if (!intents.includes('water_level')) {
     candidates.push(
@@ -1622,8 +1879,59 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     }
   }
 
+  if (intents.includes('earthquake')) {
+    const eqEnv = ctx.env.earthquakes || [];
+    const eqTable =
+      effectiveProvince !== 'all' && ctx.earthquakes?.provinceRows?.length > 0
+        ? ctx.earthquakes.provinceRows
+        : ctx.earthquakes?.rows || [];
+    if (eqTable.length > 0) {
+      const lines = [`### รายงานแผ่นดินไหวล่าสุด (TMD) · ${provinceLabel}`];
+      for (const r of eqTable.slice(0, 6)) {
+        const d = r.record_data || {};
+        lines.push(
+          `- **M${d['ขนาด (M)'] ?? '—'}** (${d['ระดับ'] || '—'}) ลึก ${d['ความลึก (กม.)'] ?? '—'} กม. · ${d['จุดศูนย์กลาง'] || ''} (${d['วันเวลาไทย'] || ''})`
+        );
+      }
+      if (effectiveProvince !== 'all' && (ctx.earthquakes?.provinceRows?.length || 0) === 0) {
+        lines.push(`- *ไม่พบศูนย์กลางแผ่นดินไหวล่าสุดในเขต${provinceLabel} รายการด้านบนเป็นเหตุการณ์ล่าสุดในประเทศไทยและภูมิภาคใกล้เคียง*`);
+      }
+      sections.push(lines.join('\n'));
+    } else if (eqEnv.length > 0) {
+      const lines = [`### รายงานแผ่นดินไหวล่าสุด (TMD) · ${provinceLabel}`];
+      for (const r of eqEnv.slice(0, 5)) {
+        lines.push(
+          `- **M${r.primary_value ?? '—'}** (${r.status_label}) ลึก ${r.metrics?.depth_km ?? '—'} กม. · ${r.station_name} (${formatThaiTime(r.observed_at)})`
+        );
+      }
+      sections.push(lines.join('\n'));
+    } else {
+      sections.push(`### รายงานแผ่นดินไหวล่าสุด (TMD) · ${provinceLabel}\n- ยังไม่พบรายงานแผ่นดินไหวล่าสุดในฐานข้อมูลสำหรับพื้นที่นี้`);
+    }
+  }
+
   if (intents.includes('traffy')) {
     const tr = ctx.traffy;
+    const lines = [];
+    if (tr.provinceStat) {
+      const s = tr.provinceStat;
+      lines.push(
+        `### สถิติ Traffy Fondue · ${provinceLabel}`,
+        `- อันดับ **#${s['อันดับ']}** ทั่วประเทศ · เรื่องแจ้งสะสม **${fmtNum(s['เรื่องแจ้งสะสม'])} เรื่อง**`,
+        `- หน่วยงานที่ใช้งาน **${fmtNum(s['หน่วยงานที่ใช้งาน'])} หน่วยงาน** · อัตราแก้ไขสำเร็จ **${s['อัตราแก้ไขสำเร็จ (%)']}%**` +
+          (s['เวลารับเรื่องมัธยฐาน (ชม.)'] !== null && s['เวลารับเรื่องมัธยฐาน (ชม.)'] !== undefined
+            ? ` · เวลารับเรื่องมัธยฐาน ${s['เวลารับเรื่องมัธยฐาน (ชม.)']} ชม.`
+            : '')
+      );
+    } else if (tr.topProvinces?.length > 0 && effectiveProvince === 'all') {
+      lines.push(`### สถิติ Traffy Fondue ครบ 77 จังหวัด (อันดับเรื่องแจ้งสูงสุด)`);
+      for (const s of tr.topProvinces.slice(0, 5)) {
+        lines.push(
+          `- #${s['อันดับ']} **${s['จังหวัด']}**: **${fmtNum(s['เรื่องแจ้งสะสม'])} เรื่อง** · แก้ไขสำเร็จ **${s['อัตราแก้ไขสำเร็จ (%)']}%** (${fmtNum(s['หน่วยงานที่ใช้งาน'])} หน่วยงาน)`
+        );
+      }
+    }
+
     if (tr.rows.length > 0) {
       const topCats = Object.entries(tr.byCategory)
         .sort((a, b) => b[1] - a[1])
@@ -1632,23 +1940,28 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
         .join(', ');
       const topStatus = Object.entries(tr.byStatus)
         .sort((a, b) => b[1] - a[1])
+        .slice(0, 4)
         .map(([k, v]) => `${k} (${v})`)
         .join(', ');
-      const lines = [
-        `### รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue ล่าสุด)`,
+      if (lines.length > 0) lines.push('');
+      lines.push(
+        `### ${tr.liveLabel || 'รายงานแจ้งปัญหาเมือง (Traffy Fondue ล่าสุด)'}`,
         `- ดึงตัวอย่างล่าสุด **${tr.rows.length}** เรื่อง${tr.filteredBy ? ` (กรองคำว่า “${tr.filteredBy}”)` : ''} จากทั้งหมด **${fmtNum(tr.total)}** เรื่องที่ซิงก์ไว้`,
         `- ประเภทที่พบบ่อย: ${topCats}`,
-        `- สถานะเรื่อง: ${topStatus}`,
-      ];
+        `- สถานะเรื่อง: ${topStatus}`
+      );
       for (const row of tr.rows.slice(0, 5)) {
         const d = row.record_data || {};
         const addr = String(d['ที่อยู่'] || '').replace(/\s+/g, ' ').trim();
         const desc = String(d['รายละเอียด'] || '').replace(/\s+/g, ' ').trim().slice(0, 80);
         lines.push(`- **${d.ticket_id || 'เรื่อง'}** [${d['สถานะ'] || '—'}] ${addr}${desc ? ` — ${desc}` : ''}`);
       }
+    }
+
+    if (lines.length > 0) {
       sections.push(lines.join('\n'));
     } else {
-      sections.push(`### รายงานแจ้งปัญหาเมือง กทม. (Traffy Fondue)\n- ยังไม่พบรายการแจ้งปัญหาในฐานข้อมูลขณะนี้`);
+      sections.push(`### รายงานแจ้งปัญหาเมือง (Traffy Fondue)\n- ยังไม่พบรายการแจ้งปัญหาในฐานข้อมูลขณะนี้`);
     }
   }
 
@@ -1660,24 +1973,32 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
           return d['ชื่อเขต'] || d['district_name_th'] || d['ชื่ออำเภอ'] || d['amphoe_th'] || d['name_th'] || Object.values(d)[1] || '';
         })
         .filter(Boolean);
-      const label = scope.effectiveProvince === 'bangkok' ? '50 เขตกรุงเทพมหานคร' : '15 อำเภอจังหวัดน่าน';
+      const totalSubs = ctx.districts.rows.reduce((sum, r) => sum + (Number(r.record_data?.['จำนวนตำบล']) || 0), 0);
+      const pObj = getProvince(scope.effectiveProvince);
+      const unit = scope.effectiveProvince === 'bangkok' ? 'เขต' : 'อำเภอ';
+      const subSuffix = totalSubs > 0 ? ` · รวม ${fmtNum(totalSubs)} ตำบล` : '';
       sections.push(
-        `### รายชื่อ${label} (พบ ${ctx.districts.total} รายการ)\n` +
+        `### รายชื่อ ${ctx.districts.total} ${unit} ${scope.effectiveProvince === 'bangkok' ? 'กรุงเทพมหานคร' : pObj ? `จังหวัด${pObj.name_th}` : provinceLabel}${subSuffix}\n` +
           (names.length > 0 ? `- ${names.slice(0, 50).join(', ')}` : `- พบข้อมูลตาราง ${ctx.districts.total} แถว สามารถกดปุ่มชุดข้อมูลด้านล่างเพื่อดูตารางเต็ม`)
       );
     } else if (scope.effectiveProvince !== 'all') {
       const p = getProvince(scope.effectiveProvince);
       sections.push(
         `### ข้อมูลอำเภอ · ${provinceLabel}\n` +
-          `- ${provinceLabel} มีจำนวน **${p.district_count} อำเภอ** ตามข้อมูลทะเบียนจังหวัด (ตารางรายชื่อเขต/อำเภอละเอียดที่พร้อมค้นขณะนี้มีของ กทม. 50 เขต และน่าน 15 อำเภอ)`
+          `- ${provinceLabel} มีจำนวน **${p?.district_count ?? '—'} อำเภอ** ตามข้อมูลทะเบียนกรมการปกครอง (DOPA)`
       );
     } else {
-      const bkk = getProvince('bangkok');
-      const nan = getProvince('nan');
+      const totalAll = PROVINCES.reduce((sum, p) => sum + (Number(p.district_count) || 0), 0);
+      const top5 = [...PROVINCES]
+        .sort((a, b) => (b.district_count || 0) - (a.district_count || 0))
+        .slice(0, 5)
+        .map((p) => `${p.slug === 'bangkok' ? 'กทม.' : p.name_th} (${p.district_count})`)
+        .join(', ');
       sections.push(
-        `### ข้อมูลเขต/อำเภอในระบบ\n` +
-          `- กรุงเทพมหานคร มีตารางรายชื่อครบ **${bkk.district_count} เขต** และจังหวัดน่านมีครบ **${nan.district_count} อำเภอ**\n` +
-          `- ลองถาม “รายชื่อ 50 เขต กทม.” หรือ “อำเภอในน่าน” เพื่อดูรายการเต็ม`
+        `### ข้อมูลอำเภอ/เขตทั่วประเทศ (DOPA)\n` +
+          `- ระบบรองรับตารางรายชื่อครบ **${fmtNum(totalAll)} อำเภอ/เขต ใน 77 จังหวัดทั่วไทย**\n` +
+          `- จังหวัดที่มีจำนวนมากที่สุด 5 อันดับแรก: ${top5}\n` +
+          `- ลองถาม เช่น “จังหวัดเชียงใหม่มีกี่อำเภอ” หรือ “รายชื่อ 50 เขต กทม.” เพื่อดูรายชื่อเต็ม`
       );
     }
   }
@@ -1918,7 +2239,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
   if (ctx.env.hotspots.length > 0) {
     compact.hotspots = {
       total_24h: ctx.env.totalHotspots,
-      provinces: prioritizeMatched(ctx.env.hotspots).slice(0, 12).map((r) => ({
+      provinces: prioritizeMatched(ctx.env.hotspots).slice(0, 15).map((r) => ({
         province: formatProvinceShort(r.province_slug),
         count_24h: r.primary_value,
         status: r.status_label,
@@ -1937,7 +2258,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
         : ctx.env.air;
     compact.pm25 = {
       total_stations: ctx.env.air.length,
-      stations: baseList.slice(0, 12).map((r) => ({
+      stations: baseList.slice(0, 15).map((r) => ({
         province: formatProvinceShort(r.province_slug),
         station: r.station_name,
         district: r.district,
@@ -1949,7 +2270,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
     };
   }
   if (ctx.env.dams.length > 0) {
-    compact.dams = prioritizeMatched(ctx.env.dams).slice(0, 40).map((d) => ({
+    compact.dams = prioritizeMatched(ctx.env.dams).slice(0, 50).map((d) => ({
       province: formatProvinceShort(d.province_slug),
       name: d.station_name,
       storage_pct: d.primary_value,
@@ -1993,13 +2314,34 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       observed_at: w.observed_at,
     }));
   }
-  if (ctx.traffy.rows.length > 0) {
-    compact.traffy_bangkok = {
+  if ((ctx.earthquakes?.rows?.length || 0) > 0 || (ctx.env.earthquakes?.length || 0) > 0) {
+    compact.earthquakes = {
+      source: 'กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)',
+      total_tracked: ctx.earthquakes?.total || ctx.env.earthquakes?.length || 0,
+      province_events: (ctx.earthquakes?.provinceRows || []).slice(0, 6).map((r) => r.record_data),
+      recent_events: (ctx.earthquakes?.rows || []).slice(0, 12).map((r) => r.record_data),
+      live_telemetry: (ctx.env.earthquakes || []).slice(0, 6).map((r) => ({
+        province: formatProvinceShort(r.province_slug),
+        origin: r.station_name,
+        magnitude: r.primary_value,
+        depth_km: r.metrics?.depth_km ?? null,
+        status: r.status_label,
+        in_thailand: r.metrics?.in_thailand ?? null,
+        observed_at: r.observed_at,
+        link: r.metrics?.link ?? null,
+      })),
+    };
+  }
+  if (ctx.traffy.rows.length > 0 || ctx.traffy.provinceStat || (ctx.traffy.topProvinces?.length || 0) > 0) {
+    compact.traffy = {
+      province_stat: ctx.traffy.provinceStat || null,
+      top_provinces_77: (ctx.traffy.topProvinces || []).slice(0, 15),
+      live_feed_label: ctx.traffy.liveLabel || null,
       total_synced: ctx.traffy.total,
       filtered_by: ctx.traffy.filteredBy,
       by_category: ctx.traffy.byCategory,
       by_status: ctx.traffy.byStatus,
-      latest_tickets: ctx.traffy.rows.slice(0, 8).map((r) => r.record_data),
+      latest_tickets: ctx.traffy.rows.slice(0, 10).map((r) => r.record_data),
     };
   }
   if (ctx.districts.rows.length > 0) {
@@ -2080,7 +2422,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุม ${ACTIVE_SLUGS.size} จังหวัด: ภาคเหนือ 17 จังหวัด, ภาคกลาง 19 จังหวัด รวมกรุงเทพมหานคร และภาคตะวันออกเฉียงเหนือ 20 จังหวัด)\n` +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย: ภาคเหนือ 17 จังหวัด, ภาคกลาง 19 จังหวัด รวมกรุงเทพมหานคร, ภาคตะวันออกเฉียงเหนือ 20 จังหวัด, ภาคตะวันออก 7 จังหวัด และภาคใต้ 14 จังหวัด) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), รายงานแผ่นดินไหว TMD แบบเรียลไทม์, และ Traffy Fondue ทั้งสถิติ 77 จังหวัดกับรายงานสด กทม./ภูเก็ต/หาดใหญ่–สงขลา\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
@@ -2273,8 +2615,9 @@ export async function askGovDataAssistant({ message, province = 'all', history =
     ? {
         stats: null,
         provinces: [],
-        env: { air: [], airTopDistinct: [], hotspots: [], totalHotspots: 0, dams: [], water: [], rain: [], weather: [], rawCount: 0 },
-        traffy: { rows: [], total: 0, filteredBy: '', byCategory: {}, byStatus: {} },
+        env: { air: [], airTopDistinct: [], hotspots: [], totalHotspots: 0, dams: [], water: [], rain: [], weather: [], earthquakes: [], rawCount: 0 },
+        earthquakes: { datasetId: '', rows: [], provinceRows: [], total: 0 },
+        traffy: { liveDatasetId: '', liveLabel: '', liveUrl: '', rows: [], total: 0, filteredBy: '', byCategory: {}, byStatus: {}, nationalStatsDatasetId: '', provinceStat: null, topProvinces: [], nationalStatsTotal: 0 },
         districts: { datasetId: '', rows: [], total: 0 },
         news: [],
         oversight: { saoReports: [], saoReportsTotal: 0, saoReportsDatasetId: '', saoEntities: [], saoEntitiesTotal: 0, saoEntitiesDatasetId: '', naccItems: [], naccTotal: 0, naccDatasetId: '', crossDatasets: [], crossNews: [] },

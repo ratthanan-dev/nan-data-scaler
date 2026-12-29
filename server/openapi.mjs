@@ -3,9 +3,9 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
     openapi: '3.1.0',
     info: {
       title: 'Thai Open Government Data Hub API',
-      version: '2.4.0',
+      version: '3.1.0',
       description:
-        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (เฟส 1–4: 56 จังหวัด — ภาคเหนือ 17 + ภาคกลาง 19 รวม กทม. + ภาคตะวันออกเฉียงเหนือ 20 พร้อมขยายสู่ 77 จังหวัด) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
+        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบทั้ง 77 จังหวัดทั่วประเทศไทย / 928 อำเภอ DOPA + แผ่นดินไหว TMD แบบเรียลไทม์ + Traffy Fondue 77 จังหวัดและหัวเมืองหลัก กทม./ภูเก็ต/หาดใหญ่–สงขลา) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
     servers: [{ url: origin, description: 'Active Hub Server' }],
     paths: {
@@ -100,7 +100,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
       '/api/v1/environment': {
         get: {
           operationId: 'getEnvironmentReadings',
-          summary: 'ข้อมูลสิ่งแวดล้อมล่าสุด (PM2.5, อากาศ, ระดับน้ำ, ปริมาณฝน, เขื่อนหลัก, จุดความร้อนไฟป่า)',
+          summary: 'ข้อมูลสิ่งแวดล้อมล่าสุด (PM2.5, อากาศ, ระดับน้ำ, ปริมาณฝน, เขื่อนหลัก, จุดความร้อนไฟป่า, แผ่นดินไหว TMD)',
           parameters: [
             { name: 'province', in: 'query', schema: { type: 'string', default: 'all' } },
             {
@@ -108,7 +108,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
               in: 'query',
               schema: {
                 type: 'string',
-                enum: ['all', 'air_quality', 'air_quality_model', 'water_level', 'rainfall', 'dam_storage', 'hotspot', 'weather'],
+                enum: ['all', 'air_quality', 'air_quality_model', 'water_level', 'rainfall', 'dam_storage', 'hotspot', 'weather', 'earthquake'],
                 default: 'all',
               },
             },
@@ -144,7 +144,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
         post: {
           operationId: 'askGovDataAi',
           summary: 'ถามคำถามภาษาไทยเกี่ยวกับข้อมูลภาครัฐพร้อมแหล่งอ้างอิงจริง (RAG)',
-          description: 'รองรับคำถามเรื่องฝุ่น PM2.5, จุดความร้อนไฟป่า, เขื่อน, ระดับน้ำ, ฝน, อากาศ, Traffy Fondue กทม., รายชื่อเขต/อำเภอ, ข่าวราชการ, งบประมาณ/เศรษฐกิจ, รายงานตรวจสอบ สตง., ข้อมูลติดตาม ป.ป.ช. และชุดข้อมูลเปิด/ตาราง CSV/XLSX/JSON',
+          description: 'รองรับคำถามเรื่องฝุ่น PM2.5, จุดความร้อนไฟป่า, แผ่นดินไหว TMD, เขื่อน, ระดับน้ำ, ฝน, อากาศ, Traffy Fondue 77 จังหวัดและหัวเมืองหลัก (กทม./ภูเก็ต/หาดใหญ่–สงขลา), รายชื่อ 928 อำเภอ/เขต DOPA, ข่าวราชการ, งบประมาณ/เศรษฐกิจ, รายงานตรวจสอบ สตง., ข้อมูลติดตาม ป.ป.ช. และชุดข้อมูลเปิด/ตาราง CSV/XLSX/JSON',
           requestBody: {
             required: true,
             content: {
@@ -187,7 +187,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>API Docs — ศูนย์ข้อมูลเปิดภาครัฐไทย (56 จังหวัด)</title>
+  <title>API Docs — ศูนย์ข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด)</title>
   <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5.18.2/swagger-ui.css" />
   <style>
     body { margin: 0; background: #F7F6F2; font-family: system-ui, sans-serif; }
@@ -198,7 +198,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 </head>
 <body>
   <div class="top-bar">
-    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v2.4 · 56 จังหวัด)</strong>
+    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.1.0 · 77 จังหวัด / 928 อำเภอ / แผ่นดินไหว TMD / Traffy Fondue)</strong>
     <div class="top-bar-links"><a href="${origin}/llms.txt">llms.txt</a> · <a href="${origin}/openapi.json">openapi.json</a> · <a href="${origin}/">กลับหน้าหลัก</a></div>
   </div>
   <div id="swagger-ui"></div>
@@ -211,11 +211,11 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 }
 
 export function buildLlmsTxt(origin = 'http://localhost:8080') {
-  return `# Thai Open Government Data Hub — Waves 1–4 (56 Provinces Live)
+  return `# Thai Open Government Data Hub — All 77 Provinces / 928 Districts / Real-Time Earthquakes / Traffy Fondue (v3.1.0)
 
-> Unified, auto-updating Thai government open data hub covering all 17 Northern provinces + all 19 Central Thailand provinces (including Bangkok) + all 20 Northeastern Thailand / Isan provinces — 56 active provinces total, scaling toward all 77 provinces of Thailand.
+> Unified, auto-updating Thai government open data hub covering all 77 provinces of Thailand (928 DOPA districts, 7,436 subdistricts), real-time TMD earthquakes, and nationwide Traffy Fondue stats plus live city feeds (Bangkok, Phuket, Hat Yai–Songkhla).
 
-## Active Provinces (56 Live)
+## Active Provinces (77/77 Live)
 ### Upper North (9)
 - nan (น่าน, 55), chiangmai (เชียงใหม่, 50), chiangrai (เชียงราย, 57), lampang (ลำปาง, 52), lamphun (ลำพูน, 51), phrae (แพร่, 54), phayao (พะเยา, 56), maehongson (แม่ฮ่องสอน, 58), uttaradit (อุตรดิตถ์, 53)
 
@@ -223,11 +223,17 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - phitsanulok (พิษณุโลก, 65), sukhothai (สุโขทัย, 64), tak (ตาก, 63), phetchabun (เพชรบูรณ์, 67), nakhonsawan (นครสวรรค์, 60), kamphaengphet (กำแพงเพชร, 62), phichit (พิจิตร, 66), uthaithani (อุทัยธานี, 61)
 
 ### Central Thailand & Metro (19)
-- bangkok (กรุงเทพมหานคร, 10) — includes 50 DOPA districts, live Traffy Fondue civic reports, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
+- bangkok (กรุงเทพมหานคร, 10) — includes 50 DOPA districts, live Traffy Fondue civic reports, 77-province Traffy stats, real-time TMD earthquakes table, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
 - samutprakan (สมุทรปราการ, 11), nonthaburi (นนทบุรี, 12), pathumthani (ปทุมธานี, 13), ayutthaya (พระนครศรีอยุธยา, 14), angthong (อ่างทอง, 15), lopburi (ลพบุรี, 16), singburi (สิงห์บุรี, 17), chainat (ชัยนาท, 18), saraburi (สระบุรี, 19), nakhonnayok (นครนายก, 26), ratchaburi (ราชบุรี, 70), kanchanaburi (กาญจนบุรี, 71), suphanburi (สุพรรณบุรี, 72), nakhonpathom (นครปฐม, 73), samutsakhon (สมุทรสาคร, 74), samutsongkhram (สมุทรสงคราม, 75), phetchaburi (เพชรบุรี, 76), prachuapkhirikhan (ประจวบคีรีขันธ์, 77)
 
 ### Northeastern Thailand / Isan (20)
 - nakhonratchasima (นครราชสีมา, 30), buriram (บุรีรัมย์, 31), surin (สุรินทร์, 32), sisaket (ศรีสะเกษ, 33), ubonratchathani (อุบลราชธานี, 34), yasothon (ยโสธร, 35), chaiyaphum (ชัยภูมิ, 36), amnatcharoen (อำนาจเจริญ, 37), buengkan (บึงกาฬ, 38), nongbualamphu (หนองบัวลำภู, 39), khonkaen (ขอนแก่น, 40), udonthani (อุดรธานี, 41), loei (เลย, 42), nongkhai (หนองคาย, 43), mahasarakham (มหาสารคาม, 44), roiet (ร้อยเอ็ด, 45), kalasin (กาฬสินธุ์, 46), sakonnakhon (สกลนคร, 47), nakhonphanom (นครพนม, 48), mukdahan (มุกดาหาร, 49)
+
+### Eastern Thailand (7)
+- chonburi (ชลบุรี, 20), rayong (ระยอง, 21), chanthaburi (จันทบุรี, 22), trat (ตราด, 23), chachoengsao (ฉะเชิงเทรา, 24), prachinburi (ปราจีนบุรี, 25), sakaeo (สระแก้ว, 27)
+
+### Southern Thailand (14)
+- nakhonsithammarat (นครศรีธรรมราช, 80), krabi (กระบี่, 81), phangnga (พังงา, 82), phuket (ภูเก็ต, 83 — includes live Traffy Fondue), suratthani (สุราษฎร์ธานี, 84), ranong (ระนอง, 85), chumphon (ชุมพร, 86), songkhla (สงขลา, 90 — includes Hat Yai–Songkhla live Traffy Fondue), satun (สตูล, 91), trang (ตรัง, 92), phatthalung (พัทลุง, 93), pattani (ปัตตานี, 94), yala (ยะลา, 95), narathiwat (นราธิวาส, 96)
 
 ## AI Agent Integration Endpoints
 - Remote MCP Server (Streamable HTTP): ${origin}/mcp
@@ -237,12 +243,16 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - Base REST API v1: ${origin}/api/v1
 
 ## Key Endpoints
-- GET ${origin}/api/v1/stats?province=all — Summary counts across all 56 active provinces (or pass specific slug)
+- GET ${origin}/api/v1/stats?province=all — Summary counts across all 77 provinces (or pass specific slug)
 - GET ${origin}/api/v1/search?q=<keyword>&province=all — Hybrid keyword + vector search across datasets, news, and hydrated CSV/XLSX/JSON rows
 - GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog
 - GET ${origin}/api/v1/datasets/<id> — Full metadata, downloadable resource links, and sample tabular rows
-- GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows (e.g. nan:ref:dopa_districts_55, bangkok:ref:dopa_districts_50, bangkok:traffy:live_reports)
-- GET ${origin}/api/v1/environment?province=all&type=all — Latest PM2.5 (Air4Thai & Open-Meteo), water levels/rainfall/dams (ThaiWater), 24h wildfire hotspots (NASA FIRMS VIIRS), and weather (TMD)
+- GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows:
+  - DOPA 928 districts: <slug>:ref:dopa_districts_<code> (e.g. chiangmai:ref:dopa_districts_50, nan:ref:dopa_districts_55, bangkok:ref:dopa_districts_50)
+  - Real-time TMD earthquakes (80 latest): bangkok:tmd:earthquakes_latest
+  - Traffy Fondue 77-province stats: bangkok:traffy:national_province_stats
+  - Traffy Fondue live city feeds: bangkok:traffy:live_reports, phuket:traffy:live_reports, songkhla:traffy:live_reports
+- GET ${origin}/api/v1/environment?province=all&type=all — Live PM2.5, AQI, water levels, rainfall, major dams, NASA FIRMS hotspots, weather, and TMD earthquakes (use type=earthquake for seismic events)
 - GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements & news
 - POST ${origin}/api/v1/ask — Grounded Thai Q&A (RAG) with real-time citations and follow-up suggestions ({ "message": "...", "province": "all" })
 
@@ -251,7 +261,7 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - list_datasets
 - get_dataset_detail
 - query_tabular_data
-- get_realtime_environment (supports metric_type: all, air_quality, air_quality_model, water_level, rainfall, dam_storage, hotspot, weather)
+- get_realtime_environment (supports metric_type: all, air_quality, air_quality_model, water_level, rainfall, dam_storage, hotspot, weather, earthquake)
 - get_provincial_news
 - list_provinces_and_sources
 

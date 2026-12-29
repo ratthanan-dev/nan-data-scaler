@@ -68,9 +68,9 @@ import { AskAiPanel, type ChatMessage } from './AskAiPanel';
 type TabKey = 'overview' | 'ask' | 'datasets' | 'connect' | 'playground' | 'sources';
 
 function statusBadgeClass(label: string): string {
-  if (/ดีมาก|ดี$|ปกติ|ไม่มีฝน|ok|completed/.test(label)) return 'badge badge-ok';
+  if (/ดีมาก|ดี$|ปกติ|ไม่มีฝน|เบามาก|เบา$|ok|completed/.test(label)) return 'badge badge-ok';
   if (/ปานกลาง|เล็กน้อย|น้ำน้อย|อากาศเย็น|น้ำปานกลาง|skipped/.test(label)) return 'badge badge-warn';
-  if (/กระทบ|หนัก|ล้นตลิ่ง|วิกฤติ|หนาแน่นสูง|น้ำมาก|error|failed/.test(label)) return 'badge badge-alert';
+  if (/กระทบ|หนัก|ล้นตลิ่ง|วิกฤติ|หนาแน่นสูง|น้ำมาก|รุนแรง|error|failed/.test(label)) return 'badge badge-alert';
   return 'badge badge-neutral';
 }
 
@@ -169,7 +169,7 @@ export default function App() {
     () => (selectedProvince === 'all' ? null : provinces.find((p) => p.slug === selectedProvince) || null),
     [provinces, selectedProvince]
   );
-  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 56);
+  const activeCount = stats?.provinces_active ?? (activeProvinces.length || 77);
   const provinceDisplayName = currentProvinceObj
     ? currentProvinceObj.slug === 'bangkok'
       ? currentProvinceObj.name_th
@@ -485,16 +485,32 @@ export default function App() {
     try {
       if (pgType === 'environment') {
         setPgResult(await api.environment(selectedProvince, 'all', false));
+      } else if (pgType === 'earthquake') {
+        setPgResult(await api.environment(selectedProvince, 'earthquake', false));
+      } else if (pgType === 'earthquake_table') {
+        setPgResult(await api.datasetRecords('bangkok:tmd:earthquakes_latest', pgQuery, 30));
       } else if (pgType === 'hotspot') {
         setPgResult(await api.environment(selectedProvince, 'hotspot', false));
       } else if (pgType === 'dam_storage') {
         setPgResult(await api.environment(selectedProvince, 'dam_storage', false));
       } else if (pgType === 'traffy') {
         setPgResult(await api.datasetRecords('bangkok:traffy:live_reports', pgQuery, 20));
+      } else if (pgType === 'traffy_stats_77') {
+        setPgResult(await api.datasetRecords('bangkok:traffy:national_province_stats', pgQuery, 30));
+      } else if (pgType === 'traffy_phuket') {
+        setPgResult(await api.datasetRecords('phuket:traffy:live_reports', pgQuery, 20));
+      } else if (pgType === 'traffy_songkhla') {
+        setPgResult(await api.datasetRecords('songkhla:traffy:live_reports', pgQuery, 20));
       } else if (pgType === 'bkk_districts') {
         setPgResult(await api.datasetRecords('bangkok:ref:dopa_districts_50', pgQuery, 50));
       } else if (pgType === 'districts') {
-        setPgResult(await api.datasetRecords('nan:ref:dopa_districts_55', pgQuery, 20));
+        const dsId =
+          selectedProvince === 'bangkok'
+            ? 'bangkok:ref:dopa_districts_50'
+            : currentProvinceObj
+              ? `${currentProvinceObj.slug}:ref:dopa_districts_${currentProvinceObj.code}`
+              : 'nan:ref:dopa_districts_55';
+        setPgResult(await api.datasetRecords(dsId, pgQuery, 60));
       } else {
         setPgResult(await api.search(pgQuery, selectedProvince, pgType === 'all' ? 'all' : pgType, 10));
       }
@@ -652,6 +668,14 @@ export default function App() {
         .slice(0, 4),
     [envReadings]
   );
+  const earthquakeReadings = useMemo(
+    () =>
+      envReadings
+        .filter((r) => r.metric_type === 'earthquake')
+        .filter((r) => (selectedProvince === 'all' ? true : r.metrics?.in_thailand === true))
+        .sort((a, b) => (new Date(b.observed_at || 0).getTime() || 0) - (new Date(a.observed_at || 0).getTime() || 0)),
+    [envReadings, selectedProvince]
+  );
 
   const npxMcpConfigJson = JSON.stringify(
     {
@@ -703,7 +727,7 @@ tools = as_openai_tools()`;
                 <span className="brand-title-short">ข้อมูลรัฐไทย</span>
               </h1>
               <p className="brand-subtitle">
-                Thai Open Gov Data Hub · {activeCount} จังหวัด (เหนือ 17 + กลาง 19 + อีสาน 20 · สู่ 77 จังหวัด)
+                Thai Open Gov Data Hub · ครบทั้ง {activeCount} จังหวัดทั่วประเทศไทย
               </p>
             </div>
           </div>
@@ -901,13 +925,14 @@ tools = as_openai_tools()`;
                 <span className="province-chip hero-province-mobile">
                   <MapPin size={12} />
                   {selectedProvince === 'all'
-                    ? `เปิดแล้ว ${activeCount}/77 จังหวัด · เหนือ 17 + กลาง 19 + อีสาน 20`
+                    ? `ครบทั้ง ${activeCount}/77 จังหวัดทั่วไทย · เหนือ 17 · กลาง 19 · อีสาน 20 · ตะวันออก 7 · ใต้ 14`
                     : `${provinceDisplayName} (${activeCount}/77 จังหวัด)`}
                 </span>
                 <h1>ข้อมูลรัฐ{provinceDisplayName} รวมไว้ที่เดียว พร้อมให้ AI เรียกใช้ได้ทันที</h1>
                 <p>
-                  รวบรวมบัญชีข้อมูลเปิดภาครัฐ ตาราง CSV/XLSX/JSON แจ้งปัญหาเมือง กทม. (Traffy Fondue) ค่าฝุ่น PM2.5
-                  จุดความร้อนไฟป่า 24 ชม. ระดับน้ำท่า เขื่อนหลัก และข่าวราชการ พร้อมขยายสู่ครบ 77 จังหวัด
+                  รวบรวมบัญชีข้อมูลเปิดภาครัฐ ตาราง CSV/XLSX/JSON 928 อำเภอทั่วไทย (DOPA) แผ่นดินไหว TMD แบบเรียลไทม์
+                  Traffy Fondue 77 จังหวัดและหัวเมืองหลัก (กทม./ภูเก็ต/หาดใหญ่–สงขลา) ค่าฝุ่น PM2.5 จุดความร้อนไฟป่า 24 ชม.
+                  ระดับน้ำท่า เขื่อนหลัก และข่าวราชการ
                 </p>
                 <form
                   className="hero-search"
@@ -920,7 +945,7 @@ tools = as_openai_tools()`;
                 >
                   <input
                     className="input"
-                    placeholder="ค้นหา เช่น ขยะ, ข้าว, ขอนแก่น, โคราช, อยุธยา, เชียงใหม่..."
+                    placeholder="ค้นหา เช่น ขยะ, ข้าว, ชลบุรี, ภูเก็ต, ขอนแก่น, เชียงใหม่..."
                     value={heroSearch}
                     onChange={(e) => setHeroSearch(e.target.value)}
                   />
@@ -1111,6 +1136,30 @@ tools = as_openai_tools()`;
                     </div>
                     <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
                       {r.station_name} · {r.district} {selectedProvince === 'all' ? `(${formatProvShort(r.province_slug)})` : ''}
+                    </div>
+                    <div className="news-meta">
+                      <span>{formatThaiDateTime(r.observed_at)}</span>
+                    </div>
+                  </div>
+                ))}
+
+                {earthquakeReadings.slice(0, 1).map((r) => (
+                  <div className="env-card" key={r.id}>
+                    <div className="env-card-head">
+                      <span>
+                        <Activity size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
+                        แผ่นดินไหวล่าสุด (TMD)
+                      </span>
+                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
+                    </div>
+                    <div className="env-metric-val">
+                      M {r.primary_value ?? '—'}
+                      <span className="env-metric-unit">ลึก {String(r.metrics?.depth_km ?? '—')} กม.</span>
+                    </div>
+                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
+                      {r.station_name}
+                      {selectedProvince === 'all' && r.metrics?.in_thailand === false ? ' (ภูมิภาคใกล้เคียง)' : ''}
+                      {earthquakeReadings.length > 1 ? ` · รวม ${earthquakeReadings.length} เหตุการณ์ล่าสุด` : ''}
                     </div>
                     <div className="news-meta">
                       <span>{formatThaiDateTime(r.observed_at)}</span>
@@ -1511,9 +1560,14 @@ tools = as_openai_tools()`;
                 <option value="datasets">เฉพาะชุดข้อมูล</option>
                 <option value="tabular">เฉพาะตารางข้อมูล</option>
                 <option value="news">เฉพาะข่าวประกาศ</option>
+                <option value="earthquake">แผ่นดินไหวล่าสุด (TMD)</option>
+                <option value="earthquake_table">ตารางเหตุการณ์แผ่นดินไหว (80 ล่าสุด)</option>
+                <option value="traffy_stats_77">สถิติ Traffy Fondue 77 จังหวัด</option>
                 <option value="traffy">Traffy Fondue กทม. (ล่าสุด)</option>
+                <option value="traffy_phuket">Traffy Fondue ภูเก็ต (ล่าสุด)</option>
+                <option value="traffy_songkhla">Traffy Fondue หาดใหญ่–สงขลา</option>
+                <option value="districts">ตารางอำเภอ/เขต (DOPA จังหวัดที่เลือก)</option>
                 <option value="bkk_districts">ตาราง 50 เขต กทม.</option>
-                <option value="districts">ตาราง 15 อำเภอน่าน</option>
                 <option value="hotspot">จุดความร้อนไฟป่า 24 ชม.</option>
                 <option value="dam_storage">ปริมาณน้ำเขื่อนหลัก</option>
                 <option value="environment">ค่าตรวจวัดสิ่งแวดล้อมทั้งหมด</option>
@@ -1597,7 +1651,7 @@ tools = as_openai_tools()`;
             <div className="two-col">
               <div className="card">
                 <div className="section-header" style={{ marginTop: 0 }}>
-                  <h2>จังหวัดที่รองรับ ({activeCount}/{provinces.length || 18})</h2>
+                  <h2>จังหวัดที่รองรับ ({activeCount}/{provinces.length || 77})</h2>
                   <span className="section-meta">แตะจังหวัดที่เปิดแล้วเพื่อสลับมุมมอง</span>
                 </div>
                 <div className="table-wrap desktop-only-table">
@@ -1953,7 +2007,7 @@ tools = as_openai_tools()`;
 
       <footer className="footer">
         <div className="footer-inner">
-          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · เปิดแล้ว {activeCount} จังหวัด (ภาคเหนือ 17 + ภาคกลาง 19 + อีสาน 20 · เป้าหมาย 77 จังหวัด)</span>
+          <span>ศูนย์กลางข้อมูลเปิดภาครัฐไทย · ครบทั้ง {activeCount} จังหวัดทั่วประเทศ (เหนือ 17 + กลาง 19 + อีสาน 20 + ตะวันออก 7 + ใต้ 14)</span>
           <span>
             <a href="/docs" target="_blank" rel="noopener noreferrer">เอกสาร API</a> ·{' '}
             <a href="/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a> ·{' '}

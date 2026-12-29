@@ -14,20 +14,20 @@ import {
 } from './lib/db.mjs';
 
 const PROVINCE_DESC =
-  'slug จังหวัด: all (ทุกจังหวัดที่เปิดใช้งาน 56 จังหวัด), ภาคเหนือ 17 จังหวัด (nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit, phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani), ภาคกลาง 19 จังหวัด (bangkok, samutprakan, nonthaburi, pathumthani, ayutthaya, angthong, lopburi, singburi, chainat, saraburi, nakhonnayok, ratchaburi, kanchanaburi, suphanburi, nakhonpathom, samutsakhon, samutsongkhram, phetchaburi, prachuapkhirikhan) และภาคตะวันออกเฉียงเหนือ 20 จังหวัด (nakhonratchasima, buriram, surin, sisaket, ubonratchathani, yasothon, chaiyaphum, amnatcharoen, buengkan, nongbualamphu, khonkaen, udonthani, loei, nongkhai, mahasarakham, roiet, kalasin, sakonnakhon, nakhonphanom, mukdahan)';
+  'slug จังหวัด: all (ครบทั้ง 77 จังหวัดทั่วไทย), ภาคเหนือ 17 จังหวัด (nan, chiangmai, chiangrai, lampang, lamphun, phrae, phayao, maehongson, uttaradit, phitsanulok, sukhothai, tak, phetchabun, nakhonsawan, kamphaengphet, phichit, uthaithani), ภาคกลาง 19 จังหวัด (bangkok, samutprakan, nonthaburi, pathumthani, ayutthaya, angthong, lopburi, singburi, chainat, saraburi, nakhonnayok, ratchaburi, kanchanaburi, suphanburi, nakhonpathom, samutsakhon, samutsongkhram, phetchaburi, prachuapkhirikhan), ภาคตะวันออกเฉียงเหนือ 20 จังหวัด (nakhonratchasima, buriram, surin, sisaket, ubonratchathani, yasothon, chaiyaphum, amnatcharoen, buengkan, nongbualamphu, khonkaen, udonthani, loei, nongkhai, mahasarakham, roiet, kalasin, sakonnakhon, nakhonphanom, mukdahan), ภาคตะวันออก 7 จังหวัด (chonburi, rayong, chanthaburi, trat, chachoengsao, prachinburi, sakaeo) และภาคใต้ 14 จังหวัด (nakhonsithammarat, krabi, phangnga, phuket, suratthani, ranong, chumphon, songkhla, satun, trang, phatthalung, pattani, yala, narathiwat)';
 
 export function createGovDataMcpServer() {
   const server = new McpServer({
     name: 'thai-gov-data-hub',
-    version: '2.4.0',
+    version: '3.1.0',
   });
 
   // 1. Unified hybrid search
   server.tool(
     'search_gov_data',
-    'ค้นหาข้อมูลเปิดภาครัฐไทย (56 จังหวัด: ภาคเหนือ 17 + ภาคกลาง 19 + ภาคตะวันออกเฉียงเหนือ 20 ขยายสู่ 77 จังหวัด) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid พร้อมลิงก์แหล่งอ้างอิง',
+    'ค้นหาข้อมูลเปิดภาครัฐไทย (ครบทั้ง 77 จังหวัดทั่วประเทศ / 928 อำเภอ DOPA + แผ่นดินไหว TMD + สถิติและรายงานสด Traffy Fondue) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid พร้อมลิงก์แหล่งอ้างอิง',
     {
-      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, ขอนแก่น, โคราช, อยุธยา, เชียงใหม่, กทม, Traffy, PM2.5, เขื่อนอุบลรัตน์'),
+      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, แผ่นดินไหว, ชลบุรี, ภูเก็ต, สงขลา, ขอนแก่น, โคราช, อยุธยา, เชียงใหม่, กทม, Traffy, PM2.5, เขื่อนรัชชประภา'),
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure'),
       type: z.enum(['all', 'datasets', 'news', 'tabular']).optional().default('all'),
@@ -65,7 +65,7 @@ export function createGovDataMcpServer() {
     'get_dataset_detail',
     'ดูรายละเอียดชุดข้อมูล ลิงก์ดาวน์โหลดไฟล์ทั้งหมด (CSV/XLSX/JSON/PDF) ชื่อคอลัมน์ และตัวอย่างข้อมูลแถวตาราง',
     {
-      dataset_id: z.string().describe('รหัส id ของชุดข้อมูล เช่น nan:ref:dopa_districts_55'),
+      dataset_id: z.string().describe('รหัส id ของชุดข้อมูล เช่น chiangmai:ref:dopa_districts_50, bangkok:tmd:earthquakes_latest, bangkok:traffy:national_province_stats, phuket:traffy:live_reports'),
     },
     async ({ dataset_id }) => {
       const detail = await getDatasetDetail(dataset_id);
@@ -84,7 +84,7 @@ export function createGovDataMcpServer() {
   // 4. Query tabular records directly
   server.tool(
     'query_tabular_data',
-    'สืบค้นตัวเลขและแถวข้อมูลตารางจริงจากชุดข้อมูลที่แตกตารางแล้ว (รองรับไฟล์ CSV, XLSX และ JSON จากหน่วยงานรัฐ)',
+    'สืบค้นตัวเลขและแถวข้อมูลตารางจริงจากชุดข้อมูลที่แตกตารางแล้ว (รองรับไฟล์ CSV, XLSX, JSON และตาราง DOPA 928 อำเภอ, แผ่นดินไหว TMD, Traffy Fondue)',
     {
       dataset_id: z.string().optional().describe('รหัสชุดข้อมูล (เว้นว่างเพื่อค้นทุกตารางในจังหวัดที่เลือก)'),
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
@@ -99,14 +99,14 @@ export function createGovDataMcpServer() {
     }
   );
 
-  // 5. Real-time environmental telemetry + hotspots + dams
+  // 5. Real-time environmental telemetry + hotspots + dams + earthquakes
   server.tool(
     'get_realtime_environment',
-    'ดึงค่าตรวจวัดสิ่งแวดล้อมล่าสุด: ฝุ่น PM2.5/AQI (Air4Thai + Open-Meteo), ระดับน้ำท่า/ฝน 24 ชม./เขื่อนหลัก (ThaiWater สสน.), จุดความร้อนไฟป่า 24 ชม. (NASA FIRMS VIIRS), และอากาศ (TMD)',
+    'ดึงค่าตรวจวัดสิ่งแวดล้อมล่าสุด: ฝุ่น PM2.5/AQI (Air4Thai + Open-Meteo), ระดับน้ำท่า/ฝน 24 ชม./เขื่อนหลัก (ThaiWater สสน.), จุดความร้อนไฟป่า 24 ชม. (NASA FIRMS VIIRS), อากาศ และแผ่นดินไหว (TMD)',
     {
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
       metric_type: z
-        .enum(['all', 'air_quality', 'air_quality_model', 'water_level', 'rainfall', 'dam_storage', 'hotspot', 'weather'])
+        .enum(['all', 'air_quality', 'air_quality_model', 'water_level', 'rainfall', 'dam_storage', 'hotspot', 'weather', 'earthquake'])
         .optional()
         .default('all'),
     },

@@ -179,11 +179,21 @@ export async function listSources(province = 'all') {
     return cached.items;
   }
 
-  let q = sql.from('data_sources').select('*').limit(1200);
-  if (key !== 'all') q = q.eq('province_slug', key);
-  const res = await q;
-  if (!res.success) throw new Error(res.error?.message || 'listSources failed');
-  const items = [...(res.data || [])].sort((a, b) => {
+  let rawItems = [];
+  if (key === 'all') {
+    const [p1, p2] = await Promise.all([
+      sql.from('data_sources').select('*').order('id', { ascending: true }).range(0, 999),
+      sql.from('data_sources').select('*').order('id', { ascending: true }).range(1000, 1999),
+    ]);
+    if (!p1.success) throw new Error(p1.error?.message || 'listSources page 1 failed');
+    if (!p2.success) throw new Error(p2.error?.message || 'listSources page 2 failed');
+    rawItems = [...(p1.data || []), ...(p2.data || [])];
+  } else {
+    const res = await sql.from('data_sources').select('*').eq('province_slug', key).limit(100);
+    if (!res.success) throw new Error(res.error?.message || 'listSources failed');
+    rawItems = res.data || [];
+  }
+  const items = [...rawItems].sort((a, b) => {
     const tCmp = String(a.source_type || '').localeCompare(String(b.source_type || ''), 'en');
     if (tCmp !== 0) return tCmp;
     return String(a.name || '').localeCompare(String(b.name || ''), 'th');
@@ -270,24 +280,27 @@ export async function queryTabularRecords({ datasetId = '', province = 'all', q 
 export async function listEnvironmentReadings({ province = 'all', metricType = 'all' } = {}) {
   if ((!province || province === 'all') && (!metricType || metricType === 'all')) {
     const quotas = [
-      ['air_quality', 180],
+      ['air_quality', 220],
       ['air_quality_model', 80],
       ['dam_storage', 50],
       ['hotspot', 80],
-      ['weather', 120],
-      ['water_level', 100],
-      ['rainfall', 50],
+      ['weather', 180],
+      ['water_level', 120],
+      ['rainfall', 60],
+      ['earthquake', 40],
     ];
     const results = await Promise.all(
-      quotas.map(([mt, lim]) =>
-        sql
-          .from('env_readings')
-          .select('*')
-          .eq('metric_type', mt)
-          .order('primary_value', { ascending: false, nullsFirst: false })
-          .order('observed_at', { ascending: false, nullsFirst: false })
-          .limit(lim)
-      )
+      quotas.map(([mt, lim]) => {
+        let q = sql.from('env_readings').select('*').eq('metric_type', mt);
+        if (mt === 'earthquake') {
+          q = q.order('observed_at', { ascending: false, nullsFirst: false });
+        } else {
+          q = q
+            .order('primary_value', { ascending: false, nullsFirst: false })
+            .order('observed_at', { ascending: false, nullsFirst: false });
+        }
+        return q.limit(lim);
+      })
     );
     const merged = [];
     for (const r of results) {
@@ -305,7 +318,7 @@ export async function listEnvironmentReadings({ province = 'all', metricType = '
   if (province && province !== 'all') builder = builder.eq('province_slug', province);
   if (metricType && metricType !== 'all') builder = builder.eq('metric_type', metricType);
 
-  const res = await builder.limit(200);
+  const res = await builder.limit(250);
   if (!res.success) throw new Error(res.error?.message || 'listEnvironmentReadings failed');
   return res.data || [];
 }

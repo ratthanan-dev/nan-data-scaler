@@ -5,7 +5,7 @@ import { generateEmbedding, formatEmbeddingForDb } from '../lib/embeddings.mjs';
 
 /**
  * Official State Audit Office (สตง.) provincial & regional WordPress portals
- * covering all 56 active provinces (17 North + 19 Central incl. Bangkok + 20 Isan).
+ * covering all 77 active provinces (17 North + 19 Central incl. Bangkok + 20 Isan + 7 East + 14 South).
  */
 export const SAO_PROVINCE_PORTALS = {
   nan: { subdomain: 'nan', region: 'rao9', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดน่าน' },
@@ -66,13 +66,41 @@ export const SAO_PROVINCE_PORTALS = {
   sakonnakhon: { subdomain: 'snk', region: 'rao6', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร' },
   nakhonphanom: { subdomain: 'npm', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนครพนม' },
   mukdahan: { subdomain: 'mdh', region: 'rao5', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร' },
+  // Eastern Thailand (7 provinces)
+  chonburi: { subdomain: 'cbi', region: 'rao2', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดชลบุรี' },
+  rayong: { subdomain: 'ryg', region: 'rao2', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดระยอง' },
+  chanthaburi: { subdomain: 'cti', region: 'rao2', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี' },
+  trat: { subdomain: 'trt', region: 'rao2', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดตราด' },
+  chachoengsao: { subdomain: 'cco', region: 'rao2', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดฉะเชิงเทรา' },
+  prachinburi: { subdomain: 'pri', region: 'rao1', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี' },
+  sakaeo: { subdomain: 'skw', region: 'rao2', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสระแก้ว' },
+  // Southern Thailand (14 provinces)
+  nakhonsithammarat: { subdomain: 'nrt', region: 'rao14', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช' },
+  krabi: { subdomain: 'kbi', region: 'rao14', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดกระบี่' },
+  phangnga: { subdomain: 'pna', region: 'rao13', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดพังงา' },
+  phuket: { subdomain: 'pkt', region: 'rao13', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดภูเก็ต' },
+  suratthani: { subdomain: 'sre', region: 'rao13', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสุราษฎร์ธานี' },
+  ranong: { subdomain: 'rng', region: 'rao13', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดระนอง' },
+  chumphon: { subdomain: 'cpn', region: 'rao13', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดชุมพร' },
+  songkhla: { subdomain: 'ska', region: 'rao15', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสงขลา' },
+  satun: { subdomain: 'stn', region: 'rao15', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดสตูล' },
+  trang: { subdomain: 'trg', region: 'rao14', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดตรัง' },
+  phatthalung: { subdomain: 'plg', region: 'rao14', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดพัทลุง' },
+  pattani: { subdomain: 'ptn', region: 'rao15', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดปัตตานี' },
+  yala: { subdomain: 'yla', region: 'rao15', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดยะลา' },
+  narathiwat: { subdomain: 'nwt', region: 'rao15', officeTh: 'สำนักตรวจเงินแผ่นดินจังหวัดนราธิวาส' },
 };
 
 const SAO_REGIONAL_PORTALS = {
   rao1: {
     subdomain: 'rao1',
     officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา)',
-    provinces: ['ayutthaya', 'angthong', 'lopburi', 'saraburi', 'nakhonnayok'],
+    provinces: ['ayutthaya', 'angthong', 'lopburi', 'saraburi', 'nakhonnayok', 'prachinburi'],
+  },
+  rao2: {
+    subdomain: 'rao2',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 2 (ชลบุรี)',
+    provinces: ['chonburi', 'chachoengsao', 'rayong', 'chanthaburi', 'trat', 'sakaeo'],
   },
   rao3: {
     subdomain: 'rao3',
@@ -123,6 +151,21 @@ const SAO_REGIONAL_PORTALS = {
     subdomain: 'rao12',
     officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 12 (เพชรบุรี)',
     provinces: ['phetchaburi', 'prachuapkhirikhan', 'ratchaburi', 'kanchanaburi', 'samutsongkhram'],
+  },
+  rao13: {
+    subdomain: 'rao13',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 13 (สุราษฎร์ธานี)',
+    provinces: ['suratthani', 'phangnga', 'phuket', 'ranong', 'chumphon'],
+  },
+  rao14: {
+    subdomain: 'rao14',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 14 (นครศรีธรรมราช)',
+    provinces: ['nakhonsithammarat', 'krabi', 'trang', 'phatthalung'],
+  },
+  rao15: {
+    subdomain: 'rao15',
+    officeTh: 'สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 15 (สงขลา)',
+    provinces: ['songkhla', 'satun', 'pattani', 'yala', 'narathiwat'],
   },
 };
 
@@ -185,6 +228,29 @@ const PROVINCE_MATCH_RULES = [
   { slug: 'sakonnakhon', re: /สกลนคร/ },
   { slug: 'nakhonphanom', re: /นครพนม/ },
   { slug: 'mukdahan', re: /มุกดาหาร/ },
+  // Eastern Thailand (7 provinces)
+  { slug: 'chonburi', re: /ชลบุรี|พัทยา|บางแสน|ศรีราชา/ },
+  { slug: 'rayong', re: /ระยอง|มาบตาพุด/ },
+  { slug: 'chanthaburi', re: /จันทบุรี/ },
+  { slug: 'trat', re: /ตราด|เกาะช้าง/ },
+  { slug: 'chachoengsao', re: /ฉะเชิงเทรา|แปดริ้ว/ },
+  { slug: 'prachinburi', re: /ปราจีนบุรี/ },
+  { slug: 'sakaeo', re: /สระแก้ว|อรัญประเทศ/ },
+  // Southern Thailand (14 provinces)
+  { slug: 'nakhonsithammarat', re: /นครศรีธรรมราช|เมืองคอน/ },
+  { slug: 'krabi', re: /จังหวัดกระบี่|จ\.กระบี่|เมืองกระบี่|กระบี่(?!กระบอง)/ },
+  { slug: 'phangnga', re: /พังงา/ },
+  { slug: 'phuket', re: /ภูเก็ต/ },
+  { slug: 'suratthani', re: /สุราษฎร์ธานี|สุราษฎร์|เกาะสมุย/ },
+  { slug: 'ranong', re: /ระนอง/ },
+  { slug: 'chumphon', re: /ชุมพร/ },
+  { slug: 'songkhla', re: /สงขลา|หาดใหญ่/ },
+  { slug: 'satun', re: /สตูล/ },
+  { slug: 'trang', re: /จังหวัดตรัง|จ\.ตรัง|เมืองตรัง|(?<!ส|ก)ตรัง/ },
+  { slug: 'phatthalung', re: /พัทลุง/ },
+  { slug: 'pattani', re: /ปัตตานี/ },
+  { slug: 'yala', re: /ยะลา|เบตง/ },
+  { slug: 'narathiwat', re: /นราธิวาส|สุไหงโก-?ลก/ },
 ];
 
 const AUDIT_CATEGORY_RE = /ตรวจ|การเงิน|กฎหมาย|ผลสัมฤทธิ์|จัดซื้อ|รายงาน|วินัย/;
@@ -482,7 +548,7 @@ function parseRssItems(xmlText) {
 
 /**
  * Fetches paced regional Google News Thai RSS batches for NACC (ป.ป.ช.) & SAO (สตง.)
- * so we never trigger 429 rate limits while covering all 56 active provinces.
+ * so we never trigger 429 rate limits while covering all 77 active provinces.
  */
 async function fetchOversightRssBatches(targetSlugs) {
   const targetSet = new Set(targetSlugs);
@@ -548,6 +614,9 @@ async function fetchOversightRssBatches(targetSlugs) {
         if (s === 'ayutthaya') return '(พระนครศรีอยุธยา OR อยุธยา)';
         if (s === 'nakhonratchasima') return '(นครราชสีมา OR โคราช)';
         if (s === 'loei') return 'จังหวัดเลย';
+        if (s === 'chonburi') return '(ชลบุรี OR พัทยา)';
+        if (s === 'songkhla') return '(สงขลา OR หาดใหญ่)';
+        if (s === 'krabi') return 'จังหวัดกระบี่';
         return getProvince(s).name_th;
       })
       .join(' OR ');

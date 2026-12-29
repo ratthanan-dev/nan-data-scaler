@@ -1,5 +1,6 @@
 import { getProvince, getActiveProvinces } from './provinces.mjs';
 import { httpGetJson, httpGetText } from '../lib/http.mjs';
+import { fetchEarthquakeReadings } from './earthquakes.mjs';
 
 function toNum(v) {
   if (v === null || v === undefined || v === '' || v === '-1' || v === -1) return null;
@@ -100,6 +101,7 @@ function normalizeThaiProvinceName(raw) {
  * - ThaiWater major dams (`thailand_main_dam`)
  * - TMD WeatherToday V2
  * - NASA FIRMS NOAA-20 VIIRS 24h wildfire hotspots (province bounding-box summary + top 10 points)
+ * - TMD Earthquakes (RSS + DailySeismicEvent V1)
  */
 export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
   const nowIso = new Date().toISOString();
@@ -109,7 +111,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
   const sourceResults = {};
 
   // Kick off all national feeds in parallel (downloaded only once per batch)
-  const [air4Res, waterRes, rainRes, damRes, tmdRes, firmsRes] = await Promise.allSettled([
+  const [air4Res, waterRes, rainRes, damRes, tmdRes, firmsRes, eqRes] = await Promise.allSettled([
     httpGetJson('http://air4thai.pcd.go.th/services/getNewAQI_JSON.php', {
       timeoutMs: 12000,
       allowInsecureTls: true,
@@ -131,6 +133,7 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
       'https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_24h.csv',
       { timeoutMs: 15000 }
     ),
+    fetchEarthquakeReadings(provinces),
   ]);
 
   // 1. Air4Thai (PCD)
@@ -525,6 +528,18 @@ export async function fetchEnvironmentReadingsBatch(provinceSlugs = ['nan']) {
     for (const province of provinces) {
       sourceResults[`${province.slug}_nasa_firms`] = { ok: false, count: 0, error: errMsg };
     }
+  }
+
+  // 8. TMD Earthquakes (RSS + DailySeismicEvent V1)
+  if (eqRes.status === 'fulfilled' && eqRes.value) {
+    readings.push(...(eqRes.value.readings || []));
+    Object.assign(sourceResults, eqRes.value.sourceResults || {});
+  } else if (provinces.some((p) => p.slug === 'bangkok')) {
+    sourceResults.bangkok_tmd_earthquake = {
+      ok: false,
+      count: 0,
+      error: eqRes.reason?.message || 'TMD earthquake feed failed',
+    };
   }
 
   return { readings, sourceResults };

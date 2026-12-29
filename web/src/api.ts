@@ -80,7 +80,7 @@ export interface EnvReading {
   id: string;
   province_slug: string;
   source_id: string;
-  metric_type: 'air_quality' | 'air_quality_model' | 'water_level' | 'rainfall' | 'dam_storage' | 'hotspot' | 'weather';
+  metric_type: 'air_quality' | 'air_quality_model' | 'water_level' | 'rainfall' | 'dam_storage' | 'hotspot' | 'weather' | 'earthquake';
   station_id: string;
   station_name: string;
   district: string;

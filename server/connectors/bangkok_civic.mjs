@@ -59,87 +59,96 @@ const BANGKOK_DISTRICTS = [
 ];
 
 /**
+ * Builds the official 50 BMA districts (DOPA codes 1001–1050) reference dataset.
+ */
+export async function buildBangkokDistrictsData() {
+  const nowIso = new Date().toISOString();
+  const datasetId = 'bangkok:ref:dopa_districts_50';
+  const resourceId = `${datasetId}:res:districts_table`;
+  const searchText = [
+    'รายชื่อเขตกรุงเทพมหานคร 50 เขต กทม รหัสกรมการปกครอง DOPA กลุ่มเขต',
+    ...BANGKOK_DISTRICTS.map(([code, th, en, zone]) => `${code} เขต${th} ${en} ${zone}`),
+  ].join(' ');
+  const embedding = await generateEmbedding(searchText);
+  const contentHash = crypto.createHash('sha256').update(JSON.stringify(BANGKOK_DISTRICTS)).digest('hex');
+
+  const dataset = {
+    id: datasetId,
+    external_id: 'dopa_districts_50',
+    province_slug: 'bangkok',
+    source_id: 'bangkok_civic_geo',
+    title: 'ข้อมูลโครงสร้างการปกครอง 50 เขต กรุงเทพมหานคร (รหัส DOPA และกลุ่มเขต)',
+    description:
+      'ตารางอ้างอิง 50 เขตของกรุงเทพมหานคร พร้อมรหัสกรมการปกครอง (1001–1050) ชื่อภาษาไทย/อังกฤษ และกลุ่มเขตปฏิบัติราชการ 6 กลุ่ม สำหรับสืบค้นข้อมูลเชิงพื้นที่ กทม.',
+    organization: 'กรมการปกครอง (DOPA) / กรุงเทพมหานคร',
+    category: 'demographics',
+    tags: ['กรุงเทพมหานคร', 'กทม', '50 เขต', 'DOPA', 'รหัสปกครอง'],
+    formats: ['JSON', 'TABLE'],
+    license: 'Open Government Data (Public Reference)',
+    update_frequency: 'annual',
+    source_url: 'https://stat.bora.dopa.go.th/',
+    source_created_at: nowIso,
+    source_modified_at: nowIso,
+    content_hash: contentHash,
+    search_text: searchText.slice(0, 4000),
+    embedding: formatEmbeddingForDb(embedding),
+    raw_metadata: { district_total: BANGKOK_DISTRICTS.length, province_code: '10' },
+    fetched_at: nowIso,
+    updated_at: nowIso,
+  };
+
+  const resource = {
+    id: resourceId,
+    dataset_id: datasetId,
+    name: 'ตาราง 50 เขต กรุงเทพมหานคร (DOPA Code 1001–1050)',
+    format: 'TABLE',
+    url: 'https://stat.bora.dopa.go.th/',
+    size_bytes: null,
+    mimetype: 'application/json',
+    last_modified: nowIso,
+    row_count: BANGKOK_DISTRICTS.length,
+    columns: ['รหัสเขต', 'ชื่อเขต', 'district_en', 'กลุ่มเขต'],
+    extracted_text: BANGKOK_DISTRICTS.slice(0, 15).map(([c, th, en, z]) => `${c} เขต${th} (${en}) · ${z}`).join('\n'),
+    content_hash: contentHash,
+    hydrated_at: nowIso,
+  };
+
+  const tabularRecords = BANGKOK_DISTRICTS.map(([code, th, en, zone], idx) => ({
+    dataset_id: datasetId,
+    resource_id: resourceId,
+    province_slug: 'bangkok',
+    row_index: idx + 1,
+    record_data: {
+      รหัสเขต: code,
+      ชื่อเขต: `เขต${th}`,
+      district_en: en,
+      กลุ่มเขต: zone,
+    },
+    row_text: `${code} เขต${th} ${en} ${zone} กรุงเทพมหานคร`,
+  }));
+
+  return {
+    datasets: [dataset],
+    resources: [resource],
+    tabularRecords,
+    sourceResult: { ok: true, count: BANGKOK_DISTRICTS.length },
+  };
+}
+
+/**
  * Builds structured Bangkok civic datasets:
  * 1. Official 50 BMA districts (DOPA codes 1001–1050)
  * 2. Live civic problem reports from Bangkok Traffy Fondue Open Public API (latest 100 tickets)
  */
 export async function buildBangkokCivicData() {
   const nowIso = new Date().toISOString();
-  const datasets = [];
-  const resources = [];
-  const tabularRecords = [];
-  const sourceResults = {};
-
-  // 1. Bangkok 50 DOPA Districts reference table
-  {
-    const datasetId = 'bangkok:ref:dopa_districts_50';
-    const resourceId = `${datasetId}:res:districts_table`;
-    const searchText = [
-      'รายชื่อเขตกรุงเทพมหานคร 50 เขต กทม รหัสกรมการปกครอง DOPA กลุ่มเขต',
-      ...BANGKOK_DISTRICTS.map(([code, th, en, zone]) => `${code} เขต${th} ${en} ${zone}`),
-    ].join(' ');
-    const embedding = await generateEmbedding(searchText);
-    const contentHash = crypto.createHash('sha256').update(JSON.stringify(BANGKOK_DISTRICTS)).digest('hex');
-
-    datasets.push({
-      id: datasetId,
-      external_id: 'dopa_districts_50',
-      province_slug: 'bangkok',
-      source_id: 'bangkok_civic_geo',
-      title: 'ข้อมูลโครงสร้างการปกครอง 50 เขต กรุงเทพมหานคร (รหัส DOPA และกลุ่มเขต)',
-      description:
-        'ตารางอ้างอิง 50 เขตของกรุงเทพมหานคร พร้อมรหัสกรมการปกครอง (1001–1050) ชื่อภาษาไทย/อังกฤษ และกลุ่มเขตปฏิบัติราชการ 6 กลุ่ม สำหรับสืบค้นข้อมูลเชิงพื้นที่ กทม.',
-      organization: 'กรมการปกครอง (DOPA) / กรุงเทพมหานคร',
-      category: 'demographics',
-      tags: ['กรุงเทพมหานคร', 'กทม', '50 เขต', 'DOPA', 'รหัสปกครอง'],
-      formats: ['JSON', 'TABLE'],
-      license: 'Open Government Data (Public Reference)',
-      update_frequency: 'annual',
-      source_url: 'https://stat.bora.dopa.go.th/',
-      source_created_at: nowIso,
-      source_modified_at: nowIso,
-      content_hash: contentHash,
-      search_text: searchText.slice(0, 4000),
-      embedding: formatEmbeddingForDb(embedding),
-      raw_metadata: { district_total: BANGKOK_DISTRICTS.length, province_code: '10' },
-      fetched_at: nowIso,
-      updated_at: nowIso,
-    });
-
-    resources.push({
-      id: resourceId,
-      dataset_id: datasetId,
-      name: 'ตาราง 50 เขต กรุงเทพมหานคร (DOPA Code 1001–1050)',
-      format: 'TABLE',
-      url: 'https://stat.bora.dopa.go.th/',
-      size_bytes: null,
-      mimetype: 'application/json',
-      last_modified: nowIso,
-      row_count: BANGKOK_DISTRICTS.length,
-      columns: ['รหัสเขต', 'ชื่อเขต', 'district_en', 'กลุ่มเขต'],
-      extracted_text: BANGKOK_DISTRICTS.slice(0, 15).map(([c, th, en, z]) => `${c} เขต${th} (${en}) · ${z}`).join('\n'),
-      content_hash: contentHash,
-      hydrated_at: nowIso,
-    });
-
-    BANGKOK_DISTRICTS.forEach(([code, th, en, zone], idx) => {
-      tabularRecords.push({
-        dataset_id: datasetId,
-        resource_id: resourceId,
-        province_slug: 'bangkok',
-        row_index: idx + 1,
-        record_data: {
-          รหัสเขต: code,
-          ชื่อเขต: `เขต${th}`,
-          district_en: en,
-          กลุ่มเขต: zone,
-        },
-        row_text: `${code} เขต${th} ${en} ${zone} กรุงเทพมหานคร`,
-      });
-    });
-
-    sourceResults.bangkok_civic_geo = { ok: true, count: BANGKOK_DISTRICTS.length };
-  }
+  const dist = await buildBangkokDistrictsData();
+  const datasets = [...dist.datasets];
+  const resources = [...dist.resources];
+  const tabularRecords = [...dist.tabularRecords];
+  const sourceResults = {
+    bangkok_civic_geo: dist.sourceResult,
+  };
 
   // 2. Bangkok Traffy Fondue live public reports (latest 100 tickets)
   try {
