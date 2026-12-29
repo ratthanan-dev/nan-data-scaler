@@ -19,6 +19,7 @@ import { fetchEnvironmentReadingsBatch } from '../server/connectors/environment.
 import { fetchProvincialNews } from '../server/connectors/news.mjs';
 import { buildNanReferenceData } from '../server/connectors/nan_geo.mjs';
 import { buildBangkokCivicData } from '../server/connectors/bangkok_civic.mjs';
+import { fetchOversightDataBatch } from '../server/connectors/oversight.mjs';
 
 const args = process.argv.slice(2);
 function getFlag(name, fallback = '') {
@@ -123,6 +124,60 @@ async function main() {
     } catch (err) {
       globalErrors.push(`env_batch: ${err.message}`);
       console.error('[sync] Env batch error:', err.message);
+    }
+  }
+
+  // 2b. Shared-fetch batch NACC (ป.ป.ช.) & SAO (สตง.) oversight datasets, audit findings, and audited entity registries
+  if (sourceFilter === 'all' || sourceFilter === 'oversight' || sourceFilter === 'sao' || sourceFilter === 'nacc') {
+    console.log(`[sync] Batch-fetching SAO (สตง.) & NACC (ป.ป.ช.) oversight data for ${targetSlugs.length} provinces...`);
+    try {
+      const ov = await fetchOversightDataBatch(targetSlugs);
+      for (const ds of ov.datasets) {
+        const ps = perProvinceStats.get(ds.province_slug);
+        if (ps) {
+          ps.checked++;
+          ps.inserted++;
+        }
+        totalStats.checked++;
+        totalStats.inserted++;
+        const { embedding, ...rest } = ds;
+        snapshotByProvince.get(ds.province_slug)?.datasets.push(rest);
+      }
+      for (const r of ov.resources) {
+        const slug = r.dataset_id.split(':')[0];
+        snapshotByProvince.get(slug)?.resources.push(r);
+      }
+      for (const n of ov.newsItems) {
+        const { embedding, ...rest } = n;
+        snapshotByProvince.get(n.province_slug)?.news.push(rest);
+      }
+      for (const [sourceId, res] of Object.entries(ov.sourceResults)) {
+        const matchedSlug = targetSlugs.find((slug) => sourceId.startsWith(`${slug}_`));
+        if (matchedSlug) {
+          perProvinceStatus.get(matchedSlug).set(sourceId, res);
+          if (!res.ok) perProvinceErrors.get(matchedSlug).push(`${sourceId}: ${res.error || res.note}`);
+        }
+        if (!res.ok) globalErrors.push(`${sourceId}: ${res.error || res.note}`);
+      }
+      console.log(
+        `[sync] Oversight batch fetched: datasets=${ov.datasets.length} resources=${ov.resources.length} rows=${ov.tabularRecords.length} news=${ov.newsItems.length}`
+      );
+      if (db && ov.datasets.length > 0) {
+        await db.upsertRows('datasets', ov.datasets, { chunkSize: 30 });
+      }
+      if (db && ov.resources.length > 0) {
+        await db.upsertRows('dataset_resources', ov.resources, { chunkSize: 30 });
+      }
+      if (db && ov.tabularRecords.length > 0) {
+        await batchDeleteTabularRecords(db, ov.resources.map((r) => r.id), 25);
+        await db.insertRows('tabular_records', ov.tabularRecords, { chunkSize: 200 });
+      }
+      if (db && ov.newsItems.length > 0) {
+        await db.upsertRows('gov_news', ov.newsItems, { chunkSize: 30 });
+      }
+    } catch (err) {
+      globalErrors.push(`oversight_batch: ${err.message}`);
+      console.error('[sync] Oversight batch error:', err.message);
     }
   }
 

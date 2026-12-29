@@ -144,7 +144,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
         post: {
           operationId: 'askGovDataAi',
           summary: 'ถามคำถามภาษาไทยเกี่ยวกับข้อมูลภาครัฐพร้อมแหล่งอ้างอิงจริง (RAG)',
-          description: 'รองรับคำถามเรื่องฝุ่น PM2.5, จุดความร้อนไฟป่า, เขื่อน, ระดับน้ำ, ฝน, อากาศ, Traffy Fondue กทม., รายชื่อเขต/อำเภอ, ข่าวราชการ, งบประมาณ/เศรษฐกิจ และชุดข้อมูลเปิด/ตาราง CSV/XLSX/JSON',
+          description: 'รองรับคำถามเรื่องฝุ่น PM2.5, จุดความร้อนไฟป่า, เขื่อน, ระดับน้ำ, ฝน, อากาศ, Traffy Fondue กทม., รายชื่อเขต/อำเภอ, ข่าวราชการ, งบประมาณ/เศรษฐกิจ, รายงานตรวจสอบ สตง., ข้อมูลติดตาม ป.ป.ช. และชุดข้อมูลเปิด/ตาราง CSV/XLSX/JSON',
           requestBody: {
             required: true,
             content: {

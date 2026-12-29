@@ -2050,6 +2050,12 @@ tr:last-child td {
   word-break: break-word;
 }
 
+.ai-md-hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 4px 0;
+}
+
 /* Citations */
 .ai-citations {
   border-top: 1px solid var(--border);

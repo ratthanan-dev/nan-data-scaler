@@ -35,7 +35,7 @@ interface AskAiPanelProps {
 
 function renderInline(text: string): React.ReactNode[] {
   const parts: React.ReactNode[] = [];
-  const pattern = /(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\(https?:\/\/[^\s)]+\))/g;
+  const pattern = /(\*\*[^*]+\*\*|\*[^*\n]+\*|`[^`]+`|\[[^\]]+\]\(https?:\/\/[^\s)]+\))/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
   let keyIdx = 0;
@@ -47,6 +47,8 @@ function renderInline(text: string): React.ReactNode[] {
     const token = match[0];
     if (token.startsWith('**') && token.endsWith('**')) {
       parts.push(<strong key={`b-${keyIdx++}`}>{token.slice(2, -2)}</strong>);
+    } else if (token.startsWith('*') && token.endsWith('*') && token.length > 2) {
+      parts.push(<em key={`i-${keyIdx++}`}>{token.slice(1, -1)}</em>);
     } else if (token.startsWith('`') && token.endsWith('`')) {
       parts.push(
         <code key={`c-${keyIdx++}`} className="ai-inline-code">
@@ -115,6 +117,12 @@ function SafeMarkdown({ content }: { content: string }) {
       const line = rawLine.trim();
       if (!line) {
         flushLists();
+        continue;
+      }
+
+      if (/^[-*_]{3,}$/.test(line)) {
+        flushLists();
+        nodes.push(<hr key={`hr-${keyIdx++}`} className="ai-md-hr" />);
         continue;
       }
 

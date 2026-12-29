@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       province:
-        description: 'Province slug to sync (default: active — all 9 Upper North provinces)'
+        description: 'Province slug to sync (default: active — all 18 active provinces)'
         required: false
         default: 'active'
       source:
-        description: 'Source group (all, ckan, env, news, geo)'
+        description: 'Source group (all, ckan, env, oversight, news, geo)'
         required: false
         default: 'all'
 

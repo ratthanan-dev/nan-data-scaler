@@ -1883,34 +1883,62 @@ tools = as_openai_tools()`;
                   </div>
                 </div>
 
-                {detailRecords.length > 0 && (
-                  <div>
-                    <h3 style={{ fontSize: '1rem', marginBottom: 8 }}>
-                      <FileSpreadsheet size={16} style={{ verticalAlign: '-2px', marginRight: 6 }} />
-                      ตัวอย่างข้อมูลตาราง ({detailRecords.length} แถว)
-                    </h3>
-                    <div className="table-wrap">
-                      <table>
-                        <thead>
-                          <tr>
-                            {Object.keys(detailRecords[0].record_data).map((col) => (
-                              <th key={col}>{col}</th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {detailRecords.slice(0, 15).map((row) => (
-                            <tr key={row.id}>
-                              {Object.keys(detailRecords[0].record_data).map((col) => (
-                                <td key={col}>{String(row.record_data[col] ?? '')}</td>
+                {detailRecords.length > 0 && (() => {
+                  const firstRowKeys = Object.keys(detailRecords[0].record_data);
+                  const declaredCols = Array.isArray(detailResources[0]?.columns)
+                    ? detailResources[0].columns.filter((c) => firstRowKeys.includes(c))
+                    : [];
+                  const cols =
+                    declaredCols.length > 0
+                      ? [...declaredCols, ...firstRowKeys.filter((k) => !declaredCols.includes(k))]
+                      : firstRowKeys;
+                  return (
+                    <div>
+                      <h3 style={{ fontSize: '1rem', marginBottom: 8 }}>
+                        <FileSpreadsheet size={16} style={{ verticalAlign: '-2px', marginRight: 6 }} />
+                        ตัวอย่างข้อมูลตาราง ({detailRecords.length} แถว)
+                      </h3>
+                      <div className="table-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              {cols.map((col) => (
+                                <th key={col}>{col}</th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
+                          </thead>
+                          <tbody>
+                            {detailRecords.slice(0, 15).map((row) => (
+                              <tr key={row.id}>
+                                {cols.map((col) => {
+                                  const val = String(row.record_data[col] ?? '');
+                                  const isUrl = /^https?:\/\/\S+$/i.test(val.trim());
+                                  return (
+                                    <td key={col}>
+                                      {isUrl ? (
+                                        <a
+                                          href={val.trim()}
+                                          target="_blank"
+                                          rel="noopener noreferrer"
+                                          className="ai-inline-link"
+                                          style={{ whiteSpace: 'nowrap' }}
+                                        >
+                                          เปิดลิงก์ ↗
+                                        </a>
+                                      ) : (
+                                        val
+                                      )}
+                                    </td>
+                                  );
+                                })}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
                     </div>
-                  </div>
-                )}
+                  );
+                })()}
               </>
             )}
           </div>

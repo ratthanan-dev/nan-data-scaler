@@ -494,6 +494,51 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       is_enabled: true,
     },
     {
+      id: `${p.slug}_sao_audit`,
+      province_slug: p.slug,
+      name:
+        p.slug === 'bangkok'
+          ? 'รายงานผลการตรวจสอบและข้อตรวจพบ (สตง. ส่วนกลาง)'
+          : `หน่วยรับตรวจและรายงานผลการตรวจสอบ สตง. จังหวัด${nameTh}`,
+      agency:
+        p.slug === 'bangkok'
+          ? 'สำนักงานการตรวจเงินแผ่นดิน (สตง.)'
+          : `สำนักตรวจเงินแผ่นดินจังหวัด${nameTh} (สตง.)`,
+      source_type: 'official_audit',
+      base_url:
+        {
+          nan: 'https://nan.audit.go.th',
+          chiangmai: 'https://cmi.audit.go.th',
+          chiangrai: 'https://cri.audit.go.th',
+          lampang: 'https://lpa.audit.go.th',
+          lamphun: 'https://lpn.audit.go.th',
+          phrae: 'https://pre.audit.go.th',
+          phayao: 'https://pyo.audit.go.th',
+          maehongson: 'https://msn.audit.go.th',
+          uttaradit: 'https://utt.audit.go.th',
+          phitsanulok: 'https://plk.audit.go.th',
+          sukhothai: 'https://sti.audit.go.th',
+          tak: 'https://tak.audit.go.th',
+          phetchabun: 'https://pnb.audit.go.th',
+          nakhonsawan: 'https://nsn.audit.go.th',
+          kamphaengphet: 'https://kpt.audit.go.th',
+          phichit: 'https://pck.audit.go.th',
+          uthaithani: 'https://uti.audit.go.th',
+        }[p.slug] || 'https://www.audit.go.th/th/inspection-results',
+      sync_interval_minutes: 360,
+      is_enabled: Boolean(p.is_active),
+    },
+    {
+      id: `${p.slug}_nacc_watch`,
+      province_slug: p.slug,
+      name: `ติดตามมติชี้มูล คดีทุจริต และความโปร่งใส ป.ป.ช. (${nameTh})`,
+      agency: 'สำนักงาน ป.ป.ช. (รวบรวมจากข่าวและแถลงการณ์สาธารณะ)',
+      source_type: 'oversight_rss',
+      base_url: 'https://www.nacc.go.th',
+      sync_interval_minutes: 360,
+      is_enabled: Boolean(p.is_active),
+    },
+    {
       id: `${p.slug}_govspending`,
       province_slug: p.slug,
       name: `งบประมาณและการจัดซื้อจัดจ้างภาครัฐ (${nameTh})`,

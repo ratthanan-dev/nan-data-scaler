@@ -289,6 +289,10 @@ const INTENT_RULES = [
   ['news', /ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|news/i],
   ['stats_overview', /สรุป|ภาพรวม|สถานการณ์|มีข้อมูลอะไร|มีกี่จังหวัด|กี่ชุดข้อมูล|ครอบคลุม|ช่วยอะไรได้|ทำอะไรได้|สวัสดี|หวัดดี|^hi$|^hello$/i],
   [
+    'oversight',
+    /ป\.?ป\.?ช\.?|\bnacc\b|สตง\.?|ตรวจเงินแผ่นดิน|หน่วยรับตรวจ|ชี้มูล|ทุจริต|คอร์รัปชั[น่]|โกง|น่าสงสัย|ร่ำรวยผิดปกติ|บัญชีทรัพย์สิน|\bITA\b|คุณธรรมและความโปร่งใส|วินัยการเงิน|ข้อตรวจพบ/i,
+  ],
+  [
     'finance',
     /งบประมาณ|งบการเงิน|งบดุล|งบลงทุน|งบโครงการ|งบจังหวัด|งบท้องถิ่น|งบรายจ่าย|งบกลาง|งบอุดหนุน|(?:เช็ค|ตรวจ|ตรวจสอบ|ดู|ขอ|หา|สรุป)งบ|งบ(?:ของ|ใน|ที่|น่า|ผิด)|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|e-?gp|รายรับ|รายจ่าย|ค่าใช้จ่าย|หนี้สิน|หนี้สาธารณะ|ภาษี|เงินอุดหนุน|เงินสะสม|ทุจริต|คอร์รัปชั[น่]|โกง|น่าสงสัย|ความโปร่งใส|ตรวจสอบบัญชี|สตง\.?|ป\.?ป\.?ช\.?|(?:งบ|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|โครงการ|สัญญา|รายจ่าย).{0,12}ผิดปกติ|ผิดปกติ.{0,12}(?:งบ|การเงิน|การคลัง|จัดซื้อ|จัดจ้าง|โครงการ|สัญญา|รายจ่าย)/i,
   ],
@@ -609,6 +613,12 @@ function pickNewsFilter(message) {
   return cleaned.length >= 2 && cleaned.length <= 40 ? cleaned : '';
 }
 
+function pickOversightEntityFilter(message) {
+  const m = String(message || '').match(/(?:อบต\.|อบจ\.|เทศบาล(?:นคร|เมือง|ตำบล)?|อำเภอ|อ\.)\s*([ก-๙a-zA-Z0-9]+)/);
+  if (m && m[1] && m[1].length >= 2) return m[1];
+  return '';
+}
+
 function summarizeRecord(recordData) {
   if (!recordData || typeof recordData !== 'object') return '';
   const entries = Object.entries(recordData)
@@ -631,7 +641,9 @@ async function retrieveContext(message, scope, intents) {
   const needDistricts = intents.includes('districts');
   const needNews = intents.includes('news') || intents.includes('stats_overview');
   const needFinance = intents.includes('finance');
-  const needDatasets = intents.includes('datasets') || (!needEnv && !needTraffy && !needDistricts && !needNews);
+  const needOversight = intents.includes('oversight') || (needFinance && isFinanceAuditQuery(message));
+  const needDatasets =
+    intents.includes('datasets') || (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight);
 
   const { query: searchQuery, fallbackKeyword } = extractSearchQuery(message, matchedActive);
   const traffyFilter = needTraffy ? pickTraffyFilter(message) : '';
@@ -664,6 +676,19 @@ async function retrieveContext(message, scope, intents) {
       total: 0,
     },
     news: [],
+    oversight: {
+      saoReports: [],
+      saoReportsTotal: 0,
+      saoReportsDatasetId: '',
+      saoEntities: [],
+      saoEntitiesTotal: 0,
+      saoEntitiesDatasetId: '',
+      naccItems: [],
+      naccTotal: 0,
+      naccDatasetId: '',
+      crossDatasets: [],
+      crossNews: [],
+    },
     search: {
       query: searchQuery,
       finance: needFinance,
@@ -778,6 +803,85 @@ async function retrieveContext(message, scope, intents) {
           items = await listNews({ province: effectiveProvince, q: '', limit: 8 });
         }
         ctx.news = items;
+      })().catch(() => {})
+    );
+  }
+
+  if (needOversight) {
+    tasks.push(
+      (async () => {
+        if (effectiveProvince !== 'all') {
+          const saoRepId = `${effectiveProvince}:sao:audit_reports`;
+          const saoEntId = `${effectiveProvince}:sao:audited_entities`;
+          const naccId = `${effectiveProvince}:nacc:cases_and_ita`;
+          const entFilter = pickOversightEntityFilter(message);
+
+          const [saoRep, naccRes, saoEnt] = await Promise.all([
+            queryTabularRecords({ datasetId: saoRepId, q: '', limit: 10 }).catch(() => ({ items: [], total: 0 })),
+            queryTabularRecords({ datasetId: naccId, q: '', limit: 10 }).catch(() => ({ items: [], total: 0 })),
+            queryTabularRecords({ datasetId: saoEntId, q: entFilter, limit: 12 }).catch(() => ({ items: [], total: 0 })),
+          ]);
+
+          let entRows = saoEnt.items || [];
+          let entTotal = saoEnt.total || 0;
+          if (entRows.length === 0 && entFilter) {
+            const fallbackEnt = await queryTabularRecords({ datasetId: saoEntId, q: '', limit: 12 }).catch(() => ({
+              items: [],
+              total: 0,
+            }));
+            entRows = fallbackEnt.items || [];
+            entTotal = fallbackEnt.total || 0;
+          }
+
+          ctx.oversight = {
+            saoReports: saoRep.items || [],
+            saoReportsTotal: saoRep.total || 0,
+            saoReportsDatasetId: (saoRep.items || []).length > 0 ? saoRepId : '',
+            saoEntities: entRows,
+            saoEntitiesTotal: entTotal,
+            saoEntitiesDatasetId: entTotal > 0 ? saoEntId : '',
+            naccItems: naccRes.items || [],
+            naccTotal: naccRes.total || 0,
+            naccDatasetId: (naccRes.items || []).length > 0 ? naccId : '',
+            crossDatasets: [],
+            crossNews: [],
+          };
+        } else {
+          const [saoDs, naccDs, naccNews, saoNews] = await Promise.all([
+            listDatasets({ province: 'all', q: 'สตง.', limit: 8 }).catch(() => ({ items: [] })),
+            listDatasets({ province: 'all', q: 'ป.ป.ช.', limit: 8 }).catch(() => ({ items: [] })),
+            listNews({ province: 'all', q: 'ป.ป.ช.', limit: 8 }).catch(() => []),
+            listNews({ province: 'all', q: 'สตง.', limit: 8 }).catch(() => []),
+          ]);
+          const seenDs = new Set();
+          const crossDatasets = [];
+          for (const d of [...(naccDs.items || []), ...(saoDs.items || [])]) {
+            if (!d?.id || seenDs.has(d.id)) continue;
+            seenDs.add(d.id);
+            crossDatasets.push(d);
+          }
+          const seenN = new Set();
+          const crossNews = [];
+          for (const n of [...(naccNews || []), ...(saoNews || [])]) {
+            if (!n?.id || seenN.has(n.id)) continue;
+            seenN.add(n.id);
+            crossNews.push(n);
+          }
+          crossNews.sort((a, b) => (new Date(b.published_at || 0).getTime() || 0) - (new Date(a.published_at || 0).getTime() || 0));
+          ctx.oversight = {
+            saoReports: [],
+            saoReportsTotal: 0,
+            saoReportsDatasetId: '',
+            saoEntities: [],
+            saoEntitiesTotal: 0,
+            saoEntitiesDatasetId: '',
+            naccItems: [],
+            naccTotal: 0,
+            naccDatasetId: '',
+            crossDatasets: crossDatasets.slice(0, 10),
+            crossNews: crossNews.slice(0, 12),
+          };
+        }
       })().catch(() => {})
     );
   }
@@ -928,6 +1032,58 @@ function buildCitations(scope, intents, ctx) {
     });
   }
 
+  if (ctx.oversight?.naccDatasetId) {
+    push({
+      id: `ds:${ctx.oversight.naccDatasetId}`,
+      kind: 'dataset',
+      title: `ติดตามมติชี้มูล คดีทุจริต และความโปร่งใส ป.ป.ช. · ${scope.provinceLabel}`,
+      source: `สำนักงาน ป.ป.ช. (${ctx.oversight.naccTotal} รายการ)`,
+      province_slug: scope.effectiveProvince,
+      dataset_id: ctx.oversight.naccDatasetId,
+      url: 'https://www.nacc.go.th',
+      observed_at: null,
+    });
+  }
+
+  if (ctx.oversight?.saoReportsDatasetId) {
+    push({
+      id: `ds:${ctx.oversight.saoReportsDatasetId}`,
+      kind: 'dataset',
+      title: `รายงานและผลการตรวจสอบของ สตง. · ${scope.provinceLabel}`,
+      source: `สำนักงานการตรวจเงินแผ่นดิน (${ctx.oversight.saoReportsTotal} รายการ)`,
+      province_slug: scope.effectiveProvince,
+      dataset_id: ctx.oversight.saoReportsDatasetId,
+      url: 'https://www.audit.go.th/th/inspection-results',
+      observed_at: null,
+    });
+  }
+
+  if (ctx.oversight?.saoEntitiesDatasetId) {
+    push({
+      id: `ds:${ctx.oversight.saoEntitiesDatasetId}`,
+      kind: 'dataset',
+      title: `บัญชีรายชื่อหน่วยรับตรวจของ สตง. ${scope.provinceLabel} (${ctx.oversight.saoEntitiesTotal} หน่วยงาน)`,
+      source: 'สำนักตรวจเงินแผ่นดินจังหวัด (สตง.)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: ctx.oversight.saoEntitiesDatasetId,
+      url: null,
+      observed_at: null,
+    });
+  }
+
+  for (const ds of (ctx.oversight?.crossDatasets || []).slice(0, 3)) {
+    push({
+      id: `ds:${ds.id}`,
+      kind: 'dataset',
+      title: ds.title,
+      source: ds.organization || formatProvinceShort(ds.province_slug),
+      province_slug: ds.province_slug,
+      dataset_id: ds.id,
+      url: ds.source_url || null,
+      observed_at: ds.source_modified_at || ds.updated_at || null,
+    });
+  }
+
   for (const ds of (ctx.search.datasets || []).slice(0, 4)) {
     push({
       id: `ds:${ds.id}`,
@@ -1035,6 +1191,26 @@ function buildFollowUps(scope, intents) {
   const isBkk = scope.effectiveProvince === 'bangkok';
   const shortProv = scope.effectiveProvince === 'all' ? '' : `ใน${scope.provinceLabel}`;
   const candidates = [];
+
+  if (intents.includes('oversight')) {
+    if (scope.effectiveProvince === 'all') {
+      return [
+        'ติดตามมติชี้มูล ป.ป.ช. และผลตรวจ สตง. ในจังหวัดน่าน',
+        'รายงานตรวจสอบ สตง. และ ป.ป.ช. ในจังหวัดเชียงใหม่',
+        'รายงานตรวจสอบผลสัมฤทธิ์ สตง. ในกรุงเทพมหานคร',
+      ];
+    }
+    const list = [
+      `รายงานและผลการตรวจสอบของ สตง. ${shortProv}`,
+      `ติดตามมติชี้มูลและคดี ป.ป.ช. ${shortProv}`,
+    ];
+    if (scope.effectiveProvince !== 'bangkok') {
+      list.push(`บัญชีรายชื่อหน่วยรับตรวจของ สตง. ${shortProv}`);
+    } else {
+      list.push('เปรียบเทียบชุดข้อมูลงบประมาณ 18 จังหวัด');
+    }
+    return list;
+  }
 
   if (intents.includes('finance')) {
     if (scope.effectiveProvince === 'nan') {
@@ -1330,6 +1506,42 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     }
   }
 
+  if (intents.includes('oversight') || (intents.includes('finance') && ctx.search.isAudit)) {
+    const ov = ctx.oversight || {};
+    const hasProvOversight =
+      (ov.saoReports?.length || 0) > 0 || (ov.naccItems?.length || 0) > 0 || (ov.saoEntitiesTotal || 0) > 0;
+    if (hasProvOversight) {
+      const lines = [`### ข้อมูลตรวจสอบ สตง. และ ป.ป.ช. · ${provinceLabel}`];
+      if ((ov.saoEntitiesTotal || 0) > 0) {
+        lines.push(`- **หน่วยรับตรวจของ สตง.** ในพื้นที่: **${fmtNum(ov.saoEntitiesTotal)} หน่วยงาน** (อปท./ส่วนราชการที่อยู่ในการตรวจสอบของ สตง.จังหวัด)`);
+      }
+      if ((ov.saoReports?.length || 0) > 0) {
+        lines.push(`- **รายงาน/ผลการตรวจสอบ สตง. (${fmtNum(ov.saoReportsTotal)} รายการ)** ตัวอย่างล่าสุด:`);
+        for (const r of ov.saoReports.slice(0, 3)) {
+          const d = r.record_data || {};
+          lines.push(`  - [${d['วันที่'] || '—'}] ${d['หัวข้อรายงานตรวจสอบ'] || ''} (${d['หน่วยงานตรวจสอบ'] || 'สตง.'})`);
+        }
+      }
+      if ((ov.naccItems?.length || 0) > 0) {
+        lines.push(`- **ติดตามมติชี้มูล/ตรวจสอบ ป.ป.ช. (${fmtNum(ov.naccTotal)} รายการจากข่าวสาธารณะ)** ตัวอย่างล่าสุด:`);
+        for (const r of ov.naccItems.slice(0, 3)) {
+          const d = r.record_data || {};
+          lines.push(`  - [${d['วันที่'] || '—'} · ${d['หมวดหมู่'] || 'ป.ป.ช.'}] ${d['หัวข้อเรื่อง'] || ''} (${d['แหล่งข่าว'] || ''})`);
+        }
+        lines.push(`- *หมายเหตุทางกฎหมาย: การชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุด ผู้ถูกกล่าวหายังเป็นผู้บริสุทธิ์จนกว่าศาลจะมีคำพิพากษาถึงที่สุด*`);
+      }
+      sections.push(lines.join('\n'));
+    } else if ((ov.crossNews?.length || 0) > 0) {
+      const lines = [`### ความเคลื่อนไหว สตง. และ ป.ป.ช. · ${provinceLabel}`];
+      for (const n of ov.crossNews.slice(0, 6)) {
+        const prov = n.province_slug ? `${formatProvinceShort(n.province_slug)} · ` : '';
+        lines.push(`- ${prov}**${n.title}** (${n.agency || ''})`);
+      }
+      lines.push(`- *หมายเหตุ: การชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุด ผู้ถูกกล่าวหายังเป็นผู้บริสุทธิ์จนกว่าศาลจะมีคำพิพากษาถึงที่สุด*`);
+      sections.push(lines.join('\n'));
+    }
+  }
+
   if (intents.includes('finance')) {
     const ds = ctx.search.datasets || [];
     const isAudit = Boolean(ctx.search.isAudit);
@@ -1618,10 +1830,43 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       data: r.record_data,
     }));
   }
+  const ov = ctx.oversight;
+  if (ov) {
+    if ((ov.saoReports?.length || 0) > 0 || (ov.saoEntitiesTotal || 0) > 0) {
+      compact.sao_oversight = {
+        audited_entities_total: ov.saoEntitiesTotal || 0,
+        audited_entities_sample: (ov.saoEntities || []).slice(0, 10).map((r) => r.record_data),
+        audit_reports_total: ov.saoReportsTotal || 0,
+        audit_reports: (ov.saoReports || []).slice(0, 8).map((r) => r.record_data),
+      };
+    }
+    if ((ov.naccItems?.length || 0) > 0) {
+      compact.nacc_oversight = {
+        total: ov.naccTotal || 0,
+        items: (ov.naccItems || []).slice(0, 8).map((r) => r.record_data),
+        legal_note: 'การชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุด ผู้ถูกกล่าวหายังเป็นผู้บริสุทธิ์จนกว่าศาลจะมีคำพิพากษาถึงที่สุด',
+      };
+    }
+    if ((ov.crossNews?.length || 0) > 0 || (ov.crossDatasets?.length || 0) > 0) {
+      compact.cross_province_oversight = {
+        datasets: (ov.crossDatasets || []).slice(0, 6).map((d) => ({
+          province: formatProvinceShort(d.province_slug),
+          title: d.title,
+          organization: d.organization,
+        })),
+        recent_items: (ov.crossNews || []).slice(0, 10).map((n) => ({
+          province: formatProvinceShort(n.province_slug),
+          title: n.title,
+          agency: n.agency,
+          published_at: n.published_at,
+        })),
+      };
+    }
+  }
   if (ctx.search.isAudit) {
     compact.finance_audit_note = {
       can_detect_fraud_or_suspicious: false,
-      official_audit_sources: ['e-GP (gprocurement.go.th)', 'ป.ป.ช.', 'สตง.'],
+      official_audit_sources: ['e-GP (gprocurement.go.th)', 'ป.ป.ช. (nacc.go.th)', 'สตง. (audit.go.th)'],
     };
   }
 
@@ -1636,7 +1881,7 @@ function buildLlmSystemPrompt() {
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
     '3. หากข้อมูลเป็นจังหวัดที่ยังไม่เปิด (unlaunched_province) หรือไม่มีข้อมูลนั้นใน CONTEXT ให้แจ้งตรงๆ อย่างสุภาพ พร้อมแนะนำจังหวัดหรือหัวข้อที่มีข้อมูลในระบบ\n' +
     '4. ระบุหน่วยและวันเวลาอ้างอิงให้ชัดเจนเมื่อกล่าวถึงค่าตรวจวัด\n' +
-    '5. หากผู้ใช้ถามหางบหรือโครงการที่ “น่าสงสัย” ผิดปกติ หรือทุจริต ให้ชี้แจงชัดเจนว่าระบบนี้รวบรวมข้อมูลเปิดจากหน่วยงานรัฐ ไม่สามารถตัดสินความผิดปกติหรือการทุจริตได้ แนะนำตรวจที่แหล่งทางการคือ e-GP (gprocurement.go.th), ป.ป.ช. และ สตง. พร้อมสรุปเฉพาะชุดข้อมูลจริงที่มีใน CONTEXT\n' +
+    '5. หากผู้ใช้ถามเรื่องงบที่น่าสงสัย ทุจริต ป.ป.ช. หรือ สตง. ให้ชี้แจงว่าระบบไม่ได้ตัดสินความผิดเอง แต่หากใน CONTEXT มีข้อมูลจริงจาก sao_oversight (รายงานตรวจสอบ/หน่วยรับตรวจ สตง.) หรือ nacc_oversight (รายการมติชี้มูล/ตรวจสอบ ป.ป.ช. จากข่าวสาธารณะ) หรือ cross_province_oversight ให้สรุปประเด็นสำคัญ วันที่ และหน่วยงานอย่างชัดเจนตรงตาม CONTEXT พร้อมหมายเหตุทางกฎหมายว่าการชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุดจนกว่าศาลจะมีคำพิพากษาถึงที่สุด และแนะนำแหล่งทางการ (e-GP, ป.ป.ช., สตง.) เพิ่มเติม\n' +
     '6. หากมีชุดข้อมูลใน CONTEXT ให้แนะนำสั้นๆ ท้ายคำตอบว่าสามารถกดปุ่มแหล่งอ้างอิงด้านล่างเพื่อเปิดดูตารางและไฟล์ดาวน์โหลดได้'
   );
 }
@@ -1827,6 +2072,7 @@ export async function askGovDataAssistant({ message, province = 'all', history =
         traffy: { rows: [], total: 0, filteredBy: '', byCategory: {}, byStatus: {} },
         districts: { datasetId: '', rows: [], total: 0 },
         news: [],
+        oversight: { saoReports: [], saoReportsTotal: 0, saoReportsDatasetId: '', saoEntities: [], saoEntitiesTotal: 0, saoEntitiesDatasetId: '', naccItems: [], naccTotal: 0, naccDatasetId: '', crossDatasets: [], crossNews: [] },
         search: { query: '', finance: false, isAudit: false, isCategoryFallback: false, fallbackKeyword: '', datasets: [], tabular_records: [], news: [] },
       }
     : await retrieveContext(cleanMessage, scope, intents);

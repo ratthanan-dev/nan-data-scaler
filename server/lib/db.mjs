@@ -192,7 +192,7 @@ export async function listDatasets({ province = 'all', q = '', category = '', or
   if (organization) builder = builder.ilike('organization', `%${organization.trim()}%`);
   if (format && format !== 'all') builder = builder.contains('formats', [format.trim().toUpperCase()]);
   if (q && q.trim()) {
-    const term = q.trim().replace(/[(),."']/g, ' ').trim();
+    const term = q.trim().replace(/[(),"']/g, ' ').trim();
     if (term) builder = builder.ilike('search_text', `%${term}%`);
   }
 
