@@ -3,7 +3,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
     openapi: '3.1.0',
     info: {
       title: 'Thai Open Government Data Hub API',
-      version: '3.3.0',
+      version: '3.4.0',
       description:
         'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 + รัฐสภา Politigraph + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
@@ -198,7 +198,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 </head>
 <body>
   <div class="top-bar">
-    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.3.0 · 77 จังหวัด / e-GP กรมบัญชีกลาง / งบแผ่นดิน / จัดซื้อ กทม. / กฎหมาย-รัฐสภา / ท่องเที่ยว MOTS)</strong>
+    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.4.0 · 77 จังหวัด / e-GP กรมบัญชีกลาง / งบแผ่นดิน / จัดซื้อ กทม. / กฎหมาย-รัฐสภา / ท่องเที่ยว MOTS / Ask AI MCP)</strong>
     <div class="top-bar-links"><a href="${origin}/llms.txt">llms.txt</a> · <a href="${origin}/openapi.json">openapi.json</a> · <a href="${origin}/">กลับหน้าหลัก</a></div>
   </div>
   <div id="swagger-ui"></div>
@@ -211,7 +211,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 }
 
 export function buildLlmsTxt(origin = 'http://localhost:8080') {
-  return `# Thai Open Government Data Hub — Phase 2 CGD e-GP 77 Provinces + Phase 1 National Datasets (v3.3.0)
+  return `# Thai Open Government Data Hub — Phase 2 CGD e-GP 77 Provinces + Phase 1 National Datasets (v3.4.0)
 
 > Unified, auto-updating Thai government open data hub covering all 77 provinces (928 DOPA districts, 7,436 subdistricts), CGD e-GP 77-province procurement (Oct 2569: 199,083 contracts, 79,243.25M THB, corrected construction GPS, single-bidder stats), WeVis National Budget FY 2568–2570, BMA OCDS Procurement (~208k plans), Open Law Data Thailand (2026 Royal Gazette + 2025 Krisdika), WeVis Politigraph Parliament GraphQL API, MOTS 77-province tourism statistics (2019–2026), real-time TMD earthquakes, and Traffy Fondue.
 
@@ -236,15 +236,15 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - nakhonsithammarat (นครศรีธรรมราช, 80), krabi (กระบี่, 81), phangnga (พังงา, 82), phuket (ภูเก็ต, 83 — includes live Traffy Fondue), suratthani (สุราษฎร์ธานี, 84), ranong (ระนอง, 85), chumphon (ชุมพร, 86), songkhla (สงขลา, 90 — includes Hat Yai–Songkhla live Traffy Fondue), satun (สตูล, 91), trang (ตรัง, 92), phatthalung (พัทลุง, 93), pattani (ปัตตานี, 94), yala (ยะลา, 95), narathiwat (นราธิวาส, 96)
 
 ## AI Agent Integration Endpoints
-- Remote MCP Server (Streamable HTTP): ${origin}/mcp
+- Remote MCP Server (Streamable HTTP, compact token-safe JSON): ${origin}/mcp
 - Local stdio MCP package (npm): npx -y thai-gov-mcp
 - OpenAPI 3.1 Specification: ${origin}/openapi.json
 - Interactive Swagger Docs: ${origin}/docs
-- Base REST API v1: ${origin}/api/v1
+- Base REST API v1 (gzip-enabled): ${origin}/api/v1
 
 ## Key Endpoints
 - GET ${origin}/api/v1/stats?province=all — Summary counts across all 77 provinces (or pass specific slug)
-- GET ${origin}/api/v1/search?q=<keyword>&province=all — Hybrid keyword + vector search across datasets, news, and hydrated CSV/XLSX/JSON rows
+- GET ${origin}/api/v1/search?q=<keyword>&province=all — Fast indexed multi-word + local vector hybrid search across datasets, news, and hydrated CSV/XLSX/JSON rows
 - GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog (categories include: agriculture, environment, health, demographics, tourism, economy, education, infrastructure, law, general)
 - GET ${origin}/api/v1/datasets/<id> — Full metadata, downloadable resource links, and sample tabular rows
 - GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows:
@@ -262,14 +262,23 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements, Royal Gazette Category ก laws & news
 - POST ${origin}/api/v1/ask — Grounded Thai Q&A (RAG) with real-time citations and follow-up suggestions ({ "message": "...", "province": "all" })
 
-## MCP Tools Available at ${origin}/mcp and via \`npx -y thai-gov-mcp\`
+## MCP Tools Available (8 Tools, Compact Token-Safe Defaults) at ${origin}/mcp and via \`npx -y thai-gov-mcp\`
 - search_gov_data
 - list_datasets
-- get_dataset_detail
+- get_dataset_detail (default sample_limit=8, strips raw_metadata)
 - query_tabular_data
-- get_realtime_environment (supports metric_type: all, air_quality, air_quality_model, water_level, rainfall, dam_storage, hotspot, weather, earthquake)
+- get_realtime_environment (supports metric_type: all, air_quality, air_quality_model, water_level, rainfall, dam_storage, hotspot, weather, earthquake; default limit=25 with summary_by_type)
 - get_provincial_news
-- list_provinces_and_sources
+- list_provinces_and_sources (default returns 77 provinces grouped by region + sources_summary; set include_all_sources=true for first 100 sources or specify province)
+- ask_gov_data (grounded Thai/English RAG Q&A with citations)
+
+## MCP Resources
+- govdata://provinces
+- govdata://thailand/summary
+- govdata://thailand/environment (compact snapshot, 60 readings + summary_by_type)
+- govdata://nan/summary
+- govdata://nan/environment
+- Backward-compatible aliases: govdata://north/summary, govdata://north/environment
 
 ## Usage Guidance for AI Models
 Always cite source_url, organization/agency, province_slug, and observed_at / source_modified_at when presenting figures to users.

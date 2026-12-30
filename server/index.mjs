@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import express from 'express';
 import cors from 'cors';
+import compression from 'compression';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
 import {
   getHubStats,
@@ -14,6 +15,7 @@ import {
   listNews,
   listSyncRuns,
   hybridSearch,
+  clearReadCaches,
   liveEnvCache,
   runtimeConfig,
   firebaseConfig,
@@ -35,6 +37,17 @@ import {
 const app = express();
 app.disable('x-powered-by');
 app.use(cors());
+app.use(
+  compression({
+    threshold: 1024,
+    filter: (req, res) => {
+      if (req.headers['x-no-compression'] || req.path === '/mcp') return false;
+      const ct = String(res.getHeader('Content-Type') || '');
+      if (ct.includes('text/event-stream')) return false;
+      return compression.filter(req, res);
+    },
+  })
+);
 app.use((_req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
@@ -83,6 +96,7 @@ async function verifySyncAuth(req) {
 // ============================================================
 
 app.get('/openapi.json', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300');
   res.json(buildOpenApiSpec(getOrigin(req)));
 });
 
@@ -91,6 +105,7 @@ app.get('/docs', (req, res) => {
 });
 
 app.get('/llms.txt', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300');
   res.type('text/plain; charset=utf-8').send(buildLlmsTxt(getOrigin(req)));
 });
 
@@ -156,6 +171,7 @@ app.get('/api/v1/stats', async (req, res) => {
   try {
     const province = String(req.query.province || 'all');
     const stats = await getHubStats(province);
+    res.set('Cache-Control', 'public, max-age=60');
     res.json(stats);
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -165,6 +181,7 @@ app.get('/api/v1/stats', async (req, res) => {
 app.get('/api/v1/provinces', async (_req, res) => {
   try {
     const items = await listProvinces();
+    res.set('Cache-Control', 'public, max-age=300');
     res.json({ count: items.length, items });
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -175,6 +192,7 @@ app.get('/api/v1/sources', async (req, res) => {
   try {
     const province = String(req.query.province || 'all');
     const items = await listSources(province);
+    res.set('Cache-Control', 'public, max-age=60');
     res.json({ province, count: items.length, items });
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -192,6 +210,7 @@ app.get('/api/v1/datasets', async (req, res) => {
       limit: Number(req.query.limit || 20),
       offset: Number(req.query.offset || 0),
     });
+    res.set('Cache-Control', 'public, max-age=60');
     res.json(data);
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -202,6 +221,7 @@ app.get('/api/v1/datasets/:id', async (req, res) => {
   try {
     const detail = await getDatasetDetail(req.params.id);
     if (!detail) return res.status(404).json({ error: 'Dataset not found' });
+    res.set('Cache-Control', 'public, max-age=60');
     res.json(detail);
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -217,6 +237,7 @@ app.get('/api/v1/datasets/:id/records', async (req, res) => {
       limit: Number(req.query.limit || 50),
       offset: Number(req.query.offset || 0),
     });
+    res.set('Cache-Control', 'public, max-age=60');
     res.json(data);
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -232,6 +253,7 @@ app.get('/api/v1/search', async (req, res) => {
       type: String(req.query.type || 'all'),
       limit: Number(req.query.limit || 10),
     });
+    res.set('Cache-Control', 'public, max-age=60');
     res.json(data);
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -260,6 +282,7 @@ app.get('/api/v1/environment', async (req, res) => {
       items = await listEnvironmentReadings({ province, metricType });
     }
 
+    res.set('Cache-Control', wantLive ? 'no-store' : 'public, max-age=30');
     res.json({
       province,
       type: metricType,
@@ -280,6 +303,7 @@ app.get('/api/v1/news', async (req, res) => {
       q: String(req.query.q || ''),
       limit: Number(req.query.limit || 20),
     });
+    res.set('Cache-Control', 'public, max-age=60');
     res.json({ province, count: items.length, items });
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -290,6 +314,7 @@ app.get('/api/v1/sync/runs', async (req, res) => {
   try {
     const province = String(req.query.province || 'all');
     const items = await listSyncRuns({ province, limit: Number(req.query.limit || 15) });
+    res.set('Cache-Control', 'public, max-age=60');
     res.json({ province, count: items.length, items });
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -346,6 +371,7 @@ app.post('/api/v1/sync/trigger', async (req, res) => {
     } catch (dbErr) {
       note = `Updated live cache; DB write skipped (${dbErr.message.slice(0, 140)})`;
     }
+    clearReadCaches();
     res.json({
       ok: true,
       province,

@@ -1,6 +1,6 @@
 {
   "name": "thailand-gov-data-hub",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "description": "AI-ready Thai Open Government Data Hub covering all 77 provinces with CGD e-GP procurement, National Budget, Open Law, Parliament, Tourism, Ask AI, Remote MCP, REST API/OpenAPI, Web Dashboard, CLI, and Python SDK",
   "type": "module",
   "scripts": {
@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
+    "compression": "^1.8.2",
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "firebase": "13.5.0-eap-sql.75952e77f",

@@ -1,7 +1,7 @@
 {
   "name": "thai-gov-mcp",
-  "version": "0.2.0",
-  "description": "Open-source MCP server for Thai Open Government Data Hub (all 77 provinces live) — CGD e-GP procurement, National Budget, BMA OCDS, Royal Gazette, Parliament, MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, weather, and official news.",
+  "version": "0.3.0",
+  "description": "Open-source MCP server for Thai Open Government Data Hub (all 77 provinces live) — CGD e-GP procurement, National Budget, BMA OCDS, Royal Gazette, Parliament, MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, weather, official news, and Ask AI RAG.",
   "type": "module",
   "bin": {
     "thai-gov-mcp": "./bin/thai-gov-mcp.mjs"
@@ -29,7 +29,7 @@
     "url": "https://github.com/ratthanan-dev/thailand-gov-data-hub.git",
     "directory": "packages/thai-gov-mcp"
   },
-  "homepage": "https://nan-gov-data-hub-16017480817.asia-southeast1.run.app",
+  "homepage": "https://thailand-gov-data.cloud.run",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
     "zod": "^3.24.2"
