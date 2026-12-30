@@ -1463,6 +1463,16 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       sync_interval_minutes: 1440,
       is_enabled: false,
     },
+    {
+      id: `${p.slug}_mots_tourism`,
+      province_slug: p.slug,
+      name: `สถิตินักท่องเที่ยวและรายได้ท่องเที่ยว${p.slug === 'bangkok' ? 'กทม.' : `จังหวัด${nameTh}`} 2562–2569 (MOTS)`,
+      agency: 'กระทรวงการท่องเที่ยวและกีฬา (MOTS)',
+      source_type: 'bulk_open_data',
+      base_url: 'https://www.mots.go.th/news/category/820',
+      sync_interval_minutes: 10080,
+      is_enabled: true,
+    },
   ];
 
   if (p.slug === 'bangkok') {
@@ -1484,6 +1494,46 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       source_type: 'realtime_api',
       base_url: 'https://earthquake.tmd.go.th/feed/rss_tmd.xml',
       sync_interval_minutes: 30,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_wevis_budget',
+      province_slug: 'bangkok',
+      name: 'ข้อมูลงบประมาณแผ่นดินไทย พ.ศ. 2568–2570 (WeVis Open Budget / สำนักงบประมาณ)',
+      agency: 'WeVis Thailand Open Budget / สำนักงบประมาณ',
+      source_type: 'bulk_open_data',
+      base_url: 'https://openbudget.wevis.info/',
+      sync_interval_minutes: 10080,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_ocp_procurement',
+      province_slug: 'bangkok',
+      name: 'ข้อมูลเปิดจัดซื้อจัดจ้างและงบประมาณ กทม. มาตรฐาน OCDS (Open Contracting Partnership)',
+      agency: 'กรุงเทพมหานคร / Open Contracting Partnership',
+      source_type: 'bulk_open_data',
+      base_url: 'https://data.open-contracting.org/en/publication/158',
+      sync_interval_minutes: 10080,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_open_law_ratchakitcha',
+      province_slug: 'bangkok',
+      name: 'ราชกิจจานุเบกษาและกฎหมายกฤษฎีกา (Open Law Data Thailand)',
+      agency: 'สลค. / สำนักงานคณะกรรมการกฤษฎีกา / Open Law Data Thailand',
+      source_type: 'bulk_open_data',
+      base_url: 'https://huggingface.co/datasets/open-law-data-thailand/soc-ratchakitcha',
+      sync_interval_minutes: 1440,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_wevis_politigraph',
+      province_slug: 'bangkok',
+      name: 'ข้อมูลรัฐสภา ร่างกฎหมาย ผลลงมติ และพรรคการเมือง (WeVis Politigraph GraphQL)',
+      agency: 'WeVis Politigraph Open API',
+      source_type: 'graphql_api',
+      base_url: 'https://politigraph.wevis.info/',
+      sync_interval_minutes: 1440,
       is_enabled: true,
     });
   }

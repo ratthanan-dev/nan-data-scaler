@@ -2,7 +2,7 @@
 /**
  * Incremental batch sync pipeline for Thai Open Government Data Hub.
  * Usage:
- *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|ckan|env|news|geo|oversight|earthquake|traffy] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
+ *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|phase1|ckan|env|news|geo|oversight|earthquake|traffy|budget|procurement|law|parliament|tourism] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,6 +31,11 @@ import { buildThaiGeoDataBatch } from '../server/connectors/thai_geo.mjs';
 import { fetchEarthquakeBundle } from '../server/connectors/earthquakes.mjs';
 import { fetchTraffyDataBatch } from '../server/connectors/traffy.mjs';
 import { fetchOversightDataBatch } from '../server/connectors/oversight.mjs';
+import { fetchNationalBudgetBundle } from '../server/connectors/national_budget.mjs';
+import { fetchBmaProcurementBundle } from '../server/connectors/bma_procurement.mjs';
+import { fetchOpenLawBundle } from '../server/connectors/open_law.mjs';
+import { fetchPolitigraphBundle } from '../server/connectors/politigraph.mjs';
+import { fetchMotsTourismBatch } from '../server/connectors/mots_tourism.mjs';
 
 const args = process.argv.slice(2);
 function getFlag(name, fallback = '') {
@@ -42,7 +47,11 @@ const hasFlag = (name) => args.includes(`--${name}`);
 const provinceArg = getFlag('province', 'nan').trim().toLowerCase();
 const sourceFilter = getFlag('source', 'all').trim().toLowerCase();
 const sourceSet = new Set(sourceFilter.split(',').map((s) => s.trim()).filter(Boolean));
-const wantSource = (...names) => sourceSet.has('all') || names.some((n) => sourceSet.has(n));
+const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'tourism', 'mots']);
+const wantSource = (...names) =>
+  sourceSet.has('all') ||
+  (sourceSet.has('phase1') && names.some((n) => PHASE1_SOURCES.has(n))) ||
+  names.some((n) => sourceSet.has(n));
 const exportSnapshot = hasFlag('export-snapshot');
 const snapshotOnly = hasFlag('snapshot-only');
 const isFull = hasFlag('full');
@@ -93,16 +102,24 @@ async function main() {
   const globalErrors = [];
 
   // Map province -> source statuses & stats for clean per-province logging
-  const perProvinceSources = new Map(targetSlugs.map((slug) => [slug, buildDefaultSources(slug)]));
-  const perProvinceStatus = new Map(targetSlugs.map((slug) => [slug, new Map()]));
-  const perProvinceErrors = new Map(targetSlugs.map((slug) => [slug, []]));
-  const perProvinceStats = new Map(targetSlugs.map((slug) => [slug, { checked: 0, inserted: 0, updated: 0, skipped: 0 }]));
+  const runNationalPhase1 =
+    wantSource('budget') ||
+    wantSource('procurement', 'ocp') ||
+    wantSource('law', 'ratchakitcha') ||
+    wantSource('parliament', 'politigraph');
+  const statusSlugs =
+    runNationalPhase1 && !targetSlugs.includes('bangkok') ? [...targetSlugs, 'bangkok'] : [...targetSlugs];
+
+  const perProvinceSources = new Map(statusSlugs.map((slug) => [slug, buildDefaultSources(slug)]));
+  const perProvinceStatus = new Map(statusSlugs.map((slug) => [slug, new Map()]));
+  const perProvinceErrors = new Map(statusSlugs.map((slug) => [slug, []]));
+  const perProvinceStats = new Map(statusSlugs.map((slug) => [slug, { checked: 0, inserted: 0, updated: 0, skipped: 0 }]));
 
   // 1. Seed provinces (DB column projection only!) & default sources once
   if (db) {
     console.log(`[sync] Upserting ${PROVINCES.length} provinces & default sources...`);
     await db.upsertRows('provinces', getProvinceDbRows(), { chunkSize: 30 });
-    const allSources = targetSlugs.flatMap((slug) => perProvinceSources.get(slug));
+    const allSources = statusSlugs.flatMap((slug) => perProvinceSources.get(slug));
     await db.upsertRows('data_sources', allSources, { chunkSize: 60 });
   }
 
@@ -379,6 +396,119 @@ async function main() {
     }
   }
 
+  async function persistBundle(label, bundle) {
+    const datasets = bundle.datasets || [];
+    const resources = bundle.resources || [];
+    const tabularRecords = bundle.tabularRecords || [];
+    const newsItems = bundle.newsItems || [];
+    const sourceResults = bundle.sourceResults || {};
+
+    for (const ds of datasets) {
+      const ps = perProvinceStats.get(ds.province_slug);
+      if (ps) {
+        ps.checked++;
+        ps.inserted++;
+      }
+      totalStats.checked++;
+      totalStats.inserted++;
+      const { embedding, ...rest } = ds;
+      snapshotByProvince.get(ds.province_slug)?.datasets.push(rest);
+    }
+    for (const r of resources) {
+      const slug = r.dataset_id.split(':')[0];
+      snapshotByProvince.get(slug)?.resources.push(r);
+    }
+    for (const n of newsItems) {
+      const { embedding, ...rest } = n;
+      snapshotByProvince.get(n.province_slug)?.news.push(rest);
+    }
+    for (const [sourceId, res] of Object.entries(sourceResults)) {
+      const matchedSlug = statusSlugs.find((slug) => sourceId.startsWith(`${slug}_`));
+      if (matchedSlug) {
+        perProvinceStatus.get(matchedSlug).set(sourceId, res);
+        if (!res.ok) perProvinceErrors.get(matchedSlug).push(`${sourceId}: ${res.error || res.note}`);
+      }
+      if (!res.ok) globalErrors.push(`${sourceId}: ${res.error || res.note}`);
+    }
+    console.log(
+      `[sync] ${label}: datasets=${datasets.length} resources=${resources.length} rows=${tabularRecords.length} news=${newsItems.length}`,
+      bundle.summary ? JSON.stringify(bundle.summary) : ''
+    );
+    if (db && datasets.length > 0) {
+      await db.upsertRows('datasets', datasets, { chunkSize: 30 });
+    }
+    if (db && resources.length > 0) {
+      await db.upsertRows('dataset_resources', resources, { chunkSize: 30 });
+    }
+    if (db && tabularRecords.length > 0) {
+      await batchDeleteTabularRecords(db, resources.map((r) => r.id), 25);
+      await db.insertRows('tabular_records', tabularRecords, { chunkSize: 150 });
+    }
+    if (db && newsItems.length > 0) {
+      await db.upsertRows('gov_news', newsItems, { chunkSize: 30 });
+    }
+  }
+
+  // 2e. Phase 1: Thailand National Budget FY 2568–2570 (WeVis Open Budget)
+  if (wantSource('budget')) {
+    console.log('[sync] Fetching WeVis Thailand National Budget FY 2568–2570...');
+    try {
+      const budget = await fetchNationalBudgetBundle();
+      await persistBundle('National Budget (WeVis)', budget);
+    } catch (err) {
+      globalErrors.push(`budget_batch: ${err.message}`);
+      console.error('[sync] National budget error:', err.message);
+    }
+  }
+
+  // 2f. Phase 1: BMA OCDS Procurement Bulk (Open Contracting Partnership Publication 158)
+  if (wantSource('procurement', 'ocp')) {
+    console.log('[sync] Streaming BMA OCDS Procurement (OCP Publication 158)...');
+    try {
+      const ocp = await fetchBmaProcurementBundle();
+      await persistBundle('BMA Procurement (OCP)', ocp);
+    } catch (err) {
+      globalErrors.push(`procurement_batch: ${err.message}`);
+      console.error('[sync] BMA procurement error:', err.message);
+    }
+  }
+
+  // 2g. Phase 1: Royal Gazette 2026 & Krisdika 2025 (Open Law Data Thailand)
+  if (wantSource('law', 'ratchakitcha')) {
+    console.log('[sync] Fetching Royal Gazette 2026 & Krisdika 2025 (Open Law Data Thailand)...');
+    try {
+      const law = await fetchOpenLawBundle();
+      await persistBundle('Open Law (Ratchakitcha/Krisdika)', law);
+    } catch (err) {
+      globalErrors.push(`law_batch: ${err.message}`);
+      console.error('[sync] Open Law error:', err.message);
+    }
+  }
+
+  // 2h. Phase 1: Thai Parliament Bills, Votes & Organizations (WeVis Politigraph GraphQL)
+  if (wantSource('parliament', 'politigraph')) {
+    console.log('[sync] Fetching WeVis Politigraph GraphQL data...');
+    try {
+      const pol = await fetchPolitigraphBundle();
+      await persistBundle('Politigraph (Parliament)', pol);
+    } catch (err) {
+      globalErrors.push(`parliament_batch: ${err.message}`);
+      console.error('[sync] Politigraph error:', err.message);
+    }
+  }
+
+  // 2i. Phase 1: MOTS 77-Province Tourism Statistics (2019–2026)
+  if (wantSource('tourism', 'mots')) {
+    console.log(`[sync] Fetching MOTS 77-province tourism dataset for ${targetSlugs.length} provinces...`);
+    try {
+      const tour = await fetchMotsTourismBatch(targetSlugs);
+      await persistBundle('MOTS Tourism', tour);
+    } catch (err) {
+      globalErrors.push(`tourism_batch: ${err.message}`);
+      console.error('[sync] MOTS tourism error:', err.message);
+    }
+  }
+
   const allSourceUpdates = [];
   const allSyncRuns = [];
 
@@ -536,6 +666,25 @@ async function main() {
   }
 
   if (db) {
+    const finishedAtExtra = new Date().toISOString();
+    for (const slug of statusSlugs) {
+      if (targetSlugs.includes(slug)) continue;
+      const pStatus = perProvinceStatus.get(slug);
+      const sourceUpdates = perProvinceSources
+        .get(slug)
+        .filter((s) => pStatus.has(s.id))
+        .map((s) => {
+          const res = pStatus.get(s.id);
+          return {
+            ...s,
+            last_synced_at: finishedAtExtra,
+            last_status: res.ok ? (res.note ? 'skipped' : 'ok') : 'error',
+            record_count: res.count ?? 0,
+            updated_at: finishedAtExtra,
+          };
+        });
+      if (sourceUpdates.length > 0) allSourceUpdates.push(...sourceUpdates);
+    }
     if (allSourceUpdates.length > 0) {
       console.log(`[sync] Batch-updating ${allSourceUpdates.length} data_sources statuses...`);
       await db.upsertRows('data_sources', allSourceUpdates, { chunkSize: 60 });

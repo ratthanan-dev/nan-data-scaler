@@ -11,7 +11,7 @@ on:
         required: false
         default: 'active'
       source:
-        description: 'Source group (all, ckan, env, oversight, news, geo)'
+        description: 'Source group (all, phase1, ckan, env, oversight, news, geo, budget, procurement, law, parliament, tourism)'
         required: false
         default: 'all'
 

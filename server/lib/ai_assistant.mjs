@@ -490,7 +490,7 @@ const UNLAUNCHED_ALIASES = [];
 const ACTIVE_SLUGS = new Set(getActiveProvinces().map((p) => p.slug));
 
 const CROSS_PROVINCE_RE =
-  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ภาคตะวันออก|EEC|ภาคใต้|อันดามัน|อ่าวไทย|ทุกจังหวัด|ครบทุกจังหวัด|ทั้งประเทศ|77\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ/;
+  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ภาคตะวันออก|EEC|ภาคใต้|อันดามัน|อ่าวไทย|ทุกจังหวัด|ครบทุกจังหวัด|ทั้งประเทศ|77\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|กระทรวงไหน|พรรคไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ|งบประมาณแผ่นดิน|พ\.?ร\.?บ\.?\s*งบ|ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|รัฐสภา|ผลโหวต|ลงมติ|ร่างกฎหมาย/;
 const BANGKOK_TOPIC_RE = /50\s*เขต|ชัชชาติ|teamchadchart/i;
 
 export function formatProvinceLabel(slug) {
@@ -580,6 +580,11 @@ const INTENT_RULES = [
   ['earthquake', /แผ่นดินไหว|อาฟเตอร์ช็อก|รอยเลื่อน|แมกนิจูด|ริกเตอร์|earthquake|seismic|สึนามิ/i],
   ['traffy', /traffy|fondue|ทราฟฟี่|ฟองดูว์|ร้องเรียน|แจ้งปัญหา|ทางเท้า|ไฟเสีย|เสาไฟฟ้า|ป้ายโฆษณา|หลุมบ่อ|ท่อระบาย|ปัญหาเมือง/i],
   ['districts', /กี่อำเภอ|รายชื่ออำเภอ|อำเภอ.*อะไร|อำเภอ.*บ้าง|กี่เขต|50\s*เขต|รายชื่อเขต|เขต.*กทม|เขต.*กรุงเทพ|district/i],
+  ['national_budget', /งบประมาณแผ่นดิน|พ\.?ร\.?บ\.?\s*งบ|งบแผ่นดิน|งบกระทรวง|กระทรวงไหน.*งบ|งบ.*กระทรวง|งบ.*2570|งบ.*2569|งบ.*2568|งบ.*2570|หน่วยรับงบ|wevis.*budget|open.?budget|งบประมาณปี\s*25(?:68|69|70)|งบประมาณที่ระบุ/i],
+  ['bma_procurement', /จัดซื้อจัดจ้าง.*(?:กทม|กรุงเทพ)|(?:กทม|กรุงเทพ).*จัดซื้อ|ผู้รับจ้าง.*(?:กทม|กรุงเทพ)|คู่สัญญา.*(?:กทม|กรุงเทพ)|ocds|open.?contracting|e-?bidding.*(?:กทม|กรุงเทพ)|วิธีเฉพาะเจาะจง.*(?:กทม|กรุงเทพ)/i],
+  ['law', /ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|krisdika|ratchakitcha|กฎกระทรวง|พระราชกฤษฎีกา|พ\.?ร\.?ฎ\.?|ข้อบัญญัติ|เทศบัญญัติ|ประเภท\s*ก|ประกาศกฎหมาย|กฎหมาย.*(?:2568|2569|ล่าสุด)/i],
+  ['parliament', /รัฐสภา|สภาผู้แทน|วุฒิสภา|ลงมติ|ผลโหวต|โหวตสภา|ร่างกฎหมาย|ร่างพ\.?ร\.?บ\.?|พรรคการเมือง|politigraph|ญัตติ|ส\.?ส\.?|ส\.?ว\./i],
+  ['tourism', /ท่องเที่ยว|นักท่องเที่ยว|ผู้เยี่ยมเยือน|รายได้ท่องเที่ยว|อัตราเข้าพัก|โรงแรม|occupancy|tourism|mots/i],
   ['news', /ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|news/i],
   ['stats_overview', /สรุป|ภาพรวม|สถานการณ์|มีข้อมูลอะไร|มีกี่จังหวัด|กี่ชุดข้อมูล|ครอบคลุม|ช่วยอะไรได้|ทำอะไรได้|สวัสดี|หวัดดี|^hi$|^hello$/i],
   [
@@ -599,6 +604,9 @@ const INTENT_RULES = [
 export function detectIntents(message) {
   const intents = detectIntentsRaw(message);
   if (intents.includes('finance') && !intents.includes('datasets')) intents.push('datasets');
+  if (intents.includes('finance') && /2570|2569|2568|กระทรวง|แผ่นดิน|สำนักงบ/.test(String(message || '')) && !intents.includes('national_budget')) {
+    intents.push('national_budget');
+  }
   return intents;
 }
 
@@ -936,9 +944,17 @@ async function retrieveContext(message, scope, intents) {
   const needDistricts = intents.includes('districts');
   const needNews = intents.includes('news') || intents.includes('stats_overview');
   const needFinance = intents.includes('finance');
+  const needNationalBudget =
+    intents.includes('national_budget') || (needFinance && (effectiveProvince === 'all' || /2570|2569|2568|กระทรวง|แผ่นดิน/.test(message)));
+  const needBmaProcurement =
+    intents.includes('bma_procurement') || (needFinance && effectiveProvince === 'bangkok');
+  const needLaw = intents.includes('law');
+  const needParliament = intents.includes('parliament');
+  const needTourism = intents.includes('tourism');
   const needOversight = intents.includes('oversight') || (needFinance && isFinanceAuditQuery(message));
   const needDatasets =
-    intents.includes('datasets') || (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight);
+    intents.includes('datasets') ||
+    (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight && !needNationalBudget && !needBmaProcurement && !needLaw && !needParliament && !needTourism);
 
   const { query: searchQuery, fallbackKeyword } = extractSearchQuery(message, matchedActive);
   const traffyFilter = needTraffy ? pickTraffyFilter(message) : '';
@@ -983,6 +999,33 @@ async function retrieveContext(message, scope, intents) {
       datasetId: '',
       rows: [],
       total: 0,
+    },
+    nationalBudget: {
+      ministries: [],
+      agencies: [],
+      topItems: [],
+      provinces: [],
+      selectedProvinceRow: null,
+    },
+    bmaProcurement: {
+      agencies: [],
+      suppliers: [],
+      contracts: [],
+    },
+    law: {
+      catA2026: [],
+      latestNotices: [],
+      krisdika2025: [],
+    },
+    parliament: {
+      bills: [],
+      voteEvents: [],
+      organizations: [],
+    },
+    tourism: {
+      summary77: [],
+      provinceSummary: null,
+      provinceMonthly: [],
     },
     news: [],
     oversight: {
@@ -1281,6 +1324,151 @@ async function retrieveContext(message, scope, intents) {
     );
   }
 
+  const extractPhase1Query = (raw, extraStopRe) => {
+    const cleaned = String(raw || '')
+      .replace(extraStopRe, ' ')
+      .replace(/และ|หรือ|กับ|ของ|ใน|ที่|จาก|ให้|ได้|มี|เป็น|เรื่อง|อะไรบ้าง|อะไร|ไหน|บ้าง|ทั้งหมด|รวม|อันดับ|แรก|สูงสุด|มากสุด|มากที่สุด|น้อยสุด|ล่าสุด|ปัจจุบัน|ตอนนี้|หน่อย|สรุป|ขอ|ดู|หา|ช่วย|แสดง|รายการ|รายละเอียด|ข้อมูล|ระหว่าง|เทียบ|เปรียบเทียบ/g, ' ')
+      .replace(/[^\u0E00-\u0E7Fa-zA-Z0-9\s.-]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const tokens = cleaned.split(' ').filter((t) => t.length >= 2 && !/^\d{1,4}$/.test(t));
+    if (tokens.length === 0) return '';
+    const joined = tokens.slice(0, 2).join(' ');
+    return joined.length >= 2 && joined.length <= 30 ? joined : '';
+  };
+
+  const queryWithFallback = async (datasetId, qTerm, limit) => {
+    if (qTerm) {
+      const hit = await queryTabularRecords({ datasetId, q: qTerm, limit }).catch(() => ({ items: [] }));
+      if ((hit.items || []).length > 0) return hit.items;
+    }
+    const all = await queryTabularRecords({ datasetId, q: '', limit }).catch(() => ({ items: [] }));
+    return all.items || [];
+  };
+
+  if (needNationalBudget) {
+    tasks.push(
+      (async () => {
+        const itemQ =
+          effectiveProvince === 'all'
+            ? extractPhase1Query(searchQuery, /งบประมาณแผ่นดิน|งบประมาณ|งบกระทรวง|งบแผ่นดิน|กระทรวง|หน่วยรับงบ|ปี|พ\.?ศ\.?|2570|2569|2568/g)
+            : '';
+        const provObj = effectiveProvince !== 'all' ? getProvince(effectiveProvince) : null;
+        const [mins, provs, agItems, topItems] = await Promise.all([
+          queryTabularRecords({ datasetId: 'bangkok:wevis:budget_2570_ministries', q: '', limit: 35 }).catch(() => ({ items: [] })),
+          queryTabularRecords({
+            datasetId: 'bangkok:wevis:budget_2570_provinces',
+            q: provObj ? provObj.name_th : '',
+            limit: provObj ? 5 : 15,
+          }).catch(() => ({ items: [] })),
+          queryWithFallback('bangkok:wevis:budget_2570_agencies', itemQ || (provObj ? provObj.name_th : ''), 12),
+          queryWithFallback('bangkok:wevis:budget_2570_top_items', itemQ || (provObj ? provObj.name_th : ''), 12),
+        ]);
+        ctx.nationalBudget = {
+          ministries: (mins.items || []).map((r) => r.record_data),
+          agencies: agItems.map((r) => r.record_data),
+          topItems: topItems.map((r) => r.record_data),
+          provinces: (provs.items || []).map((r) => r.record_data),
+          selectedProvinceRow:
+            provObj
+              ? (provs.items || []).find((r) => r.record_data?.province_slug === effectiveProvince)?.record_data ||
+                (provs.items || [])[0]?.record_data ||
+                null
+              : null,
+        };
+      })().catch(() => {})
+    );
+  }
+
+  if (needBmaProcurement) {
+    tasks.push(
+      (async () => {
+        const qTerm = extractPhase1Query(
+          searchQuery,
+          /จัดซื้อจัดจ้าง|จัดซื้อ|จัดจ้าง|ผู้รับจ้าง|ผู้ขาย|คู่สัญญา|หน่วยงาน|สำนัก|โครงการ|สัญญา|มูลค่า|วงเงิน|งบประมาณ|ocds|e-?bidding|เฉพาะเจาะจง|รายใด|กทม\.?|กรุงเทพมหานคร|กรุงเทพ/gi
+        );
+        const [ags, sups, cts] = await Promise.all([
+          queryWithFallback('bangkok:ocp:bma_procurement_agencies', qTerm, 15),
+          queryWithFallback('bangkok:ocp:bma_procurement_top_suppliers', qTerm, 12),
+          queryWithFallback('bangkok:ocp:bma_procurement_contracts', qTerm, 12),
+        ]);
+        ctx.bmaProcurement = {
+          agencies: ags.map((r) => r.record_data),
+          suppliers: sups.map((r) => r.record_data),
+          contracts: cts.map((r) => r.record_data),
+        };
+      })().catch(() => {})
+    );
+  }
+
+  if (needLaw) {
+    tasks.push(
+      (async () => {
+        const qTerm = extractPhase1Query(
+          searchQuery,
+          /ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|ประเภท\s*ก|ประเภท|กฎหมาย|ประกาศ|ฉบับ|ปี|พ\.?ศ\.?|2569|2568|2026|2025/g
+        );
+        const [catA, latest, kris] = await Promise.all([
+          queryWithFallback('bangkok:openlaw:ratchakitcha_2026_laws', qTerm, 15),
+          queryWithFallback('bangkok:openlaw:ratchakitcha_latest', qTerm, 15),
+          queryWithFallback('bangkok:openlaw:krisdika_2025_laws', qTerm, 12),
+        ]);
+        ctx.law = {
+          catA2026: catA.map((r) => r.record_data),
+          latestNotices: latest.map((r) => r.record_data),
+          krisdika2025: kris.map((r) => r.record_data),
+        };
+      })().catch(() => {})
+    );
+  }
+
+  if (needParliament) {
+    tasks.push(
+      (async () => {
+        const qTerm = extractPhase1Query(
+          searchQuery,
+          /รัฐสภา|สภาผู้แทนราษฎร|สภาผู้แทน|วุฒิสภา|ผลการลงมติ|ลงมติ|ผลโหวต|โหวต|ร่างกฎหมาย|ร่างพ\.?ร\.?บ\.?|กฎหมาย|พรรคการเมือง|พรรค|องค์กร|ญัตติ|สภา|ส\.?ส\.?|ส\.?ว\.?/g
+        );
+        const [bills, votes, orgs] = await Promise.all([
+          queryWithFallback('bangkok:politigraph:bills', qTerm, 15),
+          queryWithFallback('bangkok:politigraph:vote_events', qTerm, 15),
+          queryWithFallback('bangkok:politigraph:organizations', qTerm, 20),
+        ]);
+        ctx.parliament = {
+          bills: bills.map((r) => r.record_data),
+          voteEvents: votes.map((r) => r.record_data),
+          organizations: orgs.map((r) => r.record_data),
+        };
+      })().catch(() => {})
+    );
+  }
+
+  if (needTourism) {
+    tasks.push(
+      (async () => {
+        const provObj = effectiveProvince !== 'all' ? getProvince(effectiveProvince) : null;
+        const [sumRes, provRes] = await Promise.all([
+          queryTabularRecords({
+            datasetId: 'bangkok:mots:tourism_77_provinces_summary',
+            q: provObj ? provObj.name_th : '',
+            limit: provObj ? 5 : 15,
+          }).catch(() => ({ items: [] })),
+          effectiveProvince !== 'all'
+            ? queryTabularRecords({ datasetId: `${effectiveProvince}:mots:tourism_monthly`, q: '', limit: 25 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+        ]);
+        ctx.tourism = {
+          summary77: (sumRes.items || []).map((r) => r.record_data),
+          provinceSummary:
+            provObj
+              ? (sumRes.items || []).find((r) => r.record_data?.province_slug === effectiveProvince)?.record_data || null
+              : null,
+          provinceMonthly: (provRes.items || []).map((r) => r.record_data),
+        };
+      })().catch(() => {})
+    );
+  }
+
   if (needDatasets) {
     tasks.push(
       (async () => {
@@ -1397,6 +1585,131 @@ function buildCitations(scope, intents, ctx) {
     seen.add(key);
     out.push(item);
   };
+
+  if ((ctx.nationalBudget?.ministries?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:wevis:budget_2570_ministries',
+      kind: 'dataset',
+      title: 'งบประมาณแผ่นดินไทยรายกระทรวง พ.ศ. 2568–2570 (WeVis Open Budget)',
+      source: 'WeVis Thailand Open Budget / สำนักงบประมาณ',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:wevis:budget_2570_ministries',
+      url: 'https://openbudget.wevis.info/',
+      observed_at: null,
+    });
+    if (scope.effectiveProvince !== 'all' && ctx.nationalBudget?.selectedProvinceRow) {
+      push({
+        id: 'ds:bangkok:wevis:budget_2570_provinces',
+        kind: 'dataset',
+        title: 'งบประมาณแผ่นดินที่ระบุชื่อจังหวัดครบ 77 จังหวัด พ.ศ. 2569–2570',
+        source: 'WeVis Thailand Open Budget / สำนักงบประมาณ',
+        province_slug: 'bangkok',
+        dataset_id: 'bangkok:wevis:budget_2570_provinces',
+        url: 'https://openbudget.wevis.info/',
+        observed_at: null,
+      });
+    }
+  }
+
+  if ((ctx.bmaProcurement?.agencies?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:ocp:bma_procurement_agencies',
+      kind: 'dataset',
+      title: 'สรุปงบประมาณและการจัดซื้อจัดจ้าง กทม. (OCDS Publication 158)',
+      source: 'กรุงเทพมหานคร / Open Contracting Partnership',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:ocp:bma_procurement_agencies',
+      url: 'https://data.open-contracting.org/en/publication/158',
+      observed_at: null,
+    });
+    if ((ctx.bmaProcurement?.suppliers?.length || 0) > 0) {
+      push({
+        id: 'ds:bangkok:ocp:bma_procurement_top_suppliers',
+        kind: 'dataset',
+        title: '150 ผู้รับจ้าง/ผู้ขายที่ได้รับงานจัดซื้อจัดจ้าง กทม. มูลค่าสูงสุด',
+        source: 'กรุงเทพมหานคร / Open Contracting Partnership',
+        province_slug: 'bangkok',
+        dataset_id: 'bangkok:ocp:bma_procurement_top_suppliers',
+        url: 'https://data.open-contracting.org/en/publication/158',
+        observed_at: null,
+      });
+    }
+  }
+
+  if ((ctx.law?.catA2026?.length || 0) > 0 || (ctx.law?.latestNotices?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:openlaw:ratchakitcha_2026_laws',
+      kind: 'dataset',
+      title: 'ราชกิจจานุเบกษา ประเภท ก ปี 2569 (Open Law Data Thailand)',
+      source: 'สลค. / Open Law Data Thailand (CC BY 4.0)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:openlaw:ratchakitcha_2026_laws',
+      url: 'https://huggingface.co/datasets/open-law-data-thailand/soc-ratchakitcha',
+      observed_at: null,
+    });
+  }
+  if ((ctx.law?.krisdika2025?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:openlaw:krisdika_2025_laws',
+      kind: 'dataset',
+      title: 'คลังกฎหมายสำนักงานคณะกรรมการกฤษฎีกา ปี 2568',
+      source: 'สำนักงานคณะกรรมการกฤษฎีกา / Open Law Data Thailand',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:openlaw:krisdika_2025_laws',
+      url: 'https://huggingface.co/datasets/open-law-data-thailand/ocs-krisdika',
+      observed_at: null,
+    });
+  }
+
+  if ((ctx.parliament?.voteEvents?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:politigraph:vote_events',
+      kind: 'dataset',
+      title: 'บันทึกผลการลงมติในรัฐสภาไทย (Politigraph)',
+      source: 'WeVis Politigraph Open API',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:politigraph:vote_events',
+      url: 'https://politigraph.wevis.info/',
+      observed_at: null,
+    });
+  }
+  if ((ctx.parliament?.bills?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:politigraph:bills',
+      kind: 'dataset',
+      title: 'ร่างกฎหมายที่เสนอเข้าสู่รัฐสภาไทย (Politigraph)',
+      source: 'WeVis Politigraph Open API',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:politigraph:bills',
+      url: 'https://politigraph.wevis.info/',
+      observed_at: null,
+    });
+  }
+
+  if ((ctx.tourism?.provinceMonthly?.length || 0) > 0 && scope.effectiveProvince !== 'all') {
+    push({
+      id: `ds:${scope.effectiveProvince}:mots:tourism_monthly`,
+      kind: 'dataset',
+      title: `สถิตินักท่องเที่ยวและรายได้ท่องเที่ยว${scope.provinceLabel} พ.ศ. 2562–2569 (MOTS)`,
+      source: 'กระทรวงการท่องเที่ยวและกีฬา (MOTS)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: `${scope.effectiveProvince}:mots:tourism_monthly`,
+      url: 'https://www.mots.go.th/news/category/820',
+      observed_at: null,
+    });
+  }
+  if ((ctx.tourism?.summary77?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:mots:tourism_77_provinces_summary',
+      kind: 'dataset',
+      title: 'สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวครบ 77 จังหวัดทั่วไทย ปี 2568–2569 (MOTS)',
+      source: 'กระทรวงการท่องเที่ยวและกีฬา (MOTS)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:mots:tourism_77_provinces_summary',
+      url: 'https://www.mots.go.th/news/category/820',
+      observed_at: null,
+    });
+  }
 
   if (intents.includes('earthquake')) {
     if (ctx.earthquakes?.datasetId) {
@@ -1628,6 +1941,48 @@ function buildFollowUps(scope, intents) {
   const isBkk = scope.effectiveProvince === 'bangkok';
   const shortProv = scope.effectiveProvince === 'all' ? '' : `ใน${scope.provinceLabel}`;
   const candidates = [];
+
+  if (intents.includes('national_budget')) {
+    return [
+      '10 หน่วยรับงบประมาณที่ได้งบปี 2570 สูงสุดมีหน่วยงานไหนบ้าง',
+      'งบประมาณแผ่นดินปี 2570 ที่ระบุจังหวัดเชียงใหม่และน่าน',
+      'สรุปจัดซื้อจัดจ้าง กทม. หน่วยงานไหนและผู้รับจ้างรายใดมูลค่าสูงสุด',
+    ];
+  }
+  if (intents.includes('bma_procurement')) {
+    return [
+      '200 สัญญาจัดซื้อจัดจ้าง กทม. มูลค่าสูงสุดมีโครงการอะไรบ้าง',
+      'งบประมาณแผ่นดินปี 2570 กระทรวงไหนได้มากที่สุด 5 อันดับแรก',
+      'ปัญหาเมือง กทม. ล่าสุดใน Traffy Fondue มีอะไรบ้าง',
+    ];
+  }
+  if (intents.includes('law')) {
+    return [
+      'ผลการลงมติและร่างกฎหมายล่าสุดในรัฐสภามีอะไรบ้าง',
+      'กฎหมายสำนักงานคณะกรรมการกฤษฎีกาปี 2568 ล่าสุดมีเรื่องอะไร',
+      'งบประมาณแผ่นดินปี 2570 กระทรวงไหนได้มากที่สุด 5 อันดับแรก',
+    ];
+  }
+  if (intents.includes('parliament')) {
+    return [
+      'ราชกิจจานุเบกษา ประเภท ก ปี 2569 ล่าสุดมีกฎหมายอะไรบ้าง',
+      'รายชื่อพรรคการเมืองและองค์กรในรัฐสภาไทย',
+      'งบประมาณแผ่นดินปี 2570 กระทรวงไหนได้มากที่สุด 5 อันดับแรก',
+    ];
+  }
+  if (intents.includes('tourism')) {
+    return scope.effectiveProvince === 'all'
+      ? [
+          'สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดเชียงใหม่ ปี 2568–2569',
+          'สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดภูเก็ต ปี 2568–2569',
+          'งบประมาณแผ่นดินปี 2570 กระทรวงไหนได้มากที่สุด 5 อันดับแรก',
+        ]
+      : [
+          'จังหวัดไหนมีรายได้ท่องเที่ยวสูงสุดปี 2568–2569',
+          `งบประมาณแผ่นดินปี 2570 ที่ระบุ${scope.provinceLabel}มีอะไรบ้าง`,
+          `ฝุ่น PM2.5 และสภาพอากาศ${scope.provinceLabel}วันนี้`,
+        ];
+  }
 
   if (intents.includes('oversight')) {
     if (scope.effectiveProvince === 'all') {
@@ -2053,6 +2408,76 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     }
   }
 
+  if ((ctx.nationalBudget?.ministries?.length || 0) > 0) {
+    const lines = [`### งบประมาณแผ่นดินไทย พ.ศ. 2568–2570 (WeVis Open Budget)`];
+    for (const m of ctx.nationalBudget.ministries.slice(0, 8)) {
+      lines.push(`- ${m['อันดับ']}. **${m['กระทรวง/กลุ่มหน่วยงาน']}**: ปี 2570 **${fmtNum(m['งบปี 2570 (ล้านบาท)'], 2)} ล้านบาท** (ปี 2569: ${fmtNum(m['งบปี 2569 (ล้านบาท)'], 2)} ล้านบาท)`);
+    }
+    if (ctx.nationalBudget.selectedProvinceRow) {
+      const p = ctx.nationalBudget.selectedProvinceRow;
+      lines.push(`\n**รายการที่ระบุ${provinceLabel}**`);
+      lines.push(`- ปี 2570: **${fmtNum(p['งบที่ระบุจังหวัด ปี 2570 (ล้านบาท)'], 2)} ล้านบาท** (${fmtNum(p['จำนวนรายการปี 2570'])} รายการ) · ปี 2569: ${fmtNum(p['งบที่ระบุจังหวัด ปี 2569 (ล้านบาท)'], 2)} ล้านบาท`);
+      lines.push(`- หน่วยรับงบหลัก: ${p['หน่วยรับงบหลักในจังหวัด']}`);
+    }
+    sections.push(lines.join('\n'));
+  }
+
+  if ((ctx.bmaProcurement?.agencies?.length || 0) > 0) {
+    const lines = [`### จัดซื้อจัดจ้างและงบประมาณ กทม. (OCDS Publication 158)`];
+    for (const a of ctx.bmaProcurement.agencies.slice(0, 5)) {
+      lines.push(`- ${a['อันดับ']}. **${a['หน่วยงาน กทม.']}**: สัญญา ${fmtNum(a['จำนวนสัญญา'])} รายการ · มูลค่า **${fmtNum(a['มูลค่าสัญญารวม (ล้านบาท)'], 2)} ล้านบาท**`);
+    }
+    if ((ctx.bmaProcurement.suppliers?.length || 0) > 0) {
+      lines.push(`\n**ผู้รับจ้างมูลค่าสูงสุด (Top 5)**`);
+      for (const s of ctx.bmaProcurement.suppliers.slice(0, 5)) {
+        lines.push(`- ${s['อันดับ']}. **${s['ชื่อผู้รับจ้าง/ผู้ขาย']}**: **${fmtNum(s['มูลค่าที่ได้รับรวม (ล้านบาท)'], 2)} ล้านบาท** (${fmtNum(s['จำนวนงานที่ชนะประมูล'])} งาน)`);
+      }
+    }
+    sections.push(lines.join('\n'));
+  }
+
+  if ((ctx.law?.catA2026?.length || 0) > 0 || (ctx.law?.latestNotices?.length || 0) > 0) {
+    const lines = [`### ราชกิจจานุเบกษาและกฎหมายไทย (Open Law Data Thailand)`];
+    for (const r of (ctx.law.catA2026.length ? ctx.law.catA2026 : ctx.law.latestNotices).slice(0, 6)) {
+      lines.push(`- [${r['วันที่ประกาศ']} · ประเภท ${r['ประเภท']}] **${r['ชื่อเรื่อง/กฎหมาย']}**`);
+    }
+    if ((ctx.law.krisdika2025?.length || 0) > 0) {
+      lines.push(`\n**กฎหมายสำนักงานคณะกรรมการกฤษฎีกา ปี 2568 (ตัวอย่าง)**`);
+      for (const k of ctx.law.krisdika2025.slice(0, 3)) {
+        lines.push(`- [${k['วันที่ประกาศ']}] ${k['ชื่อกฎหมาย']}`);
+      }
+    }
+    sections.push(lines.join('\n'));
+  }
+
+  if ((ctx.parliament?.voteEvents?.length || 0) > 0 || (ctx.parliament?.bills?.length || 0) > 0) {
+    const lines = [`### รัฐสภา ร่างกฎหมาย และผลลงมติ (WeVis Politigraph)`];
+    for (const v of ctx.parliament.voteEvents.slice(0, 5)) {
+      lines.push(`- [${v['วันที่ลงมติ']}] **${v['ญัตติ/ร่างกฎหมาย']}** → **${v['ผลการลงมติ']}** (เห็นด้วย ${fmtNum(v['เห็นด้วย'])} / ไม่เห็นด้วย ${fmtNum(v['ไม่เห็นด้วย'])})`);
+    }
+    if (ctx.parliament.bills.length > 0) {
+      lines.push(`\n**ร่างกฎหมายล่าสุด**`);
+      for (const b of ctx.parliament.bills.slice(0, 4)) {
+        lines.push(`- [${b['วันที่เสนอ']}] ${b['ชื่อร่างกฎหมาย']} (${b['สถานะ']})`);
+      }
+    }
+    sections.push(lines.join('\n'));
+  }
+
+  if ((ctx.tourism?.provinceSummary) || (ctx.tourism?.summary77?.length || 0) > 0) {
+    const lines = [`### สถิตินักท่องเที่ยวและรายได้ท่องเที่ยว (MOTS · 2568–2569)`];
+    if (ctx.tourism.provinceSummary) {
+      const p = ctx.tourism.provinceSummary;
+      lines.push(`- **${p['จังหวัด']}** (อันดับ ${p['อันดับ']}/77): ปี 2568 ผู้เยี่ยมเยือน **${fmtNum(p['ผู้เยี่ยมเยือน 2568 (คน)'])} คน** · รายได้ **${fmtNum(p['รายได้รวม 2568 (ล้านบาท)'], 2)} ล้านบาท** · เข้าพักเฉลี่ย **${fmtNum(p['อัตราเข้าพักเฉลี่ย 2568 (%)'], 2)}%**`);
+      lines.push(`- ปี 2569 (ม.ค.–ก.ย.): ผู้เยี่ยมเยือน **${fmtNum(p['ผู้เยี่ยมเยือน ม.ค.-ก.ย. 2569 (คน)'])} คน** · รายได้ **${fmtNum(p['รายได้ ม.ค.-ก.ย. 2569 (ล้านบาท)'], 2)} ล้านบาท**`);
+    } else {
+      for (const r of ctx.tourism.summary77.slice(0, 8)) {
+        lines.push(`- ${r['อันดับ']}. **${r['จังหวัด']}**: รายได้ปี 2568 **${fmtNum(r['รายได้รวม 2568 (ล้านบาท)'], 2)} ล้านบาท** (${fmtNum(r['ผู้เยี่ยมเยือน 2568 (คน)'])} คน) · ม.ค.–ก.ย. 2569: ${fmtNum(r['รายได้ ม.ค.-ก.ย. 2569 (ล้านบาท)'], 2)} ล้านบาท`);
+      }
+    }
+    sections.push(lines.join('\n'));
+  }
+
   if (intents.includes('finance')) {
     const ds = ctx.search.datasets || [];
     const isAudit = Boolean(ctx.search.isAudit);
@@ -2410,6 +2835,49 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       };
     }
   }
+  if ((ctx.nationalBudget?.ministries?.length || 0) > 0) {
+    compact.national_budget = {
+      source: 'WeVis Thailand Open Budget / สำนักงบประมาณ (พ.ศ. 2568–2570)',
+      total_fy2570_note: 'รวมวงเงิน พ.ร.บ. งบประมาณฯ ปี 2570 = 3,788,000 ล้านบาท (3.788 ล้านล้านบาท)',
+      ministries: ctx.nationalBudget.ministries.slice(0, 33),
+      top_agencies: (ctx.nationalBudget.agencies || []).slice(0, 10),
+      top_items: (ctx.nationalBudget.topItems || []).slice(0, 10),
+      selected_province_explicit_budget: ctx.nationalBudget.selectedProvinceRow || null,
+      provinces_top: (ctx.nationalBudget.provinces || []).slice(0, 15),
+    };
+  }
+  if ((ctx.bmaProcurement?.agencies?.length || 0) > 0) {
+    compact.bma_procurement = {
+      source: 'กรุงเทพมหานคร / Open Contracting Partnership (Publication 158, CC BY 4.0)',
+      agencies_top: ctx.bmaProcurement.agencies.slice(0, 12),
+      suppliers_top: (ctx.bmaProcurement.suppliers || []).slice(0, 10),
+      contracts_top: (ctx.bmaProcurement.contracts || []).slice(0, 10),
+    };
+  }
+  if ((ctx.law?.catA2026?.length || 0) > 0 || (ctx.law?.latestNotices?.length || 0) > 0) {
+    compact.open_law = {
+      source: 'Open Law Data Thailand (สลค. ราชกิจจานุเบกษา 2569 + กฤษฎีกา 2568, CC BY 4.0)',
+      ratchakitcha_2026_cat_a: (ctx.law.catA2026 || []).slice(0, 12),
+      ratchakitcha_latest_notices: (ctx.law.latestNotices || []).slice(0, 10),
+      krisdika_2025_laws: (ctx.law.krisdika2025 || []).slice(0, 10),
+    };
+  }
+  if ((ctx.parliament?.voteEvents?.length || 0) > 0 || (ctx.parliament?.bills?.length || 0) > 0) {
+    compact.parliament = {
+      source: 'WeVis Politigraph Open GraphQL API',
+      vote_events: (ctx.parliament.voteEvents || []).slice(0, 12),
+      bills: (ctx.parliament.bills || []).slice(0, 12),
+      organizations: (ctx.parliament.organizations || []).slice(0, 15),
+    };
+  }
+  if (ctx.tourism?.provinceSummary || (ctx.tourism?.summary77?.length || 0) > 0) {
+    compact.mots_tourism = {
+      source: 'กระทรวงการท่องเที่ยวและกีฬา (MOTS · 2562–ก.ย. 2569)',
+      province_summary: ctx.tourism.provinceSummary || null,
+      province_series_20rows: (ctx.tourism.provinceMonthly || []).slice(0, 20),
+      top_provinces_77: (ctx.tourism.summary77 || []).slice(0, 15),
+    };
+  }
   if (ctx.search.isAudit) {
     compact.finance_audit_note = {
       can_detect_fraud_or_suspicious: false,
@@ -2422,13 +2890,13 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย: ภาคเหนือ 17 จังหวัด, ภาคกลาง 19 จังหวัด รวมกรุงเทพมหานคร, ภาคตะวันออกเฉียงเหนือ 20 จังหวัด, ภาคตะวันออก 7 จังหวัด และภาคใต้ 14 จังหวัด) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), รายงานแผ่นดินไหว TMD แบบเรียลไทม์, และ Traffy Fondue ทั้งสถิติ 77 จังหวัดกับรายงานสด กทม./ภูเก็ต/หาดใหญ่–สงขลา\n` +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
     '3. หากข้อมูลเป็นจังหวัดที่ยังไม่เปิด (unlaunched_province) หรือไม่มีข้อมูลนั้นใน CONTEXT ให้แจ้งตรงๆ อย่างสุภาพ พร้อมแนะนำจังหวัดหรือหัวข้อที่มีข้อมูลในระบบ\n' +
-    '4. ระบุหน่วยและวันเวลาอ้างอิงให้ชัดเจนเมื่อกล่าวถึงค่าตรวจวัด\n' +
-    '5. หากผู้ใช้ถามเรื่องงบที่น่าสงสัย ทุจริต ป.ป.ช. หรือ สตง. ให้ชี้แจงว่าระบบไม่ได้ตัดสินความผิดเอง แต่หากใน CONTEXT มีข้อมูลจริงจาก sao_oversight (รายงานตรวจสอบ/หน่วยรับตรวจ สตง.) หรือ nacc_oversight (รายการมติชี้มูล/ตรวจสอบ ป.ป.ช. จากข่าวสาธารณะ) หรือ cross_province_oversight ให้สรุปประเด็นสำคัญ วันที่ และหน่วยงานอย่างชัดเจนตรงตาม CONTEXT พร้อมหมายเหตุทางกฎหมายว่าการชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุดจนกว่าศาลจะมีคำพิพากษาถึงที่สุด และแนะนำแหล่งทางการ (e-GP, ป.ป.ช., สตง.) เพิ่มเติม\n' +
+    '4. ระบุหน่วยและวันเวลาอ้างอิงให้ชัดเจนเมื่อกล่าวถึงค่าตรวจวัดหรืองบประมาณ\n' +
+    '5. หากผู้ใช้ถามเรื่องงบที่น่าสงสัย ทุจริต ป.ป.ช. หรือ สตง. ให้ชี้แจงว่าระบบไม่ได้ตัดสินความผิดเอง แต่หากใน CONTEXT มีข้อมูลจริงจาก sao_oversight (รายงานตรวจสอบ/หน่วยรับตรวจ สตง.) หรือ nacc_oversight (รายการมติชี้มูล/ตรวจสอบ ป.ป.ช. จากข่าวสาธารณะ) หรือ cross_province_oversight หรือ bma_procurement ให้สรุปประเด็นสำคัญ วันที่ และหน่วยงานอย่างชัดเจนตรงตาม CONTEXT พร้อมหมายเหตุทางกฎหมายว่าการชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุดจนกว่าศาลจะมีคำพิพากษาถึงที่สุด และแนะนำแหล่งทางการ (e-GP, ป.ป.ช., สตง.) เพิ่มเติม\n' +
     '6. หากมีชุดข้อมูลใน CONTEXT ให้แนะนำสั้นๆ ท้ายคำตอบว่าสามารถกดปุ่มแหล่งอ้างอิงด้านล่างเพื่อเปิดดูตารางและไฟล์ดาวน์โหลดได้'
   );
 }
@@ -2619,6 +3087,11 @@ export async function askGovDataAssistant({ message, province = 'all', history =
         earthquakes: { datasetId: '', rows: [], provinceRows: [], total: 0 },
         traffy: { liveDatasetId: '', liveLabel: '', liveUrl: '', rows: [], total: 0, filteredBy: '', byCategory: {}, byStatus: {}, nationalStatsDatasetId: '', provinceStat: null, topProvinces: [], nationalStatsTotal: 0 },
         districts: { datasetId: '', rows: [], total: 0 },
+        nationalBudget: { ministries: [], agencies: [], topItems: [], provinces: [], selectedProvinceRow: null },
+        bmaProcurement: { agencies: [], suppliers: [], contracts: [] },
+        law: { catA2026: [], latestNotices: [], krisdika2025: [] },
+        parliament: { bills: [], voteEvents: [], organizations: [] },
+        tourism: { summary77: [], provinceSummary: null, provinceMonthly: [] },
         news: [],
         oversight: { saoReports: [], saoReportsTotal: 0, saoReportsDatasetId: '', saoEntities: [], saoEntitiesTotal: 0, saoEntitiesDatasetId: '', naccItems: [], naccTotal: 0, naccDatasetId: '', crossDatasets: [], crossNews: [] },
         search: { query: '', finance: false, isAudit: false, isCategoryFallback: false, fallbackKeyword: '', datasets: [], tabular_records: [], news: [] },

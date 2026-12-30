@@ -215,6 +215,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   economy: 'เศรษฐกิจและการคลัง',
   education: 'การศึกษา',
   infrastructure: 'คมนาคมและโครงสร้างพื้นฐาน',
+  law: 'กฎหมายและรัฐสภา',
   general: 'ทั่วไป',
 };
 

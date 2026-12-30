@@ -3,9 +3,9 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
     openapi: '3.1.0',
     info: {
       title: 'Thai Open Government Data Hub API',
-      version: '3.1.0',
+      version: '3.2.0',
       description:
-        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบทั้ง 77 จังหวัดทั่วประเทศไทย / 928 อำเภอ DOPA + แผ่นดินไหว TMD แบบเรียลไทม์ + Traffy Fondue 77 จังหวัดและหัวเมืองหลัก กทม./ภูเก็ต/หาดใหญ่–สงขลา) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
+        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 + รัฐสภา Politigraph + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
     servers: [{ url: origin, description: 'Active Hub Server' }],
     paths: {
@@ -198,7 +198,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 </head>
 <body>
   <div class="top-bar">
-    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.1.0 · 77 จังหวัด / 928 อำเภอ / แผ่นดินไหว TMD / Traffy Fondue)</strong>
+    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.2.0 · 77 จังหวัด / งบแผ่นดิน / จัดซื้อ กทม. / กฎหมาย-รัฐสภา / ท่องเที่ยว MOTS)</strong>
     <div class="top-bar-links"><a href="${origin}/llms.txt">llms.txt</a> · <a href="${origin}/openapi.json">openapi.json</a> · <a href="${origin}/">กลับหน้าหลัก</a></div>
   </div>
   <div id="swagger-ui"></div>
@@ -211,9 +211,9 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 }
 
 export function buildLlmsTxt(origin = 'http://localhost:8080') {
-  return `# Thai Open Government Data Hub — All 77 Provinces / 928 Districts / Real-Time Earthquakes / Traffy Fondue (v3.1.0)
+  return `# Thai Open Government Data Hub — Phase 1 National Datasets + All 77 Provinces (v3.2.0)
 
-> Unified, auto-updating Thai government open data hub covering all 77 provinces of Thailand (928 DOPA districts, 7,436 subdistricts), real-time TMD earthquakes, and nationwide Traffy Fondue stats plus live city feeds (Bangkok, Phuket, Hat Yai–Songkhla).
+> Unified, auto-updating Thai government open data hub covering all 77 provinces (928 DOPA districts, 7,436 subdistricts), WeVis National Budget FY 2568–2570, BMA OCDS Procurement (~208k plans), Open Law Data Thailand (2026 Royal Gazette + 2025 Krisdika), WeVis Politigraph Parliament GraphQL API, MOTS 77-province tourism statistics (2019–2026), real-time TMD earthquakes, and Traffy Fondue.
 
 ## Active Provinces (77/77 Live)
 ### Upper North (9)
@@ -223,7 +223,7 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - phitsanulok (พิษณุโลก, 65), sukhothai (สุโขทัย, 64), tak (ตาก, 63), phetchabun (เพชรบูรณ์, 67), nakhonsawan (นครสวรรค์, 60), kamphaengphet (กำแพงเพชร, 62), phichit (พิจิตร, 66), uthaithani (อุทัยธานี, 61)
 
 ### Central Thailand & Metro (19)
-- bangkok (กรุงเทพมหานคร, 10) — includes 50 DOPA districts, live Traffy Fondue civic reports, 77-province Traffy stats, real-time TMD earthquakes table, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
+- bangkok (กรุงเทพมหานคร, 10) — hosts national Phase 1 datasets (WeVis Budget, BMA OCDS Procurement, Royal Gazette/Krisdika, Politigraph Parliament, MOTS 77-province tourism summary), 50 DOPA districts, live Traffy Fondue, 77-province Traffy stats, real-time TMD earthquakes, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
 - samutprakan (สมุทรปราการ, 11), nonthaburi (นนทบุรี, 12), pathumthani (ปทุมธานี, 13), ayutthaya (พระนครศรีอยุธยา, 14), angthong (อ่างทอง, 15), lopburi (ลพบุรี, 16), singburi (สิงห์บุรี, 17), chainat (ชัยนาท, 18), saraburi (สระบุรี, 19), nakhonnayok (นครนายก, 26), ratchaburi (ราชบุรี, 70), kanchanaburi (กาญจนบุรี, 71), suphanburi (สุพรรณบุรี, 72), nakhonpathom (นครปฐม, 73), samutsakhon (สมุทรสาคร, 74), samutsongkhram (สมุทรสงคราม, 75), phetchaburi (เพชรบุรี, 76), prachuapkhirikhan (ประจวบคีรีขันธ์, 77)
 
 ### Northeastern Thailand / Isan (20)
@@ -245,15 +245,20 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 ## Key Endpoints
 - GET ${origin}/api/v1/stats?province=all — Summary counts across all 77 provinces (or pass specific slug)
 - GET ${origin}/api/v1/search?q=<keyword>&province=all — Hybrid keyword + vector search across datasets, news, and hydrated CSV/XLSX/JSON rows
-- GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog
+- GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog (categories include: agriculture, environment, health, demographics, tourism, economy, education, infrastructure, law, general)
 - GET ${origin}/api/v1/datasets/<id> — Full metadata, downloadable resource links, and sample tabular rows
 - GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows:
+  - National Budget FY 2568–2570 (WeVis): bangkok:wevis:budget_2570_ministries, bangkok:wevis:budget_2570_agencies, bangkok:wevis:budget_2570_top_items, bangkok:wevis:budget_2570_provinces
+  - BMA OCDS Procurement (OCP 158): bangkok:ocp:bma_procurement_agencies, bangkok:ocp:bma_procurement_top_suppliers, bangkok:ocp:bma_procurement_contracts
+  - Royal Gazette & Krisdika (Open Law Data Thailand): bangkok:openlaw:ratchakitcha_2026_laws, bangkok:openlaw:ratchakitcha_latest, bangkok:openlaw:krisdika_2025_laws
+  - Thai Parliament (WeVis Politigraph): bangkok:politigraph:bills, bangkok:politigraph:vote_events, bangkok:politigraph:organizations
+  - MOTS Tourism Statistics (2019–2026): bangkok:mots:tourism_77_provinces_summary, <slug>:mots:tourism_monthly (e.g. chiangmai:mots:tourism_monthly)
   - DOPA 928 districts: <slug>:ref:dopa_districts_<code> (e.g. chiangmai:ref:dopa_districts_50, nan:ref:dopa_districts_55, bangkok:ref:dopa_districts_50)
   - Real-time TMD earthquakes (80 latest): bangkok:tmd:earthquakes_latest
   - Traffy Fondue 77-province stats: bangkok:traffy:national_province_stats
   - Traffy Fondue live city feeds: bangkok:traffy:live_reports, phuket:traffy:live_reports, songkhla:traffy:live_reports
 - GET ${origin}/api/v1/environment?province=all&type=all — Live PM2.5, AQI, water levels, rainfall, major dams, NASA FIRMS hotspots, weather, and TMD earthquakes (use type=earthquake for seismic events)
-- GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements & news
+- GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements, Royal Gazette Category ก laws & news
 - POST ${origin}/api/v1/ask — Grounded Thai Q&A (RAG) with real-time citations and follow-up suggestions ({ "message": "...", "province": "all" })
 
 ## MCP Tools Available at ${origin}/mcp and via \`npx -y thai-gov-mcp\`

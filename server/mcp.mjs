@@ -19,17 +19,17 @@ const PROVINCE_DESC =
 export function createGovDataMcpServer() {
   const server = new McpServer({
     name: 'thai-gov-data-hub',
-    version: '3.1.0',
+    version: '3.2.0',
   });
 
   // 1. Unified hybrid search
   server.tool(
     'search_gov_data',
-    'ค้นหาข้อมูลเปิดภาครัฐไทย (ครบทั้ง 77 จังหวัดทั่วประเทศ / 928 อำเภอ DOPA + แผ่นดินไหว TMD + สถิติและรายงานสด Traffy Fondue) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid พร้อมลิงก์แหล่งอ้างอิง',
+    'ค้นหาข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา/กฤษฎีกา + รัฐสภา Politigraph + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid',
     {
-      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น ขยะ, ข้าว, แผ่นดินไหว, ชลบุรี, ภูเก็ต, สงขลา, ขอนแก่น, โคราช, อยุธยา, เชียงใหม่, กทม, Traffy, PM2.5, เขื่อนรัชชประภา'),
+      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น งบประมาณ 2570, จัดซื้อจัดจ้าง กทม, ราชกิจจานุเบกษา, ผลโหวตสภา, ท่องเที่ยว เชียงใหม่, แผ่นดินไหว, Traffy, PM2.5'),
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
-      category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure'),
+      category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure, law'),
       type: z.enum(['all', 'datasets', 'news', 'tabular']).optional().default('all'),
       limit: z.number().int().min(1).max(30).optional().default(10),
     },
@@ -44,11 +44,11 @@ export function createGovDataMcpServer() {
   // 2. List datasets with filters
   server.tool(
     'list_datasets',
-    'แสดงรายการชุดข้อมูลเปิดภาครัฐ กรองตามจังหวัด หมวดหมู่ รูปแบบไฟล์ (CSV, XLSX, PDF, JSON, TABLE) หรือหน่วยงานได้',
+    'แสดงรายการชุดข้อมูลเปิดภาครัฐ กรองตามจังหวัด หมวดหมู่ รูปแบบไฟล์ (CSV, XLSX, PDF, JSON, JSONL, GRAPHQL, TABLE) หรือหน่วยงานได้',
     {
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional(),
-      format: z.string().optional().describe('เช่น CSV, XLSX, PDF, JSON, TABLE'),
+      format: z.string().optional().describe('เช่น CSV, XLSX, PDF, JSON, JSONL, GRAPHQL, TABLE'),
       q: z.string().optional(),
       limit: z.number().int().min(1).max(50).optional().default(15),
     },
@@ -65,7 +65,7 @@ export function createGovDataMcpServer() {
     'get_dataset_detail',
     'ดูรายละเอียดชุดข้อมูล ลิงก์ดาวน์โหลดไฟล์ทั้งหมด (CSV/XLSX/JSON/PDF) ชื่อคอลัมน์ และตัวอย่างข้อมูลแถวตาราง',
     {
-      dataset_id: z.string().describe('รหัส id ของชุดข้อมูล เช่น chiangmai:ref:dopa_districts_50, bangkok:tmd:earthquakes_latest, bangkok:traffy:national_province_stats, phuket:traffy:live_reports'),
+      dataset_id: z.string().describe('รหัส id เช่น bangkok:wevis:budget_2570_ministries, bangkok:ocp:bma_procurement_agencies, bangkok:openlaw:ratchakitcha_2026_laws, bangkok:politigraph:vote_events, bangkok:mots:tourism_77_provinces_summary, chiangmai:mots:tourism_monthly, bangkok:tmd:earthquakes_latest'),
     },
     async ({ dataset_id }) => {
       const detail = await getDatasetDetail(dataset_id);
