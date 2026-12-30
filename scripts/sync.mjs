@@ -2,7 +2,7 @@
 /**
  * Incremental batch sync pipeline for Thai Open Government Data Hub.
  * Usage:
- *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|phase1|ckan|env|news|geo|oversight|earthquake|traffy|budget|procurement|law|parliament|tourism] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
+ *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|phase1|ckan|env|news|geo|oversight|earthquake|traffy|budget|procurement|law|parliament|court|tourism] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,6 +35,7 @@ import { fetchNationalBudgetBundle } from '../server/connectors/national_budget.
 import { fetchBmaProcurementBundle } from '../server/connectors/bma_procurement.mjs';
 import { fetchOpenLawBundle } from '../server/connectors/open_law.mjs';
 import { fetchPolitigraphBundle } from '../server/connectors/politigraph.mjs';
+import { fetchConstitutionalCourtBundle } from '../server/connectors/constitutional_court.mjs';
 import { fetchMotsTourismBatch } from '../server/connectors/mots_tourism.mjs';
 import { buildCgdEgpBundle } from '../server/connectors/cgd_egp.mjs';
 
@@ -50,7 +51,7 @@ const sourceFilter = getFlag('source', 'all').trim().toLowerCase();
 const egpDir = getFlag('egp-dir', '').trim();
 const egpFiles = getFlag('egp-files', '').trim();
 const sourceSet = new Set(sourceFilter.split(',').map((s) => s.trim()).filter(Boolean));
-const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'tourism', 'mots']);
+const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'court', 'ccourt', 'tourism', 'mots']);
 const wantSource = (...names) =>
   sourceSet.has('all') ||
   (sourceSet.has('phase1') && names.some((n) => PHASE1_SOURCES.has(n))) ||
@@ -109,7 +110,8 @@ async function main() {
     wantSource('budget') ||
     wantSource('procurement', 'ocp') ||
     wantSource('law', 'ratchakitcha') ||
-    wantSource('parliament', 'politigraph');
+    wantSource('parliament', 'politigraph') ||
+    wantSource('court', 'ccourt');
   const runExplicitEgp = sourceSet.has('egp') || sourceSet.has('cgd') || Boolean(egpDir) || Boolean(egpFiles);
   const statusSlugs =
     (runNationalPhase1 || runExplicitEgp) && !targetSlugs.includes('bangkok')
@@ -500,6 +502,18 @@ async function main() {
     } catch (err) {
       globalErrors.push(`parliament_batch: ${err.message}`);
       console.error('[sync] Politigraph error:', err.message);
+    }
+  }
+
+  // 2h-2. Constitutional Court Open Data (CKAN API: opendata.constitutionalcourt.or.th)
+  if (wantSource('court', 'ccourt')) {
+    console.log('[sync] Fetching Constitutional Court Open Data (opendata.constitutionalcourt.or.th)...');
+    try {
+      const ccourt = await fetchConstitutionalCourtBundle();
+      await persistBundle('Constitutional Court (Open Data)', ccourt);
+    } catch (err) {
+      globalErrors.push(`court_batch: ${err.message}`);
+      console.error('[sync] Constitutional Court error:', err.message);
     }
   }
 

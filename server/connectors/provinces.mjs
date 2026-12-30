@@ -1536,6 +1536,16 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       sync_interval_minutes: 1440,
       is_enabled: true,
     });
+    list.push({
+      id: 'bangkok_constitutional_court',
+      province_slug: 'bangkok',
+      name: 'ข้อมูลเปิดศาลรัฐธรรมนูญ (คำวินิจฉัย คำสั่ง มาตรารัฐธรรมนูญ ตุลาการ และสถิติคดี พ.ศ. 2541–2569)',
+      agency: 'สำนักงานศาลรัฐธรรมนูญ (Open Data)',
+      source_type: 'ckan_api',
+      base_url: 'https://opendata.constitutionalcourt.or.th/',
+      sync_interval_minutes: 1440,
+      is_enabled: true,
+    });
   }
 
   if (p.slug === 'phuket') {

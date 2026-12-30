@@ -583,6 +583,7 @@ const INTENT_RULES = [
   ['national_budget', /งบประมาณแผ่นดิน|พ\.?ร\.?บ\.?\s*งบ|งบแผ่นดิน|งบกระทรวง|กระทรวงไหน.*งบ|งบ.*กระทรวง|งบ.*2570|งบ.*2569|งบ.*2568|งบ.*2570|หน่วยรับงบ|wevis.*budget|open.?budget|งบประมาณปี\s*25(?:68|69|70)|งบประมาณที่ระบุ/i],
   ['bma_procurement', /จัดซื้อจัดจ้าง.*(?:กทม|กรุงเทพ)|(?:กทม|กรุงเทพ).*จัดซื้อ|ผู้รับจ้าง.*(?:กทม|กรุงเทพ)|คู่สัญญา.*(?:กทม|กรุงเทพ)|ocds|open.?contracting|e-?bidding.*(?:กทม|กรุงเทพ)|วิธีเฉพาะเจาะจง.*(?:กทม|กรุงเทพ)/i],
   ['law', /ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|krisdika|ratchakitcha|กฎกระทรวง|พระราชกฤษฎีกา|พ\.?ร\.?ฎ\.?|ข้อบัญญัติ|เทศบัญญัติ|ประเภท\s*ก|ประกาศกฎหมาย|กฎหมาย.*(?:2568|2569|ล่าสุด)/i],
+  ['court', /ศาลรัฐธรรมนูญ|ตุลาการ|คำวินิจฉัย|คำสั่งศาล|ศาล(?:ไทย|ต่าง|ยุติธรรม|ฎีกา|ปกครอง)|มาตรา\s*\d+.*รัฐธรรมนูญ|รัฐธรรมนูญ.*มาตรา|ระยะเวลาพิจารณาคดี|จำนวนคดี.*ศาล|ccourt|constitutional\s*court/i],
   ['parliament', /รัฐสภา|สภาผู้แทน|วุฒิสภา|ลงมติ|ผลโหวต|โหวตสภา|ร่างกฎหมาย|ร่างพ\.?ร\.?บ\.?|พรรคการเมือง|politigraph|ญัตติ|ส\.?ส\.?|ส\.?ว\./i],
   ['tourism', /ท่องเที่ยว|นักท่องเที่ยว|ผู้เยี่ยมเยือน|รายได้ท่องเที่ยว|อัตราเข้าพัก|โรงแรม|occupancy|tourism|mots/i],
   ['news', /ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|news/i],
@@ -957,12 +958,13 @@ async function retrieveContext(message, scope, intents) {
     needFinance ||
     (intents.includes('oversight') && /จัดซื้อ|จัดจ้าง|สัญญา|e-?gp|ประมูล|e-?bidding|คู่สัญญา/.test(message));
   const needLaw = intents.includes('law');
+  const needCourt = intents.includes('court');
   const needParliament = intents.includes('parliament');
   const needTourism = intents.includes('tourism');
   const needOversight = intents.includes('oversight') || (needFinance && isFinanceAuditQuery(message));
   const needDatasets =
     intents.includes('datasets') ||
-    (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight && !needNationalBudget && !needBmaProcurement && !needEgpProcurement && !needLaw && !needParliament && !needTourism);
+    (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight && !needNationalBudget && !needBmaProcurement && !needEgpProcurement && !needLaw && !needCourt && !needParliament && !needTourism);
 
   const { query: searchQuery, fallbackKeyword } = extractSearchQuery(message, matchedActive);
   const traffyFilter = needTraffy ? pickTraffyFilter(message) : '';
@@ -1034,6 +1036,13 @@ async function retrieveContext(message, scope, intents) {
       catA2026: [],
       latestNotices: [],
       krisdika2025: [],
+    },
+    court: {
+      yearlyStats: [],
+      topSections: [],
+      justices: [],
+      durations: [],
+      catalog: [],
     },
     parliament: {
       bills: [],
@@ -1506,6 +1515,31 @@ async function retrieveContext(message, scope, intents) {
     );
   }
 
+  if (needCourt) {
+    tasks.push(
+      (async () => {
+        const qTerm = extractPhase1Query(
+          searchQuery,
+          /ศาลรัฐธรรมนูญ|ศาลฎีกา|ศาลปกครอง|ศาลยุติธรรม|ตุลาการ|คำวินิจฉัย|คำสั่งศาล|สถิติ|จำนวนคดี|ระยะเวลาพิจารณาคดี|ชุดปัจจุบัน|รายชื่อ|ล่าสุด|มากที่สุด|ถูกอ้างอิง|อ้างอิง|ศาล|อะไรบ้าง|มีกี่|ข้อมูล|สรุป/g
+        );
+        const [yearlyRes, sectionsRows, justicesRes, durationRes, catalogRes] = await Promise.all([
+          queryTabularRecords({ datasetId: 'bangkok:ccourt:yearly_case_stats', q: '', limit: 15 }).catch(() => ({ items: [] })),
+          queryWithFallback('bangkok:ccourt:constitution_sections', qTerm, 15),
+          queryTabularRecords({ datasetId: 'bangkok:ccourt:justices', q: '', limit: 12 }).catch(() => ({ items: [] })),
+          queryTabularRecords({ datasetId: 'bangkok:ccourt:case_duration', q: '', limit: 12 }).catch(() => ({ items: [] })),
+          queryTabularRecords({ datasetId: 'bangkok:ccourt:catalog_links', q: '', limit: 12 }).catch(() => ({ items: [] })),
+        ]);
+        ctx.court = {
+          yearlyStats: (yearlyRes.items || []).map((r) => r.record_data),
+          topSections: sectionsRows.map((r) => r.record_data),
+          justices: (justicesRes.items || []).map((r) => r.record_data),
+          durations: (durationRes.items || []).map((r) => r.record_data),
+          catalog: (catalogRes.items || []).map((r) => r.record_data),
+        };
+      })().catch(() => {})
+    );
+  }
+
   if (needParliament) {
     tasks.push(
       (async () => {
@@ -1803,6 +1837,55 @@ function buildCitations(scope, intents, ctx) {
       province_slug: 'bangkok',
       dataset_id: 'bangkok:openlaw:krisdika_2025_laws',
       url: 'https://huggingface.co/datasets/open-law-data-thailand/ocs-krisdika',
+      observed_at: null,
+    });
+  }
+
+  if ((ctx.court?.yearlyStats?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:ccourt:yearly_case_stats',
+      kind: 'dataset',
+      title: 'สถิติคดี คำวินิจฉัย และคำสั่งศาลรัฐธรรมนูญรายปี (พ.ศ. 2541–2569)',
+      source: 'สำนักงานศาลรัฐธรรมนูญ (Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:ccourt:yearly_case_stats',
+      url: 'https://opendata.constitutionalcourt.or.th/dataset/rulings_orders_stat',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.topSections?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:ccourt:constitution_sections',
+      kind: 'dataset',
+      title: 'รัฐธรรมนูญและมาตราที่ถูกอ้างอิงในคำวินิจฉัยและคำสั่งศาลรัฐธรรมนูญ',
+      source: 'สำนักงานศาลรัฐธรรมนูญ (Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:ccourt:constitution_sections',
+      url: 'https://opendata.constitutionalcourt.or.th/dataset/constitution_relate',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.justices?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:ccourt:justices',
+      kind: 'dataset',
+      title: 'รายชื่อตุลาการศาลรัฐธรรมนูญชุดปัจจุบัน',
+      source: 'สำนักงานศาลรัฐธรรมนูญ (Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:ccourt:justices',
+      url: 'https://opendata.constitutionalcourt.or.th/dataset/judge_all',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.durations?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:ccourt:case_duration',
+      kind: 'dataset',
+      title: 'สรุประยะเวลาการพิจารณาคดีศาลรัฐธรรมนูญ (พ.ศ. 2566–2568)',
+      source: 'สำนักงานศาลรัฐธรรมนูญ (Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:ccourt:case_duration',
+      url: 'https://opendata.constitutionalcourt.or.th/dataset/time_used',
       observed_at: null,
     });
   }
@@ -2119,7 +2202,14 @@ function buildFollowUps(scope, intents) {
     return [
       'ผลการลงมติและร่างกฎหมายล่าสุดในรัฐสภามีอะไรบ้าง',
       'กฎหมายสำนักงานคณะกรรมการกฤษฎีกาปี 2568 ล่าสุดมีเรื่องอะไร',
-      'งบประมาณแผ่นดินปี 2570 กระทรวงไหนได้มากที่สุด 5 อันดับแรก',
+      'สรุปสถิติคำวินิจฉัยศาลรัฐธรรมนูญและมาตราที่ถูกอ้างอิงมากที่สุด',
+    ];
+  }
+  if (intents.includes('court')) {
+    return [
+      'มาตรารัฐธรรมนูญที่ถูกอ้างอิงในคำวินิจฉัยศาลรัฐธรรมนูญมากที่สุดมีอะไรบ้าง',
+      'รายชื่อตุลาการศาลรัฐธรรมนูญชุดปัจจุบัน 9 ท่านมีใครบ้าง',
+      'ราชกิจจานุเบกษา ประเภท ก ปี 2569 และร่างกฎหมายล่าสุดในรัฐสภามีอะไรบ้าง',
     ];
   }
   if (intents.includes('parliament')) {
@@ -2647,6 +2737,41 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     sections.push(lines.join('\n'));
   }
 
+  if (
+    (ctx.court?.yearlyStats?.length || 0) > 0 ||
+    (ctx.court?.topSections?.length || 0) > 0 ||
+    (ctx.court?.justices?.length || 0) > 0
+  ) {
+    const lines = [`### ข้อมูลเปิดศาลรัฐธรรมนูญ (สำนักงานศาลรัฐธรรมนูญ · Open Data)`];
+    if (ctx.court.yearlyStats.length > 0) {
+      lines.push(`\n**สถิติคำวินิจฉัยและคำสั่งรายปีล่าสุด**`);
+      for (const y of ctx.court.yearlyStats.slice(0, 4)) {
+        const inc = y['จำนวนเรื่องเข้าสู่ศาล'] !== null && y['จำนวนเรื่องเข้าสู่ศาล'] !== undefined ? ` · เรื่องเข้า ${fmtNum(y['จำนวนเรื่องเข้าสู่ศาล'])}` : '';
+        lines.push(`- พ.ศ. **${y['ปี พ.ศ.']}**: คำวินิจฉัย **${fmtNum(y['จำนวนคำวินิจฉัย'])} เรื่อง** · คำสั่ง **${fmtNum(y['จำนวนคำสั่ง'])} เรื่อง**${inc}`);
+      }
+    }
+    if (ctx.court.topSections.length > 0) {
+      lines.push(`\n**มาตรารัฐธรรมนูญและกฎหมายที่ถูกอ้างอิง**`);
+      for (const s of ctx.court.topSections.slice(0, 6)) {
+        lines.push(`- อันดับ ${s['อันดับ']}: **${s['กฎหมาย/มาตรารัฐธรรมนูญ']}** (คำวินิจฉัย ${fmtNum(s['จำนวนคำวินิจฉัย'])} / คำสั่ง ${fmtNum(s['จำนวนคำสั่ง'])}, รวม **${fmtNum(s['รวมทั้งหมด'])} ครั้ง**)`);
+      }
+    }
+    if (ctx.court.justices.length > 0) {
+      lines.push(`\n**รายชื่อตุลาการศาลรัฐธรรมนูญชุดปัจจุบัน (${ctx.court.justices.length} ท่าน)**`);
+      for (const j of ctx.court.justices) {
+        lines.push(`- ${j['ลำดับ']}. **${j['ชื่อ-สกุล']}** — ${j['ตำแหน่ง']}`);
+      }
+    }
+    if (ctx.court.durations.length > 0) {
+      lines.push(`\n**สรุประยะเวลาพิจารณาคดีล่าสุด**`);
+      for (const d of ctx.court.durations.filter((r) => r['ผลการพิจารณาคดี'] !== 'รวม').slice(0, 4)) {
+        lines.push(`- ปี ${d['ปี พ.ศ.']} (${d['ผลการพิจารณาคดี']}): **${fmtNum(d['จำนวนเรื่อง'])} เรื่อง** (เสร็จใน < 30 วัน: ${fmtNum(d['น้อยกว่า 30 วัน'])}, < 180 วัน: ${fmtNum(d['น้อยกว่า 180 วัน'])})`);
+      }
+    }
+    lines.push(`- *หมายเหตุ: ปัจจุบันศูนย์ข้อมูลเชื่อมต่อข้อมูลเปิดของศาลรัฐธรรมนูญ (ยังไม่ได้เชื่อมฐานข้อมูลศาลฎีกาหรือศาลปกครอง)*`);
+    sections.push(lines.join('\n'));
+  }
+
   if ((ctx.parliament?.voteEvents?.length || 0) > 0 || (ctx.parliament?.bills?.length || 0) > 0) {
     const lines = [`### รัฐสภา ร่างกฎหมาย และผลลงมติ (WeVis Politigraph)`];
     for (const v of ctx.parliament.voteEvents.slice(0, 5)) {
@@ -3091,6 +3216,22 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       krisdika_2025_laws: (ctx.law.krisdika2025 || []).slice(0, 10),
     };
   }
+  if (
+    (ctx.court?.yearlyStats?.length || 0) > 0 ||
+    (ctx.court?.topSections?.length || 0) > 0 ||
+    (ctx.court?.justices?.length || 0) > 0
+  ) {
+    compact.constitutional_court = {
+      source: 'สำนักงานศาลรัฐธรรมนูญ Open Data (opendata.constitutionalcourt.or.th)',
+      yearly_stats: (ctx.court.yearlyStats || []).slice(0, 10),
+      constitution_sections: (ctx.court.topSections || []).slice(0, 12),
+      justices: (ctx.court.justices || []).slice(0, 12),
+      case_duration: (ctx.court.durations || []).slice(0, 9),
+      official_portals: (ctx.court.catalog || []).slice(0, 8),
+      coverage_note:
+        'ปัจจุบันเชื่อมต่อข้อมูลเปิดของศาลรัฐธรรมนูญเท่านั้น ยังไม่ได้เชื่อมต่อฐานข้อมูลศาลฎีกาหรือศาลปกครอง',
+    };
+  }
   if ((ctx.parliament?.voteEvents?.length || 0) > 0 || (ctx.parliament?.bills?.length || 0) > 0) {
     compact.parliament = {
       source: 'WeVis Politigraph Open GraphQL API',
@@ -3119,7 +3260,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), จัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง ต.ค. 2569: 199,083 สัญญา), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), จัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง ต.ค. 2569: 199,083 สัญญา), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), ศาลรัฐธรรมนูญ (Open Data พ.ศ. 2541–2569), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
@@ -3320,6 +3461,7 @@ export async function askGovDataAssistant({ message, province = 'all', history =
         bmaProcurement: { agencies: [], suppliers: [], contracts: [] },
         egpProcurement: { provinces77: [], provinceSummary: null, topAgencies: [], topContractors: [], topContracts: [], singleBidder: [], provinceContracts: [], provinceAgenciesAndContractors: [] },
         law: { catA2026: [], latestNotices: [], krisdika2025: [] },
+        court: { yearlyStats: [], topSections: [], justices: [], durations: [], catalog: [] },
         parliament: { bills: [], voteEvents: [], organizations: [] },
         tourism: { summary77: [], provinceSummary: null, provinceMonthly: [] },
         news: [],
