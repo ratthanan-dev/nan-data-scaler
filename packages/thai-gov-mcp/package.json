@@ -1,7 +1,7 @@
 {
   "name": "thai-gov-mcp",
   "version": "0.2.0",
-  "description": "Open-source MCP server for Thai Open Government Data Hub (18 provinces live: all 17 Northern provinces + Bangkok, scaling to all 77 provinces) — datasets, CSV/XLSX/JSON tables, Traffy Fondue, PM2.5, rivers, dams, NASA FIRMS hotspots, weather, and official news.",
+  "description": "Open-source MCP server for Thai Open Government Data Hub (all 77 provinces live) — CGD e-GP procurement, National Budget, BMA OCDS, Royal Gazette, Parliament, MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, weather, and official news.",
   "type": "module",
   "bin": {
     "thai-gov-mcp": "./bin/thai-gov-mcp.mjs"
@@ -26,7 +26,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ratthanan-dev/nan-data-scaler.git",
+    "url": "https://github.com/ratthanan-dev/thailand-gov-data-hub.git",
     "directory": "packages/thai-gov-mcp"
   },
   "homepage": "https://nan-gov-data-hub-16017480817.asia-southeast1.run.app",

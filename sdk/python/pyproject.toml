@@ -1,7 +1,7 @@
 [project]
 name = "thai-gov-data"
-version = "2.0.0"
-description = "Zero-dependency Python SDK & AI tool schemas for Thai Open Government Data Hub (Nan Pilot)"
+version = "3.3.0"
+description = "Zero-dependency Python SDK & AI tool schemas for Thai Open Government Data Hub (All 77 Provinces)"
 requires-python = ">=3.10"
 dependencies = []
 
