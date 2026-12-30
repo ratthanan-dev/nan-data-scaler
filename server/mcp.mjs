@@ -19,15 +19,15 @@ const PROVINCE_DESC =
 export function createGovDataMcpServer() {
   const server = new McpServer({
     name: 'thai-gov-data-hub',
-    version: '3.2.0',
+    version: '3.3.0',
   });
 
   // 1. Unified hybrid search
   server.tool(
     'search_gov_data',
-    'ค้นหาข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา/กฤษฎีกา + รัฐสภา Politigraph + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid',
+    'ค้นหาข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + จัดซื้อจัดจ้าง e-GP 77 จังหวัด กรมบัญชีกลาง + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา/กฤษฎีกา + รัฐสภา Politigraph + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) ข่าวประกาศ และข้อมูลตารางแบบ Hybrid',
     {
-      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น งบประมาณ 2570, จัดซื้อจัดจ้าง กทม, ราชกิจจานุเบกษา, ผลโหวตสภา, ท่องเที่ยว เชียงใหม่, แผ่นดินไหว, Traffy, PM2.5'),
+      query: z.string().describe('คำค้นภาษาไทยหรืออังกฤษ เช่น e-GP น่าน, จัดซื้อจัดจ้าง 77 จังหวัด, ผู้เสนอราคารายเดียว, งบประมาณ 2570, จัดซื้อจัดจ้าง กทม, ราชกิจจานุเบกษา, ผลโหวตสภา, ท่องเที่ยว เชียงใหม่, แผ่นดินไหว, Traffy, PM2.5'),
       province: z.string().optional().default('all').describe(PROVINCE_DESC),
       category: z.string().optional().describe('หมวดหมู่ เช่น agriculture, health, environment, demographics, tourism, economy, education, infrastructure, law'),
       type: z.enum(['all', 'datasets', 'news', 'tabular']).optional().default('all'),
@@ -65,7 +65,7 @@ export function createGovDataMcpServer() {
     'get_dataset_detail',
     'ดูรายละเอียดชุดข้อมูล ลิงก์ดาวน์โหลดไฟล์ทั้งหมด (CSV/XLSX/JSON/PDF) ชื่อคอลัมน์ และตัวอย่างข้อมูลแถวตาราง',
     {
-      dataset_id: z.string().describe('รหัส id เช่น bangkok:wevis:budget_2570_ministries, bangkok:ocp:bma_procurement_agencies, bangkok:openlaw:ratchakitcha_2026_laws, bangkok:politigraph:vote_events, bangkok:mots:tourism_77_provinces_summary, chiangmai:mots:tourism_monthly, bangkok:tmd:earthquakes_latest'),
+      dataset_id: z.string().describe('รหัส id เช่น bangkok:egp:provinces_summary, bangkok:egp:top_agencies, bangkok:egp:top_contractors, bangkok:egp:top_contracts, bangkok:egp:single_bidder_ebidding, nan:egp:top_contracts, nan:egp:agencies_and_contractors, bangkok:wevis:budget_2570_ministries, bangkok:ocp:bma_procurement_agencies, bangkok:openlaw:ratchakitcha_2026_laws, bangkok:politigraph:vote_events, bangkok:mots:tourism_77_provinces_summary, chiangmai:mots:tourism_monthly, bangkok:tmd:earthquakes_latest'),
     },
     async ({ dataset_id }) => {
       const detail = await getDatasetDetail(dataset_id);

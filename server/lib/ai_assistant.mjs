@@ -490,7 +490,7 @@ const UNLAUNCHED_ALIASES = [];
 const ACTIVE_SLUGS = new Set(getActiveProvinces().map((p) => p.slug));
 
 const CROSS_PROVINCE_RE =
-  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ภาคตะวันออก|EEC|ภาคใต้|อันดามัน|อ่าวไทย|ทุกจังหวัด|ครบทุกจังหวัด|ทั้งประเทศ|77\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|กระทรวงไหน|พรรคไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ|งบประมาณแผ่นดิน|พ\.?ร\.?บ\.?\s*งบ|ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|รัฐสภา|ผลโหวต|ลงมติ|ร่างกฎหมาย/;
+  /ภาคเหนือ|ภาคกลาง|ปริมณฑล|ภาคอีสาน|อีสาน|ภาคตะวันออกเฉียงเหนือ|ภาคตะวันออก|EEC|ภาคใต้|อันดามัน|อ่าวไทย|ทุกจังหวัด|ครบทุกจังหวัด|ทั้งประเทศ|77\s*จังหวัด|จังหวัดไหน|เขื่อนไหน|สถานีไหน|กระทรวงไหน|พรรคไหน|ที่ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด)|ไหน.*(?:สูงสุด|มากสุด|เยอะสุด|น้อยสุด|มากที่สุด|เยอะที่สุด|สูงที่สุด|น้อยที่สุด)|เปรียบเทียบ|งบประมาณแผ่นดิน|พ\.?ร\.?บ\.?\s*งบ|ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|รัฐสภา|ผลโหวต|ลงมติ|ร่างกฎหมาย|จัดซื้อจัดจ้าง.*ทั้งประเทศ|จังหวัดไหน.*จัดซื้อ|จังหวัดไหน.*สัญญา|e-?gp.*ทั้งประเทศ|e-?bidding.*รายเดียว|คู่สัญญา.*สูงสุด|ผู้เสนอราคารายเดียว/;
 const BANGKOK_TOPIC_RE = /50\s*เขต|ชัชชาติ|teamchadchart/i;
 
 export function formatProvinceLabel(slug) {
@@ -590,6 +590,10 @@ const INTENT_RULES = [
   [
     'oversight',
     /ป\.?ป\.?ช\.?|\bnacc\b|สตง\.?|ตรวจเงินแผ่นดิน|หน่วยรับตรวจ|ชี้มูล|ทุจริต|คอร์รัปชั[น่]|โกง|น่าสงสัย|ร่ำรวยผิดปกติ|บัญชีทรัพย์สิน|\bITA\b|คุณธรรมและความโปร่งใส|วินัยการเงิน|ข้อตรวจพบ/i,
+  ],
+  [
+    'egp_procurement',
+    /จัดซื้อจัดจ้าง|จัดซื้อ|จัดจ้าง|e-?gp|e-?bidding|ประกวดราคา|เฉพาะเจาะจง|คู่สัญญา|ผู้รับจ้าง|ผู้เสนอราคา|ราคากลาง|มูลค่าสัญญา|กรมบัญชีกลาง|ก่อสร้าง.*สัญญา|ผู้เสนอราคารายเดียว/i,
   ],
   [
     'finance',
@@ -948,13 +952,17 @@ async function retrieveContext(message, scope, intents) {
     intents.includes('national_budget') || (needFinance && (effectiveProvince === 'all' || /2570|2569|2568|กระทรวง|แผ่นดิน/.test(message)));
   const needBmaProcurement =
     intents.includes('bma_procurement') || (needFinance && effectiveProvince === 'bangkok');
+  const needEgpProcurement =
+    intents.includes('egp_procurement') ||
+    needFinance ||
+    (intents.includes('oversight') && /จัดซื้อ|จัดจ้าง|สัญญา|e-?gp|ประมูล|e-?bidding|คู่สัญญา/.test(message));
   const needLaw = intents.includes('law');
   const needParliament = intents.includes('parliament');
   const needTourism = intents.includes('tourism');
   const needOversight = intents.includes('oversight') || (needFinance && isFinanceAuditQuery(message));
   const needDatasets =
     intents.includes('datasets') ||
-    (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight && !needNationalBudget && !needBmaProcurement && !needLaw && !needParliament && !needTourism);
+    (!needEnv && !needTraffy && !needDistricts && !needNews && !needOversight && !needNationalBudget && !needBmaProcurement && !needEgpProcurement && !needLaw && !needParliament && !needTourism);
 
   const { query: searchQuery, fallbackKeyword } = extractSearchQuery(message, matchedActive);
   const traffyFilter = needTraffy ? pickTraffyFilter(message) : '';
@@ -1011,6 +1019,16 @@ async function retrieveContext(message, scope, intents) {
       agencies: [],
       suppliers: [],
       contracts: [],
+    },
+    egpProcurement: {
+      provinces77: [],
+      provinceSummary: null,
+      topAgencies: [],
+      topContractors: [],
+      topContracts: [],
+      singleBidder: [],
+      provinceContracts: [],
+      provinceAgenciesAndContractors: [],
     },
     law: {
       catA2026: [],
@@ -1401,6 +1419,72 @@ async function retrieveContext(message, scope, intents) {
     );
   }
 
+  if (needEgpProcurement) {
+    tasks.push(
+      (async () => {
+        const provObj = effectiveProvince !== 'all' ? getProvince(effectiveProvince) : null;
+        const qTerm = extractPhase1Query(
+          searchQuery,
+          /จัดซื้อจัดจ้าง|จัดซื้อ|จัดจ้าง|ผู้รับจ้าง|ผู้ขาย|คู่สัญญา|ผู้เสนอราคา|ผู้เสนอราคารายเดียว|รายเดียว|หน่วยงาน|โครงการ|สัญญา|มูลค่า|วงเงิน|งบประมาณ|ราคากลาง|กรมบัญชีกลาง|e-?gp|e-?bidding|ประกวดราคา|เฉพาะเจาะจง|ตุลาคม|เดือน|ปี|2569|77\s*จังหวัด|จังหวัด/gi
+        );
+        const askSingleBidder = /รายเดียว|ผู้เสนอราคารายเดียว|แข่งขัน|e-?bidding/i.test(message);
+
+        const sumRes = queryTabularRecords({
+          datasetId: 'bangkok:egp:provinces_summary',
+          q: provObj ? provObj.name_th : '',
+          limit: provObj ? 5 : 15,
+        }).catch(() => ({ items: [] }));
+
+        if (provObj) {
+          const [sumData, pCts, pAc, pSb] = await Promise.all([
+            sumRes,
+            queryWithFallback(`${effectiveProvince}:egp:top_contracts`, qTerm, 15),
+            queryWithFallback(`${effectiveProvince}:egp:agencies_and_contractors`, qTerm, 20),
+            askSingleBidder
+              ? queryTabularRecords({
+                  datasetId: 'bangkok:egp:single_bidder_ebidding',
+                  q: provObj.name_th,
+                  limit: 10,
+                }).catch(() => ({ items: [] }))
+              : Promise.resolve({ items: [] }),
+          ]);
+          const sumItems = sumData.items || [];
+          ctx.egpProcurement = {
+            provinces77: sumItems.map((r) => r.record_data),
+            provinceSummary:
+              sumItems.find((r) => r.record_data?.province_slug === effectiveProvince)?.record_data ||
+              sumItems[0]?.record_data ||
+              null,
+            topAgencies: [],
+            topContractors: [],
+            topContracts: [],
+            singleBidder: (pSb.items || []).map((r) => r.record_data),
+            provinceContracts: pCts.map((r) => r.record_data),
+            provinceAgenciesAndContractors: pAc.map((r) => r.record_data),
+          };
+        } else {
+          const [sumData, ags, cos, cts, sbs] = await Promise.all([
+            sumRes,
+            queryWithFallback('bangkok:egp:top_agencies', qTerm, 12),
+            queryWithFallback('bangkok:egp:top_contractors', qTerm, 12),
+            queryWithFallback('bangkok:egp:top_contracts', qTerm, 12),
+            queryWithFallback('bangkok:egp:single_bidder_ebidding', qTerm, 12),
+          ]);
+          ctx.egpProcurement = {
+            provinces77: (sumData.items || []).map((r) => r.record_data),
+            provinceSummary: null,
+            topAgencies: ags.map((r) => r.record_data),
+            topContractors: cos.map((r) => r.record_data),
+            topContracts: cts.map((r) => r.record_data),
+            singleBidder: sbs.map((r) => r.record_data),
+            provinceContracts: [],
+            provinceAgenciesAndContractors: [],
+          };
+        }
+      })().catch(() => {})
+    );
+  }
+
   if (needLaw) {
     tasks.push(
       (async () => {
@@ -1634,6 +1718,68 @@ function buildCitations(scope, intents, ctx) {
         observed_at: null,
       });
     }
+  }
+
+  const egp = ctx.egpProcurement || {};
+  if ((egp.provinceContracts?.length || 0) > 0 && scope.effectiveProvince !== 'all') {
+    push({
+      id: `ds:${scope.effectiveProvince}:egp:top_contracts`,
+      kind: 'dataset',
+      title: `30 สัญญาจัดซื้อจัดจ้าง e-GP มูลค่าสูงสุด ${scope.provinceLabel}`,
+      source: 'กรมบัญชีกลาง (e-GP Data Gateway)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: `${scope.effectiveProvince}:egp:top_contracts`,
+      url: 'https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/batch-file-list',
+      observed_at: null,
+    });
+  }
+  if ((egp.provinceAgenciesAndContractors?.length || 0) > 0 && scope.effectiveProvince !== 'all') {
+    push({
+      id: `ds:${scope.effectiveProvince}:egp:agencies_and_contractors`,
+      kind: 'dataset',
+      title: `15 หน่วยงานรัฐและ 15 คู่สัญญา e-GP มูลค่าสูงสุด ${scope.provinceLabel}`,
+      source: 'กรมบัญชีกลาง (e-GP Data Gateway)',
+      province_slug: scope.effectiveProvince,
+      dataset_id: `${scope.effectiveProvince}:egp:agencies_and_contractors`,
+      url: 'https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/batch-file-list',
+      observed_at: null,
+    });
+  }
+  if ((egp.provinces77?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:egp:provinces_summary',
+      kind: 'dataset',
+      title: 'สรุปจัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง)',
+      source: 'กรมบัญชีกลาง (e-GP Data Gateway)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:egp:provinces_summary',
+      url: 'https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/batch-file-list',
+      observed_at: null,
+    });
+  }
+  if ((egp.topContracts?.length || 0) > 0 && scope.effectiveProvince === 'all') {
+    push({
+      id: 'ds:bangkok:egp:top_contracts',
+      kind: 'dataset',
+      title: '200 สัญญาจัดซื้อจัดจ้างภาครัฐ e-GP มูลค่าสูงสุดทั่วประเทศ',
+      source: 'กรมบัญชีกลาง (e-GP Data Gateway)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:egp:top_contracts',
+      url: 'https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/batch-file-list',
+      observed_at: null,
+    });
+  }
+  if ((egp.singleBidder?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:egp:single_bidder_ebidding',
+      kind: 'dataset',
+      title: '150 โครงการ e-bidding ที่มีผู้เสนอราคารายเดียว มูลค่าสูงสุด (เชิงสถิติ)',
+      source: 'กรมบัญชีกลาง (e-GP Data Gateway)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:egp:single_bidder_ebidding',
+      url: 'https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/batch-file-list',
+      observed_at: null,
+    });
   }
 
   if ((ctx.law?.catA2026?.length || 0) > 0 || (ctx.law?.latestNotices?.length || 0) > 0) {
@@ -1948,6 +2094,19 @@ function buildFollowUps(scope, intents) {
       'งบประมาณแผ่นดินปี 2570 ที่ระบุจังหวัดเชียงใหม่และน่าน',
       'สรุปจัดซื้อจัดจ้าง กทม. หน่วยงานไหนและผู้รับจ้างรายใดมูลค่าสูงสุด',
     ];
+  }
+  if (intents.includes('egp_procurement')) {
+    return scope.effectiveProvince === 'all'
+      ? [
+          'โครงการ e-bidding ที่มีผู้เสนอราคารายเดียว มูลค่าสูงสุดมีอะไรบ้าง',
+          'สรุปจัดซื้อจัดจ้าง e-GP และโครงการมูลค่าสูงสุดในจังหวัดน่าน',
+          '150 หน่วยงานรัฐและคู่สัญญา e-GP มูลค่าสูงสุดทั่วประเทศเดือนตุลาคม 2569',
+        ]
+      : [
+          'สรุปจัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด จังหวัดไหนมูลค่าสัญญาสูงสุด',
+          'โครงการ e-bidding ที่มีผู้เสนอราคารายเดียว มูลค่าสูงสุดมีอะไรบ้าง',
+          `งบประมาณแผ่นดินปี 2570 ที่ระบุ${scope.provinceLabel}มีอะไรบ้าง`,
+        ];
   }
   if (intents.includes('bma_procurement')) {
     return [
@@ -2436,6 +2595,44 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
     sections.push(lines.join('\n'));
   }
 
+  const egp = ctx.egpProcurement || {};
+  if (
+    egp.provinceSummary ||
+    (egp.provinces77?.length || 0) > 0 ||
+    (egp.provinceContracts?.length || 0) > 0 ||
+    (egp.singleBidder?.length || 0) > 0
+  ) {
+    const lines = [`### จัดซื้อจัดจ้างภาครัฐ e-GP กรมบัญชีกลาง (ตุลาคม 2569 · 77 จังหวัด)`];
+    if (egp.provinceSummary) {
+      const p = egp.provinceSummary;
+      lines.push(
+        `- **${provinceLabel}** (อันดับ **${p['อันดับ']}/77**): **${fmtNum(p['จำนวนสัญญา'])} สัญญา** (${fmtNum(p['จำนวนโครงการ'])} โครงการ) · มูลค่าสัญญารวม **${fmtNum(p['มูลค่าสัญญารวม (ล้านบาท)'], 2)} ล้านบาท** (วงเงินงบประมาณ ${fmtNum(p['วงเงินงบประมาณรวม (ล้านบาท)'], 2)} ล้านบาท)`
+      );
+      lines.push(
+        `- วิธีเฉพาะเจาะจง: ${fmtNum(p['วิธีเฉพาะเจาะจง (สัญญา)'])} สัญญา (${fmtNum(p['วิธีเฉพาะเจาะจง (ล้านบาท)'], 2)} ล้านบาท) · วิธี e-bidding: ${fmtNum(p['วิธี e-bidding (สัญญา)'])} สัญญา (${fmtNum(p['วิธี e-bidding (ล้านบาท)'], 2)} ล้านบาท) · e-bidding ผู้เสนอราคารายเดียว: ${fmtNum(p['e-bidding ผู้เสนอราคารายเดียว (โครงการ)'])} โครงการ`
+      );
+      if ((egp.provinceContracts?.length || 0) > 0) {
+        lines.push(`\n**โครงการ/สัญญามูลค่าสูงสุด (Top 5)**`);
+        for (const c of egp.provinceContracts.slice(0, 5)) {
+          lines.push(`- ${c['อันดับ']}. **${c['หน่วยงาน']}**: ${String(c['ชื่อโครงการ'] || '').slice(0, 80)} — **${fmtNum(c['มูลค่าสัญญา (บาท)'], 2)} บาท**`);
+        }
+      }
+    } else if ((egp.provinces77?.length || 0) > 0) {
+      lines.push(`- ภาพรวมทั้งประเทศเดือนตุลาคม 2569: **199,083 สัญญา** · มูลค่าสัญญารวม **79,243.25 ล้านบาท** (วงเงินงบประมาณ 83,447.26 ล้านบาท)`);
+      for (const r of egp.provinces77.slice(0, 8)) {
+        lines.push(`- ${r['อันดับ']}. **${r['จังหวัด']}**: ${fmtNum(r['จำนวนสัญญา'])} สัญญา · **${fmtNum(r['มูลค่าสัญญารวม (ล้านบาท)'], 2)} ล้านบาท**`);
+      }
+    }
+    if ((egp.singleBidder?.length || 0) > 0) {
+      lines.push(`\n**ตัวอย่างโครงการ e-bidding ผู้เสนอราคารายเดียว (เชิงสถิติ)**`);
+      for (const sb of egp.singleBidder.slice(0, 5)) {
+        lines.push(`- ${sb['อันดับ']}. [${sb['จังหวัด']}] **${sb['หน่วยงาน']}**: ${String(sb['ชื่อโครงการ'] || '').slice(0, 75)} — **${fmtNum(sb['มูลค่าสัญญา (บาท)'], 2)} บาท**`);
+      }
+      lines.push(`- *หมายเหตุ: จำนวนผู้เสนอราคารายเดียวเป็นตัวชี้วัดระดับการแข่งขันเชิงสถิติจากข้อมูลเปิดกรมบัญชีกลาง มิได้หมายความหรือกล่าวหาว่ามีการทุจริต*`);
+    }
+    sections.push(lines.join('\n'));
+  }
+
   if ((ctx.law?.catA2026?.length || 0) > 0 || (ctx.law?.latestNotices?.length || 0) > 0) {
     const lines = [`### ราชกิจจานุเบกษาและกฎหมายไทย (Open Law Data Thailand)`];
     for (const r of (ctx.law.catA2026.length ? ctx.law.catA2026 : ctx.law.latestNotices).slice(0, 6)) {
@@ -2854,6 +3051,38 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       contracts_top: (ctx.bmaProcurement.contracts || []).slice(0, 10),
     };
   }
+  const egp = ctx.egpProcurement || {};
+  if (
+    egp.provinceSummary ||
+    (egp.provinces77?.length || 0) > 0 ||
+    (egp.provinceContracts?.length || 0) > 0 ||
+    (egp.singleBidder?.length || 0) > 0
+  ) {
+    compact.cgd_egp_procurement = {
+      source: 'กรมบัญชีกลาง e-GP Open Data Batch ตุลาคม 2569 · 199,083 สัญญา · 77 จังหวัด · 79,243.25 ล้านบาท',
+      national_totals_oct_2569: {
+        unique_projects: 197502,
+        valid_contracts: 199083,
+        total_budget_million_thb: 83447.26,
+        total_contract_million_thb: 79243.25,
+        ebidding_contracts: 5649,
+        ebidding_million_thb: 35591.39,
+        direct_contracts: 192298,
+        single_bidder_ebidding_projects: 1094,
+        single_bidder_ebidding_million_thb: 7896.98,
+      },
+      province_summary: egp.provinceSummary || null,
+      provinces_77_top: (egp.provinces77 || []).slice(0, 15),
+      top_agencies: (egp.topAgencies || []).slice(0, 10),
+      top_contractors: (egp.topContractors || []).slice(0, 10),
+      top_contracts: (egp.topContracts || []).slice(0, 10),
+      province_contracts: (egp.provinceContracts || []).slice(0, 12),
+      province_agencies_and_contractors: (egp.provinceAgenciesAndContractors || []).slice(0, 16),
+      single_bidder_ebidding_top: (egp.singleBidder || []).slice(0, 10),
+      single_bidder_note:
+        'single_bidder_ebidding เป็นตัวชี้วัดเชิงสถิติด้านจำนวนผู้ยื่นเสนอราคาเท่านั้น มิได้หมายความหรือกล่าวหาว่ามีการทุจริตหรือผิดกฎหมาย',
+    };
+  }
   if ((ctx.law?.catA2026?.length || 0) > 0 || (ctx.law?.latestNotices?.length || 0) > 0) {
     compact.open_law = {
       source: 'Open Law Data Thailand (สลค. ราชกิจจานุเบกษา 2569 + กฤษฎีกา 2568, CC BY 4.0)',
@@ -2890,13 +3119,13 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), จัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง ต.ค. 2569: 199,083 สัญญา), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
     '3. หากข้อมูลเป็นจังหวัดที่ยังไม่เปิด (unlaunched_province) หรือไม่มีข้อมูลนั้นใน CONTEXT ให้แจ้งตรงๆ อย่างสุภาพ พร้อมแนะนำจังหวัดหรือหัวข้อที่มีข้อมูลในระบบ\n' +
     '4. ระบุหน่วยและวันเวลาอ้างอิงให้ชัดเจนเมื่อกล่าวถึงค่าตรวจวัดหรืองบประมาณ\n' +
-    '5. หากผู้ใช้ถามเรื่องงบที่น่าสงสัย ทุจริต ป.ป.ช. หรือ สตง. ให้ชี้แจงว่าระบบไม่ได้ตัดสินความผิดเอง แต่หากใน CONTEXT มีข้อมูลจริงจาก sao_oversight (รายงานตรวจสอบ/หน่วยรับตรวจ สตง.) หรือ nacc_oversight (รายการมติชี้มูล/ตรวจสอบ ป.ป.ช. จากข่าวสาธารณะ) หรือ cross_province_oversight หรือ bma_procurement ให้สรุปประเด็นสำคัญ วันที่ และหน่วยงานอย่างชัดเจนตรงตาม CONTEXT พร้อมหมายเหตุทางกฎหมายว่าการชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุดจนกว่าศาลจะมีคำพิพากษาถึงที่สุด และแนะนำแหล่งทางการ (e-GP, ป.ป.ช., สตง.) เพิ่มเติม\n' +
+    '5. หากผู้ใช้ถามเรื่องงบที่น่าสงสัย ทุจริต ป.ป.ช. สตง. หรือ e-bidding ผู้เสนอราคารายเดียว ให้ชี้แจงว่าระบบไม่ได้ตัดสินความผิดเอง สำหรับ single_bidder_ebidding (ผู้เสนอราคารายเดียว) จาก cgd_egp_procurement ให้ระบุชัดเจนว่าเป็นเพียงตัวชี้วัดระดับการแข่งขันเชิงสถิติจากข้อมูลเปิดกรมบัญชีกลาง ไม่ใช่ข้อกล่าวหาหรือหลักฐานการทุจริต และหากมีข้อมูลจริงจาก sao_oversight หรือ nacc_oversight ให้สรุปประเด็นสำคัญอย่างตรงไปตรงมาพร้อมหมายเหตุทางกฎหมายว่าการชี้มูลของ ป.ป.ช. ยังไม่ถือเป็นที่สุดจนกว่าศาลจะมีคำพิพากษาถึงที่สุด และแนะนำแหล่งทางการ (e-GP, ป.ป.ช., สตง.) เพิ่มเติม\n' +
     '6. หากมีชุดข้อมูลใน CONTEXT ให้แนะนำสั้นๆ ท้ายคำตอบว่าสามารถกดปุ่มแหล่งอ้างอิงด้านล่างเพื่อเปิดดูตารางและไฟล์ดาวน์โหลดได้'
   );
 }
@@ -3089,6 +3318,7 @@ export async function askGovDataAssistant({ message, province = 'all', history =
         districts: { datasetId: '', rows: [], total: 0 },
         nationalBudget: { ministries: [], agencies: [], topItems: [], provinces: [], selectedProvinceRow: null },
         bmaProcurement: { agencies: [], suppliers: [], contracts: [] },
+        egpProcurement: { provinces77: [], provinceSummary: null, topAgencies: [], topContractors: [], topContracts: [], singleBidder: [], provinceContracts: [], provinceAgenciesAndContractors: [] },
         law: { catA2026: [], latestNotices: [], krisdika2025: [] },
         parliament: { bills: [], voteEvents: [], organizations: [] },
         tourism: { summary77: [], provinceSummary: null, provinceMonthly: [] },

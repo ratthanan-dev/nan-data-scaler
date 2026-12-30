@@ -36,6 +36,7 @@ import { fetchBmaProcurementBundle } from '../server/connectors/bma_procurement.
 import { fetchOpenLawBundle } from '../server/connectors/open_law.mjs';
 import { fetchPolitigraphBundle } from '../server/connectors/politigraph.mjs';
 import { fetchMotsTourismBatch } from '../server/connectors/mots_tourism.mjs';
+import { buildCgdEgpBundle } from '../server/connectors/cgd_egp.mjs';
 
 const args = process.argv.slice(2);
 function getFlag(name, fallback = '') {
@@ -46,6 +47,8 @@ const hasFlag = (name) => args.includes(`--${name}`);
 
 const provinceArg = getFlag('province', 'nan').trim().toLowerCase();
 const sourceFilter = getFlag('source', 'all').trim().toLowerCase();
+const egpDir = getFlag('egp-dir', '').trim();
+const egpFiles = getFlag('egp-files', '').trim();
 const sourceSet = new Set(sourceFilter.split(',').map((s) => s.trim()).filter(Boolean));
 const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'tourism', 'mots']);
 const wantSource = (...names) =>
@@ -107,8 +110,11 @@ async function main() {
     wantSource('procurement', 'ocp') ||
     wantSource('law', 'ratchakitcha') ||
     wantSource('parliament', 'politigraph');
+  const runExplicitEgp = sourceSet.has('egp') || sourceSet.has('cgd') || Boolean(egpDir) || Boolean(egpFiles);
   const statusSlugs =
-    runNationalPhase1 && !targetSlugs.includes('bangkok') ? [...targetSlugs, 'bangkok'] : [...targetSlugs];
+    (runNationalPhase1 || runExplicitEgp) && !targetSlugs.includes('bangkok')
+      ? [...targetSlugs, 'bangkok']
+      : [...targetSlugs];
 
   const perProvinceSources = new Map(statusSlugs.map((slug) => [slug, buildDefaultSources(slug)]));
   const perProvinceStatus = new Map(statusSlugs.map((slug) => [slug, new Map()]));
@@ -506,6 +512,27 @@ async function main() {
     } catch (err) {
       globalErrors.push(`tourism_batch: ${err.message}`);
       console.error('[sync] MOTS tourism error:', err.message);
+    }
+  }
+
+  // 2j. Phase 2: CGD e-GP 77-Province Open Data CSV Batch (explicit opt-in only so CI stays green)
+  if (sourceSet.has('egp') || sourceSet.has('cgd') || Boolean(egpDir) || Boolean(egpFiles)) {
+    const inputPaths = [
+      ...egpDir.split(',').map((s) => s.trim()).filter(Boolean),
+      ...egpFiles.split(',').map((s) => s.trim()).filter(Boolean),
+    ];
+    if (inputPaths.length === 0) {
+      globalErrors.push('egp_batch: --egp-dir or --egp-files is required when running --source egp');
+      console.error('[sync] CGD e-GP skipped: pass --egp-dir <dir> or --egp-files <csv1,csv2>');
+    } else {
+      console.log(`[sync] Parsing CGD e-GP batch inputs=${JSON.stringify(inputPaths)} for ${targetSlugs.length} provinces...`);
+      try {
+        const egpBundle = await buildCgdEgpBundle({ inputPaths, targetSlugs });
+        await persistBundle('CGD e-GP 77-Province Procurement', egpBundle);
+      } catch (err) {
+        globalErrors.push(`egp_batch: ${err.message}`);
+        console.error('[sync] CGD e-GP error:', err.message);
+      }
     }
   }
 

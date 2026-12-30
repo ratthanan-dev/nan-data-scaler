@@ -47,6 +47,9 @@ export async function fetchBmaProcurementBundle() {
     let duplicateBudgetReleases = 0;
     let totalContractValueThb = 0;
     let totalAwardValueThb = 0;
+    let totalOpenTenders = 0;
+    let totalSelectiveTenders = 0;
+    let totalDirectTenders = 0;
 
     const seenBudgetIds = new Set();
     const byFiscalYear = new Map();
@@ -98,7 +101,8 @@ export async function fetchBmaProcurementBundle() {
           budgetThb: 0,
           contracts: 0,
           contractValueThb: 0,
-          ebiddingCount: 0,
+          openCount: 0,
+          selectiveCount: 0,
           directCount: 0,
         };
         byAgency.set(buyerName, ag);
@@ -110,11 +114,22 @@ export async function fetchBmaProcurementBundle() {
 
       const tender = obj.tender || null;
       const tenderVal = Number(tender?.value?.amount) || 0;
+      const procMethod = String(tender?.procurementMethod || '').trim().toLowerCase();
       const methodDetails = String(tender?.procurementMethodDetails || tender?.procurementMethod || '').trim();
-      if (methodDetails.includes('e-bidding') || methodDetails.includes('ประกวดราคาอิเล็กทรอนิกส์')) {
-        ag.ebiddingCount += 1;
-      } else if (methodDetails.includes('เฉพาะเจาะจง') || tender?.procurementMethod === 'direct') {
+      if (
+        procMethod === 'open' ||
+        methodDetails.includes('ประกาศเชิญชวน') ||
+        methodDetails.includes('e-bidding') ||
+        methodDetails.includes('ประกวดราคาอิเล็กทรอนิกส์')
+      ) {
+        ag.openCount += 1;
+        totalOpenTenders += 1;
+      } else if (procMethod === 'selective' || methodDetails.includes('คัดเลือก')) {
+        ag.selectiveCount += 1;
+        totalSelectiveTenders += 1;
+      } else if (procMethod === 'direct' || methodDetails.includes('เฉพาะเจาะจง')) {
         ag.directCount += 1;
+        totalDirectTenders += 1;
       }
 
       const contracts = Array.isArray(obj.contracts) ? obj.contracts : [];
@@ -192,7 +207,7 @@ export async function fetchBmaProcurementBundle() {
         .map(([k, v]) => [k, { plans: v.plans, budget_million_thb: roundM(v.budgetThb), contracts: v.contracts, contract_million_thb: roundM(v.contractValueThb) }])
     );
 
-    const seedBase = `${totalPlans}:${seenBudgetIds.size}:${totalContractsCount}:${roundM(totalBudgetThb)}:${roundM(totalContractValueThb)}`;
+    const seedBase = `${totalPlans}:${seenBudgetIds.size}:${totalContractsCount}:${totalOpenTenders}:${totalSelectiveTenders}:${totalDirectTenders}:${roundM(totalBudgetThb)}:${roundM(totalContractValueThb)}`;
 
     // 1. All BMA departments & 50 district offices
     const agSorted = [...byAgency.values()].sort(
@@ -205,7 +220,8 @@ export async function fetchBmaProcurementBundle() {
       'งบประมาณรวม (ล้านบาท)',
       'จำนวนสัญญา',
       'มูลค่าสัญญารวม (ล้านบาท)',
-      'วิธี e-bidding (ครั้ง)',
+      'วิธีประกาศเชิญชวน/e-bidding (ครั้ง)',
+      'วิธีคัดเลือก (ครั้ง)',
       'วิธีเฉพาะเจาะจง (ครั้ง)',
     ];
     const agRows = agSorted.map((a, idx) => ({
@@ -215,14 +231,15 @@ export async function fetchBmaProcurementBundle() {
       'งบประมาณรวม (ล้านบาท)': roundM(a.budgetThb),
       จำนวนสัญญา: a.contracts,
       'มูลค่าสัญญารวม (ล้านบาท)': roundM(a.contractValueThb),
-      'วิธี e-bidding (ครั้ง)': a.ebiddingCount,
+      'วิธีประกาศเชิญชวน/e-bidding (ครั้ง)': a.openCount,
+      'วิธีคัดเลือก (ครั้ง)': a.selectiveCount,
       'วิธีเฉพาะเจาะจง (ครั้ง)': a.directCount,
     }));
 
     const agDsId = 'bangkok:ocp:bma_procurement_agencies';
     const agHash = crypto.createHash('sha256').update(`${agDsId}:${seedBase}`).digest('hex');
     const agSearch = [
-      'จัดซื้อจัดจ้าง กทม. กรุงเทพมหานคร หน่วยงาน สำนัก สำนักงานเขต OCDS Open Contracting งบประมาณ สัญญา e-bidding เฉพาะเจาะจง',
+      'จัดซื้อจัดจ้าง กทม. กรุงเทพมหานคร หน่วยงาน สำนัก สำนักงานเขต OCDS Open Contracting งบประมาณ สัญญา ประกาศเชิญชวน e-bidding คัดเลือก เฉพาะเจาะจง',
       ...agRows.slice(0, 30).map((r) => `${r['หน่วยงาน กทม.']} ${r['มูลค่าสัญญารวม (ล้านบาท)']} ล้านบาท`),
     ].join(' ').slice(0, 4000);
     const agEmb = await generateEmbedding(agSearch);
@@ -234,10 +251,10 @@ export async function fetchBmaProcurementBundle() {
       source_id: 'bangkok_ocp_procurement',
       title: `สรุปงบประมาณและการจัดซื้อจัดจ้าง กทม. รายสำนักและ 50 เขต (${totalContractsCount.toLocaleString()} สัญญา · ปีงบ 2566–2569)`,
       description:
-        `ข้อมูลเปิดมาตรฐาน OCDS ของกรุงเทพมหานครจาก Open Contracting Partnership (Publication 158) รวม ${totalPlans.toLocaleString()} รายการ (${seenBudgetIds.size.toLocaleString()} รหัสงบประมาณไม่ซ้ำ, ตัดซ้ำ ${duplicateBudgetReleases.toLocaleString()} releases) และ ${totalContractsCount.toLocaleString()} สัญญา แยกตามหน่วยงาน ${agRows.length} แห่ง พร้อมสัดส่วน e-bidding และวิธีเฉพาะเจาะจง`,
+        `ข้อมูลเปิดมาตรฐาน OCDS ของกรุงเทพมหานครจาก Open Contracting Partnership (Publication 158) รวม ${totalPlans.toLocaleString()} รายการ (${seenBudgetIds.size.toLocaleString()} รหัสงบประมาณไม่ซ้ำ, ตัดซ้ำ ${duplicateBudgetReleases.toLocaleString()} releases) และ ${totalContractsCount.toLocaleString()} สัญญา แยกตามหน่วยงาน ${agRows.length} แห่ง พร้อมสัดส่วนวิธีประกาศเชิญชวน/e-bidding (${totalOpenTenders.toLocaleString()} ครั้ง) วิธีคัดเลือก (${totalSelectiveTenders.toLocaleString()} ครั้ง) และวิธีเฉพาะเจาะจง (${totalDirectTenders.toLocaleString()} ครั้ง)`,
       organization: 'กรุงเทพมหานคร / Open Contracting Partnership',
       category: 'economy',
-      tags: ['จัดซื้อจัดจ้าง', 'กทม', 'OCDS', 'e-bidding', 'เฉพาะเจาะจง', 'สัญญาภาครัฐ', 'Open Contracting'],
+      tags: ['จัดซื้อจัดจ้าง', 'กทม', 'OCDS', 'e-bidding', 'ประกาศเชิญชวน', 'คัดเลือก', 'เฉพาะเจาะจง', 'สัญญาภาครัฐ', 'Open Contracting'],
       formats: ['JSON', 'JSONL', 'CSV', 'XLSX', 'TABLE'],
       license: 'CC BY 4.0 (BMA / Open Contracting Partnership)',
       update_frequency: 'weekly',
@@ -253,6 +270,9 @@ export async function fetchBmaProcurementBundle() {
         duplicate_budget_releases: duplicateBudgetReleases,
         total_contracts: totalContractsCount,
         total_awards: totalAwardsCount,
+        total_open_tenders: totalOpenTenders,
+        total_selective_tenders: totalSelectiveTenders,
+        total_direct_tenders: totalDirectTenders,
         total_budget_million_thb: roundM(totalBudgetThb),
         total_contract_value_million_thb: roundM(totalContractValueThb),
         total_award_value_million_thb: roundM(totalAwardValueThb),
@@ -277,7 +297,7 @@ export async function fetchBmaProcurementBundle() {
       columns: agCols,
       extracted_text: agRows
         .slice(0, 8)
-        .map((r) => `${r.อันดับ}. ${r['หน่วยงาน กทม.']} — สัญญา ${r.จำนวนสัญญา} รายการ (${r['มูลค่าสัญญารวม (ล้านบาท)']} ล้านบาท)`)
+        .map((r) => `${r.อันดับ}. ${r['หน่วยงาน กทม.']} — สัญญา ${r.จำนวนสัญญา} รายการ (${r['มูลค่าสัญญารวม (ล้านบาท)']} ล้านบาท) · ประกาศเชิญชวน ${r['วิธีประกาศเชิญชวน/e-bidding (ครั้ง)']} · คัดเลือก ${r['วิธีคัดเลือก (ครั้ง)']} · เฉพาะเจาะจง ${r['วิธีเฉพาะเจาะจง (ครั้ง)']}`)
         .join('\n')
         .slice(0, 2000),
       content_hash: agHash,
@@ -291,7 +311,7 @@ export async function fetchBmaProcurementBundle() {
         province_slug: 'bangkok',
         row_index: i + 1,
         record_data: rec,
-        row_text: `${rec['หน่วยงาน กทม.']} แผน ${rec.จำนวนแผนงาน} งบ ${rec['งบประมาณรวม (ล้านบาท)']} ล้าน สัญญา ${rec.จำนวนสัญญา} มูลค่า ${rec['มูลค่าสัญญารวม (ล้านบาท)']} ล้าน e-bidding ${rec['วิธี e-bidding (ครั้ง)']} เฉพาะเจาะจง ${rec['วิธีเฉพาะเจาะจง (ครั้ง)']}`.slice(0, 1500),
+        row_text: `${rec['หน่วยงาน กทม.']} แผน ${rec.จำนวนแผนงาน} งบ ${rec['งบประมาณรวม (ล้านบาท)']} ล้าน สัญญา ${rec.จำนวนสัญญา} มูลค่า ${rec['มูลค่าสัญญารวม (ล้านบาท)']} ล้าน ประกาศเชิญชวน e-bidding ${rec['วิธีประกาศเชิญชวน/e-bidding (ครั้ง)']} คัดเลือก ${rec['วิธีคัดเลือก (ครั้ง)']} เฉพาะเจาะจง ${rec['วิธีเฉพาะเจาะจง (ครั้ง)']}`.slice(0, 1500),
       });
     }
 
@@ -537,6 +557,9 @@ export async function fetchBmaProcurementBundle() {
         totalBudgetMillionThb: roundM(totalBudgetThb),
         contracts: totalContractsCount,
         awards: totalAwardsCount,
+        totalOpenTenders,
+        totalSelectiveTenders,
+        totalDirectTenders,
         agencies: agRows.length,
         suppliers_total: bySupplier.size,
       },

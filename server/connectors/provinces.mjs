@@ -1456,12 +1456,12 @@ export function buildDefaultSources(provinceSlug = 'nan') {
     {
       id: `${p.slug}_govspending`,
       province_slug: p.slug,
-      name: `งบประมาณและการจัดซื้อจัดจ้างภาครัฐ (${nameTh})`,
-      agency: 'กรมบัญชีกลาง / DGA GovSpending',
-      source_type: 'central_api',
-      base_url: 'https://govspending.data.go.th/api/service/cgdcontract',
-      sync_interval_minutes: 1440,
-      is_enabled: false,
+      name: `จัดซื้อจัดจ้างภาครัฐ e-GP ${p.slug === 'bangkok' ? 'กทม. และภาพรวม 77 จังหวัด' : `จังหวัด${nameTh}`} (กรมบัญชีกลาง)`,
+      agency: 'กรมบัญชีกลาง (e-GP Data Gateway / GovSpending)',
+      source_type: 'bulk_open_data',
+      base_url: 'https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/batch-file-list',
+      sync_interval_minutes: 43200,
+      is_enabled: true,
     },
     {
       id: `${p.slug}_mots_tourism`,

@@ -27,3 +27,8 @@ Thumbs.db
 data/chroma_db/
 data/state/
 *.sqlite3
+
+# Raw bulk e-GP CSV dumps (too large for Git)
+data/egp_raw/
+*.egp.csv
+

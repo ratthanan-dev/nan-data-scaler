@@ -9,6 +9,7 @@
     "build": "vite build",
     "typecheck": "tsc --noEmit",
     "sync": "node scripts/sync.mjs",
+    "import:egp": "node scripts/import-egp-csv.mjs",
     "mcp:stdio": "node cli/mcp-stdio.mjs",
     "cli": "node cli/govdata.mjs"
   },

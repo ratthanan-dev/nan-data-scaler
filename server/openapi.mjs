@@ -3,7 +3,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
     openapi: '3.1.0',
     info: {
       title: 'Thai Open Government Data Hub API',
-      version: '3.2.0',
+      version: '3.3.0',
       description:
         'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 + รัฐสภา Politigraph + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
@@ -198,7 +198,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 </head>
 <body>
   <div class="top-bar">
-    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.2.0 · 77 จังหวัด / งบแผ่นดิน / จัดซื้อ กทม. / กฎหมาย-รัฐสภา / ท่องเที่ยว MOTS)</strong>
+    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.3.0 · 77 จังหวัด / e-GP กรมบัญชีกลาง / งบแผ่นดิน / จัดซื้อ กทม. / กฎหมาย-รัฐสภา / ท่องเที่ยว MOTS)</strong>
     <div class="top-bar-links"><a href="${origin}/llms.txt">llms.txt</a> · <a href="${origin}/openapi.json">openapi.json</a> · <a href="${origin}/">กลับหน้าหลัก</a></div>
   </div>
   <div id="swagger-ui"></div>
@@ -211,9 +211,9 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 }
 
 export function buildLlmsTxt(origin = 'http://localhost:8080') {
-  return `# Thai Open Government Data Hub — Phase 1 National Datasets + All 77 Provinces (v3.2.0)
+  return `# Thai Open Government Data Hub — Phase 2 CGD e-GP 77 Provinces + Phase 1 National Datasets (v3.3.0)
 
-> Unified, auto-updating Thai government open data hub covering all 77 provinces (928 DOPA districts, 7,436 subdistricts), WeVis National Budget FY 2568–2570, BMA OCDS Procurement (~208k plans), Open Law Data Thailand (2026 Royal Gazette + 2025 Krisdika), WeVis Politigraph Parliament GraphQL API, MOTS 77-province tourism statistics (2019–2026), real-time TMD earthquakes, and Traffy Fondue.
+> Unified, auto-updating Thai government open data hub covering all 77 provinces (928 DOPA districts, 7,436 subdistricts), CGD e-GP 77-province procurement (Oct 2569: 199,083 contracts, 79,243.25M THB, corrected construction GPS, single-bidder stats), WeVis National Budget FY 2568–2570, BMA OCDS Procurement (~208k plans), Open Law Data Thailand (2026 Royal Gazette + 2025 Krisdika), WeVis Politigraph Parliament GraphQL API, MOTS 77-province tourism statistics (2019–2026), real-time TMD earthquakes, and Traffy Fondue.
 
 ## Active Provinces (77/77 Live)
 ### Upper North (9)
@@ -223,7 +223,7 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - phitsanulok (พิษณุโลก, 65), sukhothai (สุโขทัย, 64), tak (ตาก, 63), phetchabun (เพชรบูรณ์, 67), nakhonsawan (นครสวรรค์, 60), kamphaengphet (กำแพงเพชร, 62), phichit (พิจิตร, 66), uthaithani (อุทัยธานี, 61)
 
 ### Central Thailand & Metro (19)
-- bangkok (กรุงเทพมหานคร, 10) — hosts national Phase 1 datasets (WeVis Budget, BMA OCDS Procurement, Royal Gazette/Krisdika, Politigraph Parliament, MOTS 77-province tourism summary), 50 DOPA districts, live Traffy Fondue, 77-province Traffy stats, real-time TMD earthquakes, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
+- bangkok (กรุงเทพมหานคร, 10) — hosts national Phase 1 & 2 datasets (CGD e-GP 77-province summary, WeVis Budget, BMA OCDS Procurement, Royal Gazette/Krisdika, Politigraph Parliament, MOTS 77-province tourism summary), 50 DOPA districts, live Traffy Fondue, 77-province Traffy stats, real-time TMD earthquakes, Air4Thai PM2.5, ThaiWater, TMD, NASA FIRMS, and official news
 - samutprakan (สมุทรปราการ, 11), nonthaburi (นนทบุรี, 12), pathumthani (ปทุมธานี, 13), ayutthaya (พระนครศรีอยุธยา, 14), angthong (อ่างทอง, 15), lopburi (ลพบุรี, 16), singburi (สิงห์บุรี, 17), chainat (ชัยนาท, 18), saraburi (สระบุรี, 19), nakhonnayok (นครนายก, 26), ratchaburi (ราชบุรี, 70), kanchanaburi (กาญจนบุรี, 71), suphanburi (สุพรรณบุรี, 72), nakhonpathom (นครปฐม, 73), samutsakhon (สมุทรสาคร, 74), samutsongkhram (สมุทรสงคราม, 75), phetchaburi (เพชรบุรี, 76), prachuapkhirikhan (ประจวบคีรีขันธ์, 77)
 
 ### Northeastern Thailand / Isan (20)
@@ -248,6 +248,7 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog (categories include: agriculture, environment, health, demographics, tourism, economy, education, infrastructure, law, general)
 - GET ${origin}/api/v1/datasets/<id> — Full metadata, downloadable resource links, and sample tabular rows
 - GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows:
+  - CGD e-GP 77-Province Procurement (Oct 2569): bangkok:egp:provinces_summary, bangkok:egp:top_agencies, bangkok:egp:top_contractors, bangkok:egp:top_contracts, bangkok:egp:single_bidder_ebidding, <slug>:egp:top_contracts, <slug>:egp:agencies_and_contractors
   - National Budget FY 2568–2570 (WeVis): bangkok:wevis:budget_2570_ministries, bangkok:wevis:budget_2570_agencies, bangkok:wevis:budget_2570_top_items, bangkok:wevis:budget_2570_provinces
   - BMA OCDS Procurement (OCP 158): bangkok:ocp:bma_procurement_agencies, bangkok:ocp:bma_procurement_top_suppliers, bangkok:ocp:bma_procurement_contracts
   - Royal Gazette & Krisdika (Open Law Data Thailand): bangkok:openlaw:ratchakitcha_2026_laws, bangkok:openlaw:ratchakitcha_latest, bangkok:openlaw:krisdika_2025_laws
