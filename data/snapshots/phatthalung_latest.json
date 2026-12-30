@@ -1,9 +1,9 @@
 {
   "province": "phatthalung",
-  "generated_at": "2026-12-29T23:53:31.516Z",
+  "generated_at": "2026-12-30T14:32:59.710Z",
   "stats": {
-    "checked": 368,
-    "inserted": 368,
+    "checked": 370,
+    "inserted": 370,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "phatthalung_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "phatthalung_nasa_firms": {
       "ok": true,
@@ -48,6 +48,10 @@
       "ok": true,
       "count": 3
     },
+    "phatthalung_mots_tourism": {
+      "ok": true,
+      "count": 1
+    },
     "phatthalung_gdcatalog": {
       "ok": true,
       "count": 301
@@ -62,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 305,
+  "datasets_count": 306,
   "datasets_preview": [
     {
       "id": "phatthalung:ref:dopa_districts_93",
@@ -88,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-29T23:13:38.534Z",
-      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "source_created_at": "2026-12-30T13:49:37.390Z",
+      "source_modified_at": "2026-12-30T13:49:37.390Z",
       "content_hash": "167a3b2ad8947ac45f96645086167b4c3398a7986f4045532dcc35cad87e38d8",
       "search_text": "รายชื่ออำเภอจังหวัดพัทลุง Phatthalung 11 อำเภอ 65 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 9301 อำเภอเมืองพัทลุง Mueang Phatthalung 93000 คูหาสวรรค์, เขาเจียก, ท่ามิหรำ, โคกชะงาย, นาท่อม, ปรางหมู่, ท่าแค, ลำปำ, ตำนาน, ควนมะพร้าว, ร่มเมือง, ชัยบุรี, นาโหนด, พญาขัน 9302 อำเภอกงหรา Kong Ra 93180 กงหรา, ชะรัด, คลองเฉลิม, คลองทรายขาว, สมหวัง 9303 อำเภอเขาชัยสน Khao Chaison 93130 เขาชัยสน, ควนขนุน, จองถนน, หานโพธิ์, โคกม่วง 9304 อำเภอตะโหมด Tamot 93160 แม่ขรี, ตะโหมด, คลองใหญ่ 9305 อำเภอควนขนุน Khuan Khanun 93110 ควนขนุน, ทะเลน้อย, นาขยาด, พนมวังก์, แหลมโตนด, ปันแต, โตนดด้วน, ดอนทราย, มะกอกเหนือ, พนางตุง, ชะมวง, แพรกหา 9306 อำเภอปากพะยูน Pak Phayun 93120 ปากพะยูน, ดอนประดู่, เกาะนางคำ, เกาะหมาก, ฝาละมี, หารเทา, ดอนทราย 9307 อำเภอศรีบรรพต Si Banphot 93190 เขาย่า, เขาปู่, ตะแพน 9308 อำเภอป่าบอน Pa Bon 93170 ป่าบอน, โคกทราย, หนองธง, ทุ่งนารี, วังใหม่ 9309 อำเภอบางแก้ว Bang Kaeo 93140 ท่ามะเดื่อ, นาปะขอ, โคกสัก 9310 อำเภอป่าพะยอม Pa Phayom 93210 ป่าพะยอม, ลานข่อย, เกาะเต่า, บ้านพร้าว 9311 อำเภอศรีนครินทร์ Srinagarindra 93000 ชุมพล, บ้านนา, อ่างทอง, ลำสินธุ์",
       "raw_metadata": {
@@ -97,8 +101,8 @@
         "subdistrict_total": 65,
         "province_code": "93"
       },
-      "fetched_at": "2026-12-29T23:13:38.534Z",
-      "updated_at": "2026-12-29T23:13:38.534Z"
+      "fetched_at": "2026-12-30T13:49:37.390Z",
+      "updated_at": "2026-12-30T13:49:37.390Z"
     },
     {
       "id": "phatthalung:sao:audited_entities",
@@ -124,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://plg.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
-      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_modified_at": "2026-12-30T13:49:58.599Z",
       "content_hash": "b0e76dcbfdb73cfc663ee308f11061e9fb86e62c02d48df6114a9991df7f3b34",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดพัทลุง พัทลุง อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลคลองเฉลิม อ.กงหรา จ.พัทลุง กงหรา คลองเฉลิม องค์การบริหารส่วนตำบลเขาชัยสน อ.เขาชัยสน จ.พัทลุง เขาชัยสน เขาชัยสน องค์การบริหารส่วนตำบลควนขนุน อ.เขาชัยสน จ.พัทลุง เขาชัยสน ควนขนุน องค์การบริหารส่วนตำบลหานโพธิ์ อ.เขาชัยสน จ.พัทลุง เขาชัยสน หานโพธิ์ องค์การบริหารส่วนตำบลชะมวง อ.ควนขนุน จ.พัทลุง ควนขนุน ชะมวง องค์การบริหารส่วนตำบลปันแต อ.ควนขนุน จ.พัทลุง ควนขนุน ปันแต องค์การบริหารส่วนตำบลพนมวังก์ อ.ควนขนุน จ.พัทลุง ควนขนุน พนมวังก์ องค์การบริหารส่วนตำบลโคกสัก อ.บางแก้ว จ.พัทลุง บางแก้ว โคกสัก องค์การบริหารส่วนตำบลนาปะขอ อ.บางแก้ว จ.พัทลุง บางแก้ว นาปะขอ องค์การบริหารส่วนตำบลเกาะหมาก อ.ปากพะยูน จ.พัทลุง ปากพะยูน เกาะหมาก องค์การบริหารส่วนตำบลฝาละมี อ.ปากพะยูน จ.พัทลุง ปากพะยูน ฝาละมี องค์การบริหารส่วนตำบลโคกทราย อ.ป่าบอน จ.พัทลุง ป่าบอน โคกทราย องค์การบริหารส่วนตำบลทุ่งนารี อ.ป่าบอน จ.พัทลุง ป่าบอน ทุ่งนารี องค์การบริหารส่วนตำบลป่าบอน อ.ป่าบอน จ.พัทลุง ป่าบอน ป่าบอน องค์การบริหารส่วนตำบลวังใหม่ อ.ป่าบอน จ.พัทลุง ป่าบอน วังใหม่ องค์การบริหารส่วนตำบลหนองธง อ.ป่าบอน จ.พัทลุง ป่าบอน หนองธง องค์การบริหารส่วนตำบลเกาะเต่า อ.ป่าพะยอม จ.พัทลุง ป่าพะยอม เกาะเต่า องค์การบริหารส่วนตำบลป่าพะยอม อ.ป่าพะยอม จ.พัทลุง ป่าพะยอม ป่าพะยอม องค์การบริหารส่วนตำบลควนมะพร้าว อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง ควนมะพร้าว องค์การบริหารส่วนตำบลชัยบุรี อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง ชัยบุรี องค์การบริหารส่วนตำบลลำปำ อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง ลำปำ องค์การบริหารส่วนตำบลเขาปู่ อ.ศรีบรรพต จ.พัทลุง ศรีบรรพต เขาปู่ องค์การบริหารส่วนตำบลเขาย่า อ.ศรีบรรพต จ.พัทลุง ศรีบรรพต เขาย่า องค์การบริหารส่วนตำบลตะแพน อ.ศรีบรรพต จ.พัทลุง ศรีบรรพต ตะแพน เทศบาลตำบลเขาชัยสน อ.เขาชัยสน จ.พัทลุง เขาชัยสน เทศบาลตำบลเขาชัยสน เทศบาลตำบลโคกม่วง อ.เขาชัยสน จ.พัทลุง เขาชัยสน เทศบาลตำบลโคกม่วง เทศบาลตำบลจองถนน อ.เขาชัยสน จ.พัทลุง เขาชัยสน เทศบาลตำบลจองถนน เทศบาลตำบลโคกชะงาย อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลโคกชะงาย เทศบาลตำบลท่ามิหรำ อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลท่ามิหรำ เทศบาลตำบลเขาเจียก อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลเขาเจียก เทศบาลตำบลนาท่อม อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลนาท่อม เทศบาลตำบลพญาขัน อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลพญาขัน เทศบาลตำบลปรางหมู่ อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลปรางหมู่ เทศบาลตำบลร่มเมือง อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลร่มเมือง เทศบาลตำบลนาโหนด อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลนาโหนด เทศบาลตำบลตำนาน อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลตำนาน เทศบาลตำบลท่าแค อ.เมืองพัทลุง จ.พัทลุง เมืองพัทลุง เทศบาลตำบลท่าแค เทศบาลตำบลชะรัด อ.กงหรา จ.พัทลุง กงหรา เทศบาลตำบลชะรัด เทศบาลตำบลกงหรา อ.กงหรา จ.พัทลุง กงหรา เทศบาลตำบลกงหรา เทศบาลตำบลคลองทรายขาว อ.กงหรา จ.พัทลุง กงหรา เทศบาลตำบลคลองทรายขาว เทศบาลตำบลสมหวัง อ.กงหรา จ.พัทลุง กงหรา เทศบาลตำบลสมหวัง เทศบาลตำบลมะกอกเหนือ อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลมะกอกเหนือ เทศบาลตำบลบ้านสวน อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลบ้านสวน เทศบาลตำบลหนองพ้อ อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลหนองพ้อ เทศบาลตำบลพนางตุง อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลพนางตุง เทศบาลตำบลนาขยาด อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลนาขยาด เทศบาลตำบลควนขนุน อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลควนขนุน เทศบาลตำบลโตนดด้วน อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลโตนดด้วน เทศบาลตำบลดอนทราย อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลดอนทราย เทศบาลตำบลทะเลน้อย อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลทะเลน้อย เทศบาลตำบลแพรกหา อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลแพรกหา เทศบาลตำบลแหลมโตนด อ.ควนขนุน จ.พัทลุง ควนขนุน เทศบาลตำบลแหลมโตนด เทศบาลตำบลตะโหมด อ.ตะโหมด จ.พัทลุง ตะโหมด เทศบาลตำบลตะโหมด เทศบาลตำบลแม่ขรี อ.ตะโหมด จ.พัทลุง ตะโหมด เทศบาลตำบลแม่ขรี เทศบาลตำบลเขาหัวช้าง อ.ตะโหมด จ.พัทลุง ตะโหมด เทศบาลตำบลเขาหัวช้าง เทศบาลตำบลควนเสาธง อ.ตะโหมด จ.พัทลุง ตะโหมด เทศบาลตำบลควนเสาธง เทศบาลตำบลคลองใหญ่ อ.ตะโหมด จ.พัทลุง ตะโหมด เทศบาลตำบลคลองใหญ่ เทศบาลตำบลท่ามะเดื่อ อ.บางแก้ว จ.พัทลุง บางแก้ว เทศบาลตำบลท่ามะเดื่อ เทศบาลตำบลบางแก้ว อ.บางแก้ว จ.พัทลุง บางแก้ว เทศบาลตำบลบางแก้ว เทศบาลตำบลอ่าวพะยูน อ.ปากพะยูน จ.พัทลุง ปากพะยูน เทศบาลตำบ",
       "raw_metadata": {
         "entity_count": 76,
         "subdomain": "plg"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung:sao:audit_reports",
@@ -160,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://plg.audit.go.th/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-05-27T07:56:29Z",
       "content_hash": "c40bbf622eb5ee3e1f05a02641df39c33440e15c0c982955d21d3a94d23d23e8",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดพัทลุง พัทลุง กิจกรรมตรวจสอบ สตง. สตง.ตั้งข้อสังเกตโครงการลดใช้ปุ๋ยเคมี วงเงิน 6 พันล้านบาท สำนักตรวจเงินแผ่นดินจังหวัดพัทลุง ตรวจสอบรายงานการเงิน สตจ. จัดประชุมแจ้งการเปิดตรวจรายงานการเงินสำหรับปีสิ้นสุดวันที่ ๓๐ กันยายน ๒๕๖๘ ขององค์กรปกครองส่วนท้องถิ่นในเขตจังหวัดพัทลุง ผ่านสื่ออิเล็กทรอนิกส์ด้วยโปรแกรม Zoom Meeting สำนักตรวจเงินแผ่นดินจังหวัดพัทลุง กิจกรรมตรวจสอบ สตง. สตจ.พัทลุง เป็นวิทยากรบรรยายในหัวข้อ “การดำเนินงานเกี่ยวกับงบประมาณรายจ่าย ที่ได้รับจัดสรรจากหน่วยงานราชการ”ในการประชุมพระสังฆาธิการ สำนักตรวจเงินแผ่นดินจังหวัดพัทลุง กิจกรรมตรวจสอบ สตง. โครงการงบประมาณรายจ่าย งบอุดหนุน ค่าปรับปรุงสิ่งก่อสร้างอื่น รายการจ่ายเงินอุดหนุนสมทบการบูรณ์ปฏิสังขรณ์/เตาเผา ของวัดที่ได้รับเงินอุดหนุน จำนวน 16 สำนักตรวจเงินแผ่นดินจังหวัดพัทลุง ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานโครงการพัฒนาด้านการเกษตรของจังหวัดพัทลุง สำนักงานการตรวจเงินแผ่นดิน (สตง. ส่วนกลาง) กิจกรรมตรวจสอบ สตง. อีกชุด! ผลสอบสตง.ชี้ปัญหางานศูนย์อนุรักษ์ทะเลสาบพัทลุง-สงขลา เสี่ยงทำโลมาอิรวดีสูญพันธุ์ สตง. / สำนักข่าวอิศรา",
@@ -168,8 +172,8 @@
         "report_count": 6,
         "region": "rao14"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung:nacc:cases_and_ita",
@@ -196,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-10-30T07:00:00.000Z",
       "content_hash": "bb50f086559bb3e729ac444b33df0cf2847c8ad2a93922595001da6f4371dca1",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดพัทลุง พัทลุง ภารกิจป้องกันการทุจริต ถนน 29 ล้าน หรือแทร็กวิบาก? เพิ่งสร้างเสร็จพังเป็นลูกระนาด ผู้รับเหมาอ้าง 'รถบรรทุกทับ' ซ่อมลวกๆ \"ป.ป.ช.พัทลุง\" สั่งแก้ด่วน! topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน สร้างไว้ให้ยุงฟักไข่ หรือเอาไว้ทำอะไรกันแน่? \"ป.ป.ช. พัทลุง\" ลุยตรวจ \"สระว่ายน้ำ\" โรงเรียนเทศบาลตำบลลานข่อยใช้งบเกือบล้าน แต่ถูกปล่อยทิ้งร้าง ไม่ได้ใช้ประโยชน์! topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.พัทลุงลุยตรวจสระว่ายน้ำ รร.เทศบาลตำบลลานข่อย ถูกปล่อยทิ้งร้างไม่ได้ใช้ประโยชน์ ผู้จัดการออนไลน์",
@@ -204,8 +208,56 @@
         "item_count": 3,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "phatthalung:mots:tourism_monthly",
+      "external_id": "mots_tourism_phatthalung",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_mots_tourism",
+      "title": "สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดพัทลุง พ.ศ. 2562–2569 (MOTS)",
+      "description": "สรุปสถิติผู้เยี่ยมเยือนไทย/ต่างชาติ ผู้เข้าพัก รายได้จากการท่องเที่ยว และอัตราการเข้าพักของจังหวัดพัทลุง แบบรายปี (2562–2569) และรายเดือนล่าสุด 12 เดือน จากกระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "organization": "กระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "category": "tourism",
+      "tags": [
+        "พัทลุง",
+        "ท่องเที่ยว",
+        "ผู้เยี่ยมเยือน",
+        "รายได้ท่องเที่ยว",
+        "อัตราเข้าพัก",
+        "MOTS"
+      ],
+      "formats": [
+        "CSV",
+        "TABLE"
+      ],
+      "license": "Public Statistics (MOTS / Kaggle compiled)",
+      "update_frequency": "monthly",
+      "source_url": "https://www.mots.go.th/news/category/820",
+      "source_created_at": "2026-12-30T13:53:30.866Z",
+      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "content_hash": "92a09d6037e030f3a9bc07496dce5a386868200a612e158798d2bbc18811d12e",
+      "search_text": "สถิติท่องเที่ยว จังหวัดพัทลุง Phatthalung ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1943996 คน รายได้ 4542 ล้านบาท",
+      "raw_metadata": {
+        "latest_month": "2026-09",
+        "source_months": 93,
+        "y2568": {
+          "ช่วงเวลา": "ปี 2568",
+          "ระดับข้อมูล": "รายปี",
+          "ผู้เยี่ยมเยือนรวม (คน)": 1943996,
+          "ชาวไทย (คน)": 1855615,
+          "ชาวต่างชาติ (คน)": 88381,
+          "ผู้เข้าพัก (คน)": 736859,
+          "รายได้รวม (ล้านบาท)": 4542,
+          "รายได้ไทย (ล้านบาท)": 4350.4,
+          "รายได้ต่างชาติ (ล้านบาท)": 191.6,
+          "อัตราเข้าพัก (%)": 65.88,
+          "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
+        }
+      },
+      "fetched_at": "2026-12-30T13:53:30.866Z",
+      "updated_at": "2026-12-30T13:53:30.866Z"
     },
     {
       "id": "phatthalung:ckan:406317a7-487f-4847-9832-5ac38b16965a",
@@ -241,8 +293,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -273,8 +325,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:00e5cef4-bc96-4f3c-a34d-e1d12ef9ab42",
@@ -306,8 +358,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:65023a2e-ca7e-49e1-8429-cc91a9abe6b0",
@@ -340,8 +392,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:62786714-a508-459f-ab44-a6c927cbf008",
@@ -374,8 +426,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:4840014b-c7ee-4883-bdea-7bc9918b62d5",
@@ -407,8 +459,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:8702c28b-fbdb-416d-9275-00de715c8e5a",
@@ -441,8 +493,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -477,8 +529,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:ed6416e0-d3e0-47d4-9e1d-de4525d7b79e",
@@ -512,8 +564,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:28ceb6b1-923e-4cf7-9b17-b09b88ee58f7",
@@ -547,8 +599,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:d24acf6f-3a69-4ff1-a4fc-2a9b5a7bb416",
@@ -582,8 +634,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:d6008981-5d9e-413c-a328-73c0dd11bf2b",
@@ -617,8 +669,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:a49e3a44-a163-4d0a-a8d5-43f24d2cd4fa",
@@ -655,8 +707,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:be26c609-0cac-4f48-afd1-82f6c26c5e99",
@@ -689,8 +741,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:715fc273-18be-41c8-a0bc-c04539911759",
@@ -724,8 +776,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:a23ec95c-6255-4914-8b94-3fce4200cfb4",
@@ -756,8 +808,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -791,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:adcd1243-6c94-49d4-a7c6-5cee40bf6004",
@@ -824,8 +876,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:b7d7b0d3-fa32-41c7-9e6a-92c8c04e8fa5",
@@ -857,8 +909,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     },
     {
       "id": "phatthalung:ckan:b6b04ac8-1c08-44be-ae48-5df446ceaa50",
@@ -889,40 +941,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
-    },
-    {
-      "id": "phatthalung:ckan:755d9f4e-f298-4172-bad5-0943d16c64e8",
-      "external_id": "755d9f4e-f298-4172-bad5-0943d16c64e8",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_gdcatalog",
-      "title": "ประชากรที่มีอายุ 60 ปีขึ้นไป",
-      "description": "ประชากรทั้งเพศชายและหญิงที่มีอายุ 60 ปีขึ้นไป",
-      "organization": "ที่ทำการปกครองจังหวัดพัทลุง",
-      "category": "demographics",
-      "tags": [
-        "ประชากรที่มีอายุ 60 ปีขึ้นไป",
-        "อายุ 60 ปี"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://phatthalung.gdcatalog.go.th/dataset/old",
-      "source_created_at": "2023-03-23T03:03:29.391Z",
-      "source_modified_at": "2026-12-29T06:43:10.435Z",
-      "content_hash": "2db76d1e20efecc99a1303ce7431ea7273adfa8d1482cfe3d367cf71feec65ef",
-      "search_text": "ประชากรที่มีอายุ 60 ปีขึ้นไป ประชากรทั้งเพศชายและหญิงที่มีอายุ 60 ปีขึ้นไป ที่ทำการปกครองจังหวัดพัทลุง demographics ประชากรที่มีอายุ 60 ปีขึ้นไป อายุ 60 ปี CSV พัทลุง",
-      "raw_metadata": {
-        "ckan_name": "old",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-29T23:52:58.026Z",
-      "updated_at": "2026-12-29T23:52:58.026Z"
+      "fetched_at": "2026-12-30T14:32:23.809Z",
+      "updated_at": "2026-12-30T14:32:23.809Z"
     }
   ],
   "env_readings": [
@@ -936,22 +956,22 @@
       "district": "ต.เขาเจียก อ.เมือง",
       "latitude": 7.6156514,
       "longitude": 100.0480234,
-      "primary_value": 18.4,
+      "primary_value": 20.4,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 18.4,
+        "pm25": 20.4,
         "pm10": null,
-        "aqi": 34,
-        "o3": 18,
-        "co": 0.8,
-        "no2": 4,
+        "aqi": 45,
+        "o3": 47,
+        "co": 0.7,
+        "no2": 7,
         "so2": 1,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.เขาเจียก อ.เมือง, พัทลุง"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:air_quality:open_meteo:phatthalung_center",
@@ -963,19 +983,19 @@
       "district": "อ.เมืองพัทลุง",
       "latitude": 7.5999985,
       "longitude": 100.100006,
-      "primary_value": 12.8,
+      "primary_value": 7.1,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 12.8,
-        "pm10": 15.3,
-        "us_aqi": 59,
-        "ozone": 95,
-        "no2": 3.8,
+        "pm25": 7.1,
+        "pm10": 8.8,
+        "us_aqi": 53,
+        "ozone": 93,
+        "no2": 1.8,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:8270459",
@@ -1001,8 +1021,8 @@
         "tambon": "กงหรา",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:1109513",
@@ -1014,22 +1034,22 @@
       "district": "อ.ปากพะยูน",
       "latitude": 7.365284,
       "longitude": 100.27959,
-      "primary_value": 0.79,
+      "primary_value": 0.77,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 0.79,
+        "waterlevel_msl": 0.77,
         "waterlevel_m": null,
-        "storage_percent": 91.06,
+        "storage_percent": 90.57,
         "situation_level": 4,
         "river": "ทะเลหลวง",
-        "diff_wl_bank": 0.37,
+        "diff_wl_bank": 0.39,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ฝาละมี",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:740740",
@@ -1041,22 +1061,22 @@
       "district": "อ.เมืองพัทลุง",
       "latitude": 7.729605,
       "longitude": 100.10799,
-      "primary_value": 0.75,
+      "primary_value": 0.7,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 0.75,
+        "waterlevel_msl": 0.7,
         "waterlevel_m": null,
-        "storage_percent": 90.49,
+        "storage_percent": 89.67,
         "situation_level": 4,
         "river": "คลองปากประ",
-        "diff_wl_bank": 0.58,
+        "diff_wl_bank": 0.63,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ชัยบุรี",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:1109514",
@@ -1068,22 +1088,22 @@
       "district": "อ.เมืองพัทลุง",
       "latitude": 7.62273,
       "longitude": 100.146835,
-      "primary_value": 0.8,
+      "primary_value": 0.78,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 0.8,
+        "waterlevel_msl": 0.78,
         "waterlevel_m": null,
-        "storage_percent": 84.22,
+        "storage_percent": 83.66,
         "situation_level": 4,
         "river": "คลองลำปำ",
-        "diff_wl_bank": 0.57,
+        "diff_wl_bank": 0.59,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ลำปำ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:870",
@@ -1095,22 +1115,22 @@
       "district": "อ.เมืองพัทลุง",
       "latitude": 7.558824,
       "longitude": 99.98739,
-      "primary_value": 20.14,
+      "primary_value": 20.11,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 20.14,
+        "waterlevel_msl": 20.11,
         "waterlevel_m": null,
-        "storage_percent": 29.69,
+        "storage_percent": 29.46,
         "situation_level": 2,
         "river": "คลองลำ",
-        "diff_wl_bank": 9.14,
+        "diff_wl_bank": 9.17,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ร่มเมือง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:1095876",
@@ -1137,7 +1157,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:740739",
@@ -1149,22 +1169,22 @@
       "district": "อ.ควนขนุน",
       "latitude": 7.817578,
       "longitude": 100.047485,
-      "primary_value": 2.83,
+      "primary_value": 2.79,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 2.83,
+        "waterlevel_msl": 2.79,
         "waterlevel_m": null,
-        "storage_percent": 69.68,
+        "storage_percent": 68.59,
         "situation_level": 3,
         "river": "คลองคุ้ง",
-        "diff_wl_bank": 1.11,
+        "diff_wl_bank": 1.15,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แหลมโตนด",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:2563",
@@ -1191,7 +1211,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:2635",
@@ -1203,49 +1223,22 @@
       "district": "อ.เมืองพัทลุง",
       "latitude": 7.61689,
       "longitude": 100.07889,
-      "primary_value": 6.8,
+      "primary_value": 6.79,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 6.8,
+        "waterlevel_msl": 6.79,
         "waterlevel_m": null,
-        "storage_percent": 37.17,
+        "storage_percent": 36.65,
         "situation_level": 3,
         "river": "คลองบ้านแร่",
-        "diff_wl_bank": 1.2,
+        "diff_wl_bank": 1.21,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "คูหาสวรรค์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:water_level:thaiwater:1126506",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PLG001",
-      "station_name": "สะพานข้ามคลองบ้านท่าวัง",
-      "district": "อ.บางแก้ว",
-      "latitude": 7.37654,
-      "longitude": 100.10043,
-      "primary_value": 16.73,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 16.73,
-        "waterlevel_m": null,
-        "storage_percent": 35.23,
-        "situation_level": 3,
-        "river": "คลองอ้ายโต",
-        "diff_wl_bank": 5.47,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "โคกสัก",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:2597",
@@ -1272,169 +1265,61 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "phatthalung:water_level:thaiwater:1317086",
+      "id": "phatthalung:water_level:thaiwater:1126506",
       "province_slug": "phatthalung",
       "source_id": "phatthalung_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSL04",
-      "station_name": "สถานีบ้านลำปำ",
-      "district": "อ.เมืองพัทลุง",
-      "latitude": 7.63292,
-      "longitude": 100.153,
-      "primary_value": 0.52,
+      "station_id": "PLG001",
+      "station_name": "สะพานข้ามคลองบ้านท่าวัง",
+      "district": "อ.บางแก้ว",
+      "latitude": 7.37654,
+      "longitude": 100.10043,
+      "primary_value": 16.45,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 16.45,
+        "waterlevel_m": null,
+        "storage_percent": 31.91,
+        "situation_level": 3,
+        "river": "คลองอ้ายโต",
+        "diff_wl_bank": 5.75,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "โคกสัก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:water_level:thaiwater:1317125",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TX21A",
+      "station_name": "ฝายท่าเชียด",
+      "district": "อ.บางแก้ว",
+      "latitude": 7.361018,
+      "longitude": 100.1085,
+      "primary_value": 22.25,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.52,
+        "waterlevel_msl": 22.25,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.52,
+        "diff_wl_bank": 22.25,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ลำปำ",
+        "tambon": "โคกสัก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:water_level:thaiwater:1317093",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSL12",
-      "station_name": "ปตร.คลองท่าแนะ",
-      "district": "อ.ศรีบรรพต",
-      "latitude": 7.72914,
-      "longitude": 99.914,
-      "primary_value": 33.44,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 33.44,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 33.44,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เขาย่า",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:water_level:thaiwater:1317098",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSL17",
-      "station_name": "เขาชัยสน",
-      "district": "อ.เขาชัยสน",
-      "latitude": 7.47076,
-      "longitude": 100.138,
-      "primary_value": 6.06,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 6.06,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 6.06,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เขาชัยสน",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:water_level:thaiwater:1317114",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSL33",
-      "station_name": "คลองลำเบ็ดบน",
-      "district": "อ.ศรีนครินทร์",
-      "latitude": 7.545644,
-      "longitude": 99.960471,
-      "primary_value": 24.96,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 24.96,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 24.96,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ลำสินธุ์",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:water_level:thaiwater:1317116",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSL35",
-      "station_name": "คลองเหมืองตะกั่ว",
-      "district": "อ.ตะโหมด",
-      "latitude": 7.26871,
-      "longitude": 100.094388,
-      "primary_value": 37.31,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 37.31,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 37.31,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "คลองใหญ่",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:water_level:thaiwater:1317115",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSL34",
-      "station_name": "คลองลำเบ็ดล่าง",
-      "district": "อ.เมืองพัทลุง",
-      "latitude": 7.590888,
-      "longitude": 100.154019,
-      "primary_value": 0.66,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.66,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.66,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ลำปำ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:1317122",
@@ -1446,22 +1331,103 @@
       "district": "อ.ตะโหมด",
       "latitude": 7.345515,
       "longitude": 100.055831,
-      "primary_value": 26.44,
+      "primary_value": 26.42,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 26.44,
+        "waterlevel_msl": 26.42,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 26.44,
+        "diff_wl_bank": 26.42,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ตะโหมด",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:water_level:thaiwater:1317115",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSL34",
+      "station_name": "คลองลำเบ็ดล่าง",
+      "district": "อ.เมืองพัทลุง",
+      "latitude": 7.590888,
+      "longitude": 100.154019,
+      "primary_value": 0.64,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.64,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.64,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ลำปำ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:water_level:thaiwater:1317114",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSL33",
+      "station_name": "คลองลำเบ็ดบน",
+      "district": "อ.ศรีนครินทร์",
+      "latitude": 7.545644,
+      "longitude": 99.960471,
+      "primary_value": 24.77,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 24.77,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 24.77,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ลำสินธุ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:water_level:thaiwater:1317117",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSL36",
+      "station_name": "คลองห้วยเผยอ",
+      "district": "อ.ปากพะยูน",
+      "latitude": 7.277592,
+      "longitude": 100.33808,
+      "primary_value": 2.29,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 2.29,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 2.29,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ดอนประดู่",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:1317123",
@@ -1473,22 +1439,22 @@
       "district": "อ.เมืองพัทลุง",
       "latitude": 7.59192,
       "longitude": 100.00982,
-      "primary_value": 19.98,
+      "primary_value": 19.94,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 19.98,
+        "waterlevel_msl": 19.94,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 19.98,
+        "diff_wl_bank": 19.94,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "นาท่อม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:water_level:thaiwater:2594",
@@ -1515,7 +1481,61 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:water_level:thaiwater:1317113",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSL32",
+      "station_name": "คลองนาท่อม",
+      "district": "อ.เมืองพัทลุง",
+      "latitude": 7.636973,
+      "longitude": 100.061156,
+      "primary_value": 6.36,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 6.36,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 6.36,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ปรางหมู่",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:water_level:thaiwater:1317098",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSL17",
+      "station_name": "เขาชัยสน",
+      "district": "อ.เขาชัยสน",
+      "latitude": 7.47076,
+      "longitude": 100.138,
+      "primary_value": 6.03,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 6.03,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 6.03,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เขาชัยสน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:1119592",
@@ -1527,17 +1547,39 @@
       "district": "อ.ศรีนครินทร์",
       "latitude": 7.587947,
       "longitude": 99.856587,
-      "primary_value": 3.8,
+      "primary_value": 4,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 3.8,
+        "rain_24h": 4,
         "rain_1h": null,
         "tambon": "บ้านนา",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-29T21:50:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:rainfall:thaiwater:1317096",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TSL15",
+      "station_name": "ฝายควนกุฏิ",
+      "district": "อ.เขาชัยสน",
+      "latitude": 7.50856,
+      "longitude": 100.074,
+      "primary_value": 3,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 3,
+        "rain_1h": 0,
+        "tambon": "ควนขนุน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:855523",
@@ -1549,17 +1591,17 @@
       "district": "อ.ป่าพะยอม",
       "latitude": 7.758506,
       "longitude": 99.817474,
-      "primary_value": 2.8,
+      "primary_value": 2.4,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 2.8,
+        "rain_24h": 2.4,
         "rain_1h": 0,
         "tambon": "เกาะเต่า",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:1119593",
@@ -1571,17 +1613,83 @@
       "district": "อ.ศรีนครินทร์",
       "latitude": 7.56261,
       "longitude": 99.91366,
-      "primary_value": 1.1,
+      "primary_value": 1.6,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 1.1,
+        "rain_24h": 1.6,
         "rain_1h": null,
         "tambon": "บ้านนา",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-29T21:50:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:rainfall:thaiwater:2063",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0511",
+      "station_name": "บ้านโคกไทร",
+      "district": "อ.กงหรา",
+      "latitude": 7.381537,
+      "longitude": 99.956491,
+      "primary_value": 1.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 1.5,
+        "rain_1h": 0,
+        "tambon": "คลองเฉลิม",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:rainfall:thaiwater:2060",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0082",
+      "station_name": "บ้านนอก",
+      "district": "อ.กงหรา",
+      "latitude": 7.468719,
+      "longitude": 99.921519,
+      "primary_value": 1.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 1.5,
+        "rain_1h": 0,
+        "tambon": "กงหรา",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:rainfall:thaiwater:1123892",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN2054",
+      "station_name": "บ้านควนอินนอโม",
+      "district": "อ.ตะโหมด",
+      "latitude": 7.345726,
+      "longitude": 100.054834,
+      "primary_value": 1.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 1.5,
+        "rain_1h": 0,
+        "tambon": "ตะโหมด",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:1123891",
@@ -1602,52 +1710,30 @@
         "tambon": "คลองเฉลิม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "phatthalung:rainfall:thaiwater:1317098",
+      "id": "phatthalung:rainfall:thaiwater:1317113",
       "province_slug": "phatthalung",
       "source_id": "phatthalung_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "TSL17",
-      "station_name": "เขาชัยสน",
-      "district": "อ.เขาชัยสน",
-      "latitude": 7.47076,
-      "longitude": 100.138,
+      "station_id": "TSL32",
+      "station_name": "คลองนาท่อม",
+      "district": "อ.เมืองพัทลุง",
+      "latitude": 7.636973,
+      "longitude": 100.061156,
       "primary_value": 1,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 1,
         "rain_1h": 0,
-        "tambon": "เขาชัยสน",
+        "tambon": "ปรางหมู่",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:rainfall:thaiwater:1317122",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TX109",
-      "station_name": "บ้านควนอินนอโม",
-      "district": "อ.ตะโหมด",
-      "latitude": 7.345515,
-      "longitude": 100.055831,
-      "primary_value": 1,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 1,
-        "rain_1h": 0,
-        "tambon": "ตะโหมด",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:1317125",
@@ -1668,30 +1754,30 @@
         "tambon": "โคกสัก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "phatthalung:rainfall:thaiwater:2063",
+      "id": "phatthalung:rainfall:thaiwater:1317122",
       "province_slug": "phatthalung",
       "source_id": "phatthalung_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0511",
-      "station_name": "บ้านโคกไทร",
-      "district": "อ.กงหรา",
-      "latitude": 7.381537,
-      "longitude": 99.956491,
-      "primary_value": 0.5,
+      "station_id": "TX109",
+      "station_name": "บ้านควนอินนอโม",
+      "district": "อ.ตะโหมด",
+      "latitude": 7.345515,
+      "longitude": 100.055831,
+      "primary_value": 1,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.5,
-        "rain_1h": 0.5,
-        "tambon": "คลองเฉลิม",
-        "agency": "ทน."
+        "rain_24h": 1,
+        "rain_1h": 0,
+        "tambon": "ตะโหมด",
+        "agency": "ชป."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:8270459",
@@ -1703,17 +1789,39 @@
       "district": "อ.กงหรา",
       "latitude": 7.48416,
       "longitude": 99.89187,
-      "primary_value": 0.4,
+      "primary_value": 0.6,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.4,
+        "rain_24h": 0.6,
         "rain_1h": 0,
         "tambon": "กงหรา",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phatthalung:rainfall:thaiwater:1123890",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN2052",
+      "station_name": "บ้านคู",
+      "district": "อ.กงหรา",
+      "latitude": 7.429384,
+      "longitude": 99.988724,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.5,
+        "rain_1h": 0,
+        "tambon": "คลองเฉลิม",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:rainfall:thaiwater:855526",
@@ -1734,118 +1842,56 @@
         "tambon": "ทุ่งนารี",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "phatthalung:rainfall:thaiwater:870",
+      "id": "phatthalung:rainfall:thaiwater:855524",
       "province_slug": "phatthalung",
       "source_id": "phatthalung_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "MDC005",
-      "station_name": "คลองนาท่อม",
-      "district": "อ.เมืองพัทลุง",
-      "latitude": 7.558824,
-      "longitude": 99.98739,
-      "primary_value": 0,
+      "station_id": "MOU134",
+      "station_name": "หน่วยพิทักษ์อุทยานแห่งชาติที่ ขป.๙  (น้ำตกเขาคราม)",
+      "district": "อ.ศรีนครินทร์",
+      "latitude": 7.515887,
+      "longitude": 99.87866,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0,
+        "rain_24h": 0.2,
         "rain_1h": 0,
-        "tambon": "ร่มเมือง",
-        "agency": "สสน."
+        "tambon": "บ้านนา",
+        "agency": "พพภ"
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "phatthalung:rainfall:thaiwater:871",
+      "id": "phatthalung:weather:tmd:48560",
       "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TKRA",
-      "station_name": "อบต.คลองเฉลิม",
-      "district": "อ.กงหรา",
-      "latitude": 7.38226,
-      "longitude": 99.98037,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "source_id": "phatthalung_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48560",
+      "station_name": "สถานีอุตุนิยมวิทยา พัทลุง สกษ.",
+      "district": "สถานีพัทลุง สกษ.",
+      "latitude": 7.58333,
+      "longitude": 100.16667,
+      "primary_value": 25.5,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
       "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "คลองเฉลิม",
-        "agency": "สสน."
+        "temperature_c": 25.5,
+        "max_temp_c": 32.7,
+        "min_temp_c": 25.1,
+        "relative_humidity_pct": 100,
+        "pressure_hpa": 1012.98,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:rainfall:thaiwater:2060",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0082",
-      "station_name": "บ้านนอก",
-      "district": "อ.กงหรา",
-      "latitude": 7.468719,
-      "longitude": 99.921519,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "กงหรา",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:rainfall:thaiwater:2061",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1023",
-      "station_name": "บ้านชะรัด",
-      "district": "อ.กงหรา",
-      "latitude": 7.471182,
-      "longitude": 99.979348,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ชะรัด",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phatthalung:rainfall:thaiwater:2062",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0704",
-      "station_name": "บ้านโล๊ะจังกระ",
-      "district": "อ.กงหรา",
-      "latitude": 7.330095,
-      "longitude": 99.98401,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "คลองเฉลิม",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phatthalung:hotspot:firms_viirs:phatthalung",
@@ -1875,8 +1921,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-29T23:13:27.450Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:49:25.598Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     }
   ],
   "news": [
@@ -1895,7 +1941,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_sao_ffb0d502db0c572067e83e73",
@@ -1912,7 +1958,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_sao_f41ef529642aa7c077eff7ca",
@@ -1929,7 +1975,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_sao_9a70bd269263afb0e8ca1cf6",
@@ -1946,7 +1992,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_sao_cfb209e4f408e3b4022eb9d4",
@@ -1956,14 +2002,14 @@
       "summary": "การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานโครงการพัฒนาด้านการเกษตรของจังหวัดพัทลุง",
       "url": "https://www.audit.go.th/th/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%9C%E0%B8%A5%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%A4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%B1%E0%B8%97%E0%B8%A5%E0%B8%B8%E0%B8%87",
       "agency": "สำนักงานการตรวจเงินแผ่นดิน (สตง. ส่วนกลาง)",
-      "published_at": "2026-12-29T23:13:53.932Z",
+      "published_at": "2026-12-30T13:49:58.599Z",
       "tags": [
         "พัทลุง",
         "สตง.",
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_sao_7ba1856c6f399936d1d71b4e",
@@ -1980,7 +2026,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_nacc_e8df9c46d5dfc09ac0756927",
@@ -1997,7 +2043,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_nacc_d107380df52efa04b94940f2",
@@ -2014,7 +2060,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_nacc_7bf7d6cf484891366b0b0d35",
@@ -2031,7 +2077,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phatthalung_news_27d0f1e0e9df31f581c1ac35",
@@ -2047,7 +2093,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_f6b2a27e09340a451ae29026",
@@ -2063,7 +2109,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_cb8a3a89df70d976fd1e8b45",
@@ -2079,7 +2125,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_a87ad355cc68d0ed6290f6a0",
@@ -2095,7 +2141,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
+    },
+    {
+      "id": "phatthalung_news_f0c9f1c64aeb01d6edbcf7c2",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_news_rss",
+      "title": "จังหวัดพัทลุง เปิดฉาก “เทศกาลกิ๋นปลาชะโอน ของดีเมืองลุง และท่องเที่ยววิถีน้ำ” ชูไฮไลต์ “เชฟจากัวร์” รังสรรค์เมนูพรีเมียม ดันปลาพื้นถิ่นสู่สัตว์น้ำเศรษฐกิจมูลค่าสูงอย่างยั่งยืน - ผู้จัดการออนไลน์",
+      "summary": "จังหวัดพัทลุง เปิดฉาก “เทศกาลกิ๋นปลาชะโอน ของดีเมืองลุง และท่องเที่ยววิถีน้ำ” ชูไฮไลต์ “เชฟจากัวร์” รังสรรค์เมนูพรีเมียม ดันปลาพื้นถิ่นสู่สัตว์น้ำเศรษฐกิจมูลค่าสูงอย่างยั่งยืน ผู้จัดการออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cVpYNW5QU193aEtJc0Y3M21VcXV5QkUzVDR2bnFlV3RVNnN3OFRyVmd2bjhMbnhmUWZsY1kwc0htNFdUSGJYTHNOa21jU3RtOFRXU205SEtHa1MycUEtQWM3QkM1QUk?oc=5",
+      "agency": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "tags": [
+        "พัทลุง",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_fa5d80ac0fc0a81905b79b32",
@@ -2111,7 +2173,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_440a0913c249e99c5efd4b82",
@@ -2127,39 +2189,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
-    },
-    {
-      "id": "phatthalung_news_aa940515902c9a1524e804ea",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_news_rss",
-      "title": "ผู้ว่าราชการจังหวัดพัทลุง เปิดเวทีปล่อยพลังคนรุ่นใหม่! ประกวด TO BE NUMBER ONE IDOL 2570 ค้นหาเยาวชนต้นแบบ เก่งและดี ห่างไกลยาเสพติด - กรมประชาสัมพันธ์",
-      "summary": "ผู้ว่าราชการจังหวัดพัทลุง เปิดเวทีปล่อยพลังคนรุ่นใหม่! ประกวด TO BE NUMBER ONE IDOL 2570 ค้นหาเยาวชนต้นแบบ เก่งและดี ห่างไกลยาเสพติด กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSHJHUTJkOWFaVGg3M2xlRlVHVmRrNl9hMWo2R3czWWJtUzBiSEJPSWVmU2xzMktvZWttSVI3cU1Fd1JkcURoZk5XUGhidmRYWTFJUXJqejdPR1Q2anVLcGZYMjJUcExORm5OdE5sNVk5X1lsVWc?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-18T06:38:31.000Z",
-      "tags": [
-        "พัทลุง",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
-    },
-    {
-      "id": "phatthalung_news_0c40d51f05d5d23f47483298",
-      "province_slug": "phatthalung",
-      "source_id": "phatthalung_news_rss",
-      "title": "สนง.กกต.จว.พัทลุง ร่วมสังเกตการณ์การอบรมกรรมการประจำหน่วยเลือกตั้ง และเจ้าหน้าที่รักษาความปลอดภัยประจำหน่วยเลือกตั้ง ณ โรงเรียนวัดแหลมโตนด อำเภอควนขนุน จังหวัดพัทลุง (กรณีแทนตำแหน่งที่ว่าง) ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "สนง.กกต.จว.พัทลุง ร่วมสังเกตการณ์การอบรมกรรมการประจำหน่วยเลือกตั้ง และเจ้าหน้าที่รักษาความปลอดภัยประจำหน่วยเลือกตั้ง ณ โรงเรียนวัดแหลมโตนด อำเภอควนขนุน จังหวัดพัทลุง (กรณีแทนตำแหน่งที่ว่าง) ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPQ2xUQzNUTWhoSEI3clc0ajI4dFp4cGlWVF9pWEF5VUY3U2oyLXhIVVhvRU9ramtUTy1TSk1wMkNyR2o0dVp4a3AtdV9adGhNUU5rQTE0d3NTb05PT0wyWVdzOUd1Z09mYXZpa3NvdFYwdFM0bENj?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-21T07:00:00.000Z",
-      "tags": [
-        "พัทลุง",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_a4a45d6c554dda357425e87a",
@@ -2175,23 +2205,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
-      "id": "phatthalung_news_07e8f957277dd1652e15c522",
+      "id": "phatthalung_news_0c40d51f05d5d23f47483298",
       "province_slug": "phatthalung",
       "source_id": "phatthalung_news_rss",
-      "title": "ผู้ว่าราชการจังหวัดพัทลุง ประกอบพิธีลอยเถ้าดอกไม้จันทน์ น้อมรำลึกในพระมหากรุณาธิคุณอันหาที่สุดมิได้ ของ สมเด็จพระบรมราชชนนีพันปีหลวง - กรมประชาสัมพันธ์",
-      "summary": "ผู้ว่าราชการจังหวัดพัทลุง ประกอบพิธีลอยเถ้าดอกไม้จันทน์ น้อมรำลึกในพระมหากรุณาธิคุณอันหาที่สุดมิได้ ของ สมเด็จพระบรมราชชนนีพันปีหลวง กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwN2VTUUtzWkhEblFLWDRoODZ1cFpIMGlRVUxucUZWWFFVRjduQTlqdTJSX0lpRENtQmJqbzdScE9LbFdpUE8wWkpiZEluaVItajNPRlF4dXd0OVF3cW1CMlBHbVR1ZmxhX01JR3BzaGRZTU1TQmc?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-18T09:05:32.000Z",
+      "title": "สนง.กกต.จว.พัทลุง ร่วมสังเกตการณ์การอบรมกรรมการประจำหน่วยเลือกตั้ง และเจ้าหน้าที่รักษาความปลอดภัยประจำหน่วยเลือกตั้ง ณ โรงเรียนวัดแหลมโตนด อำเภอควนขนุน จังหวัดพัทลุง (กรณีแทนตำแหน่งที่ว่าง) ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "สนง.กกต.จว.พัทลุง ร่วมสังเกตการณ์การอบรมกรรมการประจำหน่วยเลือกตั้ง และเจ้าหน้าที่รักษาความปลอดภัยประจำหน่วยเลือกตั้ง ณ โรงเรียนวัดแหลมโตนด อำเภอควนขนุน จังหวัดพัทลุง (กรณีแทนตำแหน่งที่ว่าง) ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPQ2xUQzNUTWhoSEI3clc0ajI4dFp4cGlWVF9pWEF5VUY3U2oyLXhIVVhvRU9ramtUTy1TSk1wMkNyR2o0dVp4a3AtdV9adGhNUU5rQTE0d3NTb05PT0wyWVdzOUd1Z09mYXZpa3NvdFYwdFM0bENj?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-21T07:00:00.000Z",
       "tags": [
         "พัทลุง",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
+    },
+    {
+      "id": "phatthalung_news_aa940515902c9a1524e804ea",
+      "province_slug": "phatthalung",
+      "source_id": "phatthalung_news_rss",
+      "title": "ผู้ว่าราชการจังหวัดพัทลุง เปิดเวทีปล่อยพลังคนรุ่นใหม่! ประกวด TO BE NUMBER ONE IDOL 2570 ค้นหาเยาวชนต้นแบบ เก่งและดี ห่างไกลยาเสพติด - กรมประชาสัมพันธ์",
+      "summary": "ผู้ว่าราชการจังหวัดพัทลุง เปิดเวทีปล่อยพลังคนรุ่นใหม่! ประกวด TO BE NUMBER ONE IDOL 2570 ค้นหาเยาวชนต้นแบบ เก่งและดี ห่างไกลยาเสพติด กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSHJHUTJkOWFaVGg3M2xlRlVHVmRrNl9hMWo2R3czWWJtUzBiSEJPSWVmU2xzMktvZWttSVI3cU1Fd1JkcURoZk5XUGhidmRYWTFJUXJqejdPR1Q2anVLcGZYMjJUcExORm5OdE5sNVk5X1lsVWc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-18T06:38:31.000Z",
+      "tags": [
+        "พัทลุง",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     },
     {
       "id": "phatthalung_news_69531fdf10e5ed392d55b883",
@@ -2207,7 +2253,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:53:29.496Z"
+      "fetched_at": "2026-12-30T14:32:57.821Z"
     }
   ]
 }

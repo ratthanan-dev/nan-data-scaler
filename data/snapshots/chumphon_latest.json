@@ -1,9 +1,9 @@
 {
   "province": "chumphon",
-  "generated_at": "2026-12-29T23:51:16.318Z",
+  "generated_at": "2026-12-30T14:30:29.716Z",
   "stats": {
-    "checked": 398,
-    "inserted": 398,
+    "checked": 401,
+    "inserted": 401,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "chumphon_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "chumphon_nasa_firms": {
       "ok": true,
@@ -48,6 +48,10 @@
       "ok": true,
       "count": 8
     },
+    "chumphon_mots_tourism": {
+      "ok": true,
+      "count": 1
+    },
     "chumphon_gdcatalog": {
       "ok": true,
       "count": 333
@@ -62,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 337,
+  "datasets_count": 338,
   "datasets_preview": [
     {
       "id": "chumphon:ref:dopa_districts_86",
@@ -88,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-29T23:13:38.534Z",
-      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "source_created_at": "2026-12-30T13:49:37.390Z",
+      "source_modified_at": "2026-12-30T13:49:37.390Z",
       "content_hash": "930908b2d31f1e631a823517fa62f5d04bafb2d8ce6a0525c915b8402fbce8bc",
       "search_text": "รายชื่ออำเภอจังหวัดชุมพร Chumphon 8 อำเภอ 70 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 8601 อำเภอเมืองชุมพร Mueang Chumphon 86000 ท่าตะเภา, ปากน้ำ, ท่ายาง, บางหมาก, นาทุ่ง, นาชะอัง, ตากแดด, บางลึก, หาดพันไกร, วังไผ่, วังใหม่, บ้านนา, ขุนกระทิง, ทุ่งคา, วิสัยเหนือ, หาดทรายรี, ถ้ำสิงห์ 8602 อำเภอท่าแซะ Tha Sae 86140 ท่าแซะ, คุริง, สลุย, นากระตาม, รับร่อ, ท่าข้าม, หงษ์เจริญ, หินแก้ว, ทรัพย์อนันต์, สองพี่น้อง 8603 อำเภอปะทิว Pathio 86160 บางสน, ทะเลทรัพย์, สะพลี, ชุมโค, ดอนยาง, ปากคลอง, เขาไชยราช 8604 อำเภอหลังสวน Lang Suan 86110 หลังสวน, ขันเงิน, ท่ามะพลา, นาขา, นาพญา, บ้านควน, บางมะพร้าว, บางน้ำจืด, ปากน้ำ, พ้อแดง, แหลมทราย, วังตะกอ, หาดยาย 8605 อำเภอละแม Lamae 86170 ละแม, ทุ่งหลวง, สวนแตง, ทุ่งคาวัด 8606 อำเภอพะโต๊ะ Phato 86180 พะโต๊ะ, ปากทรง, ปังหวาน, พระรักษ์ 8607 อำเภอสวี Sawi 86130 นาโพธิ์, สวี, ทุ่งระยะ, ท่าหิน, ปากแพรก, ด่านสวี, ครน, วิสัยใต้, นาสัก, เขาทะลุ, เขาค่าย 8608 อำเภอทุ่งตะโก Thung Tako 86220 ปากตะโก, ทุ่งตะไคร, ตะโก, ช่องไม้แก้ว",
       "raw_metadata": {
@@ -97,8 +101,8 @@
         "subdistrict_total": 70,
         "province_code": "86"
       },
-      "fetched_at": "2026-12-29T23:13:38.534Z",
-      "updated_at": "2026-12-29T23:13:38.534Z"
+      "fetched_at": "2026-12-30T13:49:37.390Z",
+      "updated_at": "2026-12-30T13:49:37.390Z"
     },
     {
       "id": "chumphon:sao:audited_entities",
@@ -124,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://cpn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
-      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_modified_at": "2026-12-30T13:49:58.599Z",
       "content_hash": "d37fa4ebcbcdbf5f27ed1296302206e612d6537820dee68af52bb58e17cc4dc2",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดชุมพร ชุมพร อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลสองพี่น้อง อ.ท่าแซะ จ.ชุมพร ท่าแซะ สองพี่น้อง องค์การบริหารส่วนตำบลทรัพย์อนันต์ อ.ท่าแซะ จ.ชุมพร ท่าแซะ ทรัพย์อนันต์ องค์การบริหารส่วนตำบลท่าข้าม อ.ท่าแซะ จ.ชุมพร ท่าแซะ ท่าข้าม องค์การบริหารส่วนตำบลคุริง อ.ท่าแซะ จ.ชุมพร ท่าแซะ คุริง องค์การบริหารส่วนตำบลท่าแซะ อ.ท่าแซะ จ.ชุมพร ท่าแซะ ท่าแซะ องค์การบริหารส่วนตำบลหินแก้ว อ.ท่าแซะ จ.ชุมพร ท่าแซะ หินแก้ว องค์การบริหารส่วนตำบลรับร่อ อ.ท่าแซะ จ.ชุมพร ท่าแซะ รับร่อ องค์การบริหารส่วนตำบลนากระตาม อ.ท่าแซะ จ.ชุมพร ท่าแซะ นากระตาม องค์การบริหารส่วนตำบลสลุย อ.ท่าแซะ จ.ชุมพร ท่าแซะ สลุย องค์การบริหารส่วนตำบลหงษ์เจริญ อ.ท่าแซะ จ.ชุมพร ท่าแซะ หงษ์เจริญ องค์การบริหารส่วนตำบลตะโก อ.ทุ่งตะโก จ.ชุมพร ทุ่งตะโก ตะโก องค์การบริหารส่วนตำบลช่องไม้แก้ว อ.ทุ่งตะโก จ.ชุมพร ทุ่งตะโก ช่องไม้แก้ว องค์การบริหารส่วนตำบลปากคลอง อ.ปะทิว จ.ชุมพร ปะทิว ปากคลอง องค์การบริหารส่วนตำบลสะพลี อ.ปะทิว จ.ชุมพร ปะทิว สะพลี องค์การบริหารส่วนตำบลเขาไชยราช อ.ปะทิว จ.ชุมพร ปะทิว เขาไชยราช องค์การบริหารส่วนตำบลดอนยาง อ.ปะทิว จ.ชุมพร ปะทิว ดอนยาง องค์การบริหารส่วนตำบลปากทรง อ.พะโต๊ะ จ.ชุมพร พะโต๊ะ ปากทรง องค์การบริหารส่วนตำบลพะโต๊ะ อ.พะโต๊ะ จ.ชุมพร พะโต๊ะ พะโต๊ะ องค์การบริหารส่วนตำบลพระรักษ์ อ.พะโต๊ะ จ.ชุมพร พะโต๊ะ พระรักษ์ องค์การบริหารส่วนตำบลปังหวาน อ.พะโต๊ะ จ.ชุมพร พะโต๊ะ ปังหวาน องค์การบริหารส่วนตำบลวังไผ่ อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร วังไผ่ องค์การบริหารส่วนตำบลตากแดด อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ตากแดด องค์การบริหารส่วนตำบลทุ่งคา อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ทุ่งคา องค์การบริหารส่วนตำบลถ้ำสิงห์ อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ถ้ำสิงห์ องค์การบริหารส่วนตำบลบ้านนา อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร บ้านนา องค์การบริหารส่วนตำบลนาทุ่ง อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร นาทุ่ง องค์การบริหารส่วนตำบลปากน้ำ อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ปากน้ำ องค์การบริหารส่วนตำบลวิสัยเหนือ อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร วิสัยเหนือ องค์การบริหารส่วนตำบลหาดพันไกร อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร หาดพันไกร องค์การบริหารส่วนตำบลสวนแตง อ.ละแม จ.ชุมพร ละแม สวนแตง องค์การบริหารส่วนตำบลทุ่งหลวง อ.ละแม จ.ชุมพร ละแม ทุ่งหลวง องค์การบริหารส่วนตำบลละแม อ.ละแม จ.ชุมพร ละแม ละแม องค์การบริหารส่วนตำบลทุ่งคาวัด อ.ละแม จ.ชุมพร ละแม ทุ่งคาวัด องค์การบริหารส่วนตำบลเขาทะลุ อ.สวี จ.ชุมพร สวี เขาทะลุ องค์การบริหารส่วนตำบลด่านสวี อ.สวี จ.ชุมพร สวี ด่านสวี องค์การบริหารส่วนตำบลครน อ.สวี จ.ชุมพร สวี ครน องค์การบริหารส่วนตำบลท่าหิน อ.สวี จ.ชุมพร สวี ท่าหิน องค์การบริหารส่วนตำบลสวี อ.สวี จ.ชุมพร สวี สวี องค์การบริหารส่วนตำบลวิสัยใต้ อ.สวี จ.ชุมพร สวี วิสัยใต้ องค์การบริหารส่วนตำบลนาสัก อ.สวี จ.ชุมพร สวี นาสัก องค์การบริหารส่วนตำบลทุ่งระยะ อ.สวี จ.ชุมพร สวี ทุ่งระยะ องค์การบริหารส่วนตำบลเขาค่าย อ.สวี จ.ชุมพร สวี เขาค่าย องค์การบริหารส่วนตำบลบางน้ำจืด อ.หลังสวน จ.ชุมพร หลังสวน บางน้ำจืด องค์การบริหารส่วนตำบลบ้านควน อ.หลังสวน จ.ชุมพร หลังสวน บ้านควน องค์การบริหารส่วนตำบลนาขา อ.หลังสวน จ.ชุมพร หลังสวน นาขา องค์การบริหารส่วนตำบลพ้อแดง อ.หลังสวน จ.ชุมพร หลังสวน พ้อแดง องค์การบริหารส่วนตำบลหาดยาย อ.หลังสวน จ.ชุมพร หลังสวน หาดยาย องค์การบริหารส่วนตำบลบางมะพร้าว อ.หลังสวน จ.ชุมพร หลังสวน บางมะพร้าว องค์การบริหารส่วนตำบลนาพญา อ.หลังสวน จ.ชุมพร หลังสวน นาพญา องค์การบริหารส่วนตำบลแหลมทราย อ.หลังสวน จ.ชุมพร หลังสวน แหลมทราย เทศบาลตำบลบางลึก อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร บางลึก เทศบาลตำบลวังใหม่ อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร วังใหม่ เทศบาลตำบลท่ายาง อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ท่ายาง เทศบาลตำบลปากน้ำชุมพร อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ปากน้ำ เทศบาลตำบลวังไผ่ อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร วังไผ่ เทศบาลตำบลหาดทรายรี อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร หาดทรายรี เทศบาลตำบลบางหมาก อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร บางหมาก เทศบาลตำบลนาชะอัง อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร นาชะอัง เทศบาลตำบลขุนกระทิง อ.เมืองชุมพร จ.ชุมพร เมืองชุมพร ขุนกระทิง เทศบาลตำบลปากตะโก อ.ทุ่งตะโก จ.ชุมพร ทุ่งตะโก ปากตะโก",
       "raw_metadata": {
         "entity_count": 81,
         "subdomain": "cpn"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon:sao:audit_reports",
@@ -160,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://cpn.audit.go.th/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-03-05T04:31:53Z",
       "content_hash": "013268f2198f6964c1b9d7f77ce583bfacc44457ae157a6874fcef9a56e21ff3",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดชุมพร ชุมพร กิจกรรมตรวจสอบ สตง. “สตง. เผยผลตรวจสอบระบบเตือนภัยล่วงหน้า (Early Warning System) ชี้จุดอ่อนการครอบคลุมพื้นที่เสี่ยงอุทกภัยและดินถล่ม” สำนักตรวจเงินแผ่นดินจังหวัดชุมพร กิจกรรมตรวจสอบ สตง. Investigative - เปิดกรุผลสอบสตง.(48) ปรับภูมิทัศน์อบต.หาดทรายรีชุมพร ก่อสร้างอาคาร-อุปกรณ์ ไม่คุ้มค่า สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. สตง.สั่งอบจ.ชุมพร เรียกเงินคืน2ล.-หาผู้รับผิดชอบ ให้งบอุดหนุนทีมบอลอ... สตง. / สำนักข่าวอิศรา",
@@ -168,8 +172,8 @@
         "report_count": 3,
         "region": "rao13"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon:nacc:cases_and_ita",
@@ -196,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-07-10T07:00:00.000Z",
       "content_hash": "376aca92b1120335728e80272890c69c9baf8aa071cf02029f12d91d195434ad",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดชุมพร ชุมพร ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลอดีต ผอ.ศูนย์ออกโฉนดสุราษฎร์-ชุมพร และพวก ออกเอกสารทับที่ป่าพรุ-ป่าชายเลน 29 แปลง ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต ร้อง ปปช.ถูกผู้บริหาร กกต.ชุมพร กีดกัน กลั่นแกล้ง ยกเลิกงานโดยไม่มีเหตุผล ผู้จัดการออนไลน์ ชี้มูลความผิด/ดำเนินคดี ขยายผลซองเงินห้องทำงาน! ป.ป.ช.ชี้มูล'รัชฎา'คดีที่ 2 โยงทุจริตซื้อกล้าไม้อุทยานฯชุมพร สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.เข้าตรวจสอบรถยนต์ อบจ.ชุมพร ที่ข้าราชการระดับหัวหน้านำไปใช้ส่วนตัว พบเกิดอุบัติเหตุจริง ผู้จัดการออนไลน์ ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ชุมพร ตรวจโครงการพัฒนาลุ่มน้ำคลองละแมตอนล่าง งบ 345 ล. กรมชลแจงตาข่ายพังเพราะน้ำท่วม สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.ฟ้องเอง! คุก 2 ปี 6 ด. อดีตนายก อบจ.ชุมพร - ปลัดฯ ทุจริตจัดฝึกอบรมผู้นำท้องถิ่น สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลอาญา นายกอบต.สลุย ชุมพร-พวก ไม่ลงประกาศสอบราคากลางปรับปรุงถนน 5 โครงการ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.เชือดอดีตนายกเทศมนตรีทะเลทรัพย์ จ.ชุมพร ตัดถนนเข้าบ้านหัวคะแนนโดยมิชอบ สำนักข่าวอิศรา",
@@ -204,8 +208,56 @@
         "item_count": 8,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "chumphon:mots:tourism_monthly",
+      "external_id": "mots_tourism_chumphon",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_mots_tourism",
+      "title": "สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดชุมพร พ.ศ. 2562–2569 (MOTS)",
+      "description": "สรุปสถิติผู้เยี่ยมเยือนไทย/ต่างชาติ ผู้เข้าพัก รายได้จากการท่องเที่ยว และอัตราการเข้าพักของจังหวัดชุมพร แบบรายปี (2562–2569) และรายเดือนล่าสุด 12 เดือน จากกระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "organization": "กระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "category": "tourism",
+      "tags": [
+        "ชุมพร",
+        "ท่องเที่ยว",
+        "ผู้เยี่ยมเยือน",
+        "รายได้ท่องเที่ยว",
+        "อัตราเข้าพัก",
+        "MOTS"
+      ],
+      "formats": [
+        "CSV",
+        "TABLE"
+      ],
+      "license": "Public Statistics (MOTS / Kaggle compiled)",
+      "update_frequency": "monthly",
+      "source_url": "https://www.mots.go.th/news/category/820",
+      "source_created_at": "2026-12-30T13:53:30.866Z",
+      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "content_hash": "d5252ee7612d9a716306debe320ce63a73e6bc6ee79b30af21468ab4c5a7cb18",
+      "search_text": "สถิติท่องเที่ยว จังหวัดชุมพร Chumphon ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1969220 คน รายได้ 8021.87 ล้านบาท",
+      "raw_metadata": {
+        "latest_month": "2026-09",
+        "source_months": 93,
+        "y2568": {
+          "ช่วงเวลา": "ปี 2568",
+          "ระดับข้อมูล": "รายปี",
+          "ผู้เยี่ยมเยือนรวม (คน)": 1969220,
+          "ชาวไทย (คน)": 1888214,
+          "ชาวต่างชาติ (คน)": 81006,
+          "ผู้เข้าพัก (คน)": 1420643,
+          "รายได้รวม (ล้านบาท)": 8021.87,
+          "รายได้ไทย (ล้านบาท)": 7633.08,
+          "รายได้ต่างชาติ (ล้านบาท)": 388.79,
+          "อัตราเข้าพัก (%)": 64.32,
+          "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
+        }
+      },
+      "fetched_at": "2026-12-30T13:53:30.866Z",
+      "updated_at": "2026-12-30T13:53:30.866Z"
     },
     {
       "id": "chumphon:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -236,8 +288,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:5c45da74-e9a1-4200-bba3-92e089dbec77",
@@ -270,8 +322,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:cdf006df-2716-44aa-8d5a-71d3c76c1ec5",
@@ -304,8 +356,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:cf4c618c-4ad9-4757-b302-dc9e76008c37",
@@ -338,8 +390,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:440052d9-ed41-4368-a064-43d8ed858862",
@@ -371,8 +423,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -406,8 +458,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:3984ffdd-9e72-49ba-87e2-736574178006",
@@ -440,8 +492,8 @@
           "ทุเรียน"
         ]
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:24e1bc00-f0b1-4efa-a1a7-db1c5fe71189",
@@ -472,8 +524,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:9114cb80-ff93-445f-9d03-6e45e0a9c4bd",
@@ -504,8 +556,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:19797140-3eeb-4fdc-9f78-755bc2c24f3c",
@@ -537,8 +589,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:a42e5434-a558-4e0c-b3ea-5864c73fe367",
@@ -569,8 +621,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:402f570b-16b4-4dbd-a821-f5900edab3f0",
@@ -601,8 +653,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:1bca4c05-7df1-4ca0-b6e6-182db71d7fcd",
@@ -634,8 +686,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:5d568dfb-1a5d-4347-be49-5ba26a99b589",
@@ -667,8 +719,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:2cefab5e-8078-4267-a8c6-a0caf7b41896",
@@ -701,8 +753,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:44eeedf8-080d-4253-be1e-24e5b043c9e2",
@@ -734,8 +786,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:b69f2bd4-2c46-4242-bc87-8ffb92911f53",
@@ -767,8 +819,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:ef9993dd-ef86-4878-897f-364135de9b79",
@@ -800,8 +852,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:3612e1cc-ba53-4ee8-81e6-36bfab9210e3",
@@ -833,8 +885,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     },
     {
       "id": "chumphon:ckan:9f11db40-c250-4609-b8af-0407a09c76ef",
@@ -868,42 +920,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
-    },
-    {
-      "id": "chumphon:ckan:4247f5b7-a72a-466e-9f06-a9cf7c6fbac0",
-      "external_id": "4247f5b7-a72a-466e-9f06-a9cf7c6fbac0",
-      "province_slug": "chumphon",
-      "source_id": "chumphon_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://chumphon.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-21T13:52:09.700Z",
-      "source_modified_at": "2026-08-27T17:14:10.194Z",
-      "content_hash": "81feebeeafb82f77a51cf4d5bc7e6f67f0faefbb40cb3855a4695dcc020a0dde",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF ชุมพร",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-29T23:50:45.037Z",
-      "updated_at": "2026-12-29T23:50:45.037Z"
+      "fetched_at": "2026-12-30T14:29:57.851Z",
+      "updated_at": "2026-12-30T14:29:57.851Z"
     }
   ],
   "env_readings": [
@@ -917,22 +935,22 @@
       "district": "ต.ท่าตะเภา อ.เมือง",
       "latitude": 10.495142389105824,
       "longitude": 99.18935409512319,
-      "primary_value": 22.3,
+      "primary_value": 23.6,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 22.3,
+        "pm25": 23.6,
         "pm10": null,
-        "aqi": 43,
-        "o3": 27,
+        "aqi": 117,
+        "o3": 79,
         "co": 0.4,
-        "no2": 7,
+        "no2": 11,
         "so2": 1,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ท่าตะเภา อ.เมือง, จ.ชุมพร"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:air_quality:open_meteo:chumphon_center",
@@ -944,19 +962,19 @@
       "district": "อ.เมืองชุมพร",
       "latitude": 10.5,
       "longitude": 99.20001,
-      "primary_value": 16.3,
+      "primary_value": 25,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 16.3,
-        "pm10": 20,
-        "us_aqi": 59,
-        "ozone": 115,
-        "no2": 6.6,
+        "pm25": 25,
+        "pm10": 28.9,
+        "us_aqi": 147,
+        "ozone": 158,
+        "no2": 3.2,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:385586",
@@ -982,8 +1000,8 @@
         "tambon": "รับร่อ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:2567",
@@ -1010,7 +1028,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:1095455",
@@ -1022,22 +1040,22 @@
       "district": "อ.พะโต๊ะ",
       "latitude": 9.85488,
       "longitude": 98.8401,
-      "primary_value": 16.78,
+      "primary_value": 16.77,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 16.78,
+        "waterlevel_msl": 16.77,
         "waterlevel_m": null,
-        "storage_percent": 74.36,
+        "storage_percent": 74.33,
         "situation_level": 4,
         "river": "คลองหลังสวน",
-        "diff_wl_bank": 5.78,
+        "diff_wl_bank": 5.79,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "พะโต๊ะ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:845",
@@ -1049,22 +1067,49 @@
       "district": "อ.สวี",
       "latitude": 10.2312,
       "longitude": 99.09844,
-      "primary_value": 1.15,
+      "primary_value": 1.26,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 1.15,
+        "waterlevel_msl": 1.26,
         "waterlevel_m": null,
-        "storage_percent": 71.87,
+        "storage_percent": 73.62,
         "situation_level": 4,
         "river": "คลองสวี",
-        "diff_wl_bank": 1.76,
+        "diff_wl_bank": 1.65,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นาโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "chumphon:water_level:thaiwater:846",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SVI002",
+      "station_name": "สวี 2",
+      "district": "อ.สวี",
+      "latitude": 10.203275,
+      "longitude": 99.04355,
+      "primary_value": 0.73,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 0.73,
+        "waterlevel_m": null,
+        "storage_percent": 28.66,
+        "situation_level": 2,
+        "river": "คลองสวี",
+        "diff_wl_bank": 8.51,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "นาสัก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:1095872",
@@ -1090,35 +1135,8 @@
         "tambon": "บ้านนา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "chumphon:water_level:thaiwater:846",
-      "province_slug": "chumphon",
-      "source_id": "chumphon_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "SVI002",
-      "station_name": "สวี 2",
-      "district": "อ.สวี",
-      "latitude": 10.203275,
-      "longitude": 99.04355,
-      "primary_value": 0.26,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 0.26,
-        "waterlevel_m": null,
-        "storage_percent": 24.73,
-        "situation_level": 2,
-        "river": "คลองสวี",
-        "diff_wl_bank": 8.98,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "นาสัก",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:2655",
@@ -1144,8 +1162,8 @@
         "tambon": "นากระตาม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:1109494",
@@ -1157,22 +1175,22 @@
       "district": "อ.ทุ่งตะโก",
       "latitude": 10.112872,
       "longitude": 99.07568,
-      "primary_value": 4.13,
+      "primary_value": 4.12,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 4.13,
+        "waterlevel_msl": 4.12,
         "waterlevel_m": null,
-        "storage_percent": 17.05,
+        "storage_percent": 16.75,
         "situation_level": 2,
         "river": "คลองตะโก",
-        "diff_wl_bank": 2.82,
+        "diff_wl_bank": 2.83,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ช่องไม้แก้ว",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:1265531",
@@ -1199,7 +1217,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:2656",
@@ -1211,22 +1229,49 @@
       "district": "อ.ท่าแซะ",
       "latitude": 10.66562,
       "longitude": 99.17123,
-      "primary_value": 7.84,
+      "primary_value": 7.68,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 7.84,
+        "waterlevel_msl": 7.68,
         "waterlevel_m": null,
-        "storage_percent": 11.78,
+        "storage_percent": 10.26,
         "situation_level": 2,
         "river": "คลองท่าแซะ",
-        "diff_wl_bank": 9.29,
+        "diff_wl_bank": 9.45,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าแซะ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "chumphon:water_level:thaiwater:999395",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "X.248",
+      "station_name": "บ้านหาดใน",
+      "district": "อ.ท่าแซะ",
+      "latitude": 10.6377,
+      "longitude": 99.05022,
+      "primary_value": 21.55,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 21.55,
+        "waterlevel_m": null,
+        "storage_percent": 67.27,
+        "situation_level": 3,
+        "river": "คลองรับรอ",
+        "diff_wl_bank": 2.34,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "รับร่อ",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:2654",
@@ -1253,34 +1298,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "chumphon:water_level:thaiwater:999395",
-      "province_slug": "chumphon",
-      "source_id": "chumphon_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "X.248",
-      "station_name": "บ้านหาดใน",
-      "district": "อ.ท่าแซะ",
-      "latitude": 10.6377,
-      "longitude": 99.05022,
-      "primary_value": 21.16,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 21.16,
-        "waterlevel_m": null,
-        "storage_percent": 61.82,
-        "situation_level": 3,
-        "river": "คลองรับรอ",
-        "diff_wl_bank": 2.73,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "รับร่อ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:2650",
@@ -1307,7 +1325,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:841",
@@ -1319,22 +1337,22 @@
       "district": "อ.หลังสวน",
       "latitude": 9.953369,
       "longitude": 99.06444,
-      "primary_value": 0.04,
+      "primary_value": 0.12,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.04,
+        "waterlevel_msl": 0.12,
         "waterlevel_m": null,
-        "storage_percent": 47.04,
+        "storage_percent": 48.07,
         "situation_level": 3,
         "river": "คลองหลังสวน",
-        "diff_wl_bank": 4.11,
+        "diff_wl_bank": 4.03,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ขันเงิน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:2649",
@@ -1346,49 +1364,49 @@
       "district": "อ.พะโต๊ะ",
       "latitude": 9.78357,
       "longitude": 98.77781,
-      "primary_value": 39.94,
+      "primary_value": 39.92,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 39.94,
+        "waterlevel_msl": 39.92,
         "waterlevel_m": null,
-        "storage_percent": 32.61,
+        "storage_percent": 32.42,
         "situation_level": 3,
         "river": "คลองหลังสวน",
-        "diff_wl_bank": 6.86,
+        "diff_wl_bank": 6.88,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "พะโต๊ะ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "chumphon:water_level:thaiwater:1317026",
+      "id": "chumphon:water_level:thaiwater:1317025",
       "province_slug": "chumphon",
       "source_id": "chumphon_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSN10",
-      "station_name": "ประตูระบายน้ำสามแก้ว",
+      "station_id": "TSN09",
+      "station_name": "ประตูระบายน้ำหัววัง",
       "district": "อ.เมืองชุมพร",
-      "latitude": 10.520002,
-      "longitude": 99.183231,
-      "primary_value": 1.74,
+      "latitude": 10.556349,
+      "longitude": 99.177254,
+      "primary_value": 1.78,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 1.74,
+        "waterlevel_msl": 1.78,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 1.74,
+        "diff_wl_bank": 1.78,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางลึก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:water_level:thaiwater:1317019",
@@ -1414,35 +1432,35 @@
         "tambon": "สองพี่น้อง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "chumphon:water_level:thaiwater:1317025",
+      "id": "chumphon:water_level:thaiwater:1317026",
       "province_slug": "chumphon",
       "source_id": "chumphon_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSN09",
-      "station_name": "ประตูระบายน้ำหัววัง",
+      "station_id": "TSN10",
+      "station_name": "ประตูระบายน้ำสามแก้ว",
       "district": "อ.เมืองชุมพร",
-      "latitude": 10.556349,
-      "longitude": 99.177254,
-      "primary_value": 1.84,
+      "latitude": 10.520002,
+      "longitude": 99.183231,
+      "primary_value": 1.71,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 1.84,
+        "waterlevel_msl": 1.71,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 1.84,
+        "diff_wl_bank": 1.71,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางลึก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:1100907",
@@ -1454,17 +1472,17 @@
       "district": "อ.ละแม",
       "latitude": 9.77439,
       "longitude": 98.95418,
-      "primary_value": 5,
+      "primary_value": 3.7,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 5,
+        "rain_24h": 3.7,
         "rain_1h": null,
         "tambon": "ละแม",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-29T21:50:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:1999",
@@ -1485,8 +1503,8 @@
         "tambon": "นาสัก",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:846",
@@ -1507,30 +1525,52 @@
         "tambon": "นาสัก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "chumphon:rainfall:thaiwater:1119553",
+      "id": "chumphon:rainfall:thaiwater:1100904",
       "province_slug": "chumphon",
       "source_id": "chumphon_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "EG12",
-      "station_name": "บ้านหาดทรายรี ม.8",
-      "district": "อ.สวี",
-      "latitude": 10.19248,
-      "longitude": 99.1858,
+      "station_id": "TB09",
+      "station_name": "ศาลาประชุมหมู่บ้าน บ้านทับขอน หมู่ 5",
+      "district": "อ.พะโต๊ะ",
+      "latitude": 9.79152,
+      "longitude": 98.69954,
       "primary_value": 0.1,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0.1,
         "rain_1h": null,
-        "tambon": "ท่าหิน",
+        "tambon": "ปากทรง",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-29T21:50:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "chumphon:rainfall:thaiwater:1100905",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TB10",
+      "station_name": "ศูนย์ข้อมูลประจำหมู่บ้าน บ้านห้างแก หมู่ 2",
+      "district": "อ.พะโต๊ะ",
+      "latitude": 9.71399,
+      "longitude": 98.70506,
+      "primary_value": 0.1,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0.1,
+        "rain_1h": null,
+        "tambon": "ปากทรง",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:1100908",
@@ -1551,8 +1591,8 @@
         "tambon": "ปากน้ำ",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-29T21:50:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:835",
@@ -1573,8 +1613,8 @@
         "tambon": "หาดพันไกร",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:836",
@@ -1595,8 +1635,8 @@
         "tambon": "วังใหม่",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:838",
@@ -1617,8 +1657,8 @@
         "tambon": "หงษ์เจริญ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:840",
@@ -1639,8 +1679,8 @@
         "tambon": "เขาไชยราช",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:841",
@@ -1661,8 +1701,8 @@
         "tambon": "ขันเงิน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:842",
@@ -1683,8 +1723,8 @@
         "tambon": "ทุ่งคาวัด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:845",
@@ -1705,8 +1745,8 @@
         "tambon": "นาโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:847",
@@ -1727,8 +1767,8 @@
         "tambon": "เขาค่าย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:rainfall:thaiwater:1965",
@@ -1749,30 +1789,60 @@
         "tambon": "นาชะอัง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "chumphon:rainfall:thaiwater:1966",
+      "id": "chumphon:weather:tmd:48517",
       "province_slug": "chumphon",
-      "source_id": "chumphon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1044",
-      "station_name": "บ้านเสียบญวน",
-      "district": "อ.เมืองชุมพร",
-      "latitude": 10.50721,
-      "longitude": 99.065207,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "source_id": "chumphon_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48517",
+      "station_name": "สถานีอุตุนิยมวิทยา ชุมพร",
+      "district": "สถานีชุมพร",
+      "latitude": 10.49875,
+      "longitude": 99.18847,
+      "primary_value": 21,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
       "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังใหม่",
-        "agency": "ทน."
+        "temperature_c": 21,
+        "max_temp_c": 30.5,
+        "min_temp_c": 20.8,
+        "relative_humidity_pct": 95,
+        "pressure_hpa": 1013.94,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "chumphon:weather:tmd:48520",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48520",
+      "station_name": "สถานีอุตุนิยมวิทยา สวี สกษ.",
+      "district": "สถานีสวี สกษ.",
+      "latitude": 10.33333,
+      "longitude": 99.1,
+      "primary_value": 21.6,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 21.6,
+        "max_temp_c": 30.6,
+        "min_temp_c": 21.4,
+        "relative_humidity_pct": 97,
+        "pressure_hpa": 1013.89,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "chumphon:hotspot:firms_viirs:chumphon",
@@ -1802,8 +1872,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-29T23:13:27.450Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:49:25.598Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     }
   ],
   "news": [
@@ -1822,7 +1892,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_sao_48893f4f115ec01f6b496634",
@@ -1839,7 +1909,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_sao_e2f508ee0dcb075e3ed874ea",
@@ -1856,7 +1926,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_nacc_971a14b877810b82605bcc22",
@@ -1873,7 +1943,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_nacc_17928d84b4fc62fcb7531c01",
@@ -1890,7 +1960,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_nacc_22dd3975a1bda5febabd6fd5",
@@ -1907,7 +1977,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_nacc_1567055cdca34085e72f785d",
@@ -1924,7 +1994,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_nacc_34124ef41dab4817115bb2aa",
@@ -1941,7 +2011,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "chumphon_nacc_fa20b384dd46682d036c96f0",
@@ -1958,7 +2028,23 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "chumphon_news_c88088a685d9d4c924949f4e",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_news_rss",
+      "title": "กกต.ชุมพร เข้าร่วมประกอบพิธีถวายราชสักการะ และกล่าวคำถวายราชสดุดี เพื่อน้อมรำลึกในพระมหากรุณาธิคุณ อันยิ่งใหญ่ของสมเด็จพระเจ้าตากสินมหาราช - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดชุมพร - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กกต.ชุมพร เข้าร่วมประกอบพิธีถวายราชสักการะ และกล่าวคำถวายราชสดุดี เพื่อน้อมรำลึกในพระมหากรุณาธิคุณ อันยิ่งใหญ่ของสมเด็จพระเจ้าตากสินมหาราช - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดชุมพร สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kSnIwZ3Q1ejdNd1VGQWV1aEdkNmZqOE1yOV9YSVFlQTlPb2ZBbTBDT1ZfYTdDNWxnYTdUMkRyUEFEWmpDRk1BZ2czMWlzcWZHblpkcHcwRk1PTzhpc3RVcVE4eGZTc183MUZJUGxwQQ?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-27T08:00:00.000Z",
+      "tags": [
+        "ชุมพร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_416b398ef9353d8258716808",
@@ -1974,23 +2060,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
-    },
-    {
-      "id": "chumphon_news_c88088a685d9d4c924949f4e",
-      "province_slug": "chumphon",
-      "source_id": "chumphon_news_rss",
-      "title": "กกต.ชุมพร เข้าร่วมประกอบพิธีถวายราชสักการะ และกล่าวคำถวายราชสดุดี เพื่อน้อมรำลึกในพระมหากรุณาธิคุณ อันยิ่งใหญ่ของสมเด็จพระเจ้าตากสินมหาราช - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "กกต.ชุมพร เข้าร่วมประกอบพิธีถวายราชสักการะ และกล่าวคำถวายราชสดุดี เพื่อน้อมรำลึกในพระมหากรุณาธิคุณ อันยิ่งใหญ่ของสมเด็จพระเจ้าตากสินมหาราช สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kSnIwZ3Q1ejdNd1VGQWV1aEdkNmZqOE1yOV9YSVFlQTlPb2ZBbTBDT1ZfYTdDNWxnYTdUMkRyUEFEWmpDRk1BZ2czMWlzcWZHblpkcHcwRk1PTzhpc3RVcVE4eGZTc183MUZJUGxwQQ?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-12-27T08:00:00.000Z",
-      "tags": [
-        "ชุมพร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_45aadb0504e9af5cdc78ef53",
@@ -2006,7 +2076,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_b91f1080350ac0f0877187db",
@@ -2022,7 +2092,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_e0fb64bbf6a313592f6090aa",
@@ -2038,7 +2108,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_d72478bd4750ec0fd0f56908",
@@ -2054,23 +2124,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
-    },
-    {
-      "id": "chumphon_news_7d2fb7b22374fed4774450ed",
-      "province_slug": "chumphon",
-      "source_id": "chumphon_news_rss",
-      "title": "เวทีลูกทุ่งคึกคัก! ชุมพรเปิดประกวดผู้นำชาย–หญิง 16 คน ร่วมสืบสานเพลงไทยลูกทุ่ง - www.topnews.co.th",
-      "summary": "เวทีลูกทุ่งคึกคัก! ชุมพรเปิดประกวดผู้นำชาย–หญิง 16 คน ร่วมสืบสานเพลงไทยลูกทุ่ง www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CN0pTZm5GT0F2NExlRUwtM3hkV25pMmFWQjUtOFR4MXlXOGo3cERaLVA0ME5yNlQxYWhQM3V2UVFVYU1vN3ZzcVFORC1ldms?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-25T06:49:18.000Z",
-      "tags": [
-        "ชุมพร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_cfa64221655fd6199ed02b38",
@@ -2086,7 +2140,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
+    },
+    {
+      "id": "chumphon_news_7d2fb7b22374fed4774450ed",
+      "province_slug": "chumphon",
+      "source_id": "chumphon_news_rss",
+      "title": "เวทีลูกทุ่งคึกคัก! ชุมพรเปิดประกวดผู้นำชาย–หญิง 16 คน ร่วมสืบสานเพลงไทยลูกทุ่ง - www.topnews.co.th",
+      "summary": "เวทีลูกทุ่งคึกคัก! ชุมพรเปิดประกวดผู้นำชาย–หญิง 16 คน ร่วมสืบสานเพลงไทยลูกทุ่ง www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CN0pTZm5GT0F2NExlRUwtM3hkV25pMmFWQjUtOFR4MXlXOGo3cERaLVA0ME5yNlQxYWhQM3V2UVFVYU1vN3ZzcVFORC1ldms?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-25T06:49:18.000Z",
+      "tags": [
+        "ชุมพร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
       "id": "chumphon_news_0efa77b6ea4e05af58db75d0",
@@ -2102,39 +2172,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
-      "id": "chumphon_news_c28e9e2d24fcf54ea4147737",
+      "id": "chumphon_news_42c11687dd012d41ce554c31",
       "province_slug": "chumphon",
       "source_id": "chumphon_news_rss",
-      "title": "🌧️ กองทัพภาคที่ 4 เร่งฟื้นฟูพื้นที่ประสบภัยน้ำป่าไหลหลาก อ.หลังสวน จ.ชุมพร ส่งกำลังพลลงพื้นที่ช่วยเหลือประชาชน ทำความสะอาดบ้านเรือนและขนย้ายสิ่งของหลังน้ำลด 📍 เมื่อวันที่ 24 ตุลาคม 2569 เวลา 09.00 น. พันโท ชัชชล ฤทธิมนตรี ผู้บังคับกองพันทหารปืนใหญ่ที่ 25 กรมทหารปืนใหญ่ที่ 5 มอบหมายให้ชุดปฏิบัติการกิจการพลเรือน (ชป.กร.) กองพันประจำอำเภอ บูรณาการความร่วมมือกับผู้นำท้องถิ่นและหน่วยงานที่เกี่ยวข้อง ลงพื้นที่ช่วยเหลือประชาชนที่ได้รับผลกระทบจากสถานการณ์น้ำป่าไหลหลาก ในพื้นที่อำเภอหลังสวน จังหวัดชุมพร โดยก่อนหน้านี้ เมื่อวันที่ 23 ตุลาคม 2569 เวลา 20.30 น. หน่วยได้เข้าร่วมประชุมเตรียมความพร้อมในการฟื้นฟูพื้นที่ประสบภัย ร่วมกับหน่วยงานในพื้นที่ โดยมี นายมานิต บริพันธ์ นายอำเภอหลังสวน ร่วมประชุม เพื่อประสานการปฏิบัติและวางแนวทางช่วยเหลือประชาชนที่ได้รับผลกระทบอย่างเป็นระบบ จากนั้นในวันที่ 24 ตุลาคม 2569 กำลังพลได้ร่วมกับผู้นำท้องถิ่น ลงพื้นที่เยี่ยมเยียนประชาชน สำรวจและตรวจสอบความเสียหายของบ้านเรือน พร้อมช่วยฟื้นฟูทำความสะอาด ขนย้ายสิ่งของ และทรัพย์สินที่ได้รับผลกระทบจากน้ำท่วม ในพื้นที่หมู่ - Facebook",
-      "summary": "🌧️ กองทัพภาคที่ 4 เร่งฟื้นฟูพื้นที่ประสบภัยน้ำป่าไหลหลาก อ.หลังสวน จ.ชุมพร ส่งกำลังพลลงพื้นที่ช่วยเหลือประชาชน ทำความสะอาดบ้านเรือนและขนย้ายสิ่งของหลังน้ำลด 📍 เมื่อวันที่ 24 ตุลาคม 2569 เวลา 09.00 น. พันโท ชัชชล ฤทธิมนตรี ผู้บังคับกองพันทหารปืนใหญ่ที่ 25 กรมทหารปืนใหญ่ที่ 5 มอบหมายให้ชุดปฏิบัติการกิจการพลเรือน (ชป.กร.) กองพันประจำอำเภอ บูรณาการความร่วมมือกับผู้นำท้องถิ่นและหน่วยงานที่เกี่ยวข้อง ลงพื้นที่ช่วยเหลือประชาชนที่ได้รับผลกระทบจากสถานการณ์น้ำป่าไหลหลาก ในพื้นที่อำเภอหลังสวน จังหวัดชุมพร โดยก่อนหน้านี้ เมื่อวันที่ 23 ตุลาคม 2569 เวลา 20.30 น. หน่วยได้เข้าร่วมประชุมเตรียมความพร้อมในการ",
-      "url": "https://news.google.com/rss/articles/CBMi9AdBVV95cUxQQTZuTkRHSzVDelBrTVUyaXMtazktM1J3Z3lQRnM3ckl6c3c2Q0IxZk16WTJvN2Jma21SekNENEZFekJYTmpvZWh3MHd2SHpYSm9LOEk3eFMyel8tZE1lTWo2WTJGazRzNlJETnBlSzBOaG8yMVhjczQ5OWF6VV9yekFDck8xZHhmYkRtMHFnMDEycDdFZG1mYi02VFJFMG9mTkF5bE1yNlhNX1V0U0dUOU1CWExMQjZuTVQ0WkFOSFpBZFY1RWdDMzZrXy14NFJPNnMyekVZTGM0OHhkS2ZBdXZDRXMydFVYd2JneTF0TmdYUWtWcEpOZ3R2dDk1QzY4SHBLRjNFLWdWbm91OVZBQU5GdlB0SXhuSEkxTlBDeTJaTWhSSkhCdW9yQmFiYTdaSWhpYkc2WkgxVHBkbmgyWGd5UEhsUlB0bjBiR2NVZ19qeHZFMXhvSE9fTWR6R1NnNkpHLVJyWno1bGxxVTltd1ZtZlZFUngtZDZtdVdaQjNORHJmTFNuVUlieUdtQlE1TE02UUdqYnNUdnh1UkU5MmF2anpQSHB1bWs3SG85RTItVFMwQl95VHpZNWhDTlpCSHdtbGFJd1VzT3hnTnJTazVMY2ZSakgwSTdOWHJNdVg3ODBVSzFvaHdmWV85ZmpMTjBSVUpwVGxfeVJtMlUxWEF4M2I4eE9PMTdiMEtzMGlpOGFBbDdFd0MxYXd1US1idUdZZmJMN1dZc3FLMWVlYXBfMGJydDQtSzY3SVpBWGRPM3lZVGJKQVBSZGlXaFdqZUdTSWgwaXpZd0tQdjdjdnUxWmRTdVV6VjJnOTM1bUpRRzVyTThRUlVCNHV1am10QzlDamFYbWxUWkJOQkVrYmRHa04tekNuVkdWU203NDNMNk5NOUxmVDVrd2J1ZU5LZlRuazF4SWtvZUs0MVZpUXpsRjZycUJNTnE3SXd3ckVCanhWbTRaUV9oWEdYUHc1Z3NRME5VTkE0VXRlZHVoa3V2aVctZG94QWtKUEFoVGZGZFdISEplQWV4d1RDZEpKRk5OR2lxVGhpdEdtYTZYSWFsNjBWSXlhbkRoZTZNclF2RTJESHZCWFZhX1JoWmFybU5uSVZCcEVvdDNFWTNpcE8tRzZxZXJ0WE0zWm1lcy14b09rY3ZkdU5jdjNLZVlRVnhuZmxpTlFVY2hnMUxEU2dmNkI5T0dWeG5wV0dqMVdmellkTlNLRlc5bDdjWFA1bTVlLUpLZHZvN19Ca2pIdHVqd0I1WU1Zd2V4RERjM0RnWGNLWmFJQlM5R0hXVFZoQnlzRFNiRTNvd1lGbVNQaTJSMnZtanloWHJOVmRhaVlQVEV3?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-10-25T07:00:00.000Z",
+      "title": "ร่วมมอบสิ่งของสนับสนุนการออกร้านกาชาดจังหวัดชุมพร ประจำปี 2569 - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ร่วมมอบสิ่งของสนับสนุนการออกร้านกาชาดจังหวัดชุมพร ประจำปี 2569 สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwdUZ5QjkyVEU1QVR4bG5Xc1drSHlWSkxzMnFPQXhRX1dlaF9mM0ROUDQxcGVfaGxPNVBIOU1MNDVDSjluXzZ3UHVxNDZiTG1YZTBBUHMyTG9zaUcwcjdiblFlckpyR2lYUkptamVmbw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-08T08:00:00.000Z",
       "tags": [
         "ชุมพร",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     },
     {
-      "id": "chumphon_news_442dd79b515b022b059a46b1",
+      "id": "chumphon_news_2ab8b651da1b98f9ce970457",
       "province_slug": "chumphon",
       "source_id": "chumphon_news_rss",
-      "title": "ลงพื้นที่ช่วยเหลือเหตุอุทกภัย อ.หลังสวน จ.ชุมพร โดย ป.5 พัน.25 🏅เมื่อ 13 พ.ย. 69 เวลา 1700 พ.ท. ชัชชล ฤทธิมนตรี ผบ.ป.5 พัน.25 มอบหมายให้ ฝกร.ฯ จัดชุดประเมินสถานการณ์ป้องกัน เเละชุดป้องกันบรรเทาสาธารณภัยที่ 1 เข้าช่วยเหลือประชาชนที่ได้รับผลกระทบจากสถานการณ์อุทกภัย น้ำป่าไหลหลาก ดินโคลนถล่ม น้ำล้นตลิ่ง น้ำท่วมขัง ในพื้นที่ อ.หลังสวน จว.ช.พ. ดำเนินการบริจาคสิ่งของอุปโภคบริโภคที่จำเป็น ร่วมกับส่วนราชการในพื้นที่ให้แก่ประชาชน ม.7 บ้านหนองหลวง ต.พ้อแดง อ.หลังสวน จว.ช.พ. เพื่อบรรเทาความเดือดร้อน และช่วยเหลือประชาชนในเบื้องต้น #ศูนย์ประชาสัมพันธ์กองทัพบก #RTA #กองทัพบก #กองทัพบกRoyalthaiarmy - Facebook",
-      "summary": "ลงพื้นที่ช่วยเหลือเหตุอุทกภัย อ.หลังสวน จ.ชุมพร โดย ป.5 พัน.25 🏅เมื่อ 13 พ.ย. 69 เวลา 1700 พ.ท. ชัชชล ฤทธิมนตรี ผบ.ป.5 พัน.25 มอบหมายให้ ฝกร.ฯ จัดชุดประเมินสถานการณ์ป้องกัน เเละชุดป้องกันบรรเทาสาธารณภัยที่ 1 เข้าช่วยเหลือประชาชนที่ได้รับผลกระทบจากสถานการณ์อุทกภัย น้ำป่าไหลหลาก ดินโคลนถล่ม น้ำล้นตลิ่ง น้ำท่วมขัง ในพื้นที่ อ.หลังสวน จว.ช.พ. ดำเนินการบริจาคสิ่งของอุปโภคบริโภคที่จำเป็น ร่วมกับส่วนราชการในพื้นที่ให้แก่ประชาชน ม.7 บ้านหนองหลวง ต.พ้อแดง อ.หลังสวน จว.ช.พ. เพื่อบรรเทาความเดือดร้อน และช่วยเหลือประชาชนในเบื้องต้น #ศูนย์ประชาสัมพันธ์กองทัพบก #RTA #กองทัพบก #กองทัพบกRoyalthaiarmy Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6gZBVV95cUxQVzlPNXIxTHN1aFdtWWFESjF1N1RiTHRJME5wOTV0cGQ5QWpyUEgzQjBZTjlSZEt3S256MWVMY3NlaHZ1eWZaWG5mRkpLQW5QZTFIbkpNekk3SnJCTGdFQjlZSHhHd2RRajJQTXE4ZVNFNVRjcnBZUC14cS00YlRUWjY4RXd4dkdLM0Y2Zlhma1ZCVC1xS1VOdHdZWHYwY3JxdVZSSVNOWEVJRjBtZVROMHRwdEV4QWxwTDBueUlCWVJrdDZDYURtUHpqajh3ekNaa01DdDgybUp6SkFBYl9rU0JlRDdMUVB0d01MeVlBVWNMVTdtYWNwYWp4NFpRVGpXajBvSzU3SkNHWjA5YUFhNU5lT3Y5ZUNhS2N4TnkxcF90MUlqLUl1aVBKbzZpSm1RaUdhYndZZGZJN3ZZUFBDVVZfdnoteVNlS0dKTHpYNkMwTUVJbGU2ZV85czRpRHpMNW1rWW9RaVRsOVRYVUhOZTBWbF92N3l1LVBrMnZTTkJNUnVUTFBZTXFfOGUtX3pZX2NmV1dmbTJvdmV2SlRjbzV6bjM3LTFQWFpwUXFQNjVaemdkNVVZNzd3c2R1T2x0UzdMRk41LUdBTUdYRmctU0JzTE1neXZmbndyeDFCZ19PSEx0cW1SOTVpZHU0cE1DeUpZVGw0LXdMekJTTk56MUFCWkVTR1pLSjllckNGTF90eWFrTkg0Uk1jZ1F5eXk0UVMzNzFoWktrcWFIeU5RQkN3ckJXTlpzWlV3bC1WWVhEY051WFhHZERzeWVqNnppS1NKUHRGd3E3X0Fnbkk5alRIa2F3LTZ6cmJPWUVYN1c0VlRKV056blJ1X2o3LWVQUDIybkh0OFREaG55LXFQZ1pWNzRaMFp3VlNSUlY5dy00eWwwejJic01ZUm0tWXhkVGdlUWlLT1kwekYzT3pzUkkzUTRSUXF6dDJQaXNFRDY2ZGlJeXlKVWxxWElrZW1qWTBtMDBNM3JFb1lLSUFhQUxTTUlpdWdsenA4SWpxRl9FYThSeHU3ekUtTGZFdUw4YWl3b1NTSF9Zd0ZrOV93bkpMb0NlQ3J4NEs5VkE1dExxVWEwWW9DLWNmUXR2a3RiV2N5RmU5YTB1UFBxR0hjVU0zQ3VOcmhZOEFDNUpNMl9aLTVHX3diUzJB?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-11-13T08:00:00.000Z",
+      "title": "กกต.ชุมพร ร่วมปฏิบัติหน้าที่ประจำร้านกาชาด ภายในงานกาชาดจังหวัดชุมพร สำหรับงานเทิดพระเกียรติพลเรือเอก พระเจ้าบรมวงศ์เธอ พระองค์เจ้าอาภากรเกียรติวงศ์ กรมหลวงชุมพรเขตอุดมศักดิ์ และงานกาชาดจังหวัดชุมพร ประจำปี 2569 ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กกต.ชุมพร ร่วมปฏิบัติหน้าที่ประจำร้านกาชาด ภายในงานกาชาดจังหวัดชุมพร สำหรับงานเทิดพระเกียรติพลเรือเอก พระเจ้าบรมวงศ์เธอ พระองค์เจ้าอาภากรเกียรติวงศ์ กรมหลวงชุมพรเขตอุดมศักดิ์ และงานกาชาดจังหวัดชุมพร ประจำปี 2569 ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ia1dZZ1BzX1lJU2c1YjBlSl9RZ19TZjByOWVDVVVrS0dsYkltT2VSUXBTZXFsVjRDQ0pfdEk4Z1QxSFlXQVc3SWZ0c2w3WEdzaWo5ZDRrYnZDaVV6bFFoc3NOUy15T1hmTmhuSFlkZw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-23T08:00:00.000Z",
       "tags": [
         "ชุมพร",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:51:14.365Z"
+      "fetched_at": "2026-12-30T14:30:27.738Z"
     }
   ]
 }

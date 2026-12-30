@@ -1,9 +1,9 @@
 {
   "province": "prachuapkhirikhan",
-  "generated_at": "2026-12-29T23:35:18.406Z",
+  "generated_at": "2026-12-30T14:13:44.181Z",
   "stats": {
-    "checked": 455,
-    "inserted": 455,
+    "checked": 459,
+    "inserted": 459,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "prachuapkhirikhan_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 3
     },
     "prachuapkhirikhan_nasa_firms": {
       "ok": true,
@@ -46,7 +46,11 @@
     },
     "prachuapkhirikhan_nacc_watch": {
       "ok": true,
-      "count": 2
+      "count": 1
+    },
+    "prachuapkhirikhan_mots_tourism": {
+      "ok": true,
+      "count": 1
     },
     "prachuapkhirikhan_gdcatalog": {
       "ok": true,
@@ -62,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 393,
+  "datasets_count": 394,
   "datasets_preview": [
     {
       "id": "prachuapkhirikhan:ref:dopa_districts_77",
@@ -88,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-29T23:13:38.534Z",
-      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "source_created_at": "2026-12-30T13:49:37.390Z",
+      "source_modified_at": "2026-12-30T13:49:37.390Z",
       "content_hash": "87746d36647f1a6a46154089788b6356105bd7cdd03934a630641d9225b5d8e9",
       "search_text": "รายชื่ออำเภอจังหวัดประจวบคีรีขันธ์ Prachuap Khiri Khan 8 อำเภอ 48 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 7701 อำเภอเมืองประจวบคีรีขันธ์ Mueang Prachuap Khiri Khan 77000 ประจวบคีรีขันธ์, เกาะหลัก, คลองวาฬ, ห้วยทราย, อ่าวน้อย, บ่อนอก 7702 อำเภอกุยบุรี Kui Buri 77150 กุยบุรี, กุยเหนือ, เขาแดง, ดอนยายหนู, สามกระทาย, หาดขาม 7703 อำเภอทับสะแก Thap Sakae 77130 ทับสะแก, อ่างทอง, นาหูกวาง, เขาล้าน, ห้วยยาง, แสงอรุณ 7704 อำเภอบางสะพาน Bang Saphan 77140 กำเนิดนพคุณ, พงศ์ประศาสน์, ร่อนทอง, ธงชัย, ชัยเกษม, ทองมงคล, แม่รำพึง 7705 อำเภอบางสะพานน้อย Bang Saphan Noi 77170 ปากแพรก, บางสะพาน, ทรายทอง, ช้างแรก, ไชยราช 7706 อำเภอปราณบุรี Pran Buri 77120 ปราณบุรี, เขาน้อย, ปากน้ำปราณ, หนองตาแต้ม, วังก์พง, เขาจ้าว 7707 อำเภอหัวหิน Hua Hin 77110 หัวหิน, หนองแก, หินเหล็กไฟ, หนองพลับ, ทับใต้, ห้วยสัตว์ใหญ่, บึงนคร 7708 อำเภอสามร้อยยอด Sam Roi Yot 77180 สามร้อยยอด, ศิลาลอย, ไร่เก่า, ศาลาลัย, ไร่ใหม่",
       "raw_metadata": {
@@ -97,8 +101,8 @@
         "subdistrict_total": 48,
         "province_code": "77"
       },
-      "fetched_at": "2026-12-29T23:13:38.534Z",
-      "updated_at": "2026-12-29T23:13:38.534Z"
+      "fetched_at": "2026-12-30T13:49:37.390Z",
+      "updated_at": "2026-12-30T13:49:37.390Z"
     },
     {
       "id": "prachuapkhirikhan:sao:audited_entities",
@@ -124,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://pkn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
-      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_modified_at": "2026-12-30T13:49:58.599Z",
       "content_hash": "5c1ff0b1a02a6c1d83b270ef3ca19466eded56b74cdf3b5a85e90d7112a9ac6b",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดประจวบคีรีขันธ์ ประจวบคีรีขันธ์ อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกุยบุรี อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี กุยบุรี องค์การบริหารส่วนตำบลกุยเหนือ อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี กุยเหนือ องค์การบริหารส่วนตำบลเขาแดง อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี เขาแดง องค์การบริหารส่วนตำบลดอนยายหนู อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี ดอนยายหนู องค์การบริหารส่วนตำบลสามกระทาย อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี สามกระทาย องค์การบริหารส่วนตำบลหาดขาม อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี หาดขาม องค์การบริหารส่วนตำบลเขาล้าน อ.ทับสะแก จ.ประจวบคีรีขันธ์ ทับสะแก เขาล้าน องค์การบริหารส่วนตำบลทับสะแก อ.ทับสะแก จ.ประจวบคีรีขันธ์ ทับสะแก ทับสะแก องค์การบริหารส่วนตำบลนาหูกวาง อ.ทับสะแก จ.ประจวบคีรีขันธ์ ทับสะแก นาหูกวาง องค์การบริหารส่วนตำบลแสงอรุณ อ.ทับสะแก จ.ประจวบคีรีขันธ์ ทับสะแก แสงอรุณ องค์การบริหารส่วนตำบลห้วยยาง อ.ทับสะแก จ.ประจวบคีรีขันธ์ ทับสะแก ห้วยยาง องค์การบริหารส่วนตำบลอ่างทอง อ.ทับสะแก จ.ประจวบคีรีขันธ์ ทับสะแก อ่างทอง องค์การบริหารส่วนตำบลกำเนิดนพคุณ อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน กำเนิดนพคุณ องค์การบริหารส่วนตำบลชัยเกษม อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน ชัยเกษม องค์การบริหารส่วนตำบลทองมงคล อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน ทองมงคล องค์การบริหารส่วนตำบลธงชัย อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน ธงชัย องค์การบริหารส่วนตำบลพงศ์ประศาสน์ อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน พงศ์ประศาสน์ องค์การบริหารส่วนตำบลแม่รำพึง อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน แม่รำพึง องค์การบริหารส่วนตำบลร่อนทอง อ.บางสะพาน จ.ประจวบคีรีขันธ์ บางสะพาน ร่อนทอง องค์การบริหารส่วนตำบลช้างแรก อ.บางสะพานน้อย จ.ประจวบคีรีขันธ์ บางสะพานน้อย ช้างแรก องค์การบริหารส่วนตำบลไชยราช อ.บางสะพานน้อย จ.ประจวบคีรีขันธ์ บางสะพานน้อย ไชยราช องค์การบริหารส่วนตำบลทรายทอง อ.บางสะพานน้อย จ.ประจวบคีรีขันธ์ บางสะพานน้อย ทรายทอง องค์การบริหารส่วนตำบลบางสะพาน อ.บางสะพานน้อย จ.ประจวบคีรีขันธ์ บางสะพานน้อย บางสะพาน องค์การบริหารส่วนตำบลปากแพรก อ.บางสะพานน้อย จ.ประจวบคีรีขันธ์ บางสะพานน้อย ปากแพรก องค์การบริหารส่วนตำบลเขาจ้าว อ.ปราณบุรี จ.ประจวบคีรีขันธ์ ปราณบุรี เขาจ้าว องค์การบริหารส่วนตำบลปราณบุรี อ.ปราณบุรี จ.ประจวบคีรีขันธ์ ปราณบุรี ปราณบุรี องค์การบริหารส่วนตำบลปากน้ำปราณ อ.ปราณบุรี จ.ประจวบคีรีขันธ์ ปราณบุรี ปากน้ำปราณ องค์การบริหารส่วนตำบลวังก์พง อ.ปราณบุรี จ.ประจวบคีรีขันธ์ ปราณบุรี วังก์พง องค์การบริหารส่วนตำบลหนองตาแต้ม อ.ปราณบุรี จ.ประจวบคีรีขันธ์ ปราณบุรี หนองตาแต้ม องค์การบริหารส่วนตำบลเกาะหลัก อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ เกาะหลัก องค์การบริหารส่วนตำบลคลองวาฬ อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ คลองวาฬ องค์การบริหารส่วนตำบลบ่อนอก อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ บ่อนอก องค์การบริหารส่วนตำบลห้วยทราย อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ ห้วยทราย องค์การบริหารส่วนตำบลอ่าวน้อย อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ อ่าวน้อย องค์การบริหารส่วนตำบลไร่เก่า อ.สามร้อยยอด จ.ประจวบคีรีขันธ์ สามร้อยยอด ไร่เก่า องค์การบริหารส่วนตำบลไร่ใหม่ อ.สามร้อยยอด จ.ประจวบคีรีขันธ์ สามร้อยยอด ไร่ใหม่ องค์การบริหารส่วนตำบลศาลาลัย อ.สามร้อยยอด จ.ประจวบคีรีขันธ์ สามร้อยยอด ศาลาลัย องค์การบริหารส่วนตำบลศิลาลอย อ.สามร้อยยอด จ.ประจวบคีรีขันธ์ สามร้อยยอด ศิลาลอย องค์การบริหารส่วนตำบลสามร้อยยอด อ.สามร้อยยอด จ.ประจวบคีรีขันธ์ สามร้อยยอด สามร้อยยอด องค์การบริหารส่วนตำบลทับใต้ อ.หัวหิน จ.ประจวบคีรีขันธ์ หัวหิน ทับใต้ องค์การบริหารส่วนตำบลบึงนคร อ.หัวหิน จ.ประจวบคีรีขันธ์ หัวหิน บึงนคร องค์การบริหารส่วนตำบลหนองพลับ อ.หัวหิน จ.ประจวบคีรีขันธ์ หัวหิน หนองพลับ องค์การบริหารส่วนตำบลห้วยสัตว์ใหญ่ อ.หัวหิน จ.ประจวบคีรีขันธ์ หัวหิน ห้วยสัตว์ใหญ่ องค์การบริหารส่วนตำบลหินเหล็กไฟ อ.หัวหิน จ.ประจวบคีรีขันธ์ หัวหิน หินเหล็กไฟ เทศบาลตำบลคลองวาฬ อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ เทศบาลตำบลคลองวาฬ เทศบาลตำบล กม.5 อ.เมืองประจวบคีรีขันธ์ จ.ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ เทศบาลตำบล กม.5 เทศบาลตำบลกุยบุรี อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี เทศบาลตำบลกุยบุรี เทศบาลตำบลไร่ใหม่ อ.กุยบุรี จ.ประจวบคีรีขันธ์ กุยบุรี เทศบาลตำบลไร่ใหม่ เทศบาลตำบลทับสะแก อ.ทับสะแก จ.ประจวบคีรีข",
       "raw_metadata": {
         "entity_count": 63,
         "subdomain": "pkn"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "prachuapkhirikhan:sao:audit_reports",
@@ -160,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://pkn.audit.go.th/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-11-18T04:58:18Z",
       "content_hash": "d582bd5ae0892582a0514d77523b6e2e52d2720a6963b9febb0cc330906929b5",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดประจวบคีรีขันธ์ ประจวบคีรีขันธ์ ตรวจสอบการปฏิบัติตามกฎหมาย ผลการตรวจสอบการปฏิบัติตามกฎหมาย ประจำปีงบประมาณ พ.ศ. 2569 สำนักตรวจเงินแผ่นดินจังหวัดประจวบคีรีขันธ์ ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ สรุปผลการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงาน สำนักตรวจเงินแผ่นดินจังหวัดประจวบคีรีขันธ์ ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การประชุมสัมมนาเพิ่มความรู้ และทักษะการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานของ สตภ.12 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 12 (เพชรบุรี) ตรวจสอบการปฏิบัติตามกฎหมาย สรุปผลการตรวจสอบการปฏิบัติตามกฎหมาย โครงการเช่าใช้อุปกรณ์การเรียนการสอนสำหรับครูและนักเรียน ภายใต้โครงการส่งเสริมการเรียนรู้ขั้นพื้นฐานทุกที่ทุกเวลา ของหน่วยรับตรวจ ปีงบประมาณ พ.ศ. 2569 สำนักตรวจเงินแผ่นดินจังหวัดประจวบคีรีขันธ์",
@@ -168,8 +172,8 @@
         "report_count": 4,
         "region": "rao12"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "prachuapkhirikhan:nacc:cases_and_ita",
@@ -196,16 +200,95 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-12-22T08:49:59.000Z",
-      "content_hash": "b9801f9eee2bd2b21fbd88c4b6f1d2928176cf573f543c85dc0a68dfbf2b90fd",
-      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดประจวบคีรีขันธ์ ประจวบคีรีขันธ์ ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. ประจวบฯ\" ลงพื้นที่เฝ้าระวัง ติดตาม และสังเกตการณ์ แยกประจวบคีรีขันธ์ – แยกเกาะหลัก งบฯกว่า 886 ล้านบาท ล่าช้ากว่าแผนงานถึง 20% topnews.co.th ภารกิจป้องกันการทุจริต ปปช.ประจวบคีรีขันธ์ แถลงเชือด 2 นายก อบต.หลังศาลมีคำพิพากษาถึงที่สุด nationtv.tv",
+      "content_hash": "b44936cdb6459c00bdbda5f3062eba501c0af9f99b775c80f8e3c064f8dba3b5",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดประจวบคีรีขันธ์ ประจวบคีรีขันธ์ ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. ประจวบฯ\" ลงพื้นที่เฝ้าระวัง ติดตาม และสังเกตการณ์ แยกประจวบคีรีขันธ์ – แยกเกาะหลัก งบฯกว่า 886 ล้านบาท ล่าช้ากว่าแผนงานถึง 20% topnews.co.th",
       "raw_metadata": {
-        "item_count": 2,
+        "item_count": 1,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "prachuapkhirikhan:mots:tourism_monthly",
+      "external_id": "mots_tourism_prachuapkhirikhan",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_mots_tourism",
+      "title": "สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดประจวบคีรีขันธ์ พ.ศ. 2562–2569 (MOTS)",
+      "description": "สรุปสถิติผู้เยี่ยมเยือนไทย/ต่างชาติ ผู้เข้าพัก รายได้จากการท่องเที่ยว และอัตราการเข้าพักของจังหวัดประจวบคีรีขันธ์ แบบรายปี (2562–2569) และรายเดือนล่าสุด 12 เดือน จากกระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "organization": "กระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "category": "tourism",
+      "tags": [
+        "ประจวบคีรีขันธ์",
+        "ท่องเที่ยว",
+        "ผู้เยี่ยมเยือน",
+        "รายได้ท่องเที่ยว",
+        "อัตราเข้าพัก",
+        "MOTS"
+      ],
+      "formats": [
+        "CSV",
+        "TABLE"
+      ],
+      "license": "Public Statistics (MOTS / Kaggle compiled)",
+      "update_frequency": "monthly",
+      "source_url": "https://www.mots.go.th/news/category/820",
+      "source_created_at": "2026-12-30T13:53:30.866Z",
+      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "content_hash": "bc3b6fd48dff484ff125ae9a4b39fa69ffdadac0f94312a385a16dbf14c83d63",
+      "search_text": "สถิติท่องเที่ยว จังหวัดประจวบคีรีขันธ์ Prachuap Khiri Khan ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 11493514 คน รายได้ 53688.95 ล้านบาท",
+      "raw_metadata": {
+        "latest_month": "2026-09",
+        "source_months": 93,
+        "y2568": {
+          "ช่วงเวลา": "ปี 2568",
+          "ระดับข้อมูล": "รายปี",
+          "ผู้เยี่ยมเยือนรวม (คน)": 11493514,
+          "ชาวไทย (คน)": 10721956,
+          "ชาวต่างชาติ (คน)": 771558,
+          "ผู้เข้าพัก (คน)": 6017100,
+          "รายได้รวม (ล้านบาท)": 53688.95,
+          "รายได้ไทย (ล้านบาท)": 45598.04,
+          "รายได้ต่างชาติ (ล้านบาท)": 8090.91,
+          "อัตราเข้าพัก (%)": 72.8,
+          "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
+        }
+      },
+      "fetched_at": "2026-12-30T13:53:30.866Z",
+      "updated_at": "2026-12-30T13:53:30.866Z"
+    },
+    {
+      "id": "prachuapkhirikhan:ckan:da4f02e2-b671-4c64-8b13-987a1ec238ee",
+      "external_id": "da4f02e2-b671-4c64-8b13-987a1ec238ee",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_gdcatalog",
+      "title": "พื้นที่ปลูกมะพร้าว",
+      "description": "พื้นที่ปลูกมะพร้าวของจังหวัดประจวบคีรีขันธ์มีลักษณะเป็นพื้นที่ขนาดใหญ่ต่อเนื่องตามแนวชายฝั่ง มีความเหมาะสมทางธรรมชาติสูง ให้ผลผลิตตลอดปี และเชื่อมโยงกับอุตสาหกรรมแปรรูปอย่างเข้มแข็ง จึงถือเป็นฐานการผลิตมะพร้าวที่สำคัญที่สุดของประเทศไทยทั้งในด้านปริมาณและคุณภาพ สะท้อนให้เห็นว่ามะพร้าวเป็นพืชเศรษฐกิจหลักของจังหวัด และมีบทบาทสำคัญต่อรายได้ของเกษตรกรและเศรษฐกิจในระดับพื้นที่อย่างชัดเจน",
+      "organization": "สำนักงานเกษตรจังหวัดประจวบคีรีขันธ์",
+      "category": "agriculture",
+      "tags": [
+        "มะพร้าว"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://prachuapkhirikhan.gdcatalog.go.th/dataset/saipin-chooojit",
+      "source_created_at": "2026-03-17T16:47:39.661Z",
+      "source_modified_at": "2026-12-30T03:06:45.840Z",
+      "content_hash": "de5b2f5b947d9853048dee9fc657bda08d5d16ef1c6405165a1269b8c7ddf7de",
+      "search_text": "พื้นที่ปลูกมะพร้าว พื้นที่ปลูกมะพร้าวของจังหวัดประจวบคีรีขันธ์มีลักษณะเป็นพื้นที่ขนาดใหญ่ต่อเนื่องตามแนวชายฝั่ง มีความเหมาะสมทางธรรมชาติสูง ให้ผลผลิตตลอดปี และเชื่อมโยงกับอุตสาหกรรมแปรรูปอย่างเข้มแข็ง จึงถือเป็นฐานการผลิตมะพร้าวที่สำคัญที่สุดของประเทศไทยทั้งในด้านปริมาณและคุณภาพ สะท้อนให้เห็นว่ามะพร้าวเป็นพืชเศรษฐกิจหลักของจังหวัด และมีบทบาทสำคัญต่อรายได้ของเกษตรกรและเศรษฐกิจในระดับพื้นที่อย่างชัดเจน สำนักงานเกษตรจังหวัดประจวบคีรีขันธ์ agriculture มะพร้าว CSV ประจวบคีรีขันธ์",
+      "raw_metadata": {
+        "ckan_name": "saipin-chooojit",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:42dc8fb6-deb8-46c6-8e94-b79d55c12d3d",
@@ -238,8 +321,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:43f7cd05-8919-4201-acb6-ae6f095dd0d1",
@@ -272,8 +355,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:49cb0e2a-c6db-48ca-953a-63f51f1b5f10",
@@ -305,8 +388,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -341,8 +424,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:e29184c3-1b1a-4d78-ae59-505006594ce7",
@@ -375,8 +458,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -410,8 +493,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:1cecdbb0-a273-49c6-a0a6-008560e1852d",
@@ -450,8 +533,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:aeebc40e-73c8-459c-a894-461d2bb8437e",
@@ -490,8 +573,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:e25a38e4-f029-4584-a202-086f9efd55a6",
@@ -522,8 +605,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:718b69aa-e9c5-4f25-bf07-0cf84213452e",
@@ -559,39 +642,8 @@
           "มะพร้าว - สับปะรด"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
-    },
-    {
-      "id": "prachuapkhirikhan:ckan:da4f02e2-b671-4c64-8b13-987a1ec238ee",
-      "external_id": "da4f02e2-b671-4c64-8b13-987a1ec238ee",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_gdcatalog",
-      "title": "พื้นที่ปลูกมะพร้าว",
-      "description": "พื้นที่ปลูกมะพร้าวของจังหวัดประจวบคีรีขันธ์มีลักษณะเป็นพื้นที่ขนาดใหญ่ต่อเนื่องตามแนวชายฝั่ง มีความเหมาะสมทางธรรมชาติสูง ให้ผลผลิตตลอดปี และเชื่อมโยงกับอุตสาหกรรมแปรรูปอย่างเข้มแข็ง จึงถือเป็นฐานการผลิตมะพร้าวที่สำคัญที่สุดของประเทศไทยทั้งในด้านปริมาณและคุณภาพ สะท้อนให้เห็นว่ามะพร้าวเป็นพืชเศรษฐกิจหลักของจังหวัด และมีบทบาทสำคัญต่อรายได้ของเกษตรกรและเศรษฐกิจในระดับพื้นที่อย่างชัดเจน",
-      "organization": "สำนักงานเกษตรจังหวัดประจวบคีรีขันธ์",
-      "category": "agriculture",
-      "tags": [
-        "มะพร้าว"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://prachuapkhirikhan.gdcatalog.go.th/dataset/saipin-chooojit",
-      "source_created_at": "2026-03-17T16:47:39.661Z",
-      "source_modified_at": "2026-12-01T17:06:56.758Z",
-      "content_hash": "72dc7783616ccb9c6decabb638fd8606d6a41efe9c9562af3dfff026c2d79054",
-      "search_text": "พื้นที่ปลูกมะพร้าว พื้นที่ปลูกมะพร้าวของจังหวัดประจวบคีรีขันธ์มีลักษณะเป็นพื้นที่ขนาดใหญ่ต่อเนื่องตามแนวชายฝั่ง มีความเหมาะสมทางธรรมชาติสูง ให้ผลผลิตตลอดปี และเชื่อมโยงกับอุตสาหกรรมแปรรูปอย่างเข้มแข็ง จึงถือเป็นฐานการผลิตมะพร้าวที่สำคัญที่สุดของประเทศไทยทั้งในด้านปริมาณและคุณภาพ สะท้อนให้เห็นว่ามะพร้าวเป็นพืชเศรษฐกิจหลักของจังหวัด และมีบทบาทสำคัญต่อรายได้ของเกษตรกรและเศรษฐกิจในระดับพื้นที่อย่างชัดเจน สำนักงานเกษตรจังหวัดประจวบคีรีขันธ์ agriculture มะพร้าว CSV ประจวบคีรีขันธ์",
-      "raw_metadata": {
-        "ckan_name": "saipin-chooojit",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:82c87568-8b31-4f0b-bf99-87f58abb3c49",
@@ -624,8 +676,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:b815a77f-f810-40f6-b2a2-44e3f77c2a4d",
@@ -656,8 +708,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:93c86762-67d8-436b-9441-9dc630c3d05d",
@@ -694,8 +746,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:d22c36ab-c15d-41a9-8a59-6b3e44f847af",
@@ -727,8 +779,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:7680971e-d8f4-4f36-ba75-161130621ef3",
@@ -761,8 +813,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:9b61330e-deb8-41de-b824-70fa22662330",
@@ -796,8 +848,8 @@
           "ภัยแล้ง"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:e2e7eb6a-179d-4767-b1d2-6cc95c894bea",
@@ -831,8 +883,8 @@
           "ภัยแล้ง"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:7f40d7ea-582a-4f5d-a5c2-f89b83227960",
@@ -865,8 +917,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     },
     {
       "id": "prachuapkhirikhan:ckan:f9800e2c-c7e1-4e80-b820-a28e4f420e1d",
@@ -899,46 +951,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
-    },
-    {
-      "id": "prachuapkhirikhan:ckan:8ca76215-2f91-4135-ba6e-7cb7f35dcdcd",
-      "external_id": "8ca76215-2f91-4135-ba6e-7cb7f35dcdcd",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_gdcatalog",
-      "title": "อุณหภูมิสูงสุด",
-      "description": "อุณหภูมิสูงสุดของจังหวัดประจวบคีรีขันธ์",
-      "organization": "สถานีอุตุนิยมวิทยาจังหวัดประจวบคีรีขันธ์",
-      "category": "environment",
-      "tags": [
-        "ข้อมูลภูมิอากาศ",
-        "ความกดอากาศ",
-        "สภาพอากาศ",
-        "อุณหภูมิ"
-      ],
-      "formats": [
-        "XLSX",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://prachuapkhirikhan.gdcatalog.go.th/dataset/dataset_10_43",
-      "source_created_at": "2023-02-28T02:59:04.866Z",
-      "source_modified_at": "2026-09-07T07:42:55.503Z",
-      "content_hash": "81becabc32333e41af9a5985230e64c34216dc26fc3f2fcca34bc3f8cee9a2b0",
-      "search_text": "อุณหภูมิสูงสุด อุณหภูมิสูงสุดของจังหวัดประจวบคีรีขันธ์ สถานีอุตุนิยมวิทยาจังหวัดประจวบคีรีขันธ์ environment ข้อมูลภูมิอากาศ ความกดอากาศ สภาพอากาศ อุณหภูมิ XLSX CSV ประจวบคีรีขันธ์",
-      "raw_metadata": {
-        "ckan_name": "dataset_10_43",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "มะพร้าว - สับปะรด",
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-29T23:34:53.053Z",
-      "updated_at": "2026-12-29T23:34:53.053Z"
+      "fetched_at": "2026-12-30T14:13:17.333Z",
+      "updated_at": "2026-12-30T14:13:17.333Z"
     }
   ],
   "env_readings": [
@@ -952,22 +966,22 @@
       "district": "ต.หัวหิน อ.หัวหิน",
       "latitude": 12.577835,
       "longitude": 99.953663,
-      "primary_value": 31.9,
+      "primary_value": 36.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 31.9,
-        "pm10": 61,
-        "aqi": 78,
+        "pm25": 36.3,
+        "pm10": 64,
+        "aqi": 95,
         "o3": null,
-        "co": 0.3,
+        "co": 0.4,
         "no2": null,
         "so2": null,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.หัวหิน อ.หัวหิน, ประจวบคิรีขันธ์"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:air_quality:open_meteo:prachuapkhirikhan_center",
@@ -979,19 +993,19 @@
       "district": "อ.เมืองประจวบคีรีขันธ์",
       "latitude": 11.800003,
       "longitude": 99.80002,
-      "primary_value": 14.1,
+      "primary_value": 27.5,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดีมาก",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 14.1,
-        "pm10": 14.1,
-        "us_aqi": 59,
-        "ozone": 54,
-        "no2": 6.3,
+        "pm25": 27.5,
+        "pm10": 27.9,
+        "us_aqi": 101,
+        "ozone": 114,
+        "no2": 3.4,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:2659",
@@ -1018,7 +1032,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:2658",
@@ -1044,8 +1058,8 @@
         "tambon": "ชัยเกษม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T15:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-29T16:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:9930854",
@@ -1057,22 +1071,22 @@
       "district": "อ.หัวหิน",
       "latitude": 12.60526,
       "longitude": 99.9445,
-      "primary_value": 7.28,
+      "primary_value": 7.27,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 7.28,
+        "waterlevel_msl": 7.27,
         "waterlevel_m": null,
-        "storage_percent": 5.91,
+        "storage_percent": 5.71,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 3.85,
+        "diff_wl_bank": 3.86,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หัวหิน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:784",
@@ -1084,22 +1098,22 @@
       "district": "อ.ปราณบุรี",
       "latitude": 12.38991,
       "longitude": 99.91116,
-      "primary_value": -0.38,
+      "primary_value": 0.3,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": -0.38,
+        "waterlevel_msl": 0.3,
         "waterlevel_m": null,
-        "storage_percent": 19.06,
+        "storage_percent": 26.56,
         "situation_level": 2,
         "river": "แม่น้ำปราณบุรี",
-        "diff_wl_bank": 7.31,
+        "diff_wl_bank": 6.63,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังก์พง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:832084",
@@ -1111,22 +1125,22 @@
       "district": "อ.กุยบุรี",
       "latitude": 12.09762,
       "longitude": 99.78855,
-      "primary_value": 20.24,
+      "primary_value": 20.22,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 20.24,
+        "waterlevel_msl": 20.22,
         "waterlevel_m": null,
-        "storage_percent": 16.98,
+        "storage_percent": 16.56,
         "situation_level": 2,
         "river": "แม่น้ำกุยบุรี",
-        "diff_wl_bank": 3.96,
+        "diff_wl_bank": 3.98,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หาดขาม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:1097520",
@@ -1153,7 +1167,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:1294175",
@@ -1180,7 +1194,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:12477",
@@ -1192,22 +1206,22 @@
       "district": "อ.หัวหิน",
       "latitude": 12.50849,
       "longitude": 99.84201,
-      "primary_value": 29.32,
+      "primary_value": 29.31,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 29.32,
+        "waterlevel_msl": 29.31,
         "waterlevel_m": null,
-        "storage_percent": 42.47,
+        "storage_percent": 42.24,
         "situation_level": 3,
         "river": "ห้วยมงคล",
-        "diff_wl_bank": 2.46,
+        "diff_wl_bank": 2.47,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทับใต้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:9930856",
@@ -1219,22 +1233,22 @@
       "district": "อ.หัวหิน",
       "latitude": 12.5175,
       "longitude": 99.97219,
-      "primary_value": 0.83,
+      "primary_value": 0.89,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.83,
+        "waterlevel_msl": 0.89,
         "waterlevel_m": null,
-        "storage_percent": 39.54,
+        "storage_percent": 42.24,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 1.35,
+        "diff_wl_bank": 1.29,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หนองแก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:12479",
@@ -1246,22 +1260,22 @@
       "district": "อ.บางสะพาน",
       "latitude": 11.24042,
       "longitude": 99.43526,
-      "primary_value": 13.13,
+      "primary_value": 13.1,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 13.13,
+        "waterlevel_msl": 13.1,
         "waterlevel_m": null,
-        "storage_percent": 39.3,
+        "storage_percent": 38.81,
         "situation_level": 3,
         "river": "คลองบางสะพาน",
-        "diff_wl_bank": 3.35,
+        "diff_wl_bank": 3.38,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ร่อนทอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:1093312",
@@ -1287,8 +1301,8 @@
         "tambon": "เขาน้อย",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T15:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-29T16:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:505037",
@@ -1315,34 +1329,34 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "prachuapkhirikhan:water_level:thaiwater:1316693",
+      "id": "prachuapkhirikhan:water_level:thaiwater:1316694",
       "province_slug": "prachuapkhirikhan",
       "source_id": "prachuapkhirikhan_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TPR.4",
-      "station_name": "เขื่อนปราณบุรี",
+      "station_id": "TPR.5",
+      "station_name": "บ้านเขาน้ำตก",
       "district": "อ.ปราณบุรี",
-      "latitude": 12.457138,
-      "longitude": 99.794328,
-      "primary_value": 56.46,
+      "latitude": 12.4672,
+      "longitude": 99.8041,
+      "primary_value": 0.05,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 56.46,
+        "waterlevel_msl": 0.05,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 56.46,
+        "diff_wl_bank": 0.05,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "เขาจ้าว",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:1316702",
@@ -1354,22 +1368,76 @@
       "district": "อ.กุยบุรี",
       "latitude": 12.084924,
       "longitude": 99.683435,
-      "primary_value": 77.23,
+      "primary_value": 77.37,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 77.23,
+        "waterlevel_msl": 77.37,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 77.23,
+        "diff_wl_bank": 77.37,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "หาดขาม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:water_level:thaiwater:1316693",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TPR.4",
+      "station_name": "เขื่อนปราณบุรี",
+      "district": "อ.ปราณบุรี",
+      "latitude": 12.457138,
+      "longitude": 99.794328,
+      "primary_value": 57.9,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 57.9,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 57.9,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เขาจ้าว",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:water_level:thaiwater:1316696",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TPR.7",
+      "station_name": "บ้านห้วยมงคล",
+      "district": "อ.หัวหิน",
+      "latitude": 12.5435,
+      "longitude": 99.8272,
+      "primary_value": 1.25,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 1.25,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 1.25,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ทับใต้",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:1316704",
@@ -1381,22 +1449,22 @@
       "district": "อ.บางสะพานน้อย",
       "latitude": 11.060013,
       "longitude": 99.457007,
-      "primary_value": 0.69,
+      "primary_value": 1.04,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.69,
+        "waterlevel_msl": 1.04,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.69,
+        "diff_wl_bank": 1.04,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ปากแพรก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:water_level:thaiwater:1316701",
@@ -1422,84 +1490,8 @@
         "tambon": "ทองมงคล",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "prachuapkhirikhan:water_level:thaiwater:1316694",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TPR.5",
-      "station_name": "บ้านเขาน้ำตก",
-      "district": "อ.ปราณบุรี",
-      "latitude": 12.4672,
-      "longitude": 99.8041,
-      "primary_value": 0.02,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.02,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.02,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เขาจ้าว",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "prachuapkhirikhan:water_level:thaiwater:1316696",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TPR.7",
-      "station_name": "บ้านห้วยมงคล",
-      "district": "อ.หัวหิน",
-      "latitude": 12.5435,
-      "longitude": 99.8272,
-      "primary_value": 1.26,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 1.26,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 1.26,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ทับใต้",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "prachuapkhirikhan:rainfall:thaiwater:1080937",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1648",
-      "station_name": "บ้านมะค่าสี่ซอง",
-      "district": "อ.หัวหิน",
-      "latitude": 12.585831,
-      "longitude": 99.677873,
-      "primary_value": 1,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 1,
-        "rain_1h": 0,
-        "tambon": "หนองพลับ",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:775",
@@ -1520,8 +1512,8 @@
         "tambon": "เกาะหลัก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:776",
@@ -1542,8 +1534,8 @@
         "tambon": "กุยบุรี",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:777",
@@ -1564,8 +1556,8 @@
         "tambon": "หาดขาม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:778",
@@ -1586,8 +1578,8 @@
         "tambon": "เขาล้าน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:781",
@@ -1608,8 +1600,8 @@
         "tambon": "บางสะพาน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:782",
@@ -1630,8 +1622,8 @@
         "tambon": "หนองตาแต้ม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:783",
@@ -1652,8 +1644,8 @@
         "tambon": "หนองตาแต้ม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:784",
@@ -1674,8 +1666,8 @@
         "tambon": "วังก์พง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:786",
@@ -1696,8 +1688,8 @@
         "tambon": "ทับใต้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:787",
@@ -1718,8 +1710,8 @@
         "tambon": "ห้วยสัตว์ใหญ่",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:1801",
@@ -1740,8 +1732,8 @@
         "tambon": "คลองวาฬ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:1802",
@@ -1762,30 +1754,8 @@
         "tambon": "ไชยราช",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "prachuapkhirikhan:rainfall:thaiwater:1803",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0566",
-      "station_name": "บ้านหุบผึ้ง",
-      "district": "อ.เมืองประจวบคีรีขันธ์",
-      "latitude": 11.726092,
-      "longitude": 99.660393,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ห้วยทราย",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T11:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:rainfall:thaiwater:1804",
@@ -1806,8 +1776,52 @@
         "tambon": "กุยบุรี",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:rainfall:thaiwater:1805",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0092",
+      "station_name": "บ้านตะแบกโพรง",
+      "district": "อ.ทับสะแก",
+      "latitude": 11.444753,
+      "longitude": 99.478557,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "อ่างทอง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:rainfall:thaiwater:1806",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0081",
+      "station_name": "บ้านสวนส้ม",
+      "district": "อ.ทับสะแก",
+      "latitude": 11.564273,
+      "longitude": 99.55855,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "เขาล้าน",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:dam_storage:thaiwater:16",
@@ -1829,12 +1843,90 @@
         "dam_released": 0.18,
         "dam_uses_water": 284.28,
         "basin": "ลุ่มน้ำเพชรบุรี-ประจวบคีรีขันธ์",
-        "dam_date": "2026-12-29",
+        "dam_date": "2026-12-30",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2026-12-29T00:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:weather:tmd:48500",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48500",
+      "station_name": "สถานีอุตุนิยมวิทยา ประจวบคีรีขันธ์",
+      "district": "สถานีประจวบคีรีขันธ์",
+      "latitude": 11.83333,
+      "longitude": 99.83333,
+      "primary_value": 21,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 21,
+        "max_temp_c": 31.2,
+        "min_temp_c": 20.3,
+        "relative_humidity_pct": 77,
+        "pressure_hpa": 1013.88,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:weather:tmd:48475",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48475",
+      "station_name": "สถานีอุตุนิยมวิทยา หัวหิน",
+      "district": "สถานีหัวหิน",
+      "latitude": 12.58611,
+      "longitude": 99.9625,
+      "primary_value": 22.5,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 22.5,
+        "max_temp_c": 29.1,
+        "min_temp_c": 22.3,
+        "relative_humidity_pct": 73,
+        "pressure_hpa": 1014.29,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 3,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "prachuapkhirikhan:weather:tmd:48474",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48474",
+      "station_name": "สถานีอุตุนิยมวิทยา หนองพลับ สกษ.",
+      "district": "สถานีหนองพลับ สกษ.",
+      "latitude": 12.58333,
+      "longitude": 99.73333,
+      "primary_value": 18.4,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 18.4,
+        "max_temp_c": 31.5,
+        "min_temp_c": 17.2,
+        "relative_humidity_pct": 92,
+        "pressure_hpa": 1015.3,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "prachuapkhirikhan:hotspot:firms_viirs:prachuapkhirikhan",
@@ -1874,7 +1966,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-29T18:32:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     }
   ],
   "news": [
@@ -1893,7 +1985,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "prachuapkhirikhan_sao_48a0120a7df5bc753efc4266",
@@ -1910,7 +2002,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "prachuapkhirikhan_sao_21561e166c313365c123dcc1",
@@ -1927,7 +2019,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "prachuapkhirikhan_sao_af84cd642f66fc2952b9e308",
@@ -1944,7 +2036,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "prachuapkhirikhan_nacc_6d1050c27e1f2b7b38acf4ca",
@@ -1961,24 +2053,23 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
-      "id": "prachuapkhirikhan_nacc_b29dd0ab23f795c035fdedd8",
+      "id": "prachuapkhirikhan_news_0a7348a9e09b2f60c74eee4a",
       "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_nacc_watch",
-      "title": "[ป.ป.ช.] ปปช.ประจวบคีรีขันธ์ แถลงเชือด 2 นายก อบต.หลังศาลมีคำพิพากษาถึงที่สุด",
-      "summary": "ภารกิจป้องกันการทุจริต — ปปช.ประจวบคีรีขันธ์ แถลงเชือด 2 นายก อบต.หลังศาลมีคำพิพากษาถึงที่สุด (แหล่งข่าว: nationtv.tv)",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xRnJZbmNoeWZ5M0VPcVRrcmdHYUFDRGdGQ2E5X21QcXRHMlBQMHpaLXJ3amZpZnppaHJrZVoxNWlGUkZEeldmZ0pZTnF4RXcxSDFMempISXc?oc=5",
-      "agency": "ป.ป.ช. / nationtv.tv",
-      "published_at": "2023-09-22T07:00:00.000Z",
+      "source_id": "prachuapkhirikhan_news_rss",
+      "title": "กิจกรรมวันรวมพลังเด็กดี V-Star ครั้งที่ 19 จังหวัดประจวบคีรีขันธ์ ปี 2569 : ข่าวประชาสัมพันธ์ - DMC.tv",
+      "summary": "กิจกรรมวันรวมพลังเด็กดี V-Star ครั้งที่ 19 จังหวัดประจวบคีรีขันธ์ ปี 2569 : ข่าวประชาสัมพันธ์ DMC.tv",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnZHg0TmVOb2UwTkNSUW5relBaZ0ZuT1o1TVRVNXJ5NERjbXAxQlhreHdrRUw1cS1tV0xUM2ZHMGV2N1hIRjlV?oc=5",
+      "agency": "DMC.tv",
+      "published_at": "2026-12-30T10:52:24.000Z",
       "tags": [
         "ประจวบคีรีขันธ์",
-        "ป.ป.ช.",
-        "ต้านทุจริต",
-        "ภารกิจป้องกันการทุจริต"
+        "ข่าวราชการ",
+        "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_ef631289bee70f2e6499e05e",
@@ -1994,7 +2085,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_8715c4fa7e35ed555c71147e",
@@ -2010,23 +2101,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
-    },
-    {
-      "id": "prachuapkhirikhan_news_51b044628f426f30eaa608ef",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_news_rss",
-      "title": "ทรัพย์สิน 24 ล. 'สิทธิชัย สวัสดิ์แสน' พ้นผู้ว่าฯ ประจวบฯ สะสมปืน 4 กระบอก-แหวน ทอง - สำนักข่าวอิศรา",
-      "summary": "ทรัพย์สิน 24 ล. 'สิทธิชัย สวัสดิ์แสน' พ้นผู้ว่าฯ ประจวบฯ สะสมปืน 4 กระบอก-แหวน ทอง สำนักข่าวอิศรา",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wMllENkdZckMxQ2pMeVRfUmZxRlR3Nlh0SEM5LWNJZHNzSkcxX1dUeW5oMzhwdDFyeFNrazI4RkhNaVNjYUllR1pYZTVlVHVLOEh3T1V0a0toMzBpNGwtRHBYR1BDVEU0dE5qQ1NQV0EyYlhOMGc?oc=5",
-      "agency": "สำนักข่าวอิศรา",
-      "published_at": "2026-12-05T08:00:00.000Z",
-      "tags": [
-        "ประจวบคีรีขันธ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_d19a6524b28b8d0514fbfbd0",
@@ -2042,7 +2117,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_28e99009eda738df36c10a86",
@@ -2058,39 +2133,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
-      "id": "prachuapkhirikhan_news_57ab3653e1d5dcaa35534c45",
+      "id": "prachuapkhirikhan_news_51b044628f426f30eaa608ef",
       "province_slug": "prachuapkhirikhan",
       "source_id": "prachuapkhirikhan_news_rss",
-      "title": "ประจวบฯ จัดแข่งขันกีฬาหน่วยงานสัมพันธ์ เนื่องในวันกีฬาแห่งชาติ 2569 สร้างความสามัคคี เชื่อมความสัมพันธ์ระหว่างหน่วยงาน - NBT CONNEXT",
-      "summary": "ประจวบฯ จัดแข่งขันกีฬาหน่วยงานสัมพันธ์ เนื่องในวันกีฬาแห่งชาติ 2569 สร้างความสามัคคี เชื่อมความสัมพันธ์ระหว่างหน่วยงาน NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JNDRfMnBHWkVKNExhdWFidTcxaDVuZVJfV3g1ekdSVnphZFFzeldjS0RFTmQ1V0lfMDYxcXoxRzFvY3hLcVBKdGxpMVQ3QVlna19wU0dFaWcyeDNHQ2czV25VbjhMM0hLQ0lRaA?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-24T12:39:22.000Z",
+      "title": "ทรัพย์สิน 24 ล. 'สิทธิชัย สวัสดิ์แสน' พ้นผู้ว่าฯ ประจวบฯ สะสมปืน 4 กระบอก-แหวน ทอง - สำนักข่าวอิศรา",
+      "summary": "ทรัพย์สิน 24 ล. 'สิทธิชัย สวัสดิ์แสน' พ้นผู้ว่าฯ ประจวบฯ สะสมปืน 4 กระบอก-แหวน ทอง สำนักข่าวอิศรา",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wMllENkdZckMxQ2pMeVRfUmZxRlR3Nlh0SEM5LWNJZHNzSkcxX1dUeW5oMzhwdDFyeFNrazI4RkhNaVNjYUllR1pYZTVlVHVLOEh3T1V0a0toMzBpNGwtRHBYR1BDVEU0dE5qQ1NQV0EyYlhOMGc?oc=5",
+      "agency": "สำนักข่าวอิศรา",
+      "published_at": "2026-12-05T08:00:00.000Z",
       "tags": [
         "ประจวบคีรีขันธ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
-    },
-    {
-      "id": "prachuapkhirikhan_news_3908589c3e015f8e2176376a",
-      "province_slug": "prachuapkhirikhan",
-      "source_id": "prachuapkhirikhan_news_rss",
-      "title": "วันพฤหัสบดีที่ 19 พฤศจิกายน 2569 นางรัชดาภรณ์ ปฏิบัติ ศึกษาธิการจังหวัดระนอง - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "วันพฤหัสบดีที่ 19 พฤศจิกายน 2569 นางรัชดาภรณ์ ปฏิบัติ ศึกษาธิการจังหวัดระนอง สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTm1jbTIyQlZNazJXbmZVQkdQUzluVjlvMUs4NGVWUGJkSTdNUExSTkpGcnc1TE5EVXdSSTR2enhrUW5Pb2FSdXl1NUFlT2hiNUliakFlOFZBdG5qek8wMHVzTGQtNmJsR3pSSHBxcWtTV0M2WnJKYXBIWHFManlSeFV1eFptUWlBWXhIU2k2MzZxQnR1NkZtbXRMQmxWUXh4WTVPSDBTcGNLbVVhMjhoa3NvRmRIbWZ6VklqXzhJM2Vlb0l1MVBFYTNKT2NRYXlfX2VOZE9KWGxjVzRPc2lYUUttblJ1VE43emw5ZkNWRmp2LUZ2bGdibzdGYmtpNkZaTEY0d2lQOE80eUdkRThEa0lfejFxb0J1RDY1UkNoZ3d4QmdDRWVPY09uYkpYcTJkQV9lekJzRVVUOXk3R1Mw?oc=5",
-      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-11-19T08:00:00.000Z",
-      "tags": [
-        "ประจวบคีรีขันธ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_ce2de2c5d4ce88fcee8352ea",
@@ -2106,39 +2165,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
-      "id": "prachuapkhirikhan_news_877d384765d60527f9fe7f42",
+      "id": "prachuapkhirikhan_news_57ab3653e1d5dcaa35534c45",
       "province_slug": "prachuapkhirikhan",
       "source_id": "prachuapkhirikhan_news_rss",
-      "title": "รองผู้ว่าฯ ประจวบฯ นำทีมตรวจจุดเกิดเหตุเพลิงไหม้โรงพยาบาลสามร้อยยอด หลังมีผู้เสียชีวิต 1 ราย - www.topnews.co.th",
-      "summary": "รองผู้ว่าฯ ประจวบฯ นำทีมตรวจจุดเกิดเหตุเพลิงไหม้โรงพยาบาลสามร้อยยอด หลังมีผู้เสียชีวิต 1 ราย www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kRlJacmVJM0RPRG90M0VGLU5iRVpMZFVLT010cF9LMjAwRmlVYzNHQWtDYkRmODZWQXk0ZDZSWW5UTENvRUU1aXdtcVNmWmM?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-24T13:48:37.000Z",
+      "title": "ประจวบฯ จัดแข่งขันกีฬาหน่วยงานสัมพันธ์ เนื่องในวันกีฬาแห่งชาติ 2569 สร้างความสามัคคี เชื่อมความสัมพันธ์ระหว่างหน่วยงาน - NBT CONNEXT",
+      "summary": "ประจวบฯ จัดแข่งขันกีฬาหน่วยงานสัมพันธ์ เนื่องในวันกีฬาแห่งชาติ 2569 สร้างความสามัคคี เชื่อมความสัมพันธ์ระหว่างหน่วยงาน NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JNDRfMnBHWkVKNExhdWFidTcxaDVuZVJfV3g1ekdSVnphZFFzeldjS0RFTmQ1V0lfMDYxcXoxRzFvY3hLcVBKdGxpMVQ3QVlna19wU0dFaWcyeDNHQ2czV25VbjhMM0hLQ0lRaA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-24T12:39:22.000Z",
       "tags": [
         "ประจวบคีรีขันธ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
-      "id": "prachuapkhirikhan_news_cdcd1d92f8e888962fc24219",
+      "id": "prachuapkhirikhan_news_3908589c3e015f8e2176376a",
       "province_slug": "prachuapkhirikhan",
       "source_id": "prachuapkhirikhan_news_rss",
-      "title": "ประจวบฯ จัดใหญ่ มหกรรม 'ดินของพ่อ สานต่อของดีคีรีขันธ์' ชิม ช้อป ของดี 8 อำเภอ 3–12 ธ.ค. นี้ - banmuang.co.th",
-      "summary": "ประจวบฯ จัดใหญ่ มหกรรม 'ดินของพ่อ สานต่อของดีคีรีขันธ์' ชิม ช้อป ของดี 8 อำเภอ 3–12 ธ.ค. นี้ banmuang.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfT3VMcnRpOTlrd0lEY2VlNEw3eVBZN0I0RkFXLVhRMmNKNWh5NHpwOGxFXzQ0b2NsdDhXVnJjMl9ZOWVsXzlLUXJZZ3VqSnVGWHdQWmVrVkY?oc=5",
-      "agency": "banmuang.co.th",
-      "published_at": "2026-11-27T08:00:00.000Z",
+      "title": "วันพฤหัสบดีที่ 19 พฤศจิกายน 2569 นางรัชดาภรณ์ ปฏิบัติ ศึกษาธิการจังหวัดระนอง - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "วันพฤหัสบดีที่ 19 พฤศจิกายน 2569 นางรัชดาภรณ์ ปฏิบัติ ศึกษาธิการจังหวัดระนอง สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTm1jbTIyQlZNazJXbmZVQkdQUzluVjlvMUs4NGVWUGJkSTdNUExSTkpGcnc1TE5EVXdSSTR2enhrUW5Pb2FSdXl1NUFlT2hiNUliakFlOFZBdG5qek8wMHVzTGQtNmJsR3pSSHBxcWtTV0M2WnJKYXBIWHFManlSeFV1eFptUWlBWXhIU2k2MzZxQnR1NkZtbXRMQmxWUXh4WTVPSDBTcGNLbVVhMjhoa3NvRmRIbWZ6VklqXzhJM2Vlb0l1MVBFYTNKT2NRYXlfX2VOZE9KWGxjVzRPc2lYUUttblJ1VE43emw5ZkNWRmp2LUZ2bGdibzdGYmtpNkZaTEY0d2lQOE80eUdkRThEa0lfejFxb0J1RDY1UkNoZ3d4QmdDRWVPY09uYkpYcTJkQV9lekJzRVVUOXk3R1Mw?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-11-19T08:00:00.000Z",
       "tags": [
         "ประจวบคีรีขันธ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_7e493d75baed61928a6464f9",
@@ -2154,7 +2213,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
       "id": "prachuapkhirikhan_news_750ea1d4c13ed3594068f0e4",
@@ -2170,39 +2229,71 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
-      "id": "prachuapkhirikhan_news_a3b25ef49ed8121bf2c41c26",
+      "id": "prachuapkhirikhan_news_877d384765d60527f9fe7f42",
       "province_slug": "prachuapkhirikhan",
       "source_id": "prachuapkhirikhan_news_rss",
-      "title": "ครม. ไฟเขียวแต่งตั้ง ‘ร.ต.อ.เขตรัฐ ชาญศิลป์’ นั่งเก้าอี้ผู้ว่าราชการ จังหวัดประจวบคีรีขันธ์ - The Bangkok Insight",
-      "summary": "ครม. ไฟเขียวแต่งตั้ง ‘ร.ต.อ.เขตรัฐ ชาญศิลป์’ นั่งเก้าอี้ผู้ว่าราชการ จังหวัดประจวบคีรีขันธ์ The Bangkok Insight",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OX2w4M01PUFpsa1k4WE5WSWVlZ3pnbk12cGhRZm44MmltQW1qMUs2Z1JiV2dzSVVtVHA5aC11MHc5ZnVqeWxoUWxJTmtxc2pWVVo1ZW5peTRTSG5vUVdUeEo2cTZxVUw0NTZMWTBfSmVHUQ?oc=5",
-      "agency": "The Bangkok Insight",
-      "published_at": "2026-10-14T07:00:00.000Z",
+      "title": "รองผู้ว่าฯ ประจวบฯ นำทีมตรวจจุดเกิดเหตุเพลิงไหม้โรงพยาบาลสามร้อยยอด หลังมีผู้เสียชีวิต 1 ราย - www.topnews.co.th",
+      "summary": "รองผู้ว่าฯ ประจวบฯ นำทีมตรวจจุดเกิดเหตุเพลิงไหม้โรงพยาบาลสามร้อยยอด หลังมีผู้เสียชีวิต 1 ราย www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kRlJacmVJM0RPRG90M0VGLU5iRVpMZFVLT010cF9LMjAwRmlVYzNHQWtDYkRmODZWQXk0ZDZSWW5UTENvRUU1aXdtcVNmWmM?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-24T13:48:37.000Z",
       "tags": [
         "ประจวบคีรีขันธ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     },
     {
-      "id": "prachuapkhirikhan_news_96bce6af5a83dde70263f633",
+      "id": "prachuapkhirikhan_news_cdcd1d92f8e888962fc24219",
       "province_slug": "prachuapkhirikhan",
       "source_id": "prachuapkhirikhan_news_rss",
-      "title": "เชิดชู 2 ฮีโร่ประจวบฯ ‘น้องหยู-น้องไนซ์’ กวาดชัยเอเชียนเกมส์ มอบเงินอัดฉีด-แห่ฉลองชัย - เดลินิวส์",
-      "summary": "เชิดชู 2 ฮีโร่ประจวบฯ ‘น้องหยู-น้องไนซ์’ กวาดชัยเอเชียนเกมส์ มอบเงินอัดฉีด-แห่ฉลองชัย เดลินิวส์",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RQkFITXNRYjRnd0VwdjdHQVVpaVd5MmNwM2FVNU5tWl8wdkV6WkFCOGZYZUV0RGptdm85YV80U1V6RTAyTlZlQUVvd0pOQ280MTZv?oc=5",
-      "agency": "เดลินิวส์",
+      "title": "ประจวบฯ จัดใหญ่ มหกรรม 'ดินของพ่อ สานต่อของดีคีรีขันธ์' ชิม ช้อป ของดี 8 อำเภอ 3–12 ธ.ค. นี้ - banmuang.co.th",
+      "summary": "ประจวบฯ จัดใหญ่ มหกรรม 'ดินของพ่อ สานต่อของดีคีรีขันธ์' ชิม ช้อป ของดี 8 อำเภอ 3–12 ธ.ค. นี้ banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfT3VMcnRpOTlrd0lEY2VlNEw3eVBZN0I0RkFXLVhRMmNKNWh5NHpwOGxFXzQ0b2NsdDhXVnJjMl9ZOWVsXzlLUXJZZ3VqSnVGWHdQWmVrVkY?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-11-27T08:00:00.000Z",
+      "tags": [
+        "ประจวบคีรีขันธ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:13:42.284Z"
+    },
+    {
+      "id": "prachuapkhirikhan_news_8896db91bb4b935284fa0336",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_news_rss",
+      "title": "ประจวบคีรีขันธ์ ร่วมประชุมขับเคลื่อนภารกิจสำคัญกระทรวงมหาดไทย รับมอบนโยบายนายกรัฐมนตรี เน้นแก้ปัญหาขยะอิเล็กทรอนิกส์ PM2.5 และเตรียมพร้อมลดอุบัติเหตุช่วงเทศกาลปีใหม่ 2570 - NBT CONNEXT",
+      "summary": "ประจวบคีรีขันธ์ ร่วมประชุมขับเคลื่อนภารกิจสำคัญกระทรวงมหาดไทย รับมอบนโยบายนายกรัฐมนตรี เน้นแก้ปัญหาขยะอิเล็กทรอนิกส์ PM2.5 และเตรียมพร้อมลดอุบัติเหตุช่วงเทศกาลปีใหม่ 2570 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80ajUtTkkzLVpsUERNbFlyczFkMktWTkxTa0xueXRuelV4OEdsNkhuRFNheGJrQ1Q4cmJZQnh3dkhwWUN2cC0yb2JYNFJBa1d6a2kwSzF2QlFCMDJpclhxaHJNZGh3c0dTNDhTeg?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-18T11:07:02.000Z",
+      "tags": [
+        "ประจวบคีรีขันธ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:13:42.284Z"
+    },
+    {
+      "id": "prachuapkhirikhan_news_2fb913193cbdd3c88fd613c1",
+      "province_slug": "prachuapkhirikhan",
+      "source_id": "prachuapkhirikhan_news_rss",
+      "title": "ประจวบฯ เตรียมพร้อมทั่วจังหวัด เดินหน้าประชาสัมพันธ์เชิญประชาชนร่วมพิธีถวายดอกไม้จันทน์ 16 ธ.ค. 69 - topnews.co.th",
+      "summary": "ประจวบฯ เตรียมพร้อมทั่วจังหวัด เดินหน้าประชาสัมพันธ์เชิญประชาชนร่วมพิธีถวายดอกไม้จันทน์ 16 ธ.ค. 69 topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WY2l6N1Bma0QtbWtSNzFsdGZyMlZnMTBITGNQUU40RHpTQXBfLVNsLUZRSkNjdUk5eVdReEI1NUpNdHNWeE5vV1VjMzhoZjQ?oc=5",
+      "agency": "topnews.co.th",
       "published_at": "2026-10-28T07:00:00.000Z",
       "tags": [
         "ประจวบคีรีขันธ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:35:16.483Z"
+      "fetched_at": "2026-12-30T14:13:42.284Z"
     }
   ]
 }

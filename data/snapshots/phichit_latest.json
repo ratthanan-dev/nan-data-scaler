@@ -1,11 +1,11 @@
 {
   "province": "phichit",
-  "generated_at": "2026-12-29T23:25:36.334Z",
+  "generated_at": "2026-12-30T14:03:11.963Z",
   "stats": {
-    "checked": 347,
-    "inserted": 347,
+    "checked": 349,
+    "inserted": 348,
     "updated": 0,
-    "skipped": 0
+    "skipped": 1
   },
   "source_status": {
     "phichit_air4thai": {
@@ -30,7 +30,7 @@
     },
     "phichit_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "phichit_nasa_firms": {
       "ok": true,
@@ -47,6 +47,10 @@
     "phichit_nacc_watch": {
       "ok": true,
       "count": 8
+    },
+    "phichit_mots_tourism": {
+      "ok": true,
+      "count": 1
     },
     "phichit_gdcatalog": {
       "ok": true,
@@ -88,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-29T23:13:38.534Z",
-      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "source_created_at": "2026-12-30T13:49:37.390Z",
+      "source_modified_at": "2026-12-30T13:49:37.390Z",
       "content_hash": "b93c57fde85924dbe844eb0d569792158e7e681d0b419490bac85bc63c080519",
       "search_text": "รายชื่ออำเภอจังหวัดพิจิตร Phichit 12 อำเภอ 89 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 6601 อำเภอเมืองพิจิตร Mueang Phichit 66000 ในเมือง, ไผ่ขวาง, ย่านยาว, ท่าฬ่อ, ปากทาง, คลองคะเชนทร์, โรงช้าง, เมืองเก่า, ท่าหลวง, บ้านบุ่ง, ฆะมัง, ดงป่าคำ, หัวดง, ป่ามะคาบ, สายคำโห้, ดงกลาง 6602 อำเภอวังทรายพูน Wang Sai Phun 66180 วังทรายพูน, หนองปลาไหล, หนองพระ, หนองปล้อง 6603 อำเภอโพธิ์ประทับช้าง Pho Prathap Chang 66190 โพธิ์ประทับช้าง, ไผ่ท่าโพ, วังจิก, ไผ่รอบ, ดงเสือเหลือง, เนินสว่าง, ทุ่งใหญ่ 6604 อำเภอตะพานหิน Taphan Hin 66110 ตะพานหิน, งิ้วราย, ห้วยเกตุ, ไทรโรงโขน, หนองพยอม, ทุ่งโพธิ์, ดงตะขบ, คลองคูณ, วังสำโรง, วังหว้า, วังหลุม, ทับหมัน, ไผ่หลวง 6605 อำเภอบางมูลนาก Bang Mun Nak 66120 บางมูลนาก, บางไผ่, หอไกร, เนินมะกอก, วังสำโรง, ภูมิ, วังกรด, ห้วยเขน, วังตะกู, ลำประดา 6606 อำเภอโพทะเล Pho Thale 66130 โพทะเล, ท้ายน้ำ, ทะนง, ท่าบัว, ทุ่งน้อย, ท่าขมิ้น, ท่าเสา, บางคลาน, ท่านั่ง, บ้านน้อย, วัดขวาง 6607 อำเภอสามง่าม Sam Ngam 66140 สามง่าม, กำแพงดิน, รังนก, เนินปอ, หนองโสน 6608 อำเภอทับคล้อ Thap Khlo 66150 ทับคล้อ, เขาทราย, เขาเจ็ดลูก, ท้ายทุ่ง 6609 อำเภอสากเหล็ก Sak Lek 66160 สากเหล็ก, ท่าเยี่ยม, คลองทราย, หนองหญ้าไทร, วังทับไทร 6610 อำเภอบึงนาราง Bueng Na Rang 66130 ห้วยแก้ว, โพธิ์ไทรงาม, แหลมรัง, บางลาย, บึงนาราง 6611 อำเภอดงเจริญ Dong Charoen 66210 วังงิ้วใต้, วังงิ้ว, ห้วยร่วม, ห้วยพุก, สำนักขุนเณร 6612 อำเภอวชิรบารมี Wachirabarami 66140 บ้านนา, บึงบัว, วังโมกข์, หนองหลุม",
       "raw_metadata": {
@@ -97,8 +101,8 @@
         "subdistrict_total": 89,
         "province_code": "66"
       },
-      "fetched_at": "2026-12-29T23:13:38.534Z",
-      "updated_at": "2026-12-29T23:13:38.534Z"
+      "fetched_at": "2026-12-30T13:49:37.390Z",
+      "updated_at": "2026-12-30T13:49:37.390Z"
     },
     {
       "id": "phichit:sao:audited_entities",
@@ -124,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://pck.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
-      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_modified_at": "2026-12-30T13:49:58.599Z",
       "content_hash": "9762619da1add3324588cbe4303616321d64c55e42ab7cc0741cef48b3d3fae6",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดพิจิตร พิจิตร อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลวังงิ้ว ดงเจริญ วังงิ้ว องค์การบริหารส่วนตำบลวังงิ้วใต้ ดงเจริญ วังงิ้วใต้ องค์การบริหารส่วนตำบลห้วยพุก ดงเจริญ ห้วยพุก องค์การบริหารส่วนตำบลห้วยร่วม ดงเจริญ ห้วยร่วม องค์การบริหารส่วนตำบลคลองคูณ ตะพานหิน คลองคูณ องค์การบริหารส่วนตำบลงิ้วราย ตะพานหิน งิ้วราย องค์การบริหารส่วนตำบลดงตะขบ ตะพานหิน ดงตะขบ องค์การบริหารส่วนตำบลทับหมัน ตะพานหิน ทับหมัน องค์การบริหารส่วนตำบลทุ่งโพธิ์ ตะพานหิน ทุ่งโพธิ์ องค์การบริหารส่วนตำบลไผ่หลวง ตะพานหิน ไผ่หลวง องค์การบริหารส่วนตำบลวังสำโรง ตะพานหิน วังสำโรง องค์การบริหารส่วนตำบลวังหลุม ตะพานหิน วังหลุม องค์การบริหารส่วนตำบลวังหว้า ตะพานหิน วังหว้า องค์การบริหารส่วนตำบลห้วยเกตุ ตะพานหิน ห้วยเกตุ องค์การบริหารส่วนตำบลเขาเจ็ดลูก ทับคล้อ เขาเจ็ดลูก องค์การบริหารส่วนตำบลเขาทราย ทับคล้อ เขาทราย องค์การบริหารส่วนตำบลทับคล้อ ทับคล้อ ทับคล้อ องค์การบริหารส่วนตำบลท้ายทุ่ง ทับคล้อ ท้ายทุ่ง องค์การบริหารส่วนตำบลบางไผ่ บางมูลนาก บางไผ่ องค์การบริหารส่วนตำบลภูมิ บางมูลนาก ภูมิ องค์การบริหารส่วนตำบลลำประดา บางมูลนาก ลำประดา องค์การบริหารส่วนตำบลวังกรด บางมูลนาก วังกรด องค์การบริหารส่วนตำบลวังตะกู บางมูลนาก วังตะกู องค์การบริหารส่วนตำบลบางลาย บึงนาราง บางลาย องค์การบริหารส่วนตำบลบึงนาราง บึงนาราง บึงนาราง องค์การบริหารส่วนตำบลโพธิ์ไทรงาม บึงนาราง โพธิ์ไทรงาม องค์การบริหารส่วนตำบลห้วยแก้ว บึงนาราง ห้วยแก้ว องค์การบริหารส่วนตำบลแหลมรัง บึงนาราง แหลมรัง องค์การบริหารส่วนตำบลทะนง โพทะเล ทะนง องค์การบริหารส่วนตำบลท่าขมิ้น โพทะเล ท่าขมิ้น องค์การบริหารส่วนตำบลท่านั่ง โพทะเล ท่านั่ง องค์การบริหารส่วนตำบลท่าบัว โพทะเล ท่าบัว องค์การบริหารส่วนตำบลท้ายน้ำ โพทะเล ท้ายน้ำ องค์การบริหารส่วนตำบลท่าเสา โพทะเล ท่าเสา องค์การบริหารส่วนตำบลบ้านน้อย โพทะเล บ้านน้อย องค์การบริหารส่วนตำบลโพทะเล โพทะเล โพทะเล องค์การบริหารส่วนตำบลวัดขวาง โพทะเล วัดขวาง องค์การบริหารส่วนตำบลดงเสือเหลือง โพธิ์ประทับช้าง ดงเสือเหลือง องค์การบริหารส่วนตำบลทุ่งใหญ่ โพธิ์ประทับช้าง ทุ่งใหญ่ องค์การบริหารส่วนตำบลเนินสว่าง โพธิ์ประทับช้าง เนินสว่าง องค์การบริหารส่วนตำบลไผ่ท่าโพ โพธิ์ประทับช้าง ไผ่ท่าโพ องค์การบริหารส่วนตำบลโพธิ์ประทับช้าง โพธิ์ประทับช้าง โพธิ์ประทับช้าง องค์การบริหารส่วนตำบลคลองคะเชนทร์ เมืองพิจิตร คลองคะเชนทร์ องค์การบริหารส่วนตำบลฆะมัง เมืองพิจิตร ฆะมัง องค์การบริหารส่วนตำบลดงกลาง เมืองพิจิตร ดงกลาง องค์การบริหารส่วนตำบลท่าหลวง เมืองพิจิตร ท่าหลวง องค์การบริหารส่วนตำบลท่าฬ่อ เมืองพิจิตร ท่าฬ่อ องค์การบริหารส่วนตำบลบ้านบุ่ง เมืองพิจิตร บ้านบุ่ง องค์การบริหารส่วนตำบลปากทาง เมืองพิจิตร ปากทาง องค์การบริหารส่วนตำบลป่ามะคาบ เมืองพิจิตร ป่ามะคาบ องค์การบริหารส่วนตำบลไผ่ขวาง เมืองพิจิตร ไผ่ขวาง องค์การบริหารส่วนตำบลเมืองเก่า เมืองพิจิตร เมืองเก่า องค์การบริหารส่วนตำบลย่านยาว เมืองพิจิตร ย่านยาว องค์การบริหารส่วนตำบลโรงช้าง เมืองพิจิตร โรงช้าง องค์การบริหารส่วนตำบลสายคำโห้ เมืองพิจิตร สายคำโห้ องค์การบริหารส่วนตำบลหัวดง เมืองพิจิตร หัวดง องค์การบริหารส่วนตำบลบ้านนา วชิรบารมี บ้านนา องค์การบริหารส่วนตำบลบึงบัว วชิรบารมี บึงบัว องค์การบริหารส่วนตำบลวังโมกข์ วชิรบารมี วังโมกข์ องค์การบริหารส่วนตำบลหนองหลุม วชิรบารมี หนองหลุม",
       "raw_metadata": {
         "entity_count": 104,
         "subdomain": "pck"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit:sao:audit_reports",
@@ -160,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://pck.audit.go.th/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-11-11T04:26:02Z",
       "content_hash": "77528d38869d037629e13446b5493c57cb1dc65c343711bac415714dcbd69c15",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดพิจิตร พิจิตร กิจกรรมตรวจสอบ สตง. สรุปประเด็นการเข้าพบเพื่อขอคำปรึกษาของหน่วยรับตรวจในพื้นที่จังหวัดพิจิตรในช่วงต้นปีงบประมาณ พ.ศ.2570 สำนักตรวจเงินแผ่นดินจังหวัดพิจิตร ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. เมียนายกฯ ทับคล้อยอมคืนเงิน-สามียัง! สตง.จี้ผู้ว่าฯพิจิตรเช็คบิล24 อปท.ดูงานยุโรป สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. ผู้ว่าฯพิจิตร จี้เทศบาล-อบต.24แห่ง แจงเบิกงบดูงานยุโรปปี 56-หลัง สตง. สั่งเรียกเงินคืน สตง. / สำนักข่าวอิศรา",
@@ -168,8 +172,8 @@
         "report_count": 5,
         "region": "rao11"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit:nacc:cases_and_ita",
@@ -196,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-07-23T07:00:00.000Z",
       "content_hash": "cd2f4cb5f198fd20d7697216bcda172cb7e59947a0db8cc7bcb492a024598368",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดพิจิตร พิจิตร ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.พิจิตร ลงพื้นที่เกาะติดโครงการป้องกันน้ำท่วมวังกรด งบกว่า 200 ล้าน มุ่งเป้าสกัดปัญหาล่าช้าเพื่อประโยชน์สูงสุดของประชาชน. topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.พิจิตร เผยเร่งทำสำนวนจ่อเอาผิดกรรมการตรวจรับ ผู้ควบคุมงาน ผู้รับจ้างโครงการ อบจ.พิจิตร สร้างฝายน้ำล้น topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.พิจิตร ลุยตรวจฝาย อบจ. 2.5 ล้าน แฉยับลักไก่ลดสเปก topnews.co.th ภารกิจป้องกันการทุจริต พิจิตรเดือด! ฝาย 2.5 ล้านแตกหลังใช้งาน 2 วัน ป.ป.ช. นัดถอดแบบพิสูจน์ 26 พ.ค. www.topnews.co.th ภารกิจป้องกันการทุจริต จำคุก 1 เดือน ให้รอลงโทษ! ‘อดุลย์ ’นายก อบต.ไผ่หลวง จ.พิจิตร ซุกหนี้ 2 แสน ป.ป.ช. สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ปปช.พิจิตร ลุยตรวจถนนงบเกือบ 3 ล้าน ใช้งานไม่ถึง 2 เดือนพังแล้ว Thaipost.net ภารกิจป้องกันการทุจริต คุก 1 เดือน รองนายก อบต.หนองหญ้าไทร จ.พิจิตร ไม่ยื่นบัญชีฯ ป.ป.ช. -รอลงโทษ สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. ตั้งอนุไต่สวนเหมืองทอง \"พิจิตร-พิษณุโลก-เพชรบูรณ์\" ปมให้สัมปทานมิชอบ พ่วงจ่ายสินบนเจ้าหน้าที่รัฐ ThaiPublica",
@@ -204,8 +208,56 @@
         "item_count": 8,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "phichit:mots:tourism_monthly",
+      "external_id": "mots_tourism_phichit",
+      "province_slug": "phichit",
+      "source_id": "phichit_mots_tourism",
+      "title": "สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดพิจิตร พ.ศ. 2562–2569 (MOTS)",
+      "description": "สรุปสถิติผู้เยี่ยมเยือนไทย/ต่างชาติ ผู้เข้าพัก รายได้จากการท่องเที่ยว และอัตราการเข้าพักของจังหวัดพิจิตร แบบรายปี (2562–2569) และรายเดือนล่าสุด 12 เดือน จากกระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "organization": "กระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "category": "tourism",
+      "tags": [
+        "พิจิตร",
+        "ท่องเที่ยว",
+        "ผู้เยี่ยมเยือน",
+        "รายได้ท่องเที่ยว",
+        "อัตราเข้าพัก",
+        "MOTS"
+      ],
+      "formats": [
+        "CSV",
+        "TABLE"
+      ],
+      "license": "Public Statistics (MOTS / Kaggle compiled)",
+      "update_frequency": "monthly",
+      "source_url": "https://www.mots.go.th/news/category/820",
+      "source_created_at": "2026-12-30T13:53:30.866Z",
+      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "content_hash": "a428ec756c6c93ba24501070bdf1d74ce064c0d36b3be4510bbf161f9472c124",
+      "search_text": "สถิติท่องเที่ยว จังหวัดพิจิตร Phichit ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 856104 คน รายได้ 1694.79 ล้านบาท",
+      "raw_metadata": {
+        "latest_month": "2026-09",
+        "source_months": 93,
+        "y2568": {
+          "ช่วงเวลา": "ปี 2568",
+          "ระดับข้อมูล": "รายปี",
+          "ผู้เยี่ยมเยือนรวม (คน)": 856104,
+          "ชาวไทย (คน)": 853108,
+          "ชาวต่างชาติ (คน)": 2996,
+          "ผู้เข้าพัก (คน)": 362967,
+          "รายได้รวม (ล้านบาท)": 1694.79,
+          "รายได้ไทย (ล้านบาท)": 1688.09,
+          "รายได้ต่างชาติ (ล้านบาท)": 6.7,
+          "อัตราเข้าพัก (%)": 51.7,
+          "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
+        }
+      },
+      "fetched_at": "2026-12-30T13:53:30.866Z",
+      "updated_at": "2026-12-30T13:53:30.866Z"
     },
     {
       "id": "phichit:ckan:873de852-884f-435f-9c55-d18363be22ef",
@@ -235,8 +287,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:0d88d94d-337e-4f85-8f5a-f543109f0f9f",
@@ -267,8 +319,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:80a069e3-0893-490e-a2e0-220f7fc01c81",
@@ -301,8 +353,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:a1ecc6dc-c580-4374-9e2d-0c9627a8e2eb",
@@ -334,8 +386,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:b2bc9a90-8bc8-4090-be63-e599ac6ba528",
@@ -368,8 +420,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:03a415f9-7bb6-40e2-8484-22083e49b1f3",
@@ -402,8 +454,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -438,8 +490,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -473,8 +525,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
@@ -507,8 +559,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
@@ -541,8 +593,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:e7628782-87ff-4486-a067-f63fb8c0527f",
@@ -577,8 +629,8 @@
           "การพัฒนาเศรษฐกิจจากฐานการเกษตร"
         ]
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:d73822b8-393b-4ff6-84ac-97da45f980df",
@@ -610,8 +662,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:d4bf6fd6-a44f-495a-af7a-8cb772ebec3a",
@@ -643,8 +695,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:4efd3239-e813-4850-ad21-bf7460ba1d6a",
@@ -679,8 +731,8 @@
           "การพัฒนาเศรษฐกิจจากฐานการเกษตร"
         ]
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
@@ -713,8 +765,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:5b3ab1a4-dc21-4d99-b476-709923203e0d",
@@ -747,8 +799,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:870b8175-4969-44a1-b978-1fb80d489e23",
@@ -780,8 +832,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:fd2714d6-bffc-4b0e-8c21-11afb76a2ed5",
@@ -813,8 +865,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:99bf3b85-26ab-4b8f-8bb8-2306d362da46",
@@ -852,8 +904,8 @@
           "การบริหารจัดการขยะมูลฝอย"
         ]
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     },
     {
       "id": "phichit:ckan:e19d507c-3246-4bce-99c5-590ab9db3b33",
@@ -887,45 +939,8 @@
           "การพัฒนาคุณภาพชีวิตผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
-    },
-    {
-      "id": "phichit:ckan:fd0d25b5-ee9d-4b67-819e-b9c00e1c1b49",
-      "external_id": "fd0d25b5-ee9d-4b67-819e-b9c00e1c1b49",
-      "province_slug": "phichit",
-      "source_id": "phichit_gdcatalog",
-      "title": "ผลผลิตพืชเศรษฐกิจหลัก",
-      "description": "จำนวนผลผลิตพืชเศรษฐกิจหลักแยกตามชนิดที่สร้างรายได้ให้กับเกษตรกร จังหวัดพิจิตร",
-      "organization": "สำนักงานเกษตรจังหวัดพิจิตร",
-      "category": "agriculture",
-      "tags": [
-        "ข้าวนาปรัง",
-        "ข้าวนาปี",
-        "ข้าวโพดเลี้ยงสัตว์",
-        "พืชเศรษฐกิจหลัก",
-        "มันสำปะหลัง"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Creative Commons Attributions",
-      "update_frequency": "",
-      "source_url": "https://phichit.gdcatalog.go.th/dataset/dataset_10_02",
-      "source_created_at": "2024-05-08T03:29:46.076Z",
-      "source_modified_at": "2026-08-13T04:45:31.416Z",
-      "content_hash": "c303e58c30abffd87c6e009f6831885e470f58afcd6ad8241da1377fb40a9003",
-      "search_text": "ผลผลิตพืชเศรษฐกิจหลัก จำนวนผลผลิตพืชเศรษฐกิจหลักแยกตามชนิดที่สร้างรายได้ให้กับเกษตรกร จังหวัดพิจิตร สำนักงานเกษตรจังหวัดพิจิตร agriculture ข้าวนาปรัง ข้าวนาปี ข้าวโพดเลี้ยงสัตว์ พืชเศรษฐกิจหลัก มันสำปะหลัง CSV พิจิตร",
-      "raw_metadata": {
-        "ckan_name": "dataset_10_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "การพัฒนาเศรษฐกิจจากฐานการเกษตร"
-        ]
-      },
-      "fetched_at": "2026-12-29T23:25:06.460Z",
-      "updated_at": "2026-12-29T23:25:06.460Z"
+      "fetched_at": "2026-12-30T14:02:34.363Z",
+      "updated_at": "2026-12-30T14:02:34.363Z"
     }
   ],
   "env_readings": [
@@ -939,13 +954,13 @@
       "district": "ต.ในเมือง อ.เมือง",
       "latitude": 16.442554,
       "longitude": 100.322756,
-      "primary_value": 43.6,
+      "primary_value": 46,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 43.6,
-        "pm10": 72,
-        "aqi": 117,
+        "pm25": 46,
+        "pm10": 76,
+        "aqi": 123,
         "o3": null,
         "co": null,
         "no2": null,
@@ -953,8 +968,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ในเมือง อ.เมือง, พิจิตร"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:air_quality:open_meteo:phichit_center",
@@ -966,19 +981,19 @@
       "district": "อ.เมืองพิจิตร",
       "latitude": 16.400002,
       "longitude": 100.30002,
-      "primary_value": 43,
+      "primary_value": 40.5,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 43,
-        "pm10": 43.1,
-        "us_aqi": 97,
-        "ozone": 30,
-        "no2": 29.8,
+        "pm25": 40.5,
+        "pm10": 40.7,
+        "us_aqi": 126,
+        "ozone": 95,
+        "no2": 35.3,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:680",
@@ -990,22 +1005,22 @@
       "district": "อ.โพธิ์ประทับช้าง",
       "latitude": 16.31077,
       "longitude": 100.27173,
-      "primary_value": 28.03,
+      "primary_value": 27.86,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 28.03,
+        "waterlevel_msl": 27.86,
         "waterlevel_m": null,
-        "storage_percent": 21.6,
+        "storage_percent": 19.69,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 6.76,
+        "diff_wl_bank": 6.92,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โพธิ์ประทับช้าง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:2906",
@@ -1032,7 +1047,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:2851",
@@ -1059,7 +1074,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:1161328",
@@ -1071,22 +1086,22 @@
       "district": "อ.บางมูลนาก",
       "latitude": 16.00941,
       "longitude": 100.3692,
-      "primary_value": 22.28,
+      "primary_value": 22.39,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 22.28,
+        "waterlevel_msl": 22.39,
         "waterlevel_m": null,
-        "storage_percent": 42.89,
+        "storage_percent": 43.64,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 8.31,
+        "diff_wl_bank": 8.2,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เนินมะกอก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T11:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:683",
@@ -1098,22 +1113,22 @@
       "district": "อ.ตะพานหิน",
       "latitude": 16.27034,
       "longitude": 100.41396,
-      "primary_value": 26.38,
+      "primary_value": 26.43,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 26.38,
+        "waterlevel_msl": 26.43,
         "waterlevel_m": null,
-        "storage_percent": 37.55,
+        "storage_percent": 37.99,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 7.79,
+        "diff_wl_bank": 7.73,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "งิ้วราย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:1161350",
@@ -1140,7 +1155,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:2895",
@@ -1152,22 +1167,22 @@
       "district": "อ.เมืองพิจิตร",
       "latitude": 16.4695,
       "longitude": 100.33088,
-      "primary_value": 28.89,
+      "primary_value": 28.97,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 28.89,
+        "waterlevel_msl": 28.97,
         "waterlevel_m": null,
-        "storage_percent": 36.14,
+        "storage_percent": 36.87,
         "situation_level": 3,
         "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 6.98,
+        "diff_wl_bank": 6.9,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปากทาง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T11:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:water_level:thaiwater:1316559",
@@ -1179,220 +1194,22 @@
       "district": "อ.โพธิ์ประทับช้าง",
       "latitude": 16.310319,
       "longitude": 100.271461,
-      "primary_value": 28.38,
+      "primary_value": 28.24,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 28.38,
+        "waterlevel_msl": 28.24,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 28.38,
+        "diff_wl_bank": 28.24,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "วังจิก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:678",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "WTLG",
-      "station_name": "บ่อบำบัด ทม.พิจิตร",
-      "district": "อ.เมืองพิจิตร",
-      "latitude": 16.43317,
-      "longitude": 100.33195,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ในเมือง",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:679",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "WSPN",
-      "station_name": "อบต.วังทรายพูน",
-      "district": "อ.วังทรายพูน",
-      "latitude": 16.40616,
-      "longitude": 100.53869,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังทรายพูน",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:680",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "YOM009",
-      "station_name": "โพธิ์ประทับช้าง",
-      "district": "อ.โพธิ์ประทับช้าง",
-      "latitude": 16.31077,
-      "longitude": 100.27173,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "โพธิ์ประทับช้าง",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:683",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "NAN007",
-      "station_name": "ตะพานหิน",
-      "district": "อ.ตะพานหิน",
-      "latitude": 16.27034,
-      "longitude": 100.41396,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "งิ้วราย",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:684",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "BMNK",
-      "station_name": "เทศบาลตำบลหอไกร",
-      "district": "อ.บางมูลนาก",
-      "latitude": 16.04947,
-      "longitude": 100.37354,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "หอไกร",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:685",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "PTLE",
-      "station_name": "ทต.โพทะเล",
-      "district": "อ.โพทะเล",
-      "latitude": 16.09378,
-      "longitude": 100.26013,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "โพทะเล",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:687",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "NSNO",
-      "station_name": "อบต.หนองโสน",
-      "district": "อ.สามง่าม",
-      "latitude": 16.39612,
-      "longitude": 100.05419,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "หนองโสน",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:688",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TPKO",
-      "station_name": "ทต.ทับคล้อ",
-      "district": "อ.ทับคล้อ",
-      "latitude": 16.16959,
-      "longitude": 100.566,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ทับคล้อ",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "phichit:rainfall:thaiwater:689",
-      "province_slug": "phichit",
-      "source_id": "phichit_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "SYTL",
-      "station_name": "อบต.วังงิ้ว",
-      "district": "อ.ดงเจริญ",
-      "latitude": 16.01561,
-      "longitude": 100.73281,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วังงิ้ว",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:rainfall:thaiwater:3674",
@@ -1413,8 +1230,8 @@
         "tambon": "โรงช้าง",
         "agency": "อต."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:rainfall:thaiwater:435369",
@@ -1435,8 +1252,8 @@
         "tambon": "ท่าเสา",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:rainfall:thaiwater:1119595",
@@ -1457,8 +1274,8 @@
         "tambon": "งิ้วราย",
         "agency": "ปภ."
       },
-      "observed_at": "2026-12-29T21:50:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:rainfall:thaiwater:1316559",
@@ -1479,8 +1296,8 @@
         "tambon": "วังจิก",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:rainfall:thaiwater:1316592",
@@ -1501,8 +1318,8 @@
         "tambon": "สามง่าม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:rainfall:thaiwater:1316621",
@@ -1523,8 +1340,232 @@
         "tambon": "ปากทาง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:9700784",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FT03",
+      "station_name": "องค์การบริหารส่วนตำบลบางลาย หมู่ที่ 3",
+      "district": "อ.บึงนาราง",
+      "latitude": 16.19118,
+      "longitude": 100.23879,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "บางลาย",
+        "agency": "ปภ."
+      },
+      "observed_at": "2026-12-30T12:50:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:678",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WTLG",
+      "station_name": "บ่อบำบัด ทม.พิจิตร",
+      "district": "อ.เมืองพิจิตร",
+      "latitude": 16.43317,
+      "longitude": 100.33195,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ในเมือง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:679",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "WSPN",
+      "station_name": "อบต.วังทรายพูน",
+      "district": "อ.วังทรายพูน",
+      "latitude": 16.40616,
+      "longitude": 100.53869,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "วังทรายพูน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:680",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "YOM009",
+      "station_name": "โพธิ์ประทับช้าง",
+      "district": "อ.โพธิ์ประทับช้าง",
+      "latitude": 16.31077,
+      "longitude": 100.27173,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "โพธิ์ประทับช้าง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:683",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NAN007",
+      "station_name": "ตะพานหิน",
+      "district": "อ.ตะพานหิน",
+      "latitude": 16.27034,
+      "longitude": 100.41396,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "งิ้วราย",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:684",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BMNK",
+      "station_name": "เทศบาลตำบลหอไกร",
+      "district": "อ.บางมูลนาก",
+      "latitude": 16.04947,
+      "longitude": 100.37354,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หอไกร",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:685",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "PTLE",
+      "station_name": "ทต.โพทะเล",
+      "district": "อ.โพทะเล",
+      "latitude": 16.09378,
+      "longitude": 100.26013,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "โพทะเล",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:687",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NSNO",
+      "station_name": "อบต.หนองโสน",
+      "district": "อ.สามง่าม",
+      "latitude": 16.39612,
+      "longitude": 100.05419,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หนองโสน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:rainfall:thaiwater:688",
+      "province_slug": "phichit",
+      "source_id": "phichit_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TPKO",
+      "station_name": "ทต.ทับคล้อ",
+      "district": "อ.ทับคล้อ",
+      "latitude": 16.16959,
+      "longitude": 100.566,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ทับคล้อ",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "phichit:weather:tmd:48386",
+      "province_slug": "phichit",
+      "source_id": "phichit_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48386",
+      "station_name": "สถานีอุตุนิยมวิทยา พิจิตร สกษ.",
+      "district": "สถานีพิจิตร สกษ.",
+      "latitude": 16.33878,
+      "longitude": 100.36711,
+      "primary_value": 18.2,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 18.2,
+        "max_temp_c": 30.3,
+        "min_temp_c": 17.6,
+        "relative_humidity_pct": 99,
+        "pressure_hpa": 1014.27,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "phichit:hotspot:firms_viirs:phichit",
@@ -1542,7 +1583,7 @@
       "metrics": {
         "hotspot_count_24h": 13,
         "high_confidence_count": 0,
-        "max_frp_mw": 5.24,
+        "max_frp_mw": 5.19,
         "satellite": "NOAA-20 VIIRS (375m)",
         "matching_method": "province_bbox",
         "bbox": [
@@ -1553,12 +1594,12 @@
         ],
         "sample_hotspots": [
           {
-            "lat": 16.01449,
-            "lon": 100.02814,
-            "frp": 5.24,
+            "lat": 16.3835,
+            "lon": 100.47388,
+            "frp": 5.19,
             "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
           },
           {
             "lat": 16.00633,
@@ -1569,38 +1610,6 @@
             "acq_time": "0601"
           },
           {
-            "lat": 16.11614,
-            "lon": 100.13266,
-            "frp": 4.23,
-            "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
-          },
-          {
-            "lat": 16.11539,
-            "lon": 100.12857,
-            "frp": 4.23,
-            "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
-          },
-          {
-            "lat": 16.07106,
-            "lon": 100.31614,
-            "frp": 3.51,
-            "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
-          },
-          {
-            "lat": 16.63452,
-            "lon": 100.27808,
-            "frp": 3.36,
-            "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
-          },
-          {
             "lat": 15.97853,
             "lon": 100.5898,
             "frp": 3.35,
@@ -1609,34 +1618,66 @@
             "acq_time": "0601"
           },
           {
-            "lat": 16.05013,
-            "lon": 100.12795,
-            "frp": 3.26,
+            "lat": 16.17075,
+            "lon": 100.14796,
+            "frp": 3.25,
             "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
           },
           {
-            "lat": 16.30896,
-            "lon": 100.49817,
-            "frp": 2.8,
-            "confidence": "low",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
+            "lat": 16.38007,
+            "lon": 100.47486,
+            "frp": 3.19,
+            "confidence": "nominal",
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
           },
           {
-            "lat": 16.63381,
-            "lon": 100.27415,
-            "frp": 2.45,
+            "lat": 16.18827,
+            "lon": 100.25958,
+            "frp": 2.56,
             "confidence": "nominal",
-            "acq_date": "2026-12-28",
-            "acq_time": "0618"
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
+          },
+          {
+            "lat": 16.56108,
+            "lon": 100.1369,
+            "frp": 2.37,
+            "confidence": "nominal",
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
+          },
+          {
+            "lat": 16.00881,
+            "lon": 100.50902,
+            "frp": 2.22,
+            "confidence": "nominal",
+            "acq_date": "2026-12-29",
+            "acq_time": "0601"
+          },
+          {
+            "lat": 16.01435,
+            "lon": 100.05498,
+            "frp": 2.21,
+            "confidence": "nominal",
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
+          },
+          {
+            "lat": 16.56103,
+            "lon": 100.13605,
+            "frp": 2.06,
+            "confidence": "nominal",
+            "acq_date": "2026-12-30",
+            "acq_time": "0720"
           }
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-29T06:01:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T07:20:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     }
   ],
   "news": [
@@ -1655,7 +1696,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_sao_fd4d2ad630bb463f1672fb2a",
@@ -1672,7 +1713,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_sao_5e13fe8d1928e626f0d3eb43",
@@ -1689,7 +1730,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_sao_cf190ee5007162b4f2effc89",
@@ -1706,7 +1747,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_sao_b384edf967d4f1cbabc3ba47",
@@ -1723,7 +1764,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_nacc_561283bb29e02e94a2f0229a",
@@ -1740,7 +1781,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_nacc_11d468364f7fbbc301691945",
@@ -1757,7 +1798,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_nacc_68f6f2e710390576e5679599",
@@ -1774,7 +1815,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_nacc_4346ac04f7a7c02792bde9b9",
@@ -1791,7 +1832,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_nacc_e6cfb309e50f4ed5fe48df14",
@@ -1808,7 +1849,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_nacc_b223c514bc6598fcdb12cd95",
@@ -1825,23 +1866,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
-    },
-    {
-      "id": "phichit_news_bc12a5098d5a4b65fe7a6f22",
-      "province_slug": "phichit",
-      "source_id": "phichit_news_rss",
-      "title": "\"ธนิต\" รองผู้ว่าพิจิตร นำทีมจิตอาสา พัฒนาสถานีรถไฟต้อนรับ ชาวพิจิตรกลับบ้านช่วงเทศกาลปีใหม่2570 - www.topnews.co.th",
-      "summary": "\"ธนิต\" รองผู้ว่าพิจิตร นำทีมจิตอาสา พัฒนาสถานีรถไฟต้อนรับ ชาวพิจิตรกลับบ้านช่วงเทศกาลปีใหม่2570 www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRjJHN0hKeUdXTXU0NW4wRTRDZ2hleklNdTViX2ZtbnlQM3pNUnMwOGdNV2ctemtXOHZXTEFkdzRTQWxMeDRXLS1hcUZ2UDg?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-25T09:25:40.000Z",
-      "tags": [
-        "พิจิตร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "phichit_news_8d3ee487a6156b7fa1df1086",
@@ -1857,7 +1882,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
+    },
+    {
+      "id": "phichit_news_bc12a5098d5a4b65fe7a6f22",
+      "province_slug": "phichit",
+      "source_id": "phichit_news_rss",
+      "title": "\"ธนิต\" รองผู้ว่าพิจิตร นำทีมจิตอาสา พัฒนาสถานีรถไฟต้อนรับ ชาวพิจิตรกลับบ้านช่วงเทศกาลปีใหม่2570 - www.topnews.co.th",
+      "summary": "\"ธนิต\" รองผู้ว่าพิจิตร นำทีมจิตอาสา พัฒนาสถานีรถไฟต้อนรับ ชาวพิจิตรกลับบ้านช่วงเทศกาลปีใหม่2570 www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRjJHN0hKeUdXTXU0NW4wRTRDZ2hleklNdTViX2ZtbnlQM3pNUnMwOGdNV2ctemtXOHZXTEFkdzRTQWxMeDRXLS1hcUZ2UDg?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-25T09:25:40.000Z",
+      "tags": [
+        "พิจิตร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_420dfe75ba72aa98e04398f1",
@@ -1873,7 +1914,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_fb6fcc563af47865ee70c164",
@@ -1889,7 +1930,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_ebac14587adea73a084751ce",
@@ -1905,7 +1946,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_26b46fb3b35ae7eac95181c6",
@@ -1921,7 +1962,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_da99e199cac8034e72f89f71",
@@ -1937,7 +1978,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_1ff37e2ecc969ca0f2ba28aa",
@@ -1953,7 +1994,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     },
     {
       "id": "phichit_news_48cdc806f918e2ff5c0de51f",
@@ -1969,7 +2010,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:25:34.380Z"
+      "fetched_at": "2026-12-30T14:03:10.068Z"
     }
   ]
 }

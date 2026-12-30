@@ -1,9 +1,9 @@
 {
   "province": "samutsongkhram",
-  "generated_at": "2026-12-29T23:34:21.061Z",
+  "generated_at": "2026-12-30T14:12:38.824Z",
   "stats": {
-    "checked": 468,
-    "inserted": 468,
+    "checked": 470,
+    "inserted": 470,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "samutsongkhram_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "samutsongkhram_nasa_firms": {
       "ok": true,
@@ -48,6 +48,10 @@
       "ok": true,
       "count": 18
     },
+    "samutsongkhram_mots_tourism": {
+      "ok": true,
+      "count": 1
+    },
     "samutsongkhram_gdcatalog": {
       "ok": true,
       "count": 422
@@ -62,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 426,
+  "datasets_count": 427,
   "datasets_preview": [
     {
       "id": "samutsongkhram:ref:dopa_districts_75",
@@ -88,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-29T23:13:38.534Z",
-      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "source_created_at": "2026-12-30T13:49:37.390Z",
+      "source_modified_at": "2026-12-30T13:49:37.390Z",
       "content_hash": "88555aa00fc9804f47a8b96b8ab4d8c3d39dbcec3a6d939d60a0a710f071ad8e",
       "search_text": "รายชื่ออำเภอจังหวัดสมุทรสงคราม Samut Songkhram 3 อำเภอ 36 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 7501 อำเภอเมืองสมุทรสงคราม Mueang Samut Songkhram 75000 แม่กลอง, บางขันแตก, ลาดใหญ่, บ้านปรก, บางแก้ว, ท้ายหาด, แหลมใหญ่, คลองเขิน, คลองโคน, นางตะเคียน, บางจะเกร็ง 7502 อำเภอบางคนที Bang Khonthi 75120 กระดังงา, บางสะแก, บางยี่รงค์, โรงหีบ, บางคนที, ดอนมะโนรา, บางพรม, บางกุ้ง, จอมปลวก, บางนกแขวก, ยายแพง, บางกระบือ, บ้านปราโมทย์ 7503 อำเภออัมพวา Amphawa 75110 อัมพวา, สวนหลวง, ท่าคา, วัดประดู่, เหมืองใหม่, บางช้าง, แควอ้อม, ปลายโพงพาง, บางแค, แพรกหนามแดง, ยี่สาร, บางนางลี่",
       "raw_metadata": {
@@ -97,8 +101,8 @@
         "subdistrict_total": 36,
         "province_code": "75"
       },
-      "fetched_at": "2026-12-29T23:13:38.534Z",
-      "updated_at": "2026-12-29T23:13:38.534Z"
+      "fetched_at": "2026-12-30T13:49:37.390Z",
+      "updated_at": "2026-12-30T13:49:37.390Z"
     },
     {
       "id": "samutsongkhram:sao:audited_entities",
@@ -124,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://skm.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
-      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_modified_at": "2026-12-30T13:49:58.599Z",
       "content_hash": "dab84d0f84bde3fdc00d3fda887eb519c5b2089ada8195f6f629cb8edf248591",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสมุทรสงคราม สมุทรสงคราม อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกระดังงา อ.บางคนที จ.สมุทรสงคราม บางคนที กระดังงา องค์การบริหารส่วนตำบลจอมปลวก อ.บางคนที จ.สมุทรสงคราม บางคนที จอมปลวก องค์การบริหารส่วนตำบลดอนมะโนรา อ.บางคนที จ.สมุทรสงคราม บางคนที ดอนมะโนรา องค์การบริหารส่วนตำบลบางคนที อ.บางคนที จ.สมุทรสงคราม บางคนที บางคนที องค์การบริหารส่วนตำบลบางพรม อ.บางคนที จ.สมุทรสงคราม บางคนที บางพรม องค์การบริหารส่วนตำบลบางสะแก อ.บางคนที จ.สมุทรสงคราม บางคนที บางสะแก องค์การบริหารส่วนตำบลโรงหีบ อ.บางคนที จ.สมุทรสงคราม บางคนที โรงหีบ องค์การบริหารส่วนตำบลคลองเขิน อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม คลองเขิน องค์การบริหารส่วนตำบลคลองโคน อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม คลองโคน องค์การบริหารส่วนตำบลท้ายหาด อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม ท้ายหาด องค์การบริหารส่วนตำบลนางตะเคียน อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม นางตะเคียน องค์การบริหารส่วนตำบลบางแก้ว อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บางแก้ว องค์การบริหารส่วนตำบลบางขันแตก อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บางขันแตก องค์การบริหารส่วนตำบลบ้านปรก อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บ้านปรก องค์การบริหารส่วนตำบลลาดใหญ่ อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม ลาดใหญ่ องค์การบริหารส่วนตำบลแหลมใหญ่ อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แหลมใหญ่ องค์การบริหารส่วนตำบลแควอ้อม อ.อัมพวา จ.สมุทรสงคราม อัมพวา แควอ้อม องค์การบริหารส่วนตำบลท่าคา อ.อัมพวา จ.สมุทรสงคราม อัมพวา ท่าคา องค์การบริหารส่วนตำบลบางแค อ.อัมพวา จ.สมุทรสงคราม อัมพวา บางแค องค์การบริหารส่วนตำบลบางช้าง อ.อัมพวา จ.สมุทรสงคราม อัมพวา บางช้าง องค์การบริหารส่วนตำบลบางนางลี่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา บางนางลี่ องค์การบริหารส่วนตำบลปลายโพงพาง อ.อัมพวา จ.สมุทรสงคราม อัมพวา ปลายโพงพาง องค์การบริหารส่วนตำบลแพรกหนามแดง อ.อัมพวา จ.สมุทรสงคราม อัมพวา แพรกหนามแดง องค์การบริหารส่วนตำบลยี่สาร อ.อัมพวา จ.สมุทรสงคราม อัมพวา ยี่สาร องค์การบริหารส่วนตำบลวัดประดู่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา วัดประดู่ องค์การบริหารส่วนตำบลเหมืองใหม่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา เหมืองใหม่ เทศบาลตำบลบางจะเกร็ง อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บางจะเกร็ง เทศบาลตำบลกระดังงา อ.บางคนที จ.สมุทรสงคราม บางคนที กระดังงา เทศบาลตำบลบางนกแขวก อ.บางคนที จ.สมุทรสงคราม บางคนที บางนกแขวก เทศบาลตำบลบางยี่รงค์ อ.บางคนที จ.สมุทรสงคราม บางคนที บางยี่รงค์ เทศบาลตำบลบางกระบือ อ.บางคนที จ.สมุทรสงคราม บางคนที บางกระบือ เทศบาลตำบลเหมืองใหม่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา เหมืองใหม่ เทศบาลตำบลอัมพวา อ.อัมพวา จ.สมุทรสงคราม อัมพวา อัมพวา เทศบาลตำบลสวนหลวง อ.อัมพวา จ.สมุทรสงคราม อัมพวา สวนหลวง เทศบาลเมืองสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง องค์การบริหารส่วนจังหวัดสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง สำนักงานเหล่ากาชาดจังหวัดสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง จังหวัดสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง",
       "raw_metadata": {
         "entity_count": 38,
         "subdomain": "skm"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram:sao:audit_reports",
@@ -160,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://skm.audit.go.th/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-09-21T09:16:04Z",
       "content_hash": "26fc6ce52bc832b04c90ea1a49fe5e73eae4bc5c6a8ebf632f0a57cf6d5e7fc5",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสมุทรสงคราม สมุทรสงคราม ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การประชุมสัมมนาเพิ่มความรู้ และทักษะการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานของ สตภ.12 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 12 (เพชรบุรี) กิจกรรมตรวจสอบ สตง. 2569-07-20 ติดตามและเฝ้าระวังการทุจริต ร่วมกับ ป.ป.ช. ประจำจังหวัดสมุทรสงคราม สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม กิจกรรมตรวจสอบ สตง. สตง.ตรวจสอบระบบเตือนภัยล่วงหน้า (Early Warning System สำหรับพื้นที่เสี่ยงอุทกภัย-ดินถล่ม สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม",
@@ -168,8 +172,8 @@
         "report_count": 3,
         "region": "rao12"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram:nacc:cases_and_ita",
@@ -196,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-12-23T03:19:22.000Z",
       "content_hash": "3c8e8d62e0fb577f35330f61cdabbde68903b56c6e2f1b0e66af0a6359f701bc",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสมุทรสงคราม สมุทรสงคราม ภารกิจป้องกันการทุจริต สมุทรสงคราม ผนึกกำลัง ป.ป.ช. และ สตง. จัดประชุมเชิงปฏิบัติการฯ สร้างเครือข่ายต้านทุจริต มุ่งอุดช่องโหว่จัดซื้อจัดจ้างภาครัฐ สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม ภารกิจป้องกันการทุจริต สมุทรสงคราม ป.ป.ช.จับมืออุตสาหกรรมจังหวัด เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 1 จุด เร่งติดตามผู้กระทำผิด www.topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.จับมืออุตสาหกรรมสมุทรสงคราม เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 6-8 ตัน เร่งตามตัวผู้เกี่ยวข้อง ผู้จัดการออนไลน์ ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูล ท้องถิ่นจังหวัดสมุทรสงคราม ใช้รถ-น้ำมันหลวง ทำกิจส่วนตัว รัฐเสียหาย 3.7 ล้าน มติชนออนไลน์ ภารกิจป้องกันการทุจริต สมุทรสงคราม จัดวันต่อต้านคอร์รัปชันสากล ป.ป.ช.ชูแนวคิดเชื่อมเส้นโกงเปิดโปงทุจริต พร้อมติดตาม 3 โครงการค้างคา www.topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม รื้อถอนป้ายโฆษณาเถื่อนรุกล้ำไหล่ทางตลอดแนวถนนสาย 3092 เดลินิวส์ ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม สุ่มตรวจอาหารกลางวัน 5 โรงเรียน ไม่พบส่อทุจริต แต่พบข้อผิดพลาดด้านการเงิน แนะกำชับทำตามระเบียบ banmuang.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม เร่งติดตาม “คิด ทำ ทิ้ง” จี้หน่วยงานแจง 3 โครงการรัฐ สร้างเสร็จแต่ถูกทิ้งร้าง หวั่นงบประมาณสูญเปล่า เดลินิวส์ ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.-สตง. สมุทรสงคราม ลุยตรวจ โครงการถนน 619 ล้าน ชาวบ้านร้องใช้ทรายไม่ตรงแบบ ข่าวสด ชี้มูลความผิด/ดำเนินคดี สมุทรสงคราม ป.ป.ช. เดินหน้าปักหมุดพื้นที่เสี่ยง มุ่งป้องกันทุจริตเชิงรุก เผยผลชี้มูลคดีสำคัญหลายคดี ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม เผยผลงานเชิงรุก 'ปักหมุดพื้นที่เสี่ยง' สร้างภูมิคุ้มกันทุจริตภาครัฐ ยกระดับโปร่งใส-เร่งดำเนินคดีผู้กระทำผิด เดลินิวส์ ภารกิจป้องกันการทุจริต สมุทรสงคราม ร้อง ป.ป.ช. สอบ โครงการผลิตประปา 7.9 ล้าน ปล่อยทิ้งร้าง 19 ปี ข่าวสด ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม ลุยสางปมท้องฟ้าจำลองถูกทิ้งร้าง จี้ อบจ.เร่งปรับปรุง Matichon Online ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.สมุทรสงครามชี้มูลความผิดอดีตรองนายก อบต.ยื่นบัญชีทรัพย์สินเป็นเท็จ ผู้จัดการออนไลน์ ประเมิน ITA/ความโปร่งใส อึ้ง! 5 สภ.สมุทรสงครามตกประเมิน ITA ยกจังหวัด ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต สำนักงาน ป.ป.ช.สมุทรสงครามแถลงข่าวผลการดำเนินงาน ประจำปี พ.ศ.2566 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.สมุทรสงคราม เผยยอดรับแจ้งกล่าวหาร้องเรียนภาครัฐทุจริต 5 ปี 59 ราย เดลินิวส์ ภารกิจป้องกันการทุจริต ป.ป.ช.ตรวจอาหารกลางวันเด็กร.ร.สังกัดเทศบาลเมืองแม่กลองส่อพิรุธ มติชนออนไลน์",
@@ -204,8 +208,56 @@
         "item_count": 18,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "samutsongkhram:mots:tourism_monthly",
+      "external_id": "mots_tourism_samutsongkhram",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_mots_tourism",
+      "title": "สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดสมุทรสงคราม พ.ศ. 2562–2569 (MOTS)",
+      "description": "สรุปสถิติผู้เยี่ยมเยือนไทย/ต่างชาติ ผู้เข้าพัก รายได้จากการท่องเที่ยว และอัตราการเข้าพักของจังหวัดสมุทรสงคราม แบบรายปี (2562–2569) และรายเดือนล่าสุด 12 เดือน จากกระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "organization": "กระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "category": "tourism",
+      "tags": [
+        "สมุทรสงคราม",
+        "ท่องเที่ยว",
+        "ผู้เยี่ยมเยือน",
+        "รายได้ท่องเที่ยว",
+        "อัตราเข้าพัก",
+        "MOTS"
+      ],
+      "formats": [
+        "CSV",
+        "TABLE"
+      ],
+      "license": "Public Statistics (MOTS / Kaggle compiled)",
+      "update_frequency": "monthly",
+      "source_url": "https://www.mots.go.th/news/category/820",
+      "source_created_at": "2026-12-30T13:53:30.866Z",
+      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "content_hash": "c87de208b1ad13a31d080acee589f3ada2c9f912261dbe2c0d82846d86b3b9ce",
+      "search_text": "สถิติท่องเที่ยว จังหวัดสมุทรสงคราม Samut Songkhram ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 5433362 คน รายได้ 7656.07 ล้านบาท",
+      "raw_metadata": {
+        "latest_month": "2026-09",
+        "source_months": 93,
+        "y2568": {
+          "ช่วงเวลา": "ปี 2568",
+          "ระดับข้อมูล": "รายปี",
+          "ผู้เยี่ยมเยือนรวม (คน)": 5433362,
+          "ชาวไทย (คน)": 5249486,
+          "ชาวต่างชาติ (คน)": 183876,
+          "ผู้เข้าพัก (คน)": 745327,
+          "รายได้รวม (ล้านบาท)": 7656.07,
+          "รายได้ไทย (ล้านบาท)": 7350.36,
+          "รายได้ต่างชาติ (ล้านบาท)": 305.71,
+          "อัตราเข้าพัก (%)": 59.72,
+          "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
+        }
+      },
+      "fetched_at": "2026-12-30T13:53:30.866Z",
+      "updated_at": "2026-12-30T13:53:30.866Z"
     },
     {
       "id": "samutsongkhram:ckan:b4d1219b-5e36-42b7-b8fd-17a9e4a0bff3",
@@ -241,8 +293,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -273,8 +325,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -309,8 +361,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:e70638cf-144e-47ca-b69e-d9cce6b4a893",
@@ -343,8 +395,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:60ba8514-0f05-4499-ab1f-b25bf5fca42c",
@@ -377,8 +429,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:05e38203-dfd5-464c-bcc4-275ec031ef76",
@@ -410,8 +462,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:3ad7d54d-4e97-435e-b92e-c883ed622572",
@@ -444,8 +496,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:ded0a750-d1f5-4344-bc50-073e2d5a2ba3",
@@ -479,8 +531,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:ac989af3-f820-4d69-8f5d-2906a1ef7f47",
@@ -517,8 +569,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:59d0cb29-d59b-442c-b51b-0a0d1ea70863",
@@ -551,8 +603,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:5a36cf79-97cb-45a8-aff9-6c7d46e08817",
@@ -586,8 +638,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:7aed4e06-f385-410d-8364-b225972d81f7",
@@ -621,8 +673,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:21df6055-7fc3-4bed-96da-50629dd92441",
@@ -656,8 +708,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:d51585f1-61af-4838-a674-c713f25e14d8",
@@ -689,8 +741,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:9a5e7f04-052f-491c-ac69-1ebd5709359d",
@@ -724,8 +776,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:150f8a15-5975-4f8c-b63a-db017d5b2a14",
@@ -756,8 +808,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -791,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:e9eedaed-f2ab-4582-95a3-3f7ef4b60737",
@@ -826,8 +878,8 @@
           "การพัฒนาการท่องเที่ยว"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:7dcdca58-4ea5-45ae-b356-fe4baa081ec1",
@@ -855,8 +907,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     },
     {
       "id": "samutsongkhram:ckan:eba8b3d7-418e-4819-ba14-04d0a643593e",
@@ -890,40 +942,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:ae24bee1-5d29-44ec-8459-7e2b22c898d1",
-      "external_id": "ae24bee1-5d29-44ec-8459-7e2b22c898d1",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "ฟาร์ม สวน วัตถุดิบอาหารที่ได้รับการแนะนำ",
-      "description": "รายชื่อฟาร์มสวน",
-      "organization": "สำนักงานสาธารณสุขจังหวัดสมุทรสงคราม",
-      "category": "tourism",
-      "tags": [
-        "สวน",
-        "แหล่งท่องเที่ยว"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/farm",
-      "source_created_at": "2026-06-19T04:31:40.812Z",
-      "source_modified_at": "2026-11-06T07:43:43.231Z",
-      "content_hash": "161e1b40e998a1523da41b6f16dfa6819f33e8576b571ad5e6befde055aef301",
-      "search_text": "ฟาร์ม สวน วัตถุดิบอาหารที่ได้รับการแนะนำ รายชื่อฟาร์มสวน สำนักงานสาธารณสุขจังหวัดสมุทรสงคราม tourism สวน แหล่งท่องเที่ยว CSV สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "farm",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-29T23:33:45.024Z",
-      "updated_at": "2026-12-29T23:33:45.024Z"
+      "fetched_at": "2026-12-30T14:12:01.522Z",
+      "updated_at": "2026-12-30T14:12:01.522Z"
     }
   ],
   "env_readings": [
@@ -937,13 +957,13 @@
       "district": "ต.ลาดใหญ่ อ.เมือง",
       "latitude": 13.428581,
       "longitude": 100.024664,
-      "primary_value": 37.4,
+      "primary_value": 38.9,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 37.4,
+        "pm25": 38.9,
         "pm10": 57,
-        "aqi": 100,
+        "aqi": 104,
         "o3": null,
         "co": null,
         "no2": null,
@@ -951,8 +971,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": " ต.ลาดใหญ่ อ.เมือง, สมุทรสงคราม"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:air_quality:open_meteo:samutsongkhram_center",
@@ -964,19 +984,19 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.400002,
       "longitude": 100,
-      "primary_value": 26.5,
+      "primary_value": 50.5,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 26.5,
-        "pm10": 26.7,
-        "us_aqi": 73,
-        "ozone": 48,
-        "no2": 15.6,
+        "pm25": 50.5,
+        "pm10": 51.1,
+        "us_aqi": 155,
+        "ozone": 87,
+        "no2": 38.6,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:755",
@@ -988,22 +1008,22 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.38362,
       "longitude": 99.9836,
-      "primary_value": -0.02,
+      "primary_value": 0.83,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": -0.02,
+        "waterlevel_msl": 0.83,
         "waterlevel_m": null,
-        "storage_percent": 85.5,
+        "storage_percent": 91.67,
         "situation_level": 4,
         "river": "แม่น้ำแม่กลอง",
-        "diff_wl_bank": 2.01,
+        "diff_wl_bank": 1.15,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่กลอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:1373690",
@@ -1015,22 +1035,22 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.3319,
       "longitude": 99.96896,
-      "primary_value": -0.24,
+      "primary_value": 0.64,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": -0.24,
+        "waterlevel_msl": 0.64,
         "waterlevel_m": null,
-        "storage_percent": 41.29,
+        "storage_percent": 64.88,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 2.19,
+        "diff_wl_bank": 1.31,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "คลองโคน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:1316753",
@@ -1042,49 +1062,22 @@
       "district": "อ.บางคนที",
       "latitude": 13.4689,
       "longitude": 99.9401,
-      "primary_value": -0.3,
+      "primary_value": 0.8,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": -0.3,
+        "waterlevel_msl": 0.8,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.3,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "diff_wl_bank": 0.8,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "กระดังงา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsongkhram:water_level:thaiwater:1316773",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TK.74",
-      "station_name": "โรงเรียนบ้านลาดใหญ่สามัคคี",
-      "district": "อ.เมืองสมุทรสงคราม",
-      "latitude": 13.482,
-      "longitude": 100.044,
-      "primary_value": 0.52,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.52,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.52,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ลาดใหญ่",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T11:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:1316771",
@@ -1096,44 +1089,49 @@
       "district": "อ.บางคนที",
       "latitude": 13.4913,
       "longitude": 99.9445,
-      "primary_value": 0.55,
+      "primary_value": 0.92,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.55,
+        "waterlevel_msl": 0.92,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.55,
+        "diff_wl_bank": 0.92,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางคนที",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
-      "id": "samutsongkhram:rainfall:thaiwater:755",
+      "id": "samutsongkhram:water_level:thaiwater:1316773",
       "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MKG006",
-      "station_name": "พระรามสอง",
+      "source_id": "samutsongkhram_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TK.74",
+      "station_name": "โรงเรียนบ้านลาดใหญ่สามัคคี",
       "district": "อ.เมืองสมุทรสงคราม",
-      "latitude": 13.38362,
-      "longitude": 99.9836,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "latitude": 13.482,
+      "longitude": 100.044,
+      "primary_value": 1.05,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
       "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "แม่กลอง",
-        "agency": "สสน."
+        "waterlevel_msl": 1.05,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 1.05,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ลาดใหญ่",
+        "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:455219",
@@ -1154,8 +1152,8 @@
         "tambon": "บางแก้ว",
         "agency": "อต."
       },
-      "observed_at": "2026-12-29T21:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316753",
@@ -1176,8 +1174,8 @@
         "tambon": "กระดังงา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316756",
@@ -1198,8 +1196,8 @@
         "tambon": "บางจะเกร็ง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316758",
@@ -1220,8 +1218,8 @@
         "tambon": "บางคนที",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316771",
@@ -1242,8 +1240,8 @@
         "tambon": "บางคนที",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316772",
@@ -1264,8 +1262,8 @@
         "tambon": "กระดังงา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316773",
@@ -1286,8 +1284,8 @@
         "tambon": "ลาดใหญ่",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1373690",
@@ -1308,8 +1306,56 @@
         "tambon": "คลองโคน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsongkhram:rainfall:thaiwater:755",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MKG006",
+      "station_name": "พระรามสอง",
+      "district": "อ.เมืองสมุทรสงคราม",
+      "latitude": 13.38362,
+      "longitude": 99.9836,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่กลอง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsongkhram:weather:tmd:48438",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48438",
+      "station_name": "สถานีอุตุนิยมวิทยา สมุทรสงคราม",
+      "district": "สถานีสมุทรสงคราม",
+      "latitude": 13.40778,
+      "longitude": 100.03222,
+      "primary_value": 20.1,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 20.1,
+        "max_temp_c": 29.6,
+        "min_temp_c": 20.1,
+        "relative_humidity_pct": 84,
+        "pressure_hpa": 1014.71,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 1,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-30T00:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsongkhram:hotspot:firms_viirs:samutsongkhram",
@@ -1339,8 +1385,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-29T23:13:27.450Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:49:25.598Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     }
   ],
   "news": [
@@ -1359,7 +1405,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_sao_e5cf729dc75acba1b8796595",
@@ -1376,7 +1422,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_sao_23fd3bebffcfd14412d57d97",
@@ -1393,7 +1439,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_nacc_2429e0c9282dd8cf3e4bb06b",
@@ -1410,7 +1456,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_nacc_e334b83ea3ef272634a83097",
@@ -1427,7 +1473,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_nacc_4897740a61808829b1e314a6",
@@ -1444,7 +1490,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_nacc_7316eb28d6e40104e77c6e48",
@@ -1461,7 +1507,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_nacc_3baff4c8a9d1083c28bdeae3",
@@ -1478,7 +1524,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsongkhram_nacc_6715f0b1213890693defee44",
@@ -1495,23 +1541,39 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
-      "id": "samutsongkhram_news_524abd5786cf8963a4a5d433",
+      "id": "samutsongkhram_news_c8cf7d33a8822d9b274dbbbc",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_news_rss",
-      "title": "รองผู้ว่าราชการจังหวัดสมุทรสงคราม นำคณะกรรมการฯ ลงพื้นที่ตรวจกลั่นกรองและอนุญาตต่ออายุใบอนุญาตประกอบธุรกิจโรงแรม ทั้ง 2 แห่ง - กรมประชาสัมพันธ์",
-      "summary": "รองผู้ว่าราชการจังหวัดสมุทรสงคราม นำคณะกรรมการฯ ลงพื้นที่ตรวจกลั่นกรองและอนุญาตต่ออายุใบอนุญาตประกอบธุรกิจโรงแรม ทั้ง 2 แห่ง กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdE1DOXBqZTlGUjNoWm9DUnZKbGFtZmlhSm5UaTNtOE1Fd2lBS0hRNTJQbzdVNGdIYlhhSENOeVd3cXhSSHE0dmxaOVZ5M1pVd0pZT1lOSi1pMDZyN0xNUmx2R0MwOTlkdnhOMzZjdjhyeEFUcGc?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-19T10:42:15.000Z",
+      "title": "จังหวัดสมุทรสงคราม จัดพิธีบำเพ็ญกุศลและพิธีลอยเถ้าดอกไม้จันทน์ ภาคประชาชน ณ วัดเพชรสมุทรและปากแม่น้ำแม่กลอง - NBT CONNEXT",
+      "summary": "จังหวัดสมุทรสงคราม จัดพิธีบำเพ็ญกุศลและพิธีลอยเถ้าดอกไม้จันทน์ ภาคประชาชน ณ วัดเพชรสมุทรและปากแม่น้ำแม่กลอง NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Z3ZoRE1LVXJDbEJZQ0FhVGJjdVdBcGljb0dLVm1WOVZYaFJqVVFNY3hJb2txeDBqQ2phZmRMdWNxLUE0VFJyc3hTMWhmTEpqZTJ6eUVUbi1ONHJMbHdGZ2dBbHdaWWl5Rnpvd05xWQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-30T04:37:05.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
+    },
+    {
+      "id": "samutsongkhram_news_780b8f1fec4403f14f7e334f",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_news_rss",
+      "title": "ผู้ว่าฯ สมุทรสงคราม ประชุมหัวหน้าส่วนราชการในสังกัดกระทรวงมหาดไทยฯ ติดตามงานสำคัญและกวดขันความปลอดภัยรับเทศกาลปีใหม่ 2570 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "summary": "ผู้ว่าฯ สมุทรสงคราม ประชุมหัวหน้าส่วนราชการในสังกัดกระทรวงมหาดไทยฯ ติดตามงานสำคัญและกวดขันความปลอดภัยรับเทศกาลปีใหม่ 2570 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcnlNMVk1VlpVRjhOd0JGREF3LTd5UlotVnhHelY1Yi1Ca2FQTjI0cl9fX05NZHJsOFNTeVFwWWFOSU9VbThXVWk0OXZUNlJGNzNKNk9ObnJUdDhvazZnVU9sbngtWjJYTnIxbDFNSE5DQ00wenJ5ajd5OW5ZOGRTbWJ2bnY?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "published_at": "2026-12-25T04:08:05.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
       "id": "samutsongkhram_news_b70dfc7dad90a29c376fe3ac",
@@ -1527,7 +1589,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
       "id": "samutsongkhram_news_648fd30efe06f3cccf863eec",
@@ -1543,23 +1605,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
-      "id": "samutsongkhram_news_fccd787219ad2a1b997eabb9",
+      "id": "samutsongkhram_news_346982108e6b31cf0ab0f944",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_news_rss",
-      "title": "ผู้ว่าฯ สมุทรสงคราม คิกออฟ \"อัมพวา เฮ ฮาโลวีน\" ชูมนต์เสน่ห์ความหลอนริมคลอง ดึงนักท่องเที่ยวฟื้นฟูเศรษฐกิจฐานราก อ่านข่าวต่อ https://fm91bkk.com/newsarticle/81273 #ตลาดอัมพวา #ฮาโลวีน #ข่าวสวพFM91 - Facebook",
-      "summary": "ผู้ว่าฯ สมุทรสงคราม คิกออฟ \"อัมพวา เฮ ฮาโลวีน\" ชูมนต์เสน่ห์ความหลอนริมคลอง ดึงนักท่องเที่ยวฟื้นฟูเศรษฐกิจฐานราก อ่านข่าวต่อ https://fm91bkk.com/newsarticle/81273 #ตลาดอัมพวา #ฮาโลวีน #ข่าวสวพFM91 Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxPOHFIQVhDOTR3ck1Ec1lyaFZ2VlotX1pzQ0liTVNOWUMwU0llLWhtVFZMVHpGbFRFQnEyV2gyMDI0Z2RJWWhUekdJb0ZMbXZ4dy0yOEFNOFd3bmp6V180cG1pc2xpNkhINGc3SnVkS0VEWnk3ekRta2Z5MDFDRHVfQlY0Vkx3NUdzQzFMRXZieTU4OWo5MWZuZW9yeUJKcjlqZkFRZW9zLUk4OERLekgxUVJDTFdpRl9xUkxUb2tuWnUxek83bU9mcXZ2R2pwaHJORkp2ZFJhcWxjODhwSEgxNmhVaGU5Q2FSa1hmUW81TE1qTHFZb3MyQ3Q5N1NwbEJpT3FNc1VwdGRIODNpZjZUQVlRYXlJY1ozdWxnUm42cWg4aGpJX3BKYmx0bGRCQklnRnUzZVdaTlVPRFZCeG5leE1jbkZZUnMydk52d1poNXpTR3BjYkN0d2k0SlI2YWlVSTZjUE14V2NWNzZveC0tTTFzSmdGLUR1eFZJZzYtMTZfbHQ2dmtGRF8yTUVUSkN1c3pUS05Vdm9pUV9XWjZXaGlla0w3MUtYX3Q4dGhDMXlHY1YzMWJfeFc5eVZHVXpoUHBFclVNUHVreHliczJZSjVIMTY4ODhONGFkeWlpZFRGdUFveFphRHZjQWpUeGRlZDJROVR4emlYOXdZcW8wZ0lrdXRfckRfV1J2TWdueDNhRmd3Nzk0YmlPYVh1QThlQjBiRFl6Xzd6cmlDNzd3QXUxandOWnBlM05yOHRYRVJ0aUdBN1RnUTRHODNTZFZBdXQtYU1uWkpVekJmTG4yYkpDa0FPZXlmRHpMX2s0b3AwOXlrMzRBQ3c0MllKbldtLXBYNHpKanYxWU1RMjFDdkF0b29oM1h5alVBdmFIZkstQWxEdVBRUGpkNUN6ZkJzQzBCcVg4UERnQVQxaDFveHV2RDdKeWtLMVUwVGFyYkI0b1NmZmZULW5ncHp3UlFzNV9WWGw0aXFxbU9SbFBhbDRpdG11aHJsNFNVTlN2cUZENHVVQXo5aUdlckI5UkgxWjU0czVWT2hHNHpsQk9IZ0JZM05faHFhNGwtRk1ud3lfdlRQSTk5alhLX0M2cXJKXzVfcWZUNERFWEFtVDlpc3pGdERPOUhLMFRGMWYwLVlCNzBiNENSaGhSR0JkeGlxTEZESDUxckQxMWZjVVhpdGtGYTR0eHdvbnloNk02Uk9nZk1lck12RkdlaWxmMnkza0FjWWRab0tyZEtXUWlvZXNGZk5tMjlQZUtkNXlFTEtERlpPdjZzOVBKT3g3czNMdUtNR3dveGhpTjlPNkJKeUtTWFRaMm8?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-10-30T07:00:00.000Z",
+      "title": "INFO: ทรัพย์สิน 17.3 ล. 'ชยชัย แสงอินทร์' ว่าราชการจังหวัดสมุทรสงคราม - สำนักข่าวอิศรา",
+      "summary": "INFO: ทรัพย์สิน 17.3 ล. 'ชยชัย แสงอินทร์' ว่าราชการจังหวัดสมุทรสงคราม สำนักข่าวอิศรา",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kUHhLajZUWG9NZ2pXeG5TUExJQUh1LWZaY2dwNlpRZEk3Z2J3ZEpnYnlYTDFzcVZ4VkNFbmJiME5BRlQ4RVhKaEstSUFGUElZS0hZNjFSQXpNekVrakpCMWtMUWJFcHZOUkNMZEF1VldpSFU?oc=5",
+      "agency": "สำนักข่าวอิศรา",
+      "published_at": "2026-12-13T08:00:00.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
+    },
+    {
+      "id": "samutsongkhram_news_ab509d16e4cb35cc7d7a58eb",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_news_rss",
+      "title": "งามไส้! ปลอดภัยอีกแล้ว! ผู้ว่าฯ ยุคอนุทินสไตล์ ตั้งโต๊ะแถลงลั่นปลาทูแม่กลองปลอดภัย กินได้ เปิดผลตรวจ 13 ตัวอย่างผ่านเกณฑ์ทั้งหมด! วันที่ 3 ธันวาคม 2569 ผู้ว่าราชการจังหวัดสมุทรสงคราม พร้อมด้วยหน่วยงานที่เกี่ยวข้องและภาคเอกชน ตั้งโต๊ะแถลงข่าวยืนยันความปลอดภัยของปลาทูแม่กลอง หลังปรากฏข้อมูลผลวิจัยที่พบสารแคดเมียมและตะกั่วในสัตว์น้ำบริเวณอ่าวแม่กลองเกินเกณฑ์อ้างอิง ซึ่งถูกนำเสนอในการประชุมคณะกรรมาธิการที่ดิน ทรัพยากรธรรมชาติและสิ่งแวดล้อม สภาผู้แทนราษฎร จนสร้างความกังวลให้กับประชาชน ผู้ว่าราชการจังหวัดสมุทรสงครามชี้แจงว่า ข้อมูลดังกล่าวเป็นข้อมูลจากงานวิจัยในอดีต ไม่ใช่ผลตรวจวิเคราะห์คุณภาพสัตว์น้ำล่าสุดของกรมประมง พร้อมเปิดเผยผลตรวจของกรมประมง ระหว่างเดือนมกราคม–กรกฎาคม 2569 ซึ่งเก็บตัวอย่างปลาทู ปลาลัง และปลาทูแขก จากท่าเทียบเรือ 6 แห่ง ในพื้นที่ 4 จังหวัด ได้แก่ เพชรบุรี ชลบุรี สมุทรสาคร และสมุทรสงคราม รวมทั้งสิ้น 13 ตัวอย่าง โดยตรวจวิเคราะห์โลหะหนัก 3 ชนิด ได้แก่ แคดเมียม ตะกั่ว และปรอท ซึ่งผลตรวจทั้ง 13 ตัวอย่างอยู่ในเกณฑ์มาตรฐานตามประกาศกระทรวงสาธารณสุข ฉบับที่ 414 พ.ศ. 2563 อย - Facebook",
+      "summary": "งามไส้! ปลอดภัยอีกแล้ว! ผู้ว่าฯ ยุคอนุทินสไตล์ ตั้งโต๊ะแถลงลั่นปลาทูแม่กลองปลอดภัย กินได้ เปิดผลตรวจ 13 ตัวอย่างผ่านเกณฑ์ทั้งหมด! วันที่ 3 ธันวาคม 2569 ผู้ว่าราชการจังหวัดสมุทรสงคราม พร้อมด้วยหน่วยงานที่เกี่ยวข้องและภาคเอกชน ตั้งโต๊ะแถลงข่าวยืนยันความปลอดภัยของปลาทูแม่กลอง หลังปรากฏข้อมูลผลวิจัยที่พบสารแคดเมียมและตะกั่วในสัตว์น้ำบริเวณอ่าวแม่กลองเกินเกณฑ์อ้างอิง ซึ่งถูกนำเสนอในการประชุมคณะกรรมาธิการที่ดิน ทรัพยากรธรรมชาติและสิ่งแวดล้อม สภาผู้แทนราษฎร จนสร้างความกังวลให้กับประชาชน ผู้ว่าราชการจังหวัดสมุทรสงครามชี้แจงว่า ข้อมูลดังกล่าวเป็นข้อมูลจากงานวิจัยในอดีต ไม่ใช่ผลตรวจวิเคราะห์คุณภาพสัตว์น",
+      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxQVUxQQnk4WUprNm1iakY3Vm41cjVNSzZqTUN4cENpOGlNdUFMYjk0bHlqYU1GbUdrdFgxaW9iaF9tLWhlM243bFgtcDdNa3VWX3FhdnN4b2hxMjFiNzNIZlVsSjE5Q0Q4Nlg2empkd0lieERGYnN6eE1IbzNwVXNpNHk0ZFZsbmV2LUFsdkE5bUNycG5tUlBPRWtzZWtfenlUc0FpMWNGbGNzS1lISllKVUxpTHNjZ2tubGkzS0xCek1nYWFqeHRfU3NkUmhqa3NHdTA5UlFBMzFnZzZ6eTJWeFU4aXhMWkg0VEl3VHNFbUZPT2lvTmZHQUlYTE1wTTRRcmFxcEhxeXFnVXlvUHJDMERHQld2cnFKTHpEdzRUZHQ5dkpyN0NUU3ZCOXo5MkE1d182cTFWNk1xeUlhWUNDMDRhVmN3dGN5SVVpSnhxM2tQeTIzOWpvOTN5VVQtVGVMdjFpcERwUVJKRmV2UWZ4VmluXzdrTVo3Ri1mQUhnRDZkQkxQbEowY05teFFPZHZ4NXJXNlROc1dMVWViTGgyc3ZYYnB3WmYyZ2JFMkZzbFp1LWRKWm5xOXk3SEpIdjBFY0k0T1hWUVFBdVlXek9vSDhmNGlNblBWZlNFbUNiVVNHR0FMUWFDa1l1SE5UUUJqdlVQMUlkSDZ2VG13YkRCSGJmWkVwamhCM0h6U280QlV4X3hWRGJfX1Y1S2kwOTdvd1kxYmpMUkduT0F2WElSMmNpX3JneU5fTGRnc21KMGhaTkE1UHUydXdnLW8zbHZBMi1VNVNKMzJxUTZFRy0wWUtwNTBnbjR0Y3dTZjNhRE04UThlR3RYeU8tWlN1eUdfenRvRUliaDdjYTFlcTZubTQ3S0h0N2RsLS1iZFYzRmhGbEY3UWpGeWR1LTZGTjJkUWdteHJHRG8tUGZTS3ItOGp2d1pEelFwdDRSWFlwWG8xVEl3NnV2eXVWMFZpUVBRd19nSTVPdEZFTEZTdzFJOWFBaGRlT2pWT1hNQi1yU3JjcDJ5NmRudzVkb21sSXlPZG9yU21nakhrU29JRHNMcEFXQmtta0YtMFM5Zm44cEtXazRnOGY1YnREdGcwYmh5RDE0eVkyTk9wQTVfQmhlZGM4WXRlSTdBX3psWUkyU1Z3NTBVSGp1RXlFYlRYRkl3QTB3TDJYZlZCRmRJRmt3TlJVSmpjNVJ0c0NJa2RPQ1MzWVAxNk43TjZDWVpXbXRMQ3Zzel9nR3YtWnBLOURSb05GeUttREJ0RDE1MTNaZGw3aFVYb3YxYVQtVDJCU2E5SEJpbkJsYWhoVlFwUEVFellIeUxjZnZ3UWhhXzNsZlA0RThRNjlvTmZJWm9VWEk?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
       "id": "samutsongkhram_news_a2b219670aed3e9fe5e823c7",
@@ -1575,23 +1653,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
-      "id": "samutsongkhram_news_2488ffcd5d8d21325c63c00c",
+      "id": "samutsongkhram_news_fccd787219ad2a1b997eabb9",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_news_rss",
-      "title": "นายกรกฎ วงษ์สุวรรณ รองผู้ว่าราชการจังหวัดสมุทรสงคราม เป็นประธานการประชุมคณะกรรมการข้าราชการองค์การบริหารส่วนจังหวัด จังหวัดสมุทรสงคราม (ก.จ.จ.สมุทรสงคราม) ครั้งที่ 10/2569 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "นายกรกฎ วงษ์สุวรรณ รองผู้ว่าราชการจังหวัดสมุทรสงคราม เป็นประธานการประชุมคณะกรรมการข้าราชการองค์การบริหารส่วนจังหวัด จังหวัดสมุทรสงคราม (ก.จ.จ.สมุทรสงคราม) ครั้งที่ 10/2569 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUhwdlJvYUxCVkI4UmR4V0NGaUY4OVR6cUw5ZjRDY3liOXZVUjNiV0UwMXZyUVVkckVlM18xQUdjdktsWFd2TW1OUWZ0RmtNRTJydEViYU5JaGFsSkN0bnUyN19ycEhrRk92ZFdDX1Qyb0VOU19NSVZXVmhhQ2l5OWhZTXQ?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-10-15T07:00:00.000Z",
+      "title": "ผู้ว่าฯ สมุทรสงคราม คิกออฟ \"อัมพวา เฮ ฮาโลวีน\" ชูมนต์เสน่ห์ความหลอนริมคลอง ดึงนักท่องเที่ยวฟื้นฟูเศรษฐกิจฐานราก อ่านข่าวต่อ https://fm91bkk.com/newsarticle/81273 #ตลาดอัมพวา #ฮาโลวีน #ข่าวสวพFM91 - Facebook",
+      "summary": "ผู้ว่าฯ สมุทรสงคราม คิกออฟ \"อัมพวา เฮ ฮาโลวีน\" ชูมนต์เสน่ห์ความหลอนริมคลอง ดึงนักท่องเที่ยวฟื้นฟูเศรษฐกิจฐานราก อ่านข่าวต่อ https://fm91bkk.com/newsarticle/81273 #ตลาดอัมพวา #ฮาโลวีน #ข่าวสวพFM91 Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxPOHFIQVhDOTR3ck1Ec1lyaFZ2VlotX1pzQ0liTVNOWUMwU0llLWhtVFZMVHpGbFRFQnEyV2gyMDI0Z2RJWWhUekdJb0ZMbXZ4dy0yOEFNOFd3bmp6V180cG1pc2xpNkhINGc3SnVkS0VEWnk3ekRta2Z5MDFDRHVfQlY0Vkx3NUdzQzFMRXZieTU4OWo5MWZuZW9yeUJKcjlqZkFRZW9zLUk4OERLekgxUVJDTFdpRl9xUkxUb2tuWnUxek83bU9mcXZ2R2pwaHJORkp2ZFJhcWxjODhwSEgxNmhVaGU5Q2FSa1hmUW81TE1qTHFZb3MyQ3Q5N1NwbEJpT3FNc1VwdGRIODNpZjZUQVlRYXlJY1ozdWxnUm42cWg4aGpJX3BKYmx0bGRCQklnRnUzZVdaTlVPRFZCeG5leE1jbkZZUnMydk52d1poNXpTR3BjYkN0d2k0SlI2YWlVSTZjUE14V2NWNzZveC0tTTFzSmdGLUR1eFZJZzYtMTZfbHQ2dmtGRF8yTUVUSkN1c3pUS05Vdm9pUV9XWjZXaGlla0w3MUtYX3Q4dGhDMXlHY1YzMWJfeFc5eVZHVXpoUHBFclVNUHVreHliczJZSjVIMTY4ODhONGFkeWlpZFRGdUFveFphRHZjQWpUeGRlZDJROVR4emlYOXdZcW8wZ0lrdXRfckRfV1J2TWdueDNhRmd3Nzk0YmlPYVh1QThlQjBiRFl6Xzd6cmlDNzd3QXUxandOWnBlM05yOHRYRVJ0aUdBN1RnUTRHODNTZFZBdXQtYU1uWkpVekJmTG4yYkpDa0FPZXlmRHpMX2s0b3AwOXlrMzRBQ3c0MllKbldtLXBYNHpKanYxWU1RMjFDdkF0b29oM1h5alVBdmFIZkstQWxEdVBRUGpkNUN6ZkJzQzBCcVg4UERnQVQxaDFveHV2RDdKeWtLMVUwVGFyYkI0b1NmZmZULW5ncHp3UlFzNV9WWGw0aXFxbU9SbFBhbDRpdG11aHJsNFNVTlN2cUZENHVVQXo5aUdlckI5UkgxWjU0czVWT2hHNHpsQk9IZ0JZM05faHFhNGwtRk1ud3lfdlRQSTk5alhLX0M2cXJKXzVfcWZUNERFWEFtVDlpc3pGdERPOUhLMFRGMWYwLVlCNzBiNENSaGhSR0JkeGlxTEZESDUxckQxMWZjVVhpdGtGYTR0eHdvbnloNk02Uk9nZk1lck12RkdlaWxmMnkza0FjWWRab0tyZEtXUWlvZXNGZk5tMjlQZUtkNXlFTEtERlpPdjZzOVBKT3g3czNMdUtNR3dveGhpTjlPNkJKeUtTWFRaMm8?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-10-30T07:00:00.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
+    },
+    {
+      "id": "samutsongkhram_news_524abd5786cf8963a4a5d433",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_news_rss",
+      "title": "รองผู้ว่าราชการจังหวัดสมุทรสงคราม นำคณะกรรมการฯ ลงพื้นที่ตรวจกลั่นกรองและอนุญาตต่ออายุใบอนุญาตประกอบธุรกิจโรงแรม ทั้ง 2 แห่ง - กรมประชาสัมพันธ์",
+      "summary": "รองผู้ว่าราชการจังหวัดสมุทรสงคราม นำคณะกรรมการฯ ลงพื้นที่ตรวจกลั่นกรองและอนุญาตต่ออายุใบอนุญาตประกอบธุรกิจโรงแรม ทั้ง 2 แห่ง กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdE1DOXBqZTlGUjNoWm9DUnZKbGFtZmlhSm5UaTNtOE1Fd2lBS0hRNTJQbzdVNGdIYlhhSENOeVd3cXhSSHE0dmxaOVZ5M1pVd0pZT1lOSi1pMDZyN0xNUmx2R0MwOTlkdnhOMzZjdjhyeEFUcGc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-19T10:42:15.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
       "id": "samutsongkhram_news_982344d215054e18dbdcff58",
@@ -1607,71 +1701,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     },
     {
-      "id": "samutsongkhram_news_2672c47744c0d6a035dab71b",
+      "id": "samutsongkhram_news_daf8cd84119a8a5bae2cae8c",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_news_rss",
-      "title": "จังหวัดสมุทรสงคราม ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทย ประจำเดือนพฤศจิกายน 2569 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "จังหวัดสมุทรสงคราม ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทย ประจำเดือนพฤศจิกายน 2569 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3ZqQWhMaUxPa1lvaXNoeV9FRVBUNTZ2aXRiZl9rTFYwY2IwVmI2NjVxbHpsMENhdVFpNUhyZ08za3JzRWxMekRPbU5NbnlrT3drZlNmY2xMRDhhLWRZdFl1Q0JXZWkwdEFVaFgwdTlyWGNTVDhZc2x1SU9EbHJJYjN3ek8?oc=5",
+      "title": "จ.สมุทรสงคราม ประชุมคณะอนุกรรมการประกันสังคม มอบโล่สถานประกอบการต้นแบบและพิจารณาสิทธิผู้ประกันตน - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "summary": "จ.สมุทรสงคราม ประชุมคณะอนุกรรมการประกันสังคม มอบโล่สถานประกอบการต้นแบบและพิจารณาสิทธิผู้ประกันตน สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3FicUl4SVZTSnhkM29VNERQNlg4OWlYdE5jT2lNeUlnVTJJanUwVzA4SG1udi1MQktaVEdBcFk1VUdCbE1Od2ZDYjJBOGJtQWJMd3Rzal93MXNiTmd0UENDYUxiWjBRclpiaXhkTGtSVWhzQnpYRWkxN2NEbGxKYQ?oc=5",
       "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-11-26T08:00:00.000Z",
+      "published_at": "2026-12-21T09:33:21.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
-    },
-    {
-      "id": "samutsongkhram_news_257d0e44a375e138e9e28703",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "จังหวัดสมุทรสงคราม ประชุมเตรียมความพร้อมด้านที่พักนักกีฬา เตรียมรับศึก “แม่กลองเกมส์” และ “เมืองสามน้ำเกมส์” - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "จังหวัดสมุทรสงคราม ประชุมเตรียมความพร้อมด้านที่พักนักกีฬา เตรียมรับศึก “แม่กลองเกมส์” และ “เมืองสามน้ำเกมส์” สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWJBcUhHekwxd0haWGt2d3BVOXBfekpwbXMwdzdLOF8xVE5IT1lwWURIWVZtbl9aRkhESGhNOU5VRDIwcWZSSFRuZkRhQVRjTmM0RW1YVktqVUFuMjZjanpuQi1RNGdlZWhaVlI4LVphbUNvOFNBY014TkdXbnczQQ?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-21T07:12:24.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
-    },
-    {
-      "id": "samutsongkhram_news_a694f674487bda3a2434b376",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "ผู้ว่าฯ สมุทรสงคราม ร่วมประชุมรับฟังแนวทางการตรวจสอบรายงานการเงินจาก สตง.จังหวัด - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "ผู้ว่าฯ สมุทรสงคราม ร่วมประชุมรับฟังแนวทางการตรวจสอบรายงานการเงินจาก สตง.จังหวัด สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYU1BQ21XV01XT2l1c0ViN2RPLVNUUWdDS09qVWdGVU1Sdm1KOXowMFpoSU1ra2NVdmY1UGJiV011Q3FybjR0V2ZOVm5Rd0tPZ2ZGRUoxQ01ZdlZlSmtGVlZKS3BSSmFSdzNGb1YyYUltT2VJQWhvb2hibEtKdkFILVJYaWg?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-11-05T08:00:00.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
-    },
-    {
-      "id": "samutsongkhram_news_6109f3ac9bdf1d27d986dcda",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "ผู้ว่าฯ สมุทรสงคราม นำนักเรียนทุนฯ ม.ท.ศ. รุ่นที่ 18 เตรียมเข้าเฝ้าฯ รับพระราชทานทุนการศึกษา 28 ธันวาคมนี้ - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "ผู้ว่าฯ สมุทรสงคราม นำนักเรียนทุนฯ ม.ท.ศ. รุ่นที่ 18 เตรียมเข้าเฝ้าฯ รับพระราชทานทุนการศึกษา 28 ธันวาคมนี้ สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNThJZXE2MkZTMk9Kdl82bUtuN2wzTlhLZnR5MmdUc1dDOXNUMUpzOV9qVS1jakcyd2tIVldCTkhheFFIV0JLTVB5S1NOc3c0dmplUkFYNFc3aGRPRkZzVnZSOVFsSnhEOU0tVFZKRFQxaEFIM05mcklreUYxeTQ5TA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-23T03:24:40.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:34:19.129Z"
+      "fetched_at": "2026-12-30T14:12:36.861Z"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "province": "samutsakhon",
-  "generated_at": "2026-12-29T23:33:45.023Z",
+  "generated_at": "2026-12-30T14:12:01.520Z",
   "stats": {
-    "checked": 313,
-    "inserted": 313,
+    "checked": 314,
+    "inserted": 314,
     "updated": 0,
     "skipped": 0
   },
@@ -48,6 +48,10 @@
       "ok": true,
       "count": 3
     },
+    "samutsakhon_mots_tourism": {
+      "ok": true,
+      "count": 1
+    },
     "samutsakhon_gdcatalog": {
       "ok": true,
       "count": 269
@@ -62,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 273,
+  "datasets_count": 274,
   "datasets_preview": [
     {
       "id": "samutsakhon:ref:dopa_districts_74",
@@ -88,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-29T23:13:38.534Z",
-      "source_modified_at": "2026-12-29T23:13:38.534Z",
+      "source_created_at": "2026-12-30T13:49:37.390Z",
+      "source_modified_at": "2026-12-30T13:49:37.390Z",
       "content_hash": "0510e20a85d2aff04fc1722c56c5ab942f8c1d4cdc441a4db7b1b38c4bd5330f",
       "search_text": "รายชื่ออำเภอจังหวัดสมุทรสาคร Samut Sakhon 3 อำเภอ 40 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 7401 อำเภอเมืองสมุทรสาคร Mueang Samut Sakhon 74000 มหาชัย, ท่าฉลอม, โกรกกราก, บ้านบ่อ, บางโทรัด, กาหลง, นาโคก, ท่าจีน, นาดี, ท่าทราย, คอกกระบือ, บางน้ำจืด, พันท้ายนรสิงห์, โคกขาม, บ้านเกาะ, บางกระเจ้า, บางหญ้าแพรก, ชัยมงคล 7402 อำเภอกระทุ่มแบน Krathum Baen 74110 ตลาดกระทุ่มแบน, อ้อมน้อย, ท่าไม้, สวนหลวง, บางยาง, คลองมะเดื่อ, หนองนกไข่, ดอนไก่ดี, แคราย, ท่าเสา 7403 อำเภอบ้านแพ้ว Ban Phaeo 74120 บ้านแพ้ว, หลักสาม, ยกกระบัตร, โรงเข้, หนองสองห้อง, หนองบัว, หลักสอง, เจ็ดริ้ว, คลองตัน, อำแพง, สวนส้ม, เกษตรพัฒนา",
       "raw_metadata": {
@@ -97,8 +101,8 @@
         "subdistrict_total": 40,
         "province_code": "74"
       },
-      "fetched_at": "2026-12-29T23:13:38.534Z",
-      "updated_at": "2026-12-29T23:13:38.534Z"
+      "fetched_at": "2026-12-30T13:49:37.390Z",
+      "updated_at": "2026-12-30T13:49:37.390Z"
     },
     {
       "id": "samutsakhon:sao:audited_entities",
@@ -124,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://skn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
-      "source_modified_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_modified_at": "2026-12-30T13:49:58.599Z",
       "content_hash": "71aa76a3b8e52ea3e491952d2f6b262e940c326b27b4a0f6f03cd21eba373455",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสมุทรสาคร สมุทรสาคร อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลท่าไม้ อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน ท่าไม้ องค์การบริหารส่วนตำบลท่าเสา อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน ท่าเสา องค์การบริหารส่วนตำบลบางยาง อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน บางยาง องค์การบริหารส่วนตำบลหนองนกไข่ อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน หนองนกไข่ องค์การบริหารส่วนตำบลคลองตัน อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว คลองตัน องค์การบริหารส่วนตำบลเจ็ดริ้ว อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว เจ็ดริ้ว องค์การบริหารส่วนตำบลบ้านแพ้ว อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว บ้านแพ้ว องค์การบริหารส่วนตำบลสวนส้ม อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว สวนส้ม องค์การบริหารส่วนตำบลหลักสอง อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว หลักสอง องค์การบริหารส่วนตำบลหลักสาม อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว หลักสาม องค์การบริหารส่วนตำบลอำแพง อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว อำแพง องค์การบริหารส่วนตำบลกาหลง อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร กาหลง องค์การบริหารส่วนตำบลโคกขาม อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร โคกขาม องค์การบริหารส่วนตำบลชัยมงคล อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร ชัยมงคล องค์การบริหารส่วนตำบลท่าทราย อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร ท่าทราย องค์การบริหารส่วนตำบลนาโคก อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร นาโคก องค์การบริหารส่วนตำบลบางกระเจ้า อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร บางกระเจ้า องค์การบริหารส่วนตำบลบางโทรัด อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร บางโทรัด องค์การบริหารส่วนตำบลบางน้ำจืด อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร บางน้ำจืด องค์การบริหารส่วนตำบลบ้านเกาะ อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร บ้านเกาะ องค์การบริหารส่วนตำบลบ้านบ่อ อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร บ้านบ่อ องค์การบริหารส่วนตำบลพันท้ายนรสิงห์ อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร พันท้ายนรสิงห์ เทศบาลตำบลนาดี อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร เทศบาลตำบลนาดี เทศบาลตำบลท่าจีน อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร เทศบาลตำบลท่าจีน เทศบาลตำบลบางหญ้าแพรก อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร เทศบาลตำบลบางหญ้าแพรก เทศบาลตำบลบางปลา อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร เทศบาลตำบลบางปลา เทศบาลตำบลคอกกระบือ อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร เทศบาลตำบลคอกกระบือ เทศบาลตำบลแคราย อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน เทศบาลตำบลแคราย เทศบาลตำบลสวนหลวง อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน เทศบาลตำบลสวนหลวง เทศบาลตำบลดอนไก่ดี อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน เทศบาลตำบลดอนไก่ดี เทศบาลตำบลเกษตรพัฒนา อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว เทศบาลตำบลเกษตรพัฒนา เทศบาลตำบลบ้านแพ้ว อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว เทศบาลตำบลบ้านแพ้ว เทศบาลตำบลหลักห้า อ.บ้านแพ้ว จ.สมุทรสาคร บ้านแพ้ว เทศบาลตำบลหลักห้า เทศบาลเมืองกระทุ่มแบน อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน เทศบาลเมืองกระทุ่มแบน เทศบาลเมืองคลองมะเดื่อ อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน เทศบาลเมืองคลองมะเดื่อ เทศบาลนครสมุทรสาคร อ.เมืองสมุทรสาคร จ.สมุทรสาคร เมืองสมุทรสาคร เทศบาลนครสมุทรสาคร เทศบาลนครอ้อมน้อย อ.กระทุ่มแบน จ.สมุทรสาคร กระทุ่มแบน เทศบาลนครอ้อมน้อย องค์การบริหารส่วนจังหวัดสมุทรสาคร อ.- จ.สมุทรสาคร - สมุทรสาคร เหล่ากาชาดจังหวัดสมุทรสาคร เมือง มหาชัย จังหวัดสมุทรสาคร สมุทรสาคร เมืองสมุทรสาคร เมืองสมุทรสาคร NULL",
       "raw_metadata": {
         "entity_count": 40,
         "subdomain": "skn"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon:sao:audit_reports",
@@ -160,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://skn.audit.go.th/",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-09-04T06:39:23Z",
       "content_hash": "d72d7513c9b5283752617f655b29b3ea78ade269973beecb40430e534bfbd677",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสมุทรสาคร สมุทรสาคร ตรวจสอบการปฏิบัติตามกฎหมาย สตภ.3 ตรวจสอบโครงการก่อสร้างปรับปรุงถนนแอสฟัลต์คอนกรีต พร้อมท่อระบายน้ำ ค.ส.ล. งบประมาณ 7.49 ล้านบาท พบงานล่าช้า – วัสดุไม่ได้มาตรฐาน สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) ตรวจสอบการปฏิบัติตามกฎหมาย สตจ.สมุทรสาคร เผยผลตรวจสอบการจัดซื้อที่ดิน อปท. พบไม่เป็นไปตาม พรบ. วินัยการเงินการคลังของรัฐ ความเสียหายกว่า 38 ล้านบาท สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) ตรวจสอบการปฏิบัติตามกฎหมาย ผลการตรวจสอบการปฏิบัติตามกฎหมาย โครงการจัดซื้อที่ดิน ปีงบประมาณ ๒๕๖๘ สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร จัดซื้อจัดจ้าง/โครงการ ศาลฯ พิพากษาคดีจัดซื้อกล้องวงจรปิดมูลค่ากว่า 72 ล้านบาทชี้เป็นบทเรียนสำคัญยกระดับความโปรงใสในการจัดชื่อจัดจ้างภาครัฐ สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร กิจกรรมตรวจสอบ สตง. สตง. ตรวจสอบการก่อสร้างถนนผิวจราจรแอสฟัลท์คอนกรีต โครงสร้างชั้นพื้นทางดินซีเมนต์ผสมน้ำยาเชื่อมประสานโพลิเมอร์ ตามบัญชีนวัตกรรมไทย สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร กิจกรรมตรวจสอบ สตง. กิจกรรมโครงการถวายความรู้ให้พระภิกษุสงฆ์ ถวายเป็นพระราชกุศลถวายแด่ สมเด็จพระนางเจ้า สิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร กิจกรรมตรวจสอบ สตง. สตจ.สมุทรสาครให้การต้อนรับคณะผู้บริหาร ตรวจเยี่ยมความก้าวหน้าโครงการก่อสร้างอาคารสำนักฯ สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสาคร กิจกรรมตรวจสอบ สตง. แห่งที่ 6 อบต.บางน้ำจืด สมุทรสาคร! สตง.เรียกเงินคืน9.9ล้าน จ่ายโบนัสปี 55-57 มิชอบ สตง. / สำนักข่าวอิศรา",
@@ -168,8 +172,8 @@
         "report_count": 8,
         "region": "rao3"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon:nacc:cases_and_ita",
@@ -196,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-29T23:13:53.932Z",
+      "source_created_at": "2026-12-30T13:49:58.599Z",
       "source_modified_at": "2026-12-20T05:03:41.000Z",
       "content_hash": "aa7ff2d4b381eb5b32e51fb56e638f0cf5b93a768dcbb92c76fbd0dc0557049c",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสมุทรสาคร สมุทรสาคร ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. ภาค 7-สมุทรสาคร\" ลงพื้นที่เกาะติดการกำจัดกากอุตสาหกรรม หลังพบใช้กากพิษถมเป็นถนนใกล้บ้านเรือนประชาชน! ซ้ำยังพบปลากระบอกในน้ำบริเวณดังกล่าวมีแผลพุพองผิดปกติ topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ในประเทศ - ปปช.ลุยตรวจอาหารกลางวันเด็กโรงเรียนดังในสมุทรสาคร'ปริมาณน้อย-เมนูซ้ำ' แนวหน้า ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.สมุทรสาคร ลุยสอบอาหารกลางวัน อนุบาล-ประถม ร.ร.ดัง หลังถูกร้องได้น้อย ข่าวสด",
@@ -204,8 +208,97 @@
         "item_count": 3,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-29T23:13:53.932Z",
-      "updated_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z",
+      "updated_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "samutsakhon:mots:tourism_monthly",
+      "external_id": "mots_tourism_samutsakhon",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_mots_tourism",
+      "title": "สถิตินักท่องเที่ยวและรายได้ท่องเที่ยวจังหวัดสมุทรสาคร พ.ศ. 2562–2569 (MOTS)",
+      "description": "สรุปสถิติผู้เยี่ยมเยือนไทย/ต่างชาติ ผู้เข้าพัก รายได้จากการท่องเที่ยว และอัตราการเข้าพักของจังหวัดสมุทรสาคร แบบรายปี (2562–2569) และรายเดือนล่าสุด 12 เดือน จากกระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "organization": "กระทรวงการท่องเที่ยวและกีฬา (MOTS)",
+      "category": "tourism",
+      "tags": [
+        "สมุทรสาคร",
+        "ท่องเที่ยว",
+        "ผู้เยี่ยมเยือน",
+        "รายได้ท่องเที่ยว",
+        "อัตราเข้าพัก",
+        "MOTS"
+      ],
+      "formats": [
+        "CSV",
+        "TABLE"
+      ],
+      "license": "Public Statistics (MOTS / Kaggle compiled)",
+      "update_frequency": "monthly",
+      "source_url": "https://www.mots.go.th/news/category/820",
+      "source_created_at": "2026-12-30T13:53:30.866Z",
+      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "content_hash": "0862e2980a6d8720a46f6d8846dc6005766857532f96a422420353d4df11f455",
+      "search_text": "สถิติท่องเที่ยว จังหวัดสมุทรสาคร Samut Sakhon ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1633871 คน รายได้ 2974.74 ล้านบาท",
+      "raw_metadata": {
+        "latest_month": "2026-09",
+        "source_months": 93,
+        "y2568": {
+          "ช่วงเวลา": "ปี 2568",
+          "ระดับข้อมูล": "รายปี",
+          "ผู้เยี่ยมเยือนรวม (คน)": 1633871,
+          "ชาวไทย (คน)": 1621825,
+          "ชาวต่างชาติ (คน)": 12046,
+          "ผู้เข้าพัก (คน)": 326872,
+          "รายได้รวม (ล้านบาท)": 2974.74,
+          "รายได้ไทย (ล้านบาท)": 2949.28,
+          "รายได้ต่างชาติ (ล้านบาท)": 25.46,
+          "อัตราเข้าพัก (%)": 49.82,
+          "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
+        }
+      },
+      "fetched_at": "2026-12-30T13:53:30.866Z",
+      "updated_at": "2026-12-30T13:53:30.866Z"
+    },
+    {
+      "id": "samutsakhon:ckan:fbd6a617-5135-47b5-9ea4-94b601fb9fe0",
+      "external_id": "fbd6a617-5135-47b5-9ea4-94b601fb9fe0",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_gdcatalog",
+      "title": "ปริมาณขยะมูลฝอยที่เก็บขนไปกำจัด",
+      "description": "ปริมาณขยะมูลฝอยที่องค์กรปกครองส่วนท้องถิ่นเก็บขนไปกำจัด ปี 2565-2567",
+      "organization": "สำนักงานส่งเสริมการปกครองท้องถิ่นจังหวัดสมุทรสาคร",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะที่เก็บขนได้",
+        "ขยะมูลฝอย"
+      ],
+      "formats": [
+        "XLSX",
+        "CSV",
+        "RDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsakhon.gdcatalog.go.th/dataset/skn-mnre12",
+      "source_created_at": "2023-03-10T06:40:53.785Z",
+      "source_modified_at": "2026-12-30T07:28:02.878Z",
+      "content_hash": "28c3d5708feac598c39e0b4e909e0941b5eee342c945f8bc972e37bfdaceb8d1",
+      "search_text": "ปริมาณขยะมูลฝอยที่เก็บขนไปกำจัด ปริมาณขยะมูลฝอยที่องค์กรปกครองส่วนท้องถิ่นเก็บขนไปกำจัด ปี 2565-2567 สำนักงานส่งเสริมการปกครองท้องถิ่นจังหวัดสมุทรสาคร environment ขยะ ขยะที่เก็บขนได้ ขยะมูลฝอย XLSX CSV RDF สมุทรสาคร",
+      "raw_metadata": {
+        "ckan_name": "skn-mnre12",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "ประชากรแฝง",
+          "ประเด็นการพัฒนาจังหวัดที่ 2",
+          "ประเด็นการพัฒนาจังหวัดที่ 3",
+          "สาขาทรัพยากรธรรมชาติ",
+          "อุตสาหกรรมเชิงนิเวศ"
+        ]
+      },
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -242,8 +335,8 @@
           "การเกษตร"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:73457340-5fda-4d09-b7b3-5858008f0d89",
@@ -276,8 +369,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:7d9d0a52-7d02-4983-8828-b802b4315114",
@@ -309,8 +402,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:f2d8fa73-e298-47c6-8395-b49e8b330f1f",
@@ -343,8 +436,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:e21cc6cd-8641-44c9-b335-eceb548b83b4",
@@ -377,8 +470,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -411,8 +504,8 @@
           "การเกษตร"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -448,8 +541,8 @@
           "การเกษตร"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:0d22d89f-8104-4904-9e01-7ba6836ae42c",
@@ -488,8 +581,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:fec1d9f6-077d-433c-a472-09e9cf35eabc",
@@ -525,8 +618,8 @@
           "แรงงาน"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:5a08d8fa-8b1d-408f-a4a7-e5b9012c1f5c",
@@ -558,8 +651,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:6f2fd0fb-c9ca-4517-9804-99ce4777e454",
@@ -592,8 +685,8 @@
           "สาธารณภัย"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:3d1d4c9c-89ba-479a-b749-715f560620fa",
@@ -629,8 +722,8 @@
           "อุตสาหกรรมเชิงนิเวศ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:47fd1dcb-e625-46c9-8c15-405e548398f3",
@@ -667,8 +760,8 @@
           "อุตสาหกรรมเชิงนิเวศ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:75520820-b6be-439f-9e92-2181da80039c",
@@ -705,8 +798,8 @@
           "อุตสาหกรรมเชิงนิเวศ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:5f86a53a-661c-48ff-8ccd-689e1ae03c04",
@@ -742,8 +835,8 @@
           "อุตสาหกรรมเชิงนิเวศ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:e9d1a307-a100-4e7e-8fc4-d62196dd5207",
@@ -779,8 +872,8 @@
           "อุตสาหกรรมเชิงนิเวศ"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:833fa21b-218e-4afb-9ef2-2f514288f1e3",
@@ -815,8 +908,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:f3d5dfcb-8562-46ad-8553-3df37a41941f",
@@ -851,8 +944,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     },
     {
       "id": "samutsakhon:ckan:fbf0bc0c-7500-4166-a396-e406fd26b955",
@@ -887,85 +980,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
-    },
-    {
-      "id": "samutsakhon:ckan:37c759fc-d22a-45f6-841e-ff73b6862182",
-      "external_id": "37c759fc-d22a-45f6-841e-ff73b6862182",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_gdcatalog",
-      "title": "ผู้นำเที่ยวท้องถิ่นที่ได้รับการอบรมและพัฒนาให้มีความรอบรู้",
-      "description": "จำนวนผู้นำเที่ยวท้องถิ่นที่ได้รับการอบรม/พัฒนาให้มีความรอบรู้ หมายเหตุ: ในปีงบประมาณ พ.ศ. 2565 - 2566 หน่วยงานในจังหวัดสมุทรสาครไม่มีการจัดโครงการจัดอบรมอบรม/พัฒนาให้มีความรอบรู้ให้แก่ผู้นำเที่ยวท้องถิ่น",
-      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสมุทรสาคร",
-      "category": "tourism",
-      "tags": [
-        "ความรอบรู้",
-        "ผู้นำเที่ยวท้องถิ่น",
-        "พัฒนา",
-        "อบรม"
-      ],
-      "formats": [
-        "XLSX",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsakhon.gdcatalog.go.th/dataset/skn_mots3",
-      "source_created_at": "2022-06-24T07:06:34.737Z",
-      "source_modified_at": "2026-12-11T04:24:00.397Z",
-      "content_hash": "17b48b0c6eb3947e44a611fd92c024666f9c5777c73b9f2248542f411dfba37b",
-      "search_text": "ผู้นำเที่ยวท้องถิ่นที่ได้รับการอบรมและพัฒนาให้มีความรอบรู้ จำนวนผู้นำเที่ยวท้องถิ่นที่ได้รับการอบรม/พัฒนาให้มีความรอบรู้ หมายเหตุ: ในปีงบประมาณ พ.ศ. 2565 - 2566 หน่วยงานในจังหวัดสมุทรสาครไม่มีการจัดโครงการจัดอบรมอบรม/พัฒนาให้มีความรอบรู้ให้แก่ผู้นำเที่ยวท้องถิ่น สำนักงานการท่องเที่ยวและกีฬาจังหวัดสมุทรสาคร tourism ความรอบรู้ ผู้นำเที่ยวท้องถิ่น พัฒนา อบรม XLSX CSV สมุทรสาคร",
-      "raw_metadata": {
-        "ckan_name": "skn_mots3",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "ประเด็นการพัฒนาจังหวัดที่ 1",
-          "ยกระดับคุณภาพและมาตรฐานแหล่งท่องเที่ยวและการบริการ",
-          "สาขาการท่องเที่ยวและกีฬา"
-        ]
-      },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
-    },
-    {
-      "id": "samutsakhon:ckan:d2e3e01f-228d-4f6b-8be1-951fd72f2f55",
-      "external_id": "d2e3e01f-228d-4f6b-8be1-951fd72f2f55",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_gdcatalog",
-      "title": "เส้นทางในการเดินทางมาท่องเที่ยว",
-      "description": "วิธีการเดินทางไปยังแหล่งท่องเที่ยวในจังหวัดสมุทรสาคร",
-      "organization": "สำนักงานการท่องเที่ยวและกีฬาจังหวัดสมุทรสาคร",
-      "category": "agriculture",
-      "tags": [
-        "การเดินทาง",
-        "เส้นทางท่องเที่ยว"
-      ],
-      "formats": [
-        "XLSX",
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsakhon.gdcatalog.go.th/dataset/skn_mots4",
-      "source_created_at": "2022-06-24T07:19:58.381Z",
-      "source_modified_at": "2026-12-11T04:22:57.232Z",
-      "content_hash": "b0afaa7e9508ca8be011dfe67dbd453ce9cb3b2353b1cda6bc8d2a696040a122",
-      "search_text": "เส้นทางในการเดินทางมาท่องเที่ยว วิธีการเดินทางไปยังแหล่งท่องเที่ยวในจังหวัดสมุทรสาคร สำนักงานการท่องเที่ยวและกีฬาจังหวัดสมุทรสาคร agriculture การเดินทาง เส้นทางท่องเที่ยว XLSX CSV สมุทรสาคร",
-      "raw_metadata": {
-        "ckan_name": "skn_mots4",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "ประเด็นการพัฒนาจังหวัดที่ 1",
-          "ยกระดับคุณภาพและมาตรฐานแหล่งท่องเที่ยวและการบริการ",
-          "สาขาการท่องเที่ยวและกีฬา",
-          "สาขาการท่องเที่ยวและกีฬา"
-        ]
-      },
-      "fetched_at": "2026-12-29T23:33:15.793Z",
-      "updated_at": "2026-12-29T23:33:15.793Z"
+      "fetched_at": "2026-12-30T14:11:32.726Z",
+      "updated_at": "2026-12-30T14:11:32.726Z"
     }
   ],
   "env_readings": [
@@ -979,13 +995,13 @@
       "district": "ต.มหาชัย อ.เมือง",
       "latitude": 13.5502631,
       "longitude": 100.2647676,
-      "primary_value": 63.4,
+      "primary_value": 70.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 63.4,
+        "pm25": 70.3,
         "pm10": null,
-        "aqi": 169,
+        "aqi": 188,
         "o3": null,
         "co": null,
         "no2": null,
@@ -993,8 +1009,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.มหาชัย อ.เมือง, สมุทรสาคร"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:air_quality:air4thai:14t",
@@ -1006,22 +1022,22 @@
       "district": "ต.อ้อมน้อย อ.กระทุ่มแบน",
       "latitude": 13.7054879,
       "longitude": 100.315622,
-      "primary_value": 56.4,
+      "primary_value": 60.8,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 56.4,
+        "pm25": 60.8,
         "pm10": null,
-        "aqi": 151,
-        "o3": 23,
-        "co": 0.6,
-        "no2": 11,
-        "so2": 4,
+        "aqi": 162,
+        "o3": 74,
+        "co": 0.4,
+        "no2": 15,
+        "so2": 3,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.อ้อมน้อย อ.กระทุ่มแบน, สมุทรสาคร"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:air_quality:open_meteo:samutsakhon_center",
@@ -1033,46 +1049,19 @@
       "district": "อ.เมืองสมุทรสาคร",
       "latitude": 13.5,
       "longitude": 100.30002,
-      "primary_value": 31.8,
+      "primary_value": 54.5,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 31.8,
-        "pm10": 32,
-        "us_aqi": 90,
-        "ozone": 30,
-        "no2": 51.6,
+        "pm25": 54.5,
+        "pm10": 54.9,
+        "us_aqi": 217,
+        "ozone": 171,
+        "no2": 41.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsakhon:water_level:thaiwater:754",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "MKG005",
-      "station_name": "บ้านแพ้ว",
-      "district": "อ.บ้านแพ้ว",
-      "latitude": 13.57563,
-      "longitude": 100.07884,
-      "primary_value": 0.32,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 0.32,
-        "waterlevel_m": null,
-        "storage_percent": 80.4,
-        "situation_level": 4,
-        "river": "คลองดำเนินสะดวก",
-        "diff_wl_bank": 0.64,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หนองบัว",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:water_level:thaiwater:750",
@@ -1084,22 +1073,22 @@
       "district": "อ.เมืองสมุทรสาคร",
       "latitude": 13.58598,
       "longitude": 100.23048,
-      "primary_value": -0.39,
+      "primary_value": 0.61,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": -0.39,
+        "waterlevel_msl": 0.61,
         "waterlevel_m": null,
-        "storage_percent": 73.94,
+        "storage_percent": 85.16,
         "situation_level": 4,
         "river": "แม่น้ำท่าจีน",
-        "diff_wl_bank": 2.31,
+        "diff_wl_bank": 1.32,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าจีน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:water_level:thaiwater:751",
@@ -1111,22 +1100,49 @@
       "district": "อ.เมืองสมุทรสาคร",
       "latitude": 13.58184,
       "longitude": 100.36587,
-      "primary_value": -0.33,
+      "primary_value": 0.51,
       "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
+      "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": -0.33,
+        "waterlevel_msl": 0.51,
         "waterlevel_m": null,
-        "storage_percent": 59.09,
-        "situation_level": 3,
+        "storage_percent": 80.08,
+        "situation_level": 4,
         "river": "คลองสนามชัย",
-        "diff_wl_bank": 1.63,
+        "diff_wl_bank": 0.79,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "พันท้ายนรสิงห์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsakhon:water_level:thaiwater:754",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MKG005",
+      "station_name": "บ้านแพ้ว",
+      "district": "อ.บ้านแพ้ว",
+      "latitude": 13.57563,
+      "longitude": 100.07884,
+      "primary_value": 0.31,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 0.31,
+        "waterlevel_m": null,
+        "storage_percent": 80.06,
+        "situation_level": 4,
+        "river": "คลองดำเนินสะดวก",
+        "diff_wl_bank": 0.65,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หนองบัว",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T12:20:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:water_level:thaiwater:753",
@@ -1138,22 +1154,22 @@
       "district": "อ.เมืองสมุทรสาคร",
       "latitude": 13.5178,
       "longitude": 100.27499,
-      "primary_value": 0.14,
+      "primary_value": 0.91,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.14,
+        "waterlevel_msl": 0.91,
         "waterlevel_m": null,
-        "storage_percent": 34.48,
+        "storage_percent": 57.79,
         "situation_level": 3,
         "river": "แม่น้ำท่าจีน",
-        "diff_wl_bank": 2.16,
+        "diff_wl_bank": 1.39,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางหญ้าแพรก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:30:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:water_level:thaiwater:1316730",
@@ -1165,132 +1181,22 @@
       "district": "อ.กระทุ่มแบน",
       "latitude": 13.662052,
       "longitude": 100.223332,
-      "primary_value": -0.4,
+      "primary_value": 0.54,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": -0.4,
+        "waterlevel_msl": 0.54,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.4,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "diff_wl_bank": 0.54,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางยาง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsakhon:rainfall:thaiwater:750",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "THA009",
-      "station_name": "เมืองสมุทรสาคร",
-      "district": "อ.เมืองสมุทรสาคร",
-      "latitude": 13.58598,
-      "longitude": 100.23048,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ท่าจีน",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsakhon:rainfall:thaiwater:751",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "BKK006",
-      "station_name": "คลองมหาชัย วัดพันท้ายนรสิงห์",
-      "district": "อ.เมืองสมุทรสาคร",
-      "latitude": 13.58184,
-      "longitude": 100.36587,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "พันท้ายนรสิงห์",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsakhon:rainfall:thaiwater:752",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "BKJO",
-      "station_name": "อบต.บางกระเจ้า",
-      "district": "อ.เมืองสมุทรสาคร",
-      "latitude": 13.52146,
-      "longitude": 100.19283,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "บางกระเจ้า",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsakhon:rainfall:thaiwater:753",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "GLF002",
-      "station_name": "ปากแม่น้ำท่าจีน",
-      "district": "อ.เมืองสมุทรสาคร",
-      "latitude": 13.5178,
-      "longitude": 100.27499,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "บางหญ้าแพรก",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
-    },
-    {
-      "id": "samutsakhon:rainfall:thaiwater:754",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MKG005",
-      "station_name": "บ้านแพ้ว",
-      "district": "อ.บ้านแพ้ว",
-      "latitude": 13.57563,
-      "longitude": 100.07884,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "หนองบัว",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:rainfall:thaiwater:1316730",
@@ -1311,8 +1217,118 @@
         "tambon": "บางยาง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T22:00:00.000Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsakhon:rainfall:thaiwater:750",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "THA009",
+      "station_name": "เมืองสมุทรสาคร",
+      "district": "อ.เมืองสมุทรสาคร",
+      "latitude": 13.58598,
+      "longitude": 100.23048,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ท่าจีน",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsakhon:rainfall:thaiwater:751",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BKK006",
+      "station_name": "คลองมหาชัย วัดพันท้ายนรสิงห์",
+      "district": "อ.เมืองสมุทรสาคร",
+      "latitude": 13.58184,
+      "longitude": 100.36587,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "พันท้ายนรสิงห์",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsakhon:rainfall:thaiwater:752",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BKJO",
+      "station_name": "อบต.บางกระเจ้า",
+      "district": "อ.เมืองสมุทรสาคร",
+      "latitude": 13.52146,
+      "longitude": 100.19283,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บางกระเจ้า",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsakhon:rainfall:thaiwater:753",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "GLF002",
+      "station_name": "ปากแม่น้ำท่าจีน",
+      "district": "อ.เมืองสมุทรสาคร",
+      "latitude": 13.5178,
+      "longitude": 100.27499,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บางหญ้าแพรก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T13:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
+    },
+    {
+      "id": "samutsakhon:rainfall:thaiwater:754",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MKG005",
+      "station_name": "บ้านแพ้ว",
+      "district": "อ.บ้านแพ้ว",
+      "latitude": 13.57563,
+      "longitude": 100.07884,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "หนองบัว",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-30T12:00:00.000Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     },
     {
       "id": "samutsakhon:hotspot:firms_viirs:samutsakhon",
@@ -1342,8 +1358,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-29T23:13:27.450Z",
-      "fetched_at": "2026-12-29T23:13:27.450Z"
+      "observed_at": "2026-12-30T13:49:25.598Z",
+      "fetched_at": "2026-12-30T13:49:25.598Z"
     }
   ],
   "news": [
@@ -1362,7 +1378,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_sao_a2ba97c41ecbcc6ed9bb281b",
@@ -1379,7 +1395,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_sao_5f1e07b79fd1b0998d5bb2d2",
@@ -1396,7 +1412,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_sao_2370d9f4bf5363a7d785dac6",
@@ -1413,7 +1429,7 @@
         "ตรวจสอบงบประมาณ",
         "จัดซื้อจัดจ้าง/โครงการ"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_sao_e52e697686c22a6ccc195d88",
@@ -1430,7 +1446,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_sao_42899c25291cc012032fa12f",
@@ -1447,7 +1463,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_nacc_6fcbf211c3461cf97ab3c209",
@@ -1464,7 +1480,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_nacc_e9825424239cfa2fc6e3f1cd",
@@ -1481,7 +1497,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
     },
     {
       "id": "samutsakhon_nacc_80ad6d1453b3e1b380901cf9",
@@ -1498,7 +1514,71 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-29T23:13:53.932Z"
+      "fetched_at": "2026-12-30T13:49:58.599Z"
+    },
+    {
+      "id": "samutsakhon_news_eff9ab85be2c1d6942b235a6",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_news_rss",
+      "title": "‘วรศิษฎ์’ลุยสมุทรสาคร! ตรวจเข้มจุดบริการปีใหม่ 2570 พร้อมแจกหมวกกันน็อก 50 ใบ - แนวหน้า",
+      "summary": "‘วรศิษฎ์’ลุยสมุทรสาคร! ตรวจเข้มจุดบริการปีใหม่ 2570 พร้อมแจกหมวกกันน็อก 50 ใบ แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83QUF5VXduQktXWUNoZVJPU3A5ZzRSbXdTYjlrUk9haUZXNUFQc2NGMFJlSHRDODJUcXRuVFRCOUVMZkhEZ1VjZ2NCbzNueXVfOEdLbWdGVFFZdw?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-30T06:59:45.000Z",
+      "tags": [
+        "สมุทรสาคร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:11:59.595Z"
+    },
+    {
+      "id": "samutsakhon_news_db695d8f12466b14bfc44ac1",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_news_rss",
+      "title": "\"วรศิษฎ์\" ลงพื้นที่จังหวัดสมุทรสาคร ตรวจเยี่ยมจุดตรวจเทศกาลปีใหม่ พ.ศ. 2570 มอบหมวกนิรภัยของขวัญปีใหม่ให้แก่ประชาชน - banmuang.co.th",
+      "summary": "\"วรศิษฎ์\" ลงพื้นที่จังหวัดสมุทรสาคร ตรวจเยี่ยมจุดตรวจเทศกาลปีใหม่ พ.ศ. 2570 มอบหมวกนิรภัยของขวัญปีใหม่ให้แก่ประชาชน banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LS1N6WnhKb0lBUXJnbjd0UHhsTTBfLWZfV0MzSzFfSFVMUzlmS3VhQzdiUlBhZUdjaHFPMmxEN0JrX2JuSjVnWkktdGRMM0JVNzYwdjU2bWtaUQ?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-12-30T06:16:00.000Z",
+      "tags": [
+        "สมุทรสาคร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:11:59.595Z"
+    },
+    {
+      "id": "samutsakhon_news_7416ff63bc0d65c559679149",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_news_rss",
+      "title": "รมช.มหาดไทย ลุยสมุทรสาคร ตรวจเข้มจุดตรวจ-จุดบริการ รับปีใหม่ 2570 เน้นขับขี่ปลอดภัย - 77 ข่าวเด็ด",
+      "summary": "รมช.มหาดไทย ลุยสมุทรสาคร ตรวจเข้มจุดตรวจ-จุดบริการ รับปีใหม่ 2570 เน้นขับขี่ปลอดภัย 77 ข่าวเด็ด",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41dnBzLUNwbzZhN3IzWGtMd3VfcWVHTlVIZTJQZGFiWndrYzVZOHZ3UUZnbUZGMmJRdzJuZDREOHpFeHZRLXNzQjJPR2pCZUtwclVYNWZVMFNia0VEaXFfWERMVHZkM1E?oc=5",
+      "agency": "77 ข่าวเด็ด",
+      "published_at": "2026-12-30T02:00:00.000Z",
+      "tags": [
+        "สมุทรสาคร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:11:59.595Z"
+    },
+    {
+      "id": "samutsakhon_news_98e7b4a4bb25a8b30a3fe329",
+      "province_slug": "samutsakhon",
+      "source_id": "samutsakhon_news_rss",
+      "title": "สมุทรสาครมาตรการป้องกันและแก้ไขปัญหาฝุ่นละอองขนาดเล็ก PM2.5 ตรวจเข้มวัดควันดำรถยนต์ของหน่วยงานราชการ มุ่งควบคุมมลพิษยานพาหนะ พร้อมส่งเสริมให้ภาครัฐเป็นแบบอย่างที่ดีในการดูแลรักษารถยนต์ให้ได้มาตรฐานตามกฎหมาย - NBT CONNEXT",
+      "summary": "สมุทรสาครมาตรการป้องกันและแก้ไขปัญหาฝุ่นละอองขนาดเล็ก PM2.5 ตรวจเข้มวัดควันดำรถยนต์ของหน่วยงานราชการ มุ่งควบคุมมลพิษยานพาหนะ พร้อมส่งเสริมให้ภาครัฐเป็นแบบอย่างที่ดีในการดูแลรักษารถยนต์ให้ได้มาตรฐานตามกฎหมาย NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZU0pTQkEySWVYMVFHc3lwZEgzNDhVLXJ3SFU4b2puY053WUJDWU54N3Foa1lrRjh0MmdEeWxqdmpia1J1ZUMzMEozMUZoV1I1b1QwR3JTdlZPVk1EbElOYkJhTTdRTUJEcWZSeg?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-25T08:00:00.000Z",
+      "tags": [
+        "สมุทรสาคร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
       "id": "samutsakhon_news_34c6ae9ffaf5747ae3fe45b4",
@@ -1514,7 +1594,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
       "id": "samutsakhon_news_74757a34bc548c80828e3872",
@@ -1530,7 +1610,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
       "id": "samutsakhon_news_fa4ae6fe2091df2bc71424ae",
@@ -1546,39 +1626,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
-    },
-    {
-      "id": "samutsakhon_news_6e1042b838eb7011767331d2",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_news_rss",
-      "title": "หัวหน้าผู้ตรวจฯ แรงงาน ลงพื้นที่จังหวัดสมุทรสาคร ประชุมติดตามผลการดำเนินงานตามแผนตรวจราชการ รอบที่ 3 - กระทรวงแรงงาน",
-      "summary": "หัวหน้าผู้ตรวจฯ แรงงาน ลงพื้นที่จังหวัดสมุทรสาคร ประชุมติดตามผลการดำเนินงานตามแผนตรวจราชการ รอบที่ 3 กระทรวงแรงงาน",
-      "url": "https://news.google.com/rss/articles/CBMisAlBVV95cUxPUGUwU2h3RURIcEVPa1BCd0RnU2NlUm94UEZDWG05S1JVSmF2RTRhbW80S0JEU1VkdGlmdUNEOXV5UWxfSEZ5VllzQ2I1Z0N4Z3Y0cF9HY2loNVZkNWM5NVREcWY1N21jdm12aGNDcE1Kc1M0VnJsVjA3YkFpcXdGUFRkSWliZUNtUDYwZGFlR3NJOFBDb3dZVFpSQVd1T2J2Tk9ESFl6UmFGbTVOOWJnNXBjalZVTlVuMHA5bGFMOHhSZWZLRmdWQjFLOEdEOEQ3c1RteU8tc2phMFhTbjNUM1FQNXJtSVRORVhsa2o0SjNWU2JjNzFmWi1WVzJRdXFxaEVHQzFYeTg4dWZFWkw3OUE1UUUtOFE5QS1SRHZUZkk1d1doZ1k1dXM5QncyNkIzR3k3TjZ1MDhSajJ2OHRHSkxnT2s1RHdhVzNLWXUwelM0cXk2am1ZbGpIU2d3LXU0bjVmcjVRdW5VS2hZM0VvZ3N5NnctSFpHYWpRRjFyMTB0REQ0X1BkS2FrelBWY2FUVGFEUl9FNjVQck1YZnVZcW9DLUJLM25mMUxBanRZZGd3SXR4YjdqQWc0UE5HOHZkdzlCaTRlYzJXc2lrNXo5VXdjNnB1dlpzV0xrSDFUQzBPYTFRRWFXdTBuTG9wb01HR0ZnNGc0emxIVHJGNWNaTGNrLXR6czFERjVaZ1ZlMm5uZGdpV01Kc2FNcjRKcl9lNTZHNW5kS0NEMlMzY3FuRXZPaWluVnFXbjRlU1BSMGZ4anpWS1lDNm9XTUdNMjR6WThVOEdNeHlxbXVEQ3dRWUljZnZFNkNKVERnYjVHU1VIU1pNNWtMM0ZHRW9DeW5uNVNKZUYzMURqOXlxRWVUVktvWTZIVHlYaTlKbzlveTEwWGNDYkdkRmpnZ0RQaklvd2JFcFVJcTVSRkpHS2RpUXRyQWs2Yk8zOFVLZUROa2gtZ1NVazRwbm1qc0VhUzJYVDhRb2RiSHF4aTUwUFFWZk5QWGFxOWxDQTU1SzNsd2VpWXhUWlZ2SS1LRUlsMTE2YjFHS2xGVnRPSkN4RmxLN3lveEdiYkxncC1FVG5RNzFQVTdMbmROUl8wR2JGWERtbTRVM2FoT2N0aUFnS3NRSVBiNE1NUFBFUUdVV05TbndhQ3VmLWVwWE10QTdvWTdtNzgtbV9IN3VDdjhwYWVUU09WMjRuNFRvaW5nUUV5dHU2UVFSMnJsVlhJbjU5M0JjMHlMbEI5d0JFMWJWRW1qMWhoYTFSUFBHUFpzTUhZS0YzRFpiU05mMDRHcDhLWHJPRlJGS2NjUko3SlZuS3NOZm1jY1NPa2kyQVR2SElJOG42MEh0Q0JIOFBlUGZhanhUVk81eTZSWndYQ0dEand4MGR4NWt6V04zMTk4ZndENUxXUDJwUlo2aHpSUUltMGczZnRrUm9GUllick1mVWhxODl3UzRwemZEbHI5WWwwMFhFSnVqVTM2QWJqNVE1SGRoTVhkOExkLWVSSXlZb2xZWUdZY0Q5T2JNbjhsc1p4RjZwalJpbXlrV1NPcnNZLWZHTnZvUE8tVlNYZnFlb3lFeUV1Z09ULTVXSDhUelFmRHU?oc=5",
-      "agency": "กระทรวงแรงงาน",
-      "published_at": "2026-08-07T04:02:22.000Z",
-      "tags": [
-        "สมุทรสาคร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
-    },
-    {
-      "id": "samutsakhon_news_f16109e60b056adcc7dfdfc7",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_news_rss",
-      "title": "ศรชล.สมุทรสงคราม ขับเคลื่อนเครือข่ายสัมพันธ์การรักษาผลประโยชน์ของชาติทางทะเล ร่วมกันกับ จังหวัดสมุทรสาคร – สมุทรสงคราม ตามแนวคิด “ทะเลมั่นคง ทรัพยากรยั่งยืน ประชาชนมีส่วนร่วม” - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "ศรชล.สมุทรสงคราม ขับเคลื่อนเครือข่ายสัมพันธ์การรักษาผลประโยชน์ของชาติทางทะเล ร่วมกันกับ จังหวัดสมุทรสาคร – สมุทรสงคราม ตามแนวคิด “ทะเลมั่นคง ทรัพยากรยั่งยืน ประชาชนมีส่วนร่วม” สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcE1DOFZKb3d0SWJLRm80eDFITnB3bzJ3QkpGTmUxdjMxWXplMXJSTXRUWWtuMWtZbnRDa1l0RnFLRnpwYWwzU0htdjkzTmpXdFBzNkVFcnpNX21PNEFnT0Z1ZHJXOVRjY1lqVzRiR0l6Tld2b0lMeUhZX0ltV2VoRGhiVk8?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-09-17T07:00:00.000Z",
-      "tags": [
-        "สมุทรสาคร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
       "id": "samutsakhon_news_999e4ec300de7f85e8053e91",
@@ -1594,7 +1642,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
       "id": "samutsakhon_news_5f237165c80104dc3952f665",
@@ -1610,55 +1658,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
-      "id": "samutsakhon_news_88ec2a3760cdd057074a3f9c",
+      "id": "samutsakhon_news_89816c18da9551fd8abf55ad",
       "province_slug": "samutsakhon",
       "source_id": "samutsakhon_news_rss",
-      "title": "“พิพัฒน์” ลงพื้นที่สมุทรสาคร รับฟังปัญหาประชาชน เร่งแก้รถติด–พัฒนาโครงข่ายคมนาคม–ขุดลอกแม่น้ำท่าจีน ยกระดับคุณภาพชีวิตและเศรษฐกิจทั้งจังหวัด - พรรคภูมิใจไทย : พูดแล้วทำ - ภูมิใจ ไทย",
-      "summary": "“พิพัฒน์” ลงพื้นที่สมุทรสาคร รับฟังปัญหาประชาชน เร่งแก้รถติด–พัฒนาโครงข่ายคมนาคม–ขุดลอกแม่น้ำท่าจีน ยกระดับคุณภาพชีวิตและเศรษฐกิจทั้งจังหวัด - พรรคภูมิใจไทย : พูดแล้วทำ ภูมิใจ ไทย",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95eWd1bzBEVHB3Xzk3aWd4MDlWWFdSNXJrR29Gb2Q4SHJNWkM2M2t6R0JKUHVweVdtNk40Qm1iZjdjNXBUam4tWHBrQQ?oc=5",
-      "agency": "ภูมิใจ ไทย",
-      "published_at": "2026-07-24T07:00:00.000Z",
+      "title": "สมุทรสาคร เผยผลตรวจสัตว์น้ำ 5 จุด ที่นาโคก พบโลหะหนักต่ำกว่าเกณฑ์มาตรฐาน ประมงจังหวัดเร่งเฝ้าระวังคุณภาพน้ำต่อเนื่องทุกสัปดาห์ - เทคโนโลยีชาวบ้าน - ข่าวสด",
+      "summary": "สมุทรสาคร เผยผลตรวจสัตว์น้ำ 5 จุด ที่นาโคก พบโลหะหนักต่ำกว่าเกณฑ์มาตรฐาน ประมงจังหวัดเร่งเฝ้าระวังคุณภาพน้ำต่อเนื่องทุกสัปดาห์ - เทคโนโลยีชาวบ้าน ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xTzlfellaU3dtcnB3bTVKdkpYYVFaSXdBRmlycWxuN3JTdlNXOFFYZzV6ZVROMTVnc3VHR2liVEVkekFqS2VubHdMVFRUQVl5a1FpYVg4WGtmdUFveWRPWll5REFuS3FOeGlOVU44WFJncHZXWkhXSjVB?oc=5",
+      "agency": "ข่าวสด",
+      "published_at": "2026-12-08T08:00:00.000Z",
       "tags": [
         "สมุทรสาคร",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
-    },
-    {
-      "id": "samutsakhon_news_c2aa6ee11c34e0aacf5599c5",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_news_rss",
-      "title": "ชาวสมุทรสาครฮึ่ม! รวมตัวยื่นหนังสือคัดค้านย้าย ‘อุตสาหกรรมปราจีน’ นั่งตำแหน่งในพื้นที่ - แนวหน้า",
-      "summary": "ชาวสมุทรสาครฮึ่ม! รวมตัวยื่นหนังสือคัดค้านย้าย ‘อุตสาหกรรมปราจีน’ นั่งตำแหน่งในพื้นที่ แนวหน้า",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1MWVEcUl0eUZ3aXMtdE1wN1VJWkw2R0x1bnE0eE5mOUp4dEpJSFlEQ3ZSQXNqMk8waTExdS1ZUHhyd1BpbWJyM1RQRkFOWWpmeTc2NmxDeGNmZw?oc=5",
-      "agency": "แนวหน้า",
-      "published_at": "2026-12-04T08:00:00.000Z",
-      "tags": [
-        "สมุทรสาคร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
-    },
-    {
-      "id": "samutsakhon_news_9da1abfad9f1eda74ec92064",
-      "province_slug": "samutsakhon",
-      "source_id": "samutsakhon_news_rss",
-      "title": "“ปัญญา ชวนบุญ” สส.สมุทรสาคร พรรคภูมิใจไทย ร่วมเปิดงาน “ฟินให้สุด สมุทรสาคร” ตื่นตาโดรน 300 ลำเหนือองค์หลวงพ่อรุ่ง ชูศาสนา ศิลปวัฒนธรรม สร้างรายได้สู่ชุมชน - banmuang.co.th",
-      "summary": "“ปัญญา ชวนบุญ” สส.สมุทรสาคร พรรคภูมิใจไทย ร่วมเปิดงาน “ฟินให้สุด สมุทรสาคร” ตื่นตาโดรน 300 ลำเหนือองค์หลวงพ่อรุ่ง ชูศาสนา ศิลปวัฒนธรรม สร้างรายได้สู่ชุมชน banmuang.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzekVuY1RZYk5OT3Y0WlFIc0U5RkhGMlBWUXZIbGpuYmg3SEIzVDlTTVJWa2lsbXJCeUlwWDRJb0ItcXVqVUtzQ1dlYzV4VUduMjVWRklCOEp3Zw?oc=5",
-      "agency": "banmuang.co.th",
-      "published_at": "2026-12-20T11:51:00.000Z",
-      "tags": [
-        "สมุทรสาคร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     },
     {
       "id": "samutsakhon_news_53bad060c883aee89d55a660",
@@ -1674,7 +1690,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-29T23:33:43.114Z"
+      "fetched_at": "2026-12-30T14:11:59.595Z"
     }
   ]
 }
