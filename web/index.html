@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#14533c" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link
+      rel="search"
+      type="application/opensearchdescription+xml"
+      title="ค้นหาข้อมูลเปิดภาครัฐไทย"
+      href="/opensearch.xml"
+    />
     <script>
       (function () {
         try {
@@ -14,11 +24,24 @@
         } catch (e) {}
       })();
     </script>
-    <title>ศูนย์ข้อมูลเปิดภาครัฐไทย · Thai Open Gov Data Hub</title>
+    <!-- SEO_HEAD_START -->
+    <title>ศูนย์ข้อมูลเปิดภาครัฐไทย (77 จังหวัด) · e-GP งบประมาณ 2570 กฎหมาย ฝุ่น PM2.5 | Thai Open Gov Data Hub</title>
     <meta
       name="description"
-      content="ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบทั้ง 77 จังหวัดทั่วประเทศไทย: ภาคเหนือ 17 + ภาคกลาง 19 รวม กทม. + ภาคอีสาน 20 + ภาคตะวันออก 7 + ภาคใต้ 14) พร้อมเชื่อมต่อ AI ทุกโมเดลผ่าน MCP, npx thai-gov-mcp, REST API และ OpenAPI"
+      content="ศูนย์รวมข้อมูลเปิดภาครัฐไทยครบ 77 จังหวัด (30,644+ ชุดข้อมูล) รวมจัดซื้อจัดจ้าง e-GP กรมบัญชีกลาง งบประมาณแผ่นดิน 2570 ราชกิจจานุเบกษา รัฐสภา ท่องเที่ยว ฝุ่น PM2.5 เขื่อน แผ่นดินไหว พร้อม Ask AI, MCP และ Open API"
     />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ศูนย์ข้อมูลเปิดภาครัฐไทย" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:title" content="ศูนย์ข้อมูลเปิดภาครัฐไทย (77 จังหวัด) · Thai Open Gov Data Hub" />
+    <meta
+      property="og:description"
+      content="ศูนย์รวมข้อมูลเปิดภาครัฐไทยครบ 77 จังหวัด จัดซื้อจัดจ้าง e-GP งบประมาณแผ่นดิน 2570 ราชกิจจานุเบกษา รัฐสภา ท่องเที่ยว PM2.5 เขื่อน แผ่นดินไหว พร้อม Ask AI และ MCP"
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- SEO_HEAD_END -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,7 +50,7 @@
     />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!-- SSR_CONTENT --></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

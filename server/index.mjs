@@ -23,9 +23,23 @@ import { createGovDataMcpServer } from './mcp.mjs';
 import { buildOpenApiSpec, buildSwaggerHtml, buildLlmsTxt } from './openapi.mjs';
 import { fetchEnvironmentReadings } from './connectors/environment.mjs';
 import { askGovDataAssistant, checkAskRateLimit, getLlmProviderSummary } from './lib/ai_assistant.mjs';
+import {
+  buildRobotsTxt,
+  buildOpenSearchXml,
+  buildSitemapIndexXml,
+  buildSitemapPagesXml,
+  buildSitemapDatasetsXml,
+  renderSeoPage,
+} from './seo.mjs';
 
 const app = express();
+app.disable('x-powered-by');
 app.use(cors());
+app.use((_req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  next();
+});
 app.use(express.json({ limit: '4mb' }));
 
 function getOrigin(req) {
@@ -347,21 +361,88 @@ app.post('/api/v1/sync/trigger', async (req, res) => {
 });
 
 // ============================================================
-// Static SPA Hosting (./dist)
+// Search Engine Discovery (robots.txt, OpenSearch, XML Sitemaps)
+// ============================================================
+
+app.get('/robots.txt', (req, res) => {
+  res
+    .type('text/plain; charset=utf-8')
+    .set('Cache-Control', 'public, max-age=3600')
+    .send(buildRobotsTxt(getOrigin(req)));
+});
+
+app.get('/opensearch.xml', (req, res) => {
+  res
+    .type('application/opensearchdescription+xml; charset=utf-8')
+    .set('Cache-Control', 'public, max-age=86400')
+    .send(buildOpenSearchXml(getOrigin(req)));
+});
+
+app.get('/sitemap.xml', (req, res) => {
+  res
+    .type('application/xml; charset=utf-8')
+    .set('Cache-Control', 'public, max-age=3600')
+    .send(buildSitemapIndexXml(getOrigin(req)));
+});
+
+app.get('/sitemap-pages.xml', (req, res) => {
+  res
+    .type('application/xml; charset=utf-8')
+    .set('Cache-Control', 'public, max-age=3600')
+    .send(buildSitemapPagesXml(getOrigin(req)));
+});
+
+app.get('/sitemap-datasets.xml', async (req, res) => {
+  try {
+    const xml = await buildSitemapDatasetsXml(getOrigin(req));
+    res.type('application/xml; charset=utf-8').set('Cache-Control', 'public, max-age=3600').send(xml);
+  } catch (err) {
+    res.status(500).type('text/plain').send(`Sitemap generation error: ${err.message}`);
+  }
+});
+
+// ============================================================
+// Static SPA Hosting & Server-Side SEO HTML Injection (./dist)
 // ============================================================
 
 const distDir = path.resolve(process.cwd(), 'dist');
 if (fs.existsSync(distDir)) {
-  app.use(express.static(distDir));
-  app.use((req, res, next) => {
+  const assetsDir = path.join(distDir, 'assets');
+  if (fs.existsSync(assetsDir)) {
+    app.use('/assets', express.static(assetsDir, { maxAge: '365d', immutable: true }));
+  }
+  // Serve static files (icons, manifest, og-image) with 7-day cache; index:false forces `/` through SSR SEO injector
+  app.use(express.static(distDir, { index: false, maxAge: '7d' }));
+
+  let cachedIndexTemplate = null;
+  const getIndexTemplate = () => {
+    if (cachedIndexTemplate) return cachedIndexTemplate;
+    const indexPath = path.join(distDir, 'index.html');
+    if (!fs.existsSync(indexPath)) return null;
+    cachedIndexTemplate = fs.readFileSync(indexPath, 'utf-8');
+    return cachedIndexTemplate;
+  };
+
+  app.use(async (req, res, next) => {
     if (req.method !== 'GET' || req.path.startsWith('/api/') || req.path.startsWith('/mcp')) {
       return next();
     }
-    const indexPath = path.join(distDir, 'index.html');
-    if (fs.existsSync(indexPath)) {
-      res.sendFile(indexPath);
-    } else {
-      next();
+    const templateHtml = getIndexTemplate();
+    if (!templateHtml) return next();
+    try {
+      const { status, html } = await renderSeoPage({
+        templateHtml,
+        req,
+        origin: getOrigin(req),
+      });
+      res
+        .status(status)
+        .type('text/html; charset=utf-8')
+        .set('Cache-Control', status === 200 ? 'public, max-age=300' : 'no-store')
+        .send(html);
+    } catch (err) {
+      console.error('SSR SEO render fallback:', err.message);
+      res.type('text/html; charset=utf-8').send(templateHtml);
     }
   });
 }

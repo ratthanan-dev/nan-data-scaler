@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>ข้อมูลรัฐไทย</ShortName>
+  <Description>ค้นหาข้อมูลเปิดภาครัฐไทย 77 จังหวัด จัดซื้อจัดจ้าง e-GP งบประมาณ 2570 กฎหมาย ฝุ่น PM2.5 และข่าวราชการ</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <Language>th</Language>
+  <Image width="192" height="192" type="image/png">https://nan-gov-data-hub-16017480817.asia-southeast1.run.app/icon-192.png</Image>
+  <Url type="text/html" method="get" template="https://nan-gov-data-hub-16017480817.asia-southeast1.run.app/datasets?q={searchTerms}" />
+</OpenSearchDescription>

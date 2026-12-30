@@ -9,6 +9,21 @@ export default defineConfig({
     outDir: path.resolve(__dirname, 'dist'),
     emptyOutDir: true,
     sourcemap: false,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/firebase') || id.includes('node_modules/@firebase')) {
+            return 'firebase-vendor';
+          }
+          if (id.includes('node_modules/lucide-react')) {
+            return 'icons-vendor';
+          }
+          if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {
+            return 'react-vendor';
+          }
+        },
+      },
+    },
   },
   resolve: {
     alias: {
@@ -27,6 +42,11 @@ export default defineConfig({
       '/docs': 'http://localhost:8080',
       '/openapi.json': 'http://localhost:8080',
       '/llms.txt': 'http://localhost:8080',
+      '/robots.txt': 'http://localhost:8080',
+      '/sitemap.xml': 'http://localhost:8080',
+      '/sitemap-pages.xml': 'http://localhost:8080',
+      '/sitemap-datasets.xml': 'http://localhost:8080',
+      '/opensearch.xml': 'http://localhost:8080',
     },
   },
 });

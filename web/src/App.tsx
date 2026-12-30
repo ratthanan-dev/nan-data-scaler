@@ -74,16 +74,51 @@ function statusBadgeClass(label: string): string {
   return 'badge badge-neutral';
 }
 
+function parseInitialRoute(): {
+  tab: TabKey;
+  province: string | null;
+  datasetId: string | null;
+  query: string;
+} {
+  try {
+    const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+    const params = new URLSearchParams(window.location.search);
+    const qProv = params.get('province')?.trim().toLowerCase() || null;
+    const qSearch = params.get('q')?.trim() || '';
+
+    if (pathname.startsWith('/province/')) {
+      const slug = decodeURIComponent(pathname.slice('/province/'.length)).trim().toLowerCase();
+      return { tab: 'overview', province: slug || 'all', datasetId: null, query: qSearch };
+    }
+    if (pathname.startsWith('/dataset/')) {
+      const dsId = decodeURIComponent(pathname.slice('/dataset/'.length)).trim();
+      return { tab: 'datasets', province: qProv, datasetId: dsId || null, query: qSearch };
+    }
+    const section = pathname.slice(1) as TabKey;
+    if (['ask', 'datasets', 'connect', 'playground', 'sources'].includes(section)) {
+      return { tab: section, province: qProv, datasetId: null, query: qSearch };
+    }
+    return { tab: 'overview', province: qProv, datasetId: null, query: qSearch };
+  } catch {
+    return { tab: 'overview', province: null, datasetId: null, query: '' };
+  }
+}
+
+function encodeDatasetPath(id: string): string {
+  return encodeURIComponent(id).replace(/%3A/gi, ':');
+}
+
 export default function App() {
-  const [tab, setTab] = useState<TabKey>('overview');
+  const initialRoute = useMemo(() => parseInitialRoute(), []);
+  const [tab, setTab] = useState<TabKey>(initialRoute.tab);
   const [user, setUser] = useState<User | null>(null);
   const [authNotice, setAuthNotice] = useState<string>('');
   const [showOpenBrowserLink, setShowOpenBrowserLink] = useState(false);
 
   const [selectedProvince, setSelectedProvince] = useState<string>(() => {
     try {
-      const fromUrl = new URLSearchParams(window.location.search).get('province');
-      if (fromUrl) return fromUrl.trim().toLowerCase();
+      if (initialRoute.province) return initialRoute.province;
+      if (initialRoute.datasetId) return 'all';
       return localStorage.getItem('govdata-province') || 'all';
     } catch {
       return 'all';
@@ -103,12 +138,12 @@ export default function App() {
   // Datasets tab state
   const [datasets, setDatasets] = useState<DatasetItem[]>([]);
   const [datasetTotal, setDatasetTotal] = useState(0);
-  const [dsQuery, setDsQuery] = useState('');
+  const [dsQuery, setDsQuery] = useState(initialRoute.query);
   const [dsCategory, setDsCategory] = useState('all');
   const [dsFormat, setDsFormat] = useState('all');
   const [loadingDatasets, setLoadingDatasets] = useState(false);
   const [loadingMoreDatasets, setLoadingMoreDatasets] = useState(false);
-  const [heroSearch, setHeroSearch] = useState('');
+  const [heroSearch, setHeroSearch] = useState(initialRoute.query);
 
   // Detail drawer state
   const [selectedDataset, setSelectedDataset] = useState<DatasetItem | null>(null);
@@ -179,10 +214,6 @@ export default function App() {
   useEffect(() => {
     try {
       localStorage.setItem('govdata-province', selectedProvince);
-      const url = new URL(window.location.href);
-      if (selectedProvince === 'all') url.searchParams.delete('province');
-      else url.searchParams.set('province', selectedProvince);
-      window.history.replaceState({}, '', url.toString());
     } catch {
       /* ignore */
     }
@@ -190,6 +221,72 @@ export default function App() {
       setSubForm((s) => ({ ...s, province_slug: selectedProvince }));
     }
   }, [selectedProvince]);
+
+  const initialDatasetBootRef = useRef(Boolean(initialRoute.datasetId));
+
+  // Keep clean SEO URL, document.title, description, and canonical tag synchronized with app view
+  useEffect(() => {
+    if (initialDatasetBootRef.current && !selectedDataset && tab === 'datasets') {
+      return;
+    }
+    if (selectedDataset) {
+      initialDatasetBootRef.current = false;
+    }
+    try {
+      let nextPath = '/';
+      let nextTitle =
+        'ศูนย์ข้อมูลเปิดภาครัฐไทย (77 จังหวัด) · e-GP งบประมาณ 2570 กฎหมาย ฝุ่น PM2.5 | Thai Open Gov Data Hub';
+      let nextDesc =
+        'ศูนย์รวมข้อมูลเปิดภาครัฐไทยครบ 77 จังหวัด รวมจัดซื้อจัดจ้าง e-GP กรมบัญชีกลาง งบประมาณแผ่นดิน 2570 ราชกิจจานุเบกษา รัฐสภา ท่องเที่ยว ฝุ่น PM2.5 เขื่อน แผ่นดินไหว พร้อม Ask AI และ MCP';
+
+      if (selectedDataset) {
+        nextPath = `/dataset/${encodeDatasetPath(selectedDataset.id)}`;
+        nextTitle = `${selectedDataset.title} · ศูนย์ข้อมูลเปิดภาครัฐไทย`;
+        if (selectedDataset.description) {
+          nextDesc = selectedDataset.description.replace(/\s+/g, ' ').trim().slice(0, 165);
+        }
+      } else if (tab === 'overview') {
+        if (selectedProvince !== 'all') {
+          nextPath = `/province/${encodeURIComponent(selectedProvince)}`;
+          nextTitle = `ข้อมูลเปิดภาครัฐ${provinceDisplayName} · e-GP งบประมาณ PM2.5 น้ำ เขื่อน | ศูนย์ข้อมูลเปิดภาครัฐไทย`;
+          nextDesc = `รวมข้อมูลเปิดภาครัฐ${provinceDisplayName} จัดซื้อจัดจ้าง e-GP กรมบัญชีกลาง งบประมาณ ท่องเที่ยว MOTS สตง./ป.ป.ช. ฝุ่น PM2.5 ระดับน้ำ และข่าวราชการ`;
+        }
+      } else {
+        const params = new URLSearchParams();
+        if (selectedProvince !== 'all') params.set('province', selectedProvince);
+        if (tab === 'datasets' && dsQuery.trim()) params.set('q', dsQuery.trim());
+        const qs = params.toString();
+        nextPath = qs ? `/${tab}?${qs}` : `/${tab}`;
+        const tabTitles: Record<Exclude<TabKey, 'overview'>, string> = {
+          ask: `ถาม AI ข้อมูลเปิดภาครัฐ${provinceDisplayName} · ศูนย์ข้อมูลเปิดภาครัฐไทย`,
+          datasets: `คลังชุดข้อมูลเปิดภาครัฐ${provinceDisplayName} · ศูนย์ข้อมูลเปิดภาครัฐไทย`,
+          connect: 'เชื่อมต่อข้อมูลเปิดภาครัฐไทยกับ AI (MCP / REST API / Python SDK)',
+          playground: 'ทดลองเรียกค้น API ข้อมูลเปิดภาครัฐไทยแบบสด',
+          sources: `สถานะแหล่งข้อมูลเปิดภาครัฐ${provinceDisplayName} · ศูนย์ข้อมูลเปิดภาครัฐไทย`,
+        };
+        nextTitle = tabTitles[tab];
+      }
+
+      const targetUrl = `${origin}${nextPath}`;
+      if (window.location.href !== targetUrl) {
+        window.history.replaceState({}, '', nextPath);
+      }
+      document.title = nextTitle;
+      const descEl = document.querySelector('meta[name="description"]');
+      if (descEl) descEl.setAttribute('content', nextDesc);
+      const canonicalHref = selectedDataset
+        ? `${origin}/dataset/${encodeDatasetPath(selectedDataset.id)}`
+        : tab === 'overview' && selectedProvince !== 'all'
+          ? `${origin}/province/${encodeURIComponent(selectedProvince)}`
+          : tab === 'overview'
+            ? `${origin}/`
+            : `${origin}/${tab}`;
+      const canonEl = document.querySelector('link[rel="canonical"]');
+      if (canonEl) canonEl.setAttribute('href', canonicalHref);
+    } catch {
+      /* ignore */
+    }
+  }, [tab, selectedProvince, selectedDataset, dsQuery, provinceDisplayName, origin]);
 
   // Auth listener (attach private DB queries strictly inside onAuthStateChanged)
   useEffect(() => {
@@ -436,6 +533,13 @@ export default function App() {
       setLoadingDetail(false);
     }
   };
+
+  useEffect(() => {
+    if (initialRoute.datasetId) {
+      openDetailById(initialRoute.datasetId);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const triggerCardTap = (ds: DatasetItem, el: HTMLElement, clientX?: number, clientY?: number) => {
     const rect = el.getBoundingClientRect();
@@ -722,10 +826,10 @@ tools = as_openai_tools()`;
               <Database size={19} />
             </div>
             <div className="brand-text">
-              <h1 className="brand-title">
+              <div className="brand-title">
                 <span className="brand-title-full">ศูนย์ข้อมูลเปิดภาครัฐไทย</span>
                 <span className="brand-title-short">ข้อมูลรัฐไทย</span>
-              </h1>
+              </div>
               <p className="brand-subtitle">
                 Thai Open Gov Data Hub · ครบทั้ง {activeCount} จังหวัดทั่วประเทศไทย
               </p>
@@ -2011,7 +2115,8 @@ tools = as_openai_tools()`;
           <span>
             <a href="/docs" target="_blank" rel="noopener noreferrer">เอกสาร API</a> ·{' '}
             <a href="/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a> ·{' '}
-            <a href="/llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
+            <a href="/llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a> ·{' '}
+            <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer">Sitemap</a>
           </span>
         </div>
       </footer>
