@@ -583,7 +583,7 @@ const INTENT_RULES = [
   ['national_budget', /งบประมาณแผ่นดิน|พ\.?ร\.?บ\.?\s*งบ|งบแผ่นดิน|งบกระทรวง|กระทรวงไหน.*งบ|งบ.*กระทรวง|งบ.*2570|งบ.*2569|งบ.*2568|งบ.*2570|หน่วยรับงบ|wevis.*budget|open.?budget|งบประมาณปี\s*25(?:68|69|70)|งบประมาณที่ระบุ/i],
   ['bma_procurement', /จัดซื้อจัดจ้าง.*(?:กทม|กรุงเทพ)|(?:กทม|กรุงเทพ).*จัดซื้อ|ผู้รับจ้าง.*(?:กทม|กรุงเทพ)|คู่สัญญา.*(?:กทม|กรุงเทพ)|ocds|open.?contracting|e-?bidding.*(?:กทม|กรุงเทพ)|วิธีเฉพาะเจาะจง.*(?:กทม|กรุงเทพ)/i],
   ['law', /ราชกิจจานุเบกษา|ราชกิจจา|กฤษฎีกา|krisdika|ratchakitcha|กฎกระทรวง|พระราชกฤษฎีกา|พ\.?ร\.?ฎ\.?|ข้อบัญญัติ|เทศบัญญัติ|ประเภท\s*ก|ประกาศกฎหมาย|กฎหมาย.*(?:2568|2569|ล่าสุด)/i],
-  ['court', /ศาลรัฐธรรมนูญ|ตุลาการ|คำวินิจฉัย|คำสั่งศาล|ศาล(?:ไทย|ต่าง|ยุติธรรม|ฎีกา|ปกครอง)|มาตรา\s*\d+.*รัฐธรรมนูญ|รัฐธรรมนูญ.*มาตรา|ระยะเวลาพิจารณาคดี|จำนวนคดี.*ศาล|ccourt|constitutional\s*court/i],
+  ['court', /ศาลรัฐธรรมนูญ|ตุลาการ|คำวินิจฉัย|คำสั่งศาล|คำพิพากษา|ฎีกา|คดีทุจริต|คดีฟอกเงิน|ยึดทรัพย์|คดีความมั่นคง|คดีก่อการร้าย|คดีปกครอง|อุทาหรณ์.*ปกครอง|ศาล(?:ไทย|ต่าง|ยุติธรรม|ฎีกา|ปกครอง)|มาตรา\s*\d+.*รัฐธรรมนูญ|รัฐธรรมนูญ.*มาตรา|ระยะเวลาพิจารณาคดี|จำนวนคดี.*ศาล|ccourt|coj|admincourt|supreme\s*court|constitutional\s*court/i],
   ['parliament', /รัฐสภา|สภาผู้แทน|วุฒิสภา|ลงมติ|ผลโหวต|โหวตสภา|ร่างกฎหมาย|ร่างพ\.?ร\.?บ\.?|พรรคการเมือง|politigraph|ญัตติ|ส\.?ส\.?|ส\.?ว\./i],
   ['tourism', /ท่องเที่ยว|นักท่องเที่ยว|ผู้เยี่ยมเยือน|รายได้ท่องเที่ยว|อัตราเข้าพัก|โรงแรม|occupancy|tourism|mots/i],
   ['news', /ข่าว|ประกาศ|ประชาสัมพันธ์|ภารกิจ|ผู้ว่า|news/i],
@@ -1043,6 +1043,13 @@ async function retrieveContext(message, scope, intents) {
       justices: [],
       durations: [],
       catalog: [],
+      cojCorruption: [],
+      cojMoneyLaundering: [],
+      cojSecurity: [],
+      supremeLandmark: [],
+      supremeCriminal: [],
+      adminLessons: [],
+      adminPublications: [],
     },
     parliament: {
       bills: [],
@@ -1518,23 +1525,83 @@ async function retrieveContext(message, scope, intents) {
   if (needCourt) {
     tasks.push(
       (async () => {
+        const msg = String(message || '');
+        const wantCcourt = /ศาลรัฐธรรมนูญ|ตุลาการ|รัฐธรรมนูญ.*มาตรา|มาตรา\s*\d+.*รัฐธรรมนูญ|ระยะเวลาพิจารณาคดี|ccourt|constitutional/i.test(msg);
+        const wantCoj = /ศาลยุติธรรม|คดีทุจริต|คดีฟอกเงิน|ฟอกเงิน|ยึดทรัพย์|ปปง\.?|คดีความมั่นคง|ก่อการร้าย|\bcoj\b/i.test(msg);
+        const wantSupreme = /ศาลฎีกา|คำพิพากษา.*ฎีกา|ฎีกา|คดีอาญา|บิตคอยน์|มรดก|พินัยกรรม|ละเมิด|หมิ่นประมาท|supreme\s*court|tscc/i.test(msg);
+        const wantAdmin = /ศาลปกครอง|คดีปกครอง|อุทาหรณ์.*ปกครอง|อบจ\.|เทศบาล|สัญญาทางปกครอง|admincourt/i.test(msg);
+        const wantAll = !wantCcourt && !wantCoj && !wantSupreme && !wantAdmin;
+
         const qTerm = extractPhase1Query(
           searchQuery,
-          /ศาลรัฐธรรมนูญ|ศาลฎีกา|ศาลปกครอง|ศาลยุติธรรม|ตุลาการ|คำวินิจฉัย|คำสั่งศาล|สถิติ|จำนวนคดี|ระยะเวลาพิจารณาคดี|ชุดปัจจุบัน|รายชื่อ|ล่าสุด|มากที่สุด|ถูกอ้างอิง|อ้างอิง|ศาล|อะไรบ้าง|มีกี่|ข้อมูล|สรุป/g
+          /ศาลรัฐธรรมนูญ|ศาลยุติธรรม|ศาลฎีกา|ศาลปกครอง|คำพิพากษา|คำวินิจฉัย|คำสั่งศาล|อุทาหรณ์|คดีปกครอง|คดีทุจริต|คดีฟอกเงิน|ตุลาการ|สถิติ|จำนวนคดี|ระยะเวลาพิจารณาคดี|ชุดปัจจุบัน|รายชื่อ|ล่าสุด|มากที่สุด|ถูกอ้างอิง|อ้างอิง|ตัวอย่าง|น่าสนใจ|เกี่ยวข้อง|เกี่ยวกับ|ศาล|ฎีกา|อะไรบ้าง|มีกี่|ข้อมูล|สรุป|ปี|พ\.?ศ\.?|ของ|หรือ/g
         );
-        const [yearlyRes, sectionsRows, justicesRes, durationRes, catalogRes] = await Promise.all([
-          queryTabularRecords({ datasetId: 'bangkok:ccourt:yearly_case_stats', q: '', limit: 15 }).catch(() => ({ items: [] })),
-          queryWithFallback('bangkok:ccourt:constitution_sections', qTerm, 15),
-          queryTabularRecords({ datasetId: 'bangkok:ccourt:justices', q: '', limit: 12 }).catch(() => ({ items: [] })),
-          queryTabularRecords({ datasetId: 'bangkok:ccourt:case_duration', q: '', limit: 12 }).catch(() => ({ items: [] })),
-          queryTabularRecords({ datasetId: 'bangkok:ccourt:catalog_links', q: '', limit: 12 }).catch(() => ({ items: [] })),
+
+        const [
+          yearlyRes,
+          sectionsRows,
+          justicesRes,
+          durationRes,
+          catalogRes,
+          cojCorruptRes,
+          cojMlRes,
+          cojSecRes,
+          supremeLandRows,
+          supremeCrimRows,
+          adminLessonsRows,
+          adminPubRows,
+        ] = await Promise.all([
+          wantCcourt || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:ccourt:yearly_case_stats', q: '', limit: 15 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantCcourt || wantAll
+            ? queryWithFallback('bangkok:ccourt:constitution_sections', qTerm, 15)
+            : Promise.resolve([]),
+          wantCcourt || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:ccourt:justices', q: '', limit: 12 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantCcourt || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:ccourt:case_duration', q: '', limit: 12 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantCcourt || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:ccourt:catalog_links', q: '', limit: 12 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantCoj || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:coj:corruption_cases', q: '', limit: 15 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantCoj || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:coj:money_laundering_and_assets', q: '', limit: 40 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantCoj || wantAll
+            ? queryTabularRecords({ datasetId: 'bangkok:coj:security_and_terrorism', q: '', limit: 15 }).catch(() => ({ items: [] }))
+            : Promise.resolve({ items: [] }),
+          wantSupreme || wantAll
+            ? queryWithFallback('bangkok:supreme_court:landmark_decisions', qTerm || (/2569/.test(msg) ? '2569' : ''), 15)
+            : Promise.resolve([]),
+          wantSupreme || wantAll
+            ? queryWithFallback('bangkok:supreme_court:criminal_corpus_tscc', qTerm, 12)
+            : Promise.resolve([]),
+          wantAdmin || wantAll
+            ? queryWithFallback('bangkok:admincourt:case_lessons', qTerm, 15)
+            : Promise.resolve([]),
+          wantAdmin || wantAll
+            ? queryWithFallback('bangkok:admincourt:publications', qTerm, 10)
+            : Promise.resolve([]),
         ]);
+
         ctx.court = {
           yearlyStats: (yearlyRes.items || []).map((r) => r.record_data),
           topSections: sectionsRows.map((r) => r.record_data),
           justices: (justicesRes.items || []).map((r) => r.record_data),
           durations: (durationRes.items || []).map((r) => r.record_data),
           catalog: (catalogRes.items || []).map((r) => r.record_data),
+          cojCorruption: (cojCorruptRes.items || []).map((r) => r.record_data),
+          cojMoneyLaundering: (cojMlRes.items || []).map((r) => r.record_data),
+          cojSecurity: (cojSecRes.items || []).map((r) => r.record_data),
+          supremeLandmark: supremeLandRows.map((r) => r.record_data),
+          supremeCriminal: supremeCrimRows.map((r) => r.record_data),
+          adminLessons: adminLessonsRows.map((r) => r.record_data),
+          adminPublications: adminPubRows.map((r) => r.record_data),
         };
       })().catch(() => {})
     );
@@ -1889,6 +1956,90 @@ function buildCitations(scope, intents, ctx) {
       observed_at: null,
     });
   }
+  if ((ctx.court?.cojCorruption?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:coj:corruption_cases',
+      kind: 'dataset',
+      title: 'สถิติการดำเนินคดีทุจริตตามประมวลกฎหมายอาญา (ศาลยุติธรรม)',
+      source: 'สำนักงานศาลยุติธรรม (COJ Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:coj:corruption_cases',
+      url: 'https://opendata.coj.go.th/dataset/corruption-2026',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.cojMoneyLaundering?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:coj:money_laundering_and_assets',
+      kind: 'dataset',
+      title: 'สถิติคดีฟอกเงิน การลงโทษ และการยึดทรัพย์สิน ปปง. (ศาลยุติธรรม)',
+      source: 'สำนักงานศาลยุติธรรม (COJ Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:coj:money_laundering_and_assets',
+      url: 'https://opendata.coj.go.th/dataset/civil-asset-2026',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.cojSecurity?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:coj:security_and_terrorism',
+      kind: 'dataset',
+      title: 'สถิติคดีความมั่นคงและคดีก่อการร้าย (ศาลยุติธรรม)',
+      source: 'สำนักงานศาลยุติธรรม (COJ Open Data)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:coj:security_and_terrorism',
+      url: 'https://opendata.coj.go.th/dataset/security-cases-2026',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.supremeLandmark?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:supreme_court:landmark_decisions',
+      kind: 'dataset',
+      title: 'คลังคำพิพากษาศาลฎีกาสำคัญของไทย พ.ศ. 2489–2569 (502 ฎีกา)',
+      source: 'ศาลฎีกา / ThaiLawOnline (CC BY 4.0)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:supreme_court:landmark_decisions',
+      url: 'https://www.thailawonline.com/th/datasets/thai-supreme-court-decisions/',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.supremeCriminal?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:supreme_court:criminal_corpus_tscc',
+      kind: 'dataset',
+      title: 'คลังคำพิพากษาศาลฎีกาคดีอาญา (TSCC)',
+      source: 'ศาลฎีกา / TSCC Academic Corpus (GitHub)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:supreme_court:criminal_corpus_tscc',
+      url: 'https://github.com/KevinMercury/tscc-dataset',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.adminLessons?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:admincourt:case_lessons',
+      kind: 'dataset',
+      title: 'อุทาหรณ์และแนวคำพิพากษาคดีปกครอง (ศาลปกครอง)',
+      source: 'สำนักงานศาลปกครอง (ACL Library)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:admincourt:case_lessons',
+      url: 'https://aclib.admincourt.go.th/article/all',
+      observed_at: null,
+    });
+  }
+  if ((ctx.court?.adminPublications?.length || 0) > 0) {
+    push({
+      id: 'ds:bangkok:admincourt:publications',
+      kind: 'dataset',
+      title: 'คลังสิ่งพิมพ์และแนวคำวินิจฉัยศาลปกครอง',
+      source: 'สำนักงานศาลปกครอง (ACL Library)',
+      province_slug: 'bangkok',
+      dataset_id: 'bangkok:admincourt:publications',
+      url: 'https://aclib.admincourt.go.th/home/elibrary',
+      observed_at: null,
+    });
+  }
 
   if ((ctx.parliament?.voteEvents?.length || 0) > 0) {
     push({
@@ -2207,9 +2358,9 @@ function buildFollowUps(scope, intents) {
   }
   if (intents.includes('court')) {
     return [
-      'มาตรารัฐธรรมนูญที่ถูกอ้างอิงในคำวินิจฉัยศาลรัฐธรรมนูญมากที่สุดมีอะไรบ้าง',
-      'รายชื่อตุลาการศาลรัฐธรรมนูญชุดปัจจุบัน 9 ท่านมีใครบ้าง',
-      'ราชกิจจานุเบกษา ประเภท ก ปี 2569 และร่างกฎหมายล่าสุดในรัฐสภามีอะไรบ้าง',
+      'สถิติคดีทุจริตและคดียึดทรัพย์ฟอกเงินของศาลยุติธรรม ปี 2568 มีกี่คดี',
+      'ตัวอย่างคำพิพากษาศาลฎีกาปี 2569 หรือคดีอาญาน่าสนใจมีอะไรบ้าง',
+      'อุทาหรณ์คดีปกครองล่าสุดของศาลปกครองเกี่ยวกับท้องถิ่นหรือ อบจ. มีเรื่องอะไรบ้าง',
     ];
   }
   if (intents.includes('parliament')) {
@@ -2740,36 +2891,106 @@ function synthesizeGroundedThai(message, scope, intents, ctx) {
   if (
     (ctx.court?.yearlyStats?.length || 0) > 0 ||
     (ctx.court?.topSections?.length || 0) > 0 ||
-    (ctx.court?.justices?.length || 0) > 0
+    (ctx.court?.justices?.length || 0) > 0 ||
+    (ctx.court?.cojCorruption?.length || 0) > 0 ||
+    (ctx.court?.cojMoneyLaundering?.length || 0) > 0 ||
+    (ctx.court?.cojSecurity?.length || 0) > 0 ||
+    (ctx.court?.supremeLandmark?.length || 0) > 0 ||
+    (ctx.court?.supremeCriminal?.length || 0) > 0 ||
+    (ctx.court?.adminLessons?.length || 0) > 0 ||
+    (ctx.court?.adminPublications?.length || 0) > 0
   ) {
-    const lines = [`### ข้อมูลเปิดศาลรัฐธรรมนูญ (สำนักงานศาลรัฐธรรมนูญ · Open Data)`];
-    if (ctx.court.yearlyStats.length > 0) {
-      lines.push(`\n**สถิติคำวินิจฉัยและคำสั่งรายปีล่าสุด**`);
-      for (const y of ctx.court.yearlyStats.slice(0, 4)) {
-        const inc = y['จำนวนเรื่องเข้าสู่ศาล'] !== null && y['จำนวนเรื่องเข้าสู่ศาล'] !== undefined ? ` · เรื่องเข้า ${fmtNum(y['จำนวนเรื่องเข้าสู่ศาล'])}` : '';
-        lines.push(`- พ.ศ. **${y['ปี พ.ศ.']}**: คำวินิจฉัย **${fmtNum(y['จำนวนคำวินิจฉัย'])} เรื่อง** · คำสั่ง **${fmtNum(y['จำนวนคำสั่ง'])} เรื่อง**${inc}`);
+    if (
+      (ctx.court.yearlyStats?.length || 0) > 0 ||
+      (ctx.court.topSections?.length || 0) > 0 ||
+      (ctx.court.justices?.length || 0) > 0
+    ) {
+      const lines = [`### ข้อมูลเปิดศาลรัฐธรรมนูญ (สำนักงานศาลรัฐธรรมนูญ · Open Data)`];
+      if (ctx.court.yearlyStats.length > 0) {
+        lines.push(`\n**สถิติคำวินิจฉัยและคำสั่งรายปีล่าสุด**`);
+        for (const y of ctx.court.yearlyStats.slice(0, 4)) {
+          const inc = y['จำนวนเรื่องเข้าสู่ศาล'] !== null && y['จำนวนเรื่องเข้าสู่ศาล'] !== undefined ? ` · เรื่องเข้า ${fmtNum(y['จำนวนเรื่องเข้าสู่ศาล'])}` : '';
+          lines.push(`- พ.ศ. **${y['ปี พ.ศ.']}**: คำวินิจฉัย **${fmtNum(y['จำนวนคำวินิจฉัย'])} เรื่อง** · คำสั่ง **${fmtNum(y['จำนวนคำสั่ง'])} เรื่อง**${inc}`);
+        }
       }
-    }
-    if (ctx.court.topSections.length > 0) {
-      lines.push(`\n**มาตรารัฐธรรมนูญและกฎหมายที่ถูกอ้างอิง**`);
-      for (const s of ctx.court.topSections.slice(0, 6)) {
-        lines.push(`- อันดับ ${s['อันดับ']}: **${s['กฎหมาย/มาตรารัฐธรรมนูญ']}** (คำวินิจฉัย ${fmtNum(s['จำนวนคำวินิจฉัย'])} / คำสั่ง ${fmtNum(s['จำนวนคำสั่ง'])}, รวม **${fmtNum(s['รวมทั้งหมด'])} ครั้ง**)`);
+      if (ctx.court.topSections.length > 0) {
+        lines.push(`\n**มาตรารัฐธรรมนูญและกฎหมายที่ถูกอ้างอิง**`);
+        for (const s of ctx.court.topSections.slice(0, 6)) {
+          lines.push(`- อันดับ ${s['อันดับ']}: **${s['กฎหมาย/มาตรารัฐธรรมนูญ']}** (คำวินิจฉัย ${fmtNum(s['จำนวนคำวินิจฉัย'])} / คำสั่ง ${fmtNum(s['จำนวนคำสั่ง'])}, รวม **${fmtNum(s['รวมทั้งหมด'])} ครั้ง**)`);
+        }
       }
-    }
-    if (ctx.court.justices.length > 0) {
-      lines.push(`\n**รายชื่อตุลาการศาลรัฐธรรมนูญชุดปัจจุบัน (${ctx.court.justices.length} ท่าน)**`);
-      for (const j of ctx.court.justices) {
-        lines.push(`- ${j['ลำดับ']}. **${j['ชื่อ-สกุล']}** — ${j['ตำแหน่ง']}`);
+      if (ctx.court.justices.length > 0) {
+        lines.push(`\n**รายชื่อตุลาการศาลรัฐธรรมนูญชุดปัจจุบัน (${ctx.court.justices.length} ท่าน)**`);
+        for (const j of ctx.court.justices) {
+          lines.push(`- ${j['ลำดับ']}. **${j['ชื่อ-สกุล']}** — ${j['ตำแหน่ง']}`);
+        }
       }
-    }
-    if (ctx.court.durations.length > 0) {
-      lines.push(`\n**สรุประยะเวลาพิจารณาคดีล่าสุด**`);
-      for (const d of ctx.court.durations.filter((r) => r['ผลการพิจารณาคดี'] !== 'รวม').slice(0, 4)) {
-        lines.push(`- ปี ${d['ปี พ.ศ.']} (${d['ผลการพิจารณาคดี']}): **${fmtNum(d['จำนวนเรื่อง'])} เรื่อง** (เสร็จใน < 30 วัน: ${fmtNum(d['น้อยกว่า 30 วัน'])}, < 180 วัน: ${fmtNum(d['น้อยกว่า 180 วัน'])})`);
+      if (ctx.court.durations.length > 0) {
+        lines.push(`\n**สรุประยะเวลาพิจารณาคดีล่าสุด**`);
+        for (const d of ctx.court.durations.filter((r) => r['ผลการพิจารณาคดี'] !== 'รวม').slice(0, 4)) {
+          lines.push(`- ปี ${d['ปี พ.ศ.']} (${d['ผลการพิจารณาคดี']}): **${fmtNum(d['จำนวนเรื่อง'])} เรื่อง** (เสร็จใน < 30 วัน: ${fmtNum(d['น้อยกว่า 30 วัน'])}, < 180 วัน: ${fmtNum(d['น้อยกว่า 180 วัน'])})`);
+        }
       }
+      sections.push(lines.join('\n'));
     }
-    lines.push(`- *หมายเหตุ: ปัจจุบันศูนย์ข้อมูลเชื่อมต่อข้อมูลเปิดของศาลรัฐธรรมนูญ (ยังไม่ได้เชื่อมฐานข้อมูลศาลฎีกาหรือศาลปกครอง)*`);
-    sections.push(lines.join('\n'));
+
+    if (
+      (ctx.court.cojCorruption?.length || 0) > 0 ||
+      (ctx.court.cojMoneyLaundering?.length || 0) > 0 ||
+      (ctx.court.cojSecurity?.length || 0) > 0
+    ) {
+      const lines = [`### ข้อมูลเปิดสำนักงานศาลยุติธรรม (COJ Open Data)`];
+      if (ctx.court.cojCorruption.length > 0) {
+        lines.push(`\n**สถิติคดีทุจริตตามประมวลกฎหมายอาญา**`);
+        for (const r of ctx.court.cojCorruption.slice(0, 9)) {
+          lines.push(`- ปี ${r['ปี พ.ศ.']} · **${r['ศาล']}** (${r['ประเภทความผิด']}): ยื่นฟ้อง **${r['ยื่นฟ้องต่อศาล']}** · ถึงที่สุดแล้ว **${r['คดีถึงที่สุดแล้ว']}** ${r['หน่วยวัด']}`);
+        }
+      }
+      if (ctx.court.cojMoneyLaundering.length > 0) {
+        lines.push(`\n**สถิติคดีฟอกเงินและการยึดทรัพย์สิน (ปปง.)**`);
+        for (const r of ctx.court.cojMoneyLaundering.slice(0, 8)) {
+          lines.push(`- ปี ${r['ปี พ.ศ.']} · [${r['หมวดสถิติ']}] ${r['ประเภท/รายละเอียด']}: **${r['จำนวน/มูลค่า']}** ${r['หน่วยวัด']}`);
+        }
+      }
+      if (ctx.court.cojSecurity.length > 0) {
+        lines.push(`\n**สถิติคดีความมั่นคงและก่อการร้าย**`);
+        for (const r of ctx.court.cojSecurity.slice(0, 6)) {
+          lines.push(`- ปี ${r['ปี พ.ศ.']} · [${r['หมวดคดี']}] ${r['ประเภท/ขั้นตอน']} — ${r['รายการ']}: **${r['รวม/จำนวน']}** ${r['หน่วยวัด']}`);
+        }
+      }
+      sections.push(lines.join('\n'));
+    }
+
+    if ((ctx.court.supremeLandmark?.length || 0) > 0 || (ctx.court.supremeCriminal?.length || 0) > 0) {
+      const lines = [`### คลังคำพิพากษาศาลฎีกาไทย (ThaiLawOnline CC BY 4.0 & TSCC)`];
+      if (ctx.court.supremeLandmark.length > 0) {
+        lines.push(`\n**คำพิพากษาศาลฎีกาสำคัญ**`);
+        for (const r of ctx.court.supremeLandmark.slice(0, 6)) {
+          lines.push(`- **ฎีกาที่ ${r['เลขคำพิพากษาฎีกา']}** (${r['ปี พ.ศ.']} · ${r['หมวดคดี']}): ${r['ประเด็นสำคัญ']} [${r['มาตราที่อ้างถึง']}]`);
+        }
+      }
+      if (ctx.court.supremeCriminal.length > 0) {
+        lines.push(`\n**ตัวอย่างคำพิพากษาศาลฎีกาคดีอาญา (TSCC)**`);
+        for (const r of ctx.court.supremeCriminal.slice(0, 4)) {
+          lines.push(`- **ฎีกาที่ ${r['เลขคำพิพากษาฎีกา']}** (${r['ปี พ.ศ.']} · ${r['หมวดคดีอาญา']} · ${r['ผลความผิด']}): ${r['ข้อเท็จจริงโดยย่อ'].slice(0, 140)}…`);
+        }
+      }
+      sections.push(lines.join('\n'));
+    }
+
+    if ((ctx.court.adminLessons?.length || 0) > 0 || (ctx.court.adminPublications?.length || 0) > 0) {
+      const lines = [`### อุทาหรณ์และแนวคำพิพากษาคดีปกครอง (สำนักงานศาลปกครอง · ACL Library)`];
+      for (const r of ctx.court.adminLessons.slice(0, 8)) {
+        lines.push(`- [${r['วันที่เผยแพร่']}] **${r['ชื่อเรื่อง/ประเด็นคดีปกครอง']}**`);
+      }
+      if (ctx.court.adminPublications.length > 0) {
+        lines.push(`\n**เอกสารวิชาการและแนวคำวินิจฉัยล่าสุด**`);
+        for (const p of ctx.court.adminPublications.slice(0, 4)) {
+          lines.push(`- [${p['วันที่เผยแพร่']}] ${p['ชื่อเอกสาร/แนวคำวินิจฉัย']}`);
+        }
+      }
+      sections.push(lines.join('\n'));
+    }
   }
 
   if ((ctx.parliament?.voteEvents?.length || 0) > 0 || (ctx.parliament?.bills?.length || 0) > 0) {
@@ -3228,9 +3449,42 @@ function buildCompactContextForLlm(scope, intents, ctx) {
       justices: (ctx.court.justices || []).slice(0, 12),
       case_duration: (ctx.court.durations || []).slice(0, 9),
       official_portals: (ctx.court.catalog || []).slice(0, 8),
-      coverage_note:
-        'ปัจจุบันเชื่อมต่อข้อมูลเปิดของศาลรัฐธรรมนูญเท่านั้น ยังไม่ได้เชื่อมต่อฐานข้อมูลศาลฎีกาหรือศาลปกครอง',
     };
+  }
+  if (
+    (ctx.court?.cojCorruption?.length || 0) > 0 ||
+    (ctx.court?.cojMoneyLaundering?.length || 0) > 0 ||
+    (ctx.court?.cojSecurity?.length || 0) > 0
+  ) {
+    compact.courts_of_justice = {
+      source: 'สำนักงานศาลยุติธรรม COJ Open Data (opendata.coj.go.th)',
+      corruption_cases: (ctx.court.cojCorruption || []).slice(0, 15),
+      money_laundering_and_assets: (ctx.court.cojMoneyLaundering || []).slice(0, 35),
+      security_and_terrorism: (ctx.court.cojSecurity || []).slice(0, 15),
+    };
+  }
+  if ((ctx.court?.supremeLandmark?.length || 0) > 0 || (ctx.court?.supremeCriminal?.length || 0) > 0) {
+    compact.supreme_court = {
+      source: 'ศาลฎีกา / ThaiLawOnline (CC BY 4.0) & TSCC Academic Corpus',
+      landmark_decisions: (ctx.court.supremeLandmark || []).slice(0, 15),
+      criminal_corpus_tscc: (ctx.court.supremeCriminal || []).slice(0, 10),
+    };
+  }
+  if ((ctx.court?.adminLessons?.length || 0) > 0 || (ctx.court?.adminPublications?.length || 0) > 0) {
+    compact.administrative_court = {
+      source: 'สำนักงานศาลปกครอง (ACL Library — aclib.admincourt.go.th)',
+      case_lessons: (ctx.court.adminLessons || []).slice(0, 15),
+      publications: (ctx.court.adminPublications || []).slice(0, 8),
+    };
+  }
+  if (
+    compact.constitutional_court ||
+    compact.courts_of_justice ||
+    compact.supreme_court ||
+    compact.administrative_court
+  ) {
+    compact.courts_coverage_note =
+      'เชื่อมต่อข้อมูลครบทั้ง 3 ระบบศาลพลเรือนไทยแล้ว (ศาลรัฐธรรมนูญ, ศาลยุติธรรม/ศาลฎีกา, ศาลปกครอง); มีเพียงศาลทหารที่ไม่มี Open Data API สาธารณะ';
   }
   if ((ctx.parliament?.voteEvents?.length || 0) > 0 || (ctx.parliament?.bills?.length || 0) > 0) {
     compact.parliament = {
@@ -3260,7 +3514,7 @@ function buildCompactContextForLlm(scope, intents, ctx) {
 
 function buildLlmSystemPrompt() {
   return (
-    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), จัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง ต.ค. 2569: 199,083 สัญญา), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), ศาลรัฐธรรมนูญ (Open Data พ.ศ. 2541–2569), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
+    `คุณคือผู้ช่วย AI ของศูนย์ข้อมูลเปิดภาครัฐไทย (ครอบคลุมครบทั้ง ${ACTIVE_SLUGS.size} จังหวัดทั่วประเทศไทย) พร้อมข้อมูล 928 อำเภอ/เขต (DOPA), จัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง ต.ค. 2569: 199,083 สัญญา), งบประมาณแผ่นดิน พ.ศ. 2568–2570 (WeVis Open Budget), จัดซื้อจัดจ้าง กทม. (OCDS Publication 158), ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 (Open Law Data Thailand), รัฐสภา/ผลลงมติ (WeVis Politigraph), ข้อมูล 3 ระบบศาลไทย (ศาลรัฐธรรมนูญ + ศาลยุติธรรม COJ/ศาลฎีกา + ศาลปกครอง), สถิติท่องเที่ยว 77 จังหวัด (MOTS 2562–2569), รายงานแผ่นดินไหว TMD และ Traffy Fondue\n` +
     'กติกาสำคัญ:\n' +
     '1. ตอบเป็นภาษาไทยที่กระชับ เป็นธรรมชาติ อ่านง่าย ใช้หัวข้อ ### และรายการ - กับตัวหนา **ตัวเลขสำคัญ** (ห้ามใช้ตาราง Markdown เพราะหน้าจอมือถือแสดงเป็นหัวข้อและรายการ)\n' +
     '2. ใช้เฉพาะข้อเท็จจริง ตัวเลข ชื่อสถานี ชื่อชุดข้อมูล ชื่อหน่วยงาน และเวลาจาก CONTEXT ที่ให้มาเท่านั้น ห้ามเดาหรือแต่งข้อมูลขึ้นเองเด็ดขาด\n' +
@@ -3461,7 +3715,20 @@ export async function askGovDataAssistant({ message, province = 'all', history =
         bmaProcurement: { agencies: [], suppliers: [], contracts: [] },
         egpProcurement: { provinces77: [], provinceSummary: null, topAgencies: [], topContractors: [], topContracts: [], singleBidder: [], provinceContracts: [], provinceAgenciesAndContractors: [] },
         law: { catA2026: [], latestNotices: [], krisdika2025: [] },
-        court: { yearlyStats: [], topSections: [], justices: [], durations: [], catalog: [] },
+        court: {
+          yearlyStats: [],
+          topSections: [],
+          justices: [],
+          durations: [],
+          catalog: [],
+          cojCorruption: [],
+          cojMoneyLaundering: [],
+          cojSecurity: [],
+          supremeLandmark: [],
+          supremeCriminal: [],
+          adminLessons: [],
+          adminPublications: [],
+        },
         parliament: { bills: [], voteEvents: [], organizations: [] },
         tourism: { summary77: [], provinceSummary: null, provinceMonthly: [] },
         news: [],

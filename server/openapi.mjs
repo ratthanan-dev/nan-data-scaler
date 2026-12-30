@@ -5,7 +5,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
       title: 'Thai Open Government Data Hub API',
       version: '3.4.0',
       description:
-        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 + รัฐสภา Politigraph + ศาลรัฐธรรมนูญ Open Data พ.ศ. 2541–2569 + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
+        'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 + รัฐสภา Politigraph + ครบ 3 ระบบศาลไทย: ศาลรัฐธรรมนูญ / ศาลยุติธรรม COJ / ศาลฎีกา / ศาลปกครอง + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
     servers: [{ url: origin, description: 'Active Hub Server' }],
     paths: {
@@ -254,6 +254,9 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
   - Royal Gazette & Krisdika (Open Law Data Thailand): bangkok:openlaw:ratchakitcha_2026_laws, bangkok:openlaw:ratchakitcha_latest, bangkok:openlaw:krisdika_2025_laws
   - Thai Parliament (WeVis Politigraph): bangkok:politigraph:bills, bangkok:politigraph:vote_events, bangkok:politigraph:organizations
   - Constitutional Court Open Data (2541–2569): bangkok:ccourt:yearly_case_stats, bangkok:ccourt:constitution_sections, bangkok:ccourt:justices, bangkok:ccourt:case_duration, bangkok:ccourt:catalog_links
+  - Courts of Justice / COJ Open Data: bangkok:coj:corruption_cases, bangkok:coj:money_laundering_and_assets, bangkok:coj:security_and_terrorism
+  - Supreme Court Open Datasets: bangkok:supreme_court:landmark_decisions (502 rulings 2489–2569, CC BY 4.0), bangkok:supreme_court:criminal_corpus_tscc
+  - Administrative Courts (ACL Library): bangkok:admincourt:case_lessons, bangkok:admincourt:publications
   - MOTS Tourism Statistics (2019–2026): bangkok:mots:tourism_77_provinces_summary, <slug>:mots:tourism_monthly (e.g. chiangmai:mots:tourism_monthly)
   - DOPA 928 districts: <slug>:ref:dopa_districts_<code> (e.g. chiangmai:ref:dopa_districts_50, nan:ref:dopa_districts_55, bangkok:ref:dopa_districts_50)
   - Real-time TMD earthquakes (80 latest): bangkok:tmd:earthquakes_latest

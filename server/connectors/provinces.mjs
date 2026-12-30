@@ -1546,6 +1546,36 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       sync_interval_minutes: 1440,
       is_enabled: true,
     });
+    list.push({
+      id: 'bangkok_coj_opendata',
+      province_slug: 'bangkok',
+      name: 'ข้อมูลเปิดสำนักงานศาลยุติธรรม (สถิติคดีทุจริต ฟอกเงิน ยึดทรัพย์ และความมั่นคง)',
+      agency: 'สำนักงานศาลยุติธรรม (COJ Open Data)',
+      source_type: 'ckan_api',
+      base_url: 'https://opendata.coj.go.th/',
+      sync_interval_minutes: 1440,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_supreme_court',
+      province_slug: 'bangkok',
+      name: 'คลังคำพิพากษาศาลฎีกาไทย (502 ฎีกาสำคัญ พ.ศ. 2489–2569 CC BY 4.0 + คลังคดีอาญา TSCC)',
+      agency: 'ศาลฎีกา / ThaiLawOnline (CC BY 4.0) & TSCC Academic Corpus',
+      source_type: 'bulk_open_data',
+      base_url: 'https://www.thailawonline.com/th/datasets/thai-supreme-court-decisions/',
+      sync_interval_minutes: 10080,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_admin_court',
+      province_slug: 'bangkok',
+      name: 'ศูนย์การเรียนรู้และแนวคำพิพากษาคดีปกครอง (สำนักงานศาลปกครอง)',
+      agency: 'สำนักงานศาลปกครอง (ACL Library)',
+      source_type: 'web_portal',
+      base_url: 'https://aclib.admincourt.go.th/',
+      sync_interval_minutes: 1440,
+      is_enabled: true,
+    });
   }
 
   if (p.slug === 'phuket') {

@@ -2,7 +2,7 @@
 /**
  * Incremental batch sync pipeline for Thai Open Government Data Hub.
  * Usage:
- *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|phase1|ckan|env|news|geo|oversight|earthquake|traffy|budget|procurement|law|parliament|court|tourism] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
+ *   node scripts/sync.mjs --province nan|north|active|all|chiangmai,chiangrai [--source all|phase1|ckan|env|news|geo|oversight|earthquake|traffy|budget|procurement|law|parliament|court|ccourt|coj|supreme|admincourt|tourism] [--full] [--hydrate-limit N] [--export-snapshot] [--snapshot-only]
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -36,6 +36,11 @@ import { fetchBmaProcurementBundle } from '../server/connectors/bma_procurement.
 import { fetchOpenLawBundle } from '../server/connectors/open_law.mjs';
 import { fetchPolitigraphBundle } from '../server/connectors/politigraph.mjs';
 import { fetchConstitutionalCourtBundle } from '../server/connectors/constitutional_court.mjs';
+import {
+  fetchCojOpenDataBundle,
+  fetchSupremeCourtBundle,
+  fetchAdminCourtBundle,
+} from '../server/connectors/thai_courts.mjs';
 import { fetchMotsTourismBatch } from '../server/connectors/mots_tourism.mjs';
 import { buildCgdEgpBundle } from '../server/connectors/cgd_egp.mjs';
 
@@ -51,7 +56,7 @@ const sourceFilter = getFlag('source', 'all').trim().toLowerCase();
 const egpDir = getFlag('egp-dir', '').trim();
 const egpFiles = getFlag('egp-files', '').trim();
 const sourceSet = new Set(sourceFilter.split(',').map((s) => s.trim()).filter(Boolean));
-const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'court', 'ccourt', 'tourism', 'mots']);
+const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'court', 'ccourt', 'coj', 'supreme', 'admincourt', 'tourism', 'mots']);
 const wantSource = (...names) =>
   sourceSet.has('all') ||
   (sourceSet.has('phase1') && names.some((n) => PHASE1_SOURCES.has(n))) ||
@@ -111,7 +116,7 @@ async function main() {
     wantSource('procurement', 'ocp') ||
     wantSource('law', 'ratchakitcha') ||
     wantSource('parliament', 'politigraph') ||
-    wantSource('court', 'ccourt');
+    wantSource('court', 'ccourt', 'coj', 'supreme', 'admincourt');
   const runExplicitEgp = sourceSet.has('egp') || sourceSet.has('cgd') || Boolean(egpDir) || Boolean(egpFiles);
   const statusSlugs =
     (runNationalPhase1 || runExplicitEgp) && !targetSlugs.includes('bangkok')
@@ -514,6 +519,42 @@ async function main() {
     } catch (err) {
       globalErrors.push(`court_batch: ${err.message}`);
       console.error('[sync] Constitutional Court error:', err.message);
+    }
+  }
+
+  // 2h-3. Courts of Justice (COJ) Open Data (opendata.coj.go.th)
+  if (wantSource('court', 'coj')) {
+    console.log('[sync] Fetching Courts of Justice Open Data (opendata.coj.go.th)...');
+    try {
+      const coj = await fetchCojOpenDataBundle();
+      await persistBundle('Courts of Justice (COJ Open Data)', coj);
+    } catch (err) {
+      globalErrors.push(`coj_batch: ${err.message}`);
+      console.error('[sync] COJ Open Data error:', err.message);
+    }
+  }
+
+  // 2h-4. Supreme Court of Thailand (ThaiLawOnline CC BY 4.0 + TSCC Criminal Corpus)
+  if (wantSource('court', 'supreme')) {
+    console.log('[sync] Fetching Supreme Court Open Datasets (ThaiLawOnline + TSCC)...');
+    try {
+      const supreme = await fetchSupremeCourtBundle();
+      await persistBundle('Supreme Court (Landmark & TSCC)', supreme);
+    } catch (err) {
+      globalErrors.push(`supreme_batch: ${err.message}`);
+      console.error('[sync] Supreme Court error:', err.message);
+    }
+  }
+
+  // 2h-5. Administrative Courts (ACL Library: aclib.admincourt.go.th)
+  if (wantSource('court', 'admincourt')) {
+    console.log('[sync] Fetching Administrative Court case lessons & publications (aclib.admincourt.go.th)...');
+    try {
+      const adminCourt = await fetchAdminCourtBundle();
+      await persistBundle('Administrative Court (ACL Library)', adminCourt);
+    } catch (err) {
+      globalErrors.push(`admincourt_batch: ${err.message}`);
+      console.error('[sync] Administrative Court error:', err.message);
     }
   }
 
