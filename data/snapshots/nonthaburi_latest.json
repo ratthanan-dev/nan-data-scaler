@@ -1,6 +1,6 @@
 {
   "province": "nonthaburi",
-  "generated_at": "2026-12-31T05:44:13.473Z",
+  "generated_at": "2026-12-31T14:16:40.509Z",
   "stats": {
     "checked": 379,
     "inserted": 379,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T05:28:53.049Z",
-      "source_modified_at": "2026-12-31T05:28:53.049Z",
+      "source_created_at": "2026-12-31T14:00:43.364Z",
+      "source_modified_at": "2026-12-31T14:00:43.364Z",
       "content_hash": "c6b92d48056d5ba27c04997ed628efe8148b373fd42d02204d0d996970def8a3",
       "search_text": "รายชื่ออำเภอจังหวัดนนทบุรี Nonthaburi 6 อำเภอ 52 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 1201 อำเภอเมืองนนทบุรี Mueang Nonthaburi 11000 สวนใหญ่, ตลาดขวัญ, บางเขน, บางกระสอ, ท่าทราย, บางไผ่, บางศรีเมือง, บางกร่าง, ไทรม้า, บางรักน้อย 1202 อำเภอบางกรวย Bang Kruai 11130 วัดชลอ, บางกรวย, บางสีทอง, บางขนุน, บางขุนกอง, บางคูเวียง, มหาสวัสดิ์, ปลายบาง, ศาลากลาง 1203 อำเภอบางใหญ่ Bang Yai 11140 บางม่วง, บางแม่นาง, บางเลน, เสาธงหิน, บางใหญ่, บ้านใหม่ 1204 อำเภอบางบัวทอง Bang Bua Thong 11110 โสนลอย, บางบัวทอง, บางรักใหญ่, บางคูรัด, ละหาร, ลำโพ, พิมลราช, บางรักพัฒนา 1205 อำเภอไทรน้อย Sai Noi 11150 ไทรน้อย, ราษฎร์นิยม, หนองเพรางาย, ไทรใหญ่, ขุนศรี, คลองขวาง, ทวีวัฒนา 1206 อำเภอปากเกร็ด Pak Kret 11120 ปากเกร็ด, บางตลาด, บ้านใหม่, บางพูด, บางตะไนย์, คลองพระอุดม, ท่าอิฐ, เกาะเกร็ด, อ้อมเกร็ด, คลองข่อย, บางพลับ, คลองเกลือ",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 52,
         "province_code": "12"
       },
-      "fetched_at": "2026-12-31T05:28:53.049Z",
-      "updated_at": "2026-12-31T05:28:53.049Z"
+      "fetched_at": "2026-12-31T14:00:43.364Z",
+      "updated_at": "2026-12-31T14:00:43.364Z"
     },
     {
       "id": "nonthaburi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://nbi.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T05:29:05.954Z",
-      "source_modified_at": "2026-12-31T05:29:05.954Z",
+      "source_created_at": "2026-12-31T14:00:57.072Z",
+      "source_modified_at": "2026-12-31T14:00:57.072Z",
       "content_hash": "b6d997533d30ec62c848939944ae3ce138f8e1f5fc327fee2510665867dcf2cd",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดนนทบุรี นนทบุรี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลขุนศรี ไทรน้อย ขุนศรี องค์การบริหารส่วนตำบลคลองขวาง ไทรน้อย คลองขวาง องค์การบริหารส่วนตำบลทวีวัฒนา ไทรน้อย ทวีวัฒนา องค์การบริหารส่วนตำบลไทรน้อย ไทรน้อย ไทรน้อย องค์การบริหารส่วนตำบลไทรใหญ่ ไทรน้อย ไทรใหญ่ องค์การบริหารส่วนตำบลราษฎร์นิยม ไทรน้อย ราษฎร์นิยม องค์การบริหารส่วนตำบลหนองเพรางาย ไทรน้อย หนองเพรางาย องค์การบริหารส่วนตำบลบางขนุน บางกรวย บางขนุน องค์การบริหารส่วนตำบลบางขุนกอง บางกรวย บางขุนกอง องค์การบริหารส่วนตำบลมหาสวัสดิ์ บางกรวย มหาสวัสด์ องค์การบริหารส่วนตำบลบางรักใหญ่ บางบัวทอง บางรักใหญ่ องค์การบริหารส่วนตำบลละหาร บางบัวทอง ละหาร องค์การบริหารส่วนตำบลลำโพ บางบัวทอง ลำโพ องค์การบริหารส่วนตำบลบางใหญ่ บางใหญ่ บางใหญ่ องค์การบริหารส่วนตำบลบ้านใหม่ บางใหญ่ บ้านใหม่ องค์การบริหารส่วนตำบลเกาะเกร็ด ปากเกร็ด เกาะเกร็ด องค์การบริหารส่วนตำบลคลองข่อย ปากเกร็ด คลองข่อย องค์การบริหารส่วนตำบลคลองพระอุดม ปากเกร็ด คลองพระอุดม องค์การบริหารส่วนตำบลท่าอิฐ ปากเกร็ด ท่าอิฐ องค์การบริหารส่วนตำบลบางตะไนย์ ปากเกร็ด บางตะไนย์ องค์การบริหารส่วนตำบลอ้อมเกร็ด ปากเกร็ด อ้อมเกร็ด องค์การบริหารส่วนตำบลบางไผ่ เมืองนนทบุรี บางไผ่ องค์การบริหารส่วนตำบลบางรักน้อย เมืองนนทบุรี บางรักน้อย เทศบาลตำบลไทรน้อย ไทรน้อย คลองขวาง เทศบาลตำบลบางม่วง บางใหญ่ บางม่วง เทศบาลตำบลบางใหญ่ บางใหญ่ บางใหญ่ เทศบาลตำบลเสาธงหิน บางใหญ่ เสาธงหิน เทศบาลตำบลบางเลน บางใหญ่ บางเลน เทศบาลตำบลบ้านบางม่วง บางใหญ่ บางม่วง เทศบาลตำบลปลายบาง บางกรวย บางคูเวียง เทศบาลตำบลศาลากลาง บางกรวย ศาลากลาง เทศบาลตำบลบางสีทอง บางกรวย บางสีทอง เทศบาลตำบลบางพลับ ปากเกร็ด บางพลับ เทศบาลเมืองบางกรวย บางกรวย วัดชลอ เทศบาลเมืองบางศรีเมือง เมืองนนทบุรี บางศรีเมือง เทศบาลเมืองบางกร่าง เมืองนนทบุรี บางกร่าง เทศบาลเมืองไทรม้า เมืองนนทบุรี ไทรม้า เทศบาลเมืองบางบัวทอง บางบัวทอง โสนลอย เทศบาลเมืองพิมลราช บางบัวทอง พิมลราช เทศบาลเมืองบางคูรัด บางบัวทอง บางคูรัด เทศบาลเมืองบางรักพัฒนา บางบัวทอง บางรักพัฒนา เทศบาลเมืองใหม่บางบัวทอง บางบัวทอง บางบัวทอง เทศบาลเมืองบางแม่นาง บางใหญ่ บางแม่นาง เทศบาลนครนนทบุรี เมืองนนทบุรี บางกระสอ เทศบาลนครปากเกร็ด ปากเกร็ด ปากเกร็ด องค์การบริหารส่วนจังหวัดนนทบุรี เมืองนนทบุรี บางกระสอ กรมจังหวัดนนทบุรี เมืองนนทบุรี บางกระสอ เหล่ากาชาดจังหวัดนนทบุรี เมืองนนทบุรี สวนใหญ่",
       "raw_metadata": {
         "entity_count": 48,
         "subdomain": "nbi"
       },
-      "fetched_at": "2026-12-31T05:29:05.954Z",
-      "updated_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z",
+      "updated_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://nbi.audit.go.th/",
-      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_created_at": "2026-12-31T14:00:57.072Z",
       "source_modified_at": "2026-12-04T07:24:48Z",
       "content_hash": "92559a82cda2b207d6a4b89de949f93d8d225ce18ce653ac4f66924a0bdae73c",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดนนทบุรี นนทบุรี ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานการบริหารจัดการอาคารสาธารณะขององค์การบริหารส่วนจังหวัดนนทบุรี สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) กิจกรรมตรวจสอบ สตง. ด่วน สตง. ลดภาระงานของราชการ ” ยกเลิกการส่งรายงานงบทดลองประจำเดือนและประจำปีของส่วนราชการระดับหน่วยเบิกจ่ายให้แก่สำนักงานการตรวจเงินแผ่นดิน “ สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ สตจ.นนทบุรี ร่วมเป็นวิทยากรโครงการเพิ่มประสิทธิภาพ การบริหารโครงการจังหวัดนนทบุรี สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี ตรวจสอบการปฏิบัติตามกฎหมาย สตภ.3 ตรวจสอบโครงการก่อสร้างปรับปรุงถนนแอสฟัลต์คอนกรีต พร้อมท่อระบายน้ำ ค.ส.ล. งบประมาณ 7.49 ล้านบาท พบงานล่าช้า – วัสดุไม่ได้มาตรฐาน สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) ตรวจสอบการปฏิบัติตามกฎหมาย สตจ.นนทบุรี ตรวจสอบ “อบรมแฝง” พบใช้เงินยืมจ่ายให้เอกชนดำเนินการแทน มีการจัดทำใบเสร็จประกอบการเบิกจ่ายไม่ถูกต้อง ความเสียหายกว่า 1.1 ล้านบาท สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) ตรวจสอบการปฏิบัติตามกฎหมาย สตจ.นนทบุรี ตรวจเชิงป้องกัน พบ อปท.เตรียมจัดซื้อรถกู้ภัยและดับเพลิง ไม่เหมาะกับสภาพพื้นที่ เสนอแนะให้ทบทวนก่อนใช้งบประมาณ สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) ตรวจสอบการปฏิบัติตามกฎหมาย สตจ.นนทบุรี ขยายผลตรวจการจัดเก็บภาษีที่ดินและสิ่งปลูกสร้าง พบช่องโหว่เจ้าหน้าที่ละเลยข้อมูลที่ดินแปลงต่อเนื่อง แนะยกระดับการใช้ข้อมูล Lands Maps ป้องกันการจัดเก็บรายได้ไม่ครบถ้วน สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 3 (นครปฐม) กิจกรรมตรวจสอบ สตง. กิจกรรมเสริมสร้างธรรมาภิบาลสร้างวัฒนรรรมองค์กรโปร่งใสให้กับเทศบาลเมืองไทรน้อย สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี กิจกรรมตรวจสอบ สตง. บูรณาการร่วมกับ ป.ป.ช. เพื่อเฝ้าระวังการทุจริตในโครงการภาครัฐที่มีวงเงินงบประมาณสูง สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี ตรวจสอบรายงานการเงิน สรุปภาพรวมผลการตรวจสอบรายงานการเงินขององค์กรปกครองส่วนท้องถิ่น และกรมจังหวัดนนทบุรี สำหรับปีสิ้นสุดวันที่ 30 กันยายน 2568 สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ สตง. ให้ข้อเสนอแนะเชิงระบบ : อปท. นำไปปฏิบัติจริง เพิ่มประสิทธิภาพการจัดเก็บภาษีที่ดินฯ ให้เป็นธรรม เกิดประโยชน์ต่อประชาชน สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี ตรวจสอบการปฏิบัติตามกฎหมาย สาระน่ารู้กับผู้ตรวจสอบ “อบรม? หรือ อบรมแฝง” สำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี กิจกรรมตรวจสอบ สตง. เปิดภาพ ที่ตั้งบริษัทควบคุมงาน ตึก สตง. ที่ตำบลบางแม่นาง จังหวัดนนทบุรี สตง. / LINE TODAY กิจกรรมตรวจสอบ สตง. อบต.ขุนศรี นนทบุรี มีชื่อด้วย! สตง.เรียกเงินคืน 11.50 ล. จ่ายโบนัส ปี 48-57 มิชอบ สตง. / สำนักข่าวอิศรา",
@@ -172,8 +172,8 @@
         "report_count": 14,
         "region": "rao3"
       },
-      "fetched_at": "2026-12-31T05:29:05.954Z",
-      "updated_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z",
+      "updated_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_created_at": "2026-12-31T14:00:57.072Z",
       "source_modified_at": "2025-05-15T07:00:00.000Z",
       "content_hash": "c7591901abe6f5b584b4a3710e9b492e2a3e609dfee7c5ed4b04aa7435168d04",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดนนทบุรี นนทบุรี ภารกิจป้องกันการทุจริต ป.ป.ช.ตามรวบอดีตปลัดอ.ท่าสองยาง ซุกตัวนนทบุรี โดนหมายจับคดีตรวจรับงานช่วยน้ำท่วมเท็จ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช. ร่วมสืบ ภ.จว.นนทบุรี บุกรวบอดีตปลัดอำเภอท่าสองยาง ตรวจรับงานเท็จ ข่าวสด",
@@ -208,8 +208,8 @@
         "item_count": 2,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T05:29:05.954Z",
-      "updated_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z",
+      "updated_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T05:32:28.953Z",
-      "source_modified_at": "2026-12-31T05:32:28.953Z",
+      "source_created_at": "2026-12-31T14:05:23.494Z",
+      "source_modified_at": "2026-12-31T14:05:23.494Z",
       "content_hash": "c3705a2acebf2f39606db03f0e730bca10d6ad97a025c18790f2ce8a4fde2b98",
       "search_text": "สถิติท่องเที่ยว จังหวัดนนทบุรี Nonthaburi ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 4243527 คน รายได้ 7530.18 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T05:32:28.953Z",
-      "updated_at": "2026-12-31T05:32:28.953Z"
+      "fetched_at": "2026-12-31T14:05:23.494Z",
+      "updated_at": "2026-12-31T14:05:23.494Z"
     },
     {
       "id": "nonthaburi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -293,8 +293,8 @@
           "การพัฒนารายการสถิติทางการตามประเด็นการพัฒนาจังหวัดที่สำคัญให้เป็นมาตรฐานเดียวกัน ประเด็นการเกษตร"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -327,8 +327,8 @@
           "การพัฒนารายการสถิติทางการตามประเด็นการพัฒนาจังหวัดที่สำคัญให้เป็นมาตรฐานเดียวกัน ประเด็นการเกษตร"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:34ba3b18-c46f-4957-a2c5-ba939950fd37",
@@ -361,8 +361,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:63b9a83b-e02c-440e-8662-9d6024430c4e",
@@ -394,8 +394,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:aab20347-c190-4047-b830-08f78d03bcc3",
@@ -428,8 +428,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -466,8 +466,8 @@
           "การพัฒนารายการสถิติทางการตามประเด็นการพัฒนาจังหวัดที่สำคัญให้เป็นมาตรฐานเดียวกัน ประเด็นการเกษตร"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:39f5b5c6-4cbb-41ef-ba1c-6d476a0abaad",
@@ -502,8 +502,8 @@
           "การพัฒนารายการสถิติทางการตามประเด็นการพัฒนาจังหวัดที่สำคัญให้เป็นมาตรฐานเดียวกัน ประเด็นการเกษตร"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:89b92598-e2bd-493e-9553-7ffd04b75922",
@@ -538,8 +538,8 @@
           "การพัฒนารายการสถิติทางการตามประเด็นการพัฒนาจังหวัดที่สำคัญให้เป็นมาตรฐานเดียวกัน ประเด็นผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:78e654fe-8da2-4241-8b38-d23c945c080d",
@@ -574,8 +574,8 @@
           "การพัฒนารายการสถิติทางการตามประเด็นการพัฒนาจังหวัดที่สำคัญให้เป็นมาตรฐานเดียวกัน ประเด็นผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:4e1b0c7b-97ae-40fb-906a-d3a8a32dc1e6",
@@ -609,8 +609,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:7c4c66a3-94b8-41ff-9d05-c6e515ee4868",
@@ -643,8 +643,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:c55eb132-50a6-4a07-af22-768bd7236ed1",
@@ -678,8 +678,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:d564b9ab-bd8f-4156-8e6d-f912409900c2",
@@ -712,8 +712,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:54b4ef1c-8479-4bcc-bab4-723b077e8a3b",
@@ -746,8 +746,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:82f9c5e1-b5bc-4379-8cf8-59ab74ec006c",
@@ -781,8 +781,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:1fb24cba-b3bf-4a31-8905-664ff1faa72c",
@@ -816,8 +816,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:183eca17-b00e-4cca-9c3a-34cf9f3cbd8e",
@@ -850,8 +850,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:eda63758-34eb-47da-bf4c-63f441e179e1",
@@ -884,8 +884,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:34a7914d-39f7-449c-9e91-afc435e7bf52",
@@ -918,8 +918,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     },
     {
       "id": "nonthaburi:ckan:7e69cf96-d805-40c2-b3e0-e9ae7b2e5d3f",
@@ -953,8 +953,8 @@
           "การได้รับการศึกษาที่มีคุณภาพมาตรฐาน:ด้านการอ่านการเขียน"
         ]
       },
-      "fetched_at": "2026-12-31T05:43:35.366Z",
-      "updated_at": "2026-12-31T05:43:35.366Z"
+      "fetched_at": "2026-12-31T14:16:06.423Z",
+      "updated_at": "2026-12-31T14:16:06.423Z"
     }
   ],
   "env_readings": [
@@ -968,13 +968,13 @@
       "district": "ต.บางพูด อ.ปากเกร็ด",
       "latitude": 13.907861,
       "longitude": 100.535641,
-      "primary_value": 60.9,
+      "primary_value": 58.4,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 60.9,
-        "pm10": 159,
-        "aqi": 165,
+        "pm25": 58.4,
+        "pm10": 155,
+        "aqi": 158,
         "o3": null,
         "co": null,
         "no2": null,
@@ -982,8 +982,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บางพูด อ.ปากเกร็ด, นนทบุรี"
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:air_quality:air4thai:13t",
@@ -995,22 +995,22 @@
       "district": "ต.ตลาดขวัญ อ.เมือง",
       "latitude": 13.852778,
       "longitude": 100.529444,
-      "primary_value": 52.2,
+      "primary_value": 49.6,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 52.2,
-        "pm10": 75,
-        "aqi": 140,
-        "o3": 25,
+        "pm25": 49.6,
+        "pm10": 71,
+        "aqi": 133,
+        "o3": 59,
         "co": null,
-        "no2": 10,
-        "so2": 2,
+        "no2": null,
+        "so2": null,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ตลาดขวัญ อ.เมือง, นนทบุรี"
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:air_quality:open_meteo:nonthaburi_center",
@@ -1022,46 +1022,19 @@
       "district": "อ.เมืองนนทบุรี",
       "latitude": 13.900002,
       "longitude": 100.5,
-      "primary_value": 42.7,
+      "primary_value": 31.2,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 42.7,
-        "pm10": 43.2,
-        "us_aqi": 159,
-        "ozone": 219,
-        "no2": 15.1,
+        "pm25": 31.2,
+        "pm10": 31.3,
+        "us_aqi": 151,
+        "ozone": 44,
+        "no2": 57.5,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
-    },
-    {
-      "id": "nonthaburi:water_level:thaiwater:26",
-      "province_slug": "nonthaburi",
-      "source_id": "nonthaburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "CPY014",
-      "station_name": "สะพานนวลฉวี",
-      "district": "อ.ปากเกร็ด",
-      "latitude": 13.94749,
-      "longitude": 100.53507,
-      "primary_value": 1.19,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 1.19,
-        "waterlevel_m": null,
-        "storage_percent": 91.71,
-        "situation_level": 4,
-        "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 1.31,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "บ้านใหม่",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-31T05:10:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T14:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:water_level:thaiwater:1574215",
@@ -1088,7 +1061,34 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "fetched_at": "2026-12-31T14:00:29.056Z"
+    },
+    {
+      "id": "nonthaburi:water_level:thaiwater:26",
+      "province_slug": "nonthaburi",
+      "source_id": "nonthaburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CPY014",
+      "station_name": "สะพานนวลฉวี",
+      "district": "อ.ปากเกร็ด",
+      "latitude": 13.94749,
+      "longitude": 100.53507,
+      "primary_value": 0.46,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 0.46,
+        "waterlevel_m": null,
+        "storage_percent": 87.09,
+        "situation_level": 4,
+        "river": "แม่น้ำเจ้าพระยา",
+        "diff_wl_bank": 2.04,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "บ้านใหม่",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-31T13:40:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:water_level:thaiwater:23",
@@ -1100,22 +1100,22 @@
       "district": "อ.บางใหญ่",
       "latitude": 13.87089,
       "longitude": 100.43626,
-      "primary_value": 1.03,
+      "primary_value": 0.4,
       "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
+      "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 1.03,
+        "waterlevel_msl": 0.4,
         "waterlevel_m": null,
-        "storage_percent": 81.92,
-        "situation_level": 4,
+        "storage_percent": 68.31,
+        "situation_level": 3,
         "river": "คลองแม่น้ำอ้อม",
-        "diff_wl_bank": 0.83,
+        "diff_wl_bank": 1.45,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางม่วง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:10:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:40:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:water_level:thaiwater:24",
@@ -1127,22 +1127,22 @@
       "district": "อ.ไทรน้อย",
       "latitude": 13.97396,
       "longitude": 100.31901,
-      "primary_value": 1.32,
+      "primary_value": 1.34,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 1.32,
+        "waterlevel_msl": 1.34,
         "waterlevel_m": null,
-        "storage_percent": 55.25,
+        "storage_percent": 55.47,
         "situation_level": 3,
         "river": "คลองพระพิมล",
-        "diff_wl_bank": 2.72,
+        "diff_wl_bank": 2.71,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ไทรน้อย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:10:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:40:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:rainfall:thaiwater:23",
@@ -1163,8 +1163,8 @@
         "tambon": "บางม่วง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:rainfall:thaiwater:24",
@@ -1185,8 +1185,8 @@
         "tambon": "ไทรน้อย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:rainfall:thaiwater:25",
@@ -1207,8 +1207,8 @@
         "tambon": "ราษฎร์นิยม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:rainfall:thaiwater:26",
@@ -1229,8 +1229,8 @@
         "tambon": "บ้านใหม่",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "nonthaburi:hotspot:firms_viirs:nonthaburi",
@@ -1260,8 +1260,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-31T05:28:38.988Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T14:00:29.056Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     }
   ],
   "news": [
@@ -1280,7 +1280,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_sao_53ed029e3cf96023ae00d1b7",
@@ -1297,7 +1297,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_sao_f3b33f227ee4783da6175f9c",
@@ -1314,7 +1314,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_sao_2ab559a80ef8bd763165e7f1",
@@ -1331,7 +1331,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_sao_8c8f7beceb94a7a66458621c",
@@ -1348,7 +1348,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_sao_ac131ee68f80fa6cf709a5c4",
@@ -1365,7 +1365,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_nacc_0b4abb593a4aed70cc07ef04",
@@ -1382,7 +1382,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "nonthaburi_nacc_357da2d03d2e12b0d849419d",
@@ -1399,23 +1399,23 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
-      "id": "nonthaburi_news_0fc9c3911c30063fd906fa96",
+      "id": "nonthaburi_news_6e17c7c1c654eab1e3effea2",
       "province_slug": "nonthaburi",
       "source_id": "nonthaburi_news_rss",
-      "title": "รองผู้ว่าราชการจังหวัดนนทบุรี ลงพื้นที่ตรวจเยี่ยมจุดตรวจเทศกาลปีใหม่ พ.ศ. 2570 จำนวน 3 อำเภอ พร้อมมอบหมวกนิรภัยแก่ประชาชน รณรงค์ลดอุบัติเหตุทางถนน - กรมประชาสัมพันธ์",
-      "summary": "รองผู้ว่าราชการจังหวัดนนทบุรี ลงพื้นที่ตรวจเยี่ยมจุดตรวจเทศกาลปีใหม่ พ.ศ. 2570 จำนวน 3 อำเภอ พร้อมมอบหมวกนิรภัยแก่ประชาชน รณรงค์ลดอุบัติเหตุทางถนน กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdjczS01TNC0tQnVBM3ZtRjg4UUU1UDNtN3lpcWZkZURmU1JNSEU0eTVGeUpuRnRfY3B5amRXUmRoUmllVDdEcEQ3ZWwwbHRqYWVYbHQtbm1xd2M2VmJyYUJQM1kzTkh4RGtkLTN0SUdlMVBJSkE?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-30T14:15:38.000Z",
+      "title": "รองผู้ว่าราชการจังหวัดนนทบุรี ลงพื้นที่ตรวจเยี่ยมจุดตรวจเทศกาลปีใหม่ พ.ศ. 2570 จำนวน 3 อำเภอ พร้อมมอบหมวกนิรภัยแก่ประชาชน รณรงค์ลดอุบัติเหตุทางถนน - กรมประชาสัมพันธ์ - thailand.go.th",
+      "summary": "รองผู้ว่าราชการจังหวัดนนทบุรี ลงพื้นที่ตรวจเยี่ยมจุดตรวจเทศกาลปีใหม่ พ.ศ. 2570 จำนวน 3 อำเภอ พร้อมมอบหมวกนิรภัยแก่ประชาชน รณรงค์ลดอุบัติเหตุทางถนน - กรมประชาสัมพันธ์ thailand.go.th",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fNkx1X2pSTXJyUndlOTNEYmZfUUNsOEl3NS1STVoybU9yQ2RNdlVIMWNEbDBHVFY4eFFaNHl1OXVISXFfV1EyMHFkbnkyTVJoM2xmeVlaT2ZFZWdDcDFmbFpXZGxIOXlfMWh4dk5YNmo4NUZ1NXc?oc=5",
+      "agency": "thailand.go.th",
+      "published_at": "2026-12-30T13:31:30.000Z",
       "tags": [
         "นนทบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
       "id": "nonthaburi_news_2e8526a30557c1b239b0cde7",
@@ -1431,23 +1431,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
-      "id": "nonthaburi_news_5233385e3ab39dd8b5aaf7d6",
+      "id": "nonthaburi_news_7739eba12b0dbf2bf3515020",
       "province_slug": "nonthaburi",
       "source_id": "nonthaburi_news_rss",
-      "title": "จังหวัดนนทบุรีจัดประชุมคณะกรมการจังหวัด หัวหน้าส่วนราชการ และหัวหน้าหน่วยงาน ฯลฯ ครั้งที่ 12/2569 เดินหน้าช่วยเหลือผู้ประสบภัยและติดตามวาระสำคัญ - กรมประชาสัมพันธ์",
-      "summary": "จังหวัดนนทบุรีจัดประชุมคณะกรมการจังหวัด หัวหน้าส่วนราชการ และหัวหน้าหน่วยงาน ฯลฯ ครั้งที่ 12/2569 เดินหน้าช่วยเหลือผู้ประสบภัยและติดตามวาระสำคัญ กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PVWRLNTh4ajNXWnBJeHFCTUdpdHk5a1NVOGNyUWg4WFJsMG05VHhRRFVwOUExTGY5Qnp5UjJYTnJpVkpSblpxMjRkWWt2a3F4M3l4dHBRRHZVZTREZ1lDZkZ3RWszcTh4QTEyQnd2NFRZRE9tQkE?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-20T08:00:00.000Z",
+      "title": "ผู้ตรวจฯ แรงงาน ลงพื้นที่ จ.นนทบุรี ตรวจติดตามความก้าวหน้าผลการดำเนินงานตามแผนการตรวจฯ รอบที่ 3 - กระทรวงแรงงาน",
+      "summary": "ผู้ตรวจฯ แรงงาน ลงพื้นที่ จ.นนทบุรี ตรวจติดตามความก้าวหน้าผลการดำเนินงานตามแผนการตรวจฯ รอบที่ 3 กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMi3whBVV95cUxNcmxobG5CLTgtckRWR0MtendfczFlQzI0ZGhLMWd1STZ3RUpfeDFkV2pXZjRHSkdxQzg5ekJHR0d4XzI4dlYzYlJYckY2Qk01bzhLeVBtQnpiZWNQZ2d5SU1XcS14OFRMVURUamE4UVhCVFdJZXo4QWNaaEtJb1Z0QmN0TUNSaVBDUWZKNXRXVlY5QnFXd1FOZ0UzTjZkZlZPdlJLVTBVZnZ4dHNOUlBEcUhsZXV1cXVXZHZ1VWFsX2ZtLU1mN0Vqa3dwQnhtY1JCa3FUTXhpaDN4UXNvNGVpX1RKWnFONC1yZ1NFNW9zRzlwMjh0cDlDenkyQnZjWDQ1aXlCeXJ4ckxzbkhfbXM3VndZM0RRZVpsYUllQ292clFHZFNrUXR1VkxWX2VyakZWbEFlazY5OWJ1QWNRajN5eEg1X3hnVld1YkZsTkowYnhRd3JIT0J1TVotR1NmeF9ZLVRodVJ5cTZQTjVzdTRuWF9uRV9mMW1CclJENC1KR21vVElLdzJlb2lXTG5TdFJScUFxYmpFakdqa2lSSUFwc290RjBwZFNCMzVFZ1FZdEpSRTlKWGl1eE9Idm5UamQwMlozQjY2YnJ3UUJwUS01bFUtUFFGVXpCM3BmR3doaVFDVkN2SWxKVndfeWdYem9VMGxJQWNia0U1eXMxWWhVZk9aUW5uajRacmdDODZKQVFtc2pMMXNBNzNIbGVTRE9JalUzOUE4VFBBSEQwbVYta3V5ZWdheDZRTVhuOFEzY2lsTzVkU0ZvOFZaMTNYY1lDVlRDTXRBNXRTazUwRTdFSldReVhWSXNGeFh1MlIybEhLcEpCUFBjZDhTZGw3elRTSExLWFRvNmpsbENqMjNOMkZjQWE5Q185d3lVYklaM1dGZVdKeHgwUzhTSjYwU2RnSHBhZ3hWd1FoR0JIbVpTZVBpeTNKYS1HRHpJVThQd0hCZ01aUDJjRjk1VDhQc3l6OHNKdkRpcnJSSXl1bHdYc1FnbnBkRkFuYV9ndlAxUzhCV0JOX05UTmVYc2NBSF8tWXZkbFVQdnZYRTBqMW5DWUprOHQ3dGU5WEljQUJaMVJkQkUwbzAxTWlqVHVQbTBHZTlkT240cy1ac2lmS3BJWndaamdUOHdDdXQxd3lnM28tX3BvM2tXbEFaU0xfVkF5V1NTVzhocEJQemRPOWpxZWc3MUJkY3dPdXV3RkpnTDVIa29HTnRsSDVSNU5BNk5zOUx3eVdCQTE0VWZMbXYtVGZMcTJLOXFobENrdDRQTlJ3RFVmSnNGcGxFSzNUU2hyNkZxR0MwWEFmV01LanBRMFZpTV9LQ19ZVFA3eEVmR0MxdEJuNnpyRzdOQWNCdzJvT3M0ZnR6ekkzWjl5ZWNLdGxEdFpFY2t0bERqQTAySTN3eGtoNXJnckphVlJUSVFmeGJYYlhLdFFTWkpJbllMLTRZcU9GZUJxbEFieElEdURoY040NUpPNWhBLXAxS28?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-06-30T03:30:06.000Z",
       "tags": [
         "นนทบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
       "id": "nonthaburi_news_de1963f5bbba3c6660d84fbc",
@@ -1463,7 +1463,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
       "id": "nonthaburi_news_93090ed28e1b7416485b0361",
@@ -1479,39 +1479,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
-      "id": "nonthaburi_news_4bdddb353ab0b4f1feac6e73",
+      "id": "nonthaburi_news_7a6d280ca587592045445ea3",
       "province_slug": "nonthaburi",
       "source_id": "nonthaburi_news_rss",
-      "title": "Mrt ศูนย์ราชการนนทบุรี;Mrt Nonthaburi Civic Centerไปยังมหาวิทยาลัยราชภัฏธนบุรีด้วยขนส่งสาธารณะ - Moovit",
-      "summary": "Mrt ศูนย์ราชการนนทบุรี;Mrt Nonthaburi Civic Centerไปยังมหาวิทยาลัยราชภัฏธนบุรีด้วยขนส่งสาธารณะ Moovit",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNQW5Gbm01S3Qyd2lQTThka1VOT3dXQ0h2RXdITi00ckFWT3FyenFBU1U2Wk5ZUHhsZnhUYURxX1JJMUVXVWpjakxOVlBTWHRvOUFMdmZTZGlHeXNTQS1JZEk2MTNBWU4tOTdXZ2U0WkNUcEtMc2tnY0sycTg2RTE0cHB5N05OT2ZHR1R0a2FvV2twbFNNdmE0TGVmeUpJc0ZtbVdDeFpPWU1LR1U1YTBPM0Z2RjR4UWZJcDJvdS02QVZsMUloM2lGbDU3cGI1N1hnZWh0UVRHU3cyYXNLcnJCamZfTVE3Q0Zhc2lyNl9yb3prVEtOWkcwOTRka1hPM2hWWTEyLVlURktLQ2V5c0NGb2pxNWRKeXRuVm15V2w1U0J1WHJqOFY2NVp4YTBmNVBHeHpaNHdOVkpHRXhONFQ0REFtTHZvdFVnYzNRcjdyR0NNLXJtUFVlUFYwTWY0UmttZ1FydS1mN3RLZ01IT2hpaWdPTTV1U0MxRDF4b1pfYnBlY1BJc1NUNjFWVQ?oc=5",
-      "agency": "Moovit",
-      "published_at": "2026-12-12T12:00:00.000Z",
-      "tags": [
-        "นนทบุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
-    },
-    {
-      "id": "nonthaburi_news_5fc3d930d8e125bb35816fe6",
-      "province_slug": "nonthaburi",
-      "source_id": "nonthaburi_news_rss",
-      "title": "ครม.อนุมัติวันหยุดราชการกรณีพิเศษ 28-29 ก.ย.นี้ พื้นที่ 4 จังหวัด บรรเทาน้ำท่วม - Thai PBS",
-      "summary": "ครม.อนุมัติวันหยุดราชการกรณีพิเศษ 28-29 ก.ย.นี้ พื้นที่ 4 จังหวัด บรรเทาน้ำท่วม Thai PBS",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14R3ZCaFQzTHMtRGVWYmp6QmRjeGZSM2huY1VWQ1ZlZ3RBdUJmTmtKcHJYWEQtcXg3aDlqbkNZSmFzRDM3V2hsaWdmR3hWXzBzTml3TmpFY0c?oc=5",
+      "title": "\"ฉลอง เรี่ยวแรง\" บุกยิง \"พ.ต.อ.ธงชัย\" นายก อบจ.นนทบุรี พร้อมคนขับรถสาหัส - Thai PBS",
+      "summary": "\"ฉลอง เรี่ยวแรง\" บุกยิง \"พ.ต.อ.ธงชัย\" นายก อบจ.นนทบุรี พร้อมคนขับรถสาหัส Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLTzN2YXVUdjB4THJXQ3VZQndOYnZWZy1ha0Z2Ui10MC1xWjBRVDNTNDZIcU5INVhzeEpfMUwya2N1Xy1tdUZWblBneFVGaWNZUWV2eFcwRXA?oc=5",
       "agency": "Thai PBS",
-      "published_at": "2026-09-27T07:00:00.000Z",
+      "published_at": "2026-08-09T07:00:00.000Z",
       "tags": [
         "นนทบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
+    },
+    {
+      "id": "nonthaburi_news_5233385e3ab39dd8b5aaf7d6",
+      "province_slug": "nonthaburi",
+      "source_id": "nonthaburi_news_rss",
+      "title": "จังหวัดนนทบุรีจัดประชุมคณะกรมการจังหวัด หัวหน้าส่วนราชการ และหัวหน้าหน่วยงาน ฯลฯ ครั้งที่ 12/2569 เดินหน้าช่วยเหลือผู้ประสบภัยและติดตามวาระสำคัญ - กรมประชาสัมพันธ์",
+      "summary": "จังหวัดนนทบุรีจัดประชุมคณะกรมการจังหวัด หัวหน้าส่วนราชการ และหัวหน้าหน่วยงาน ฯลฯ ครั้งที่ 12/2569 เดินหน้าช่วยเหลือผู้ประสบภัยและติดตามวาระสำคัญ กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PVWRLNTh4ajNXWnBJeHFCTUdpdHk5a1NVOGNyUWg4WFJsMG05VHhRRFVwOUExTGY5Qnp5UjJYTnJpVkpSblpxMjRkWWt2a3F4M3l4dHBRRHZVZTREZ1lDZkZ3RWszcTh4QTEyQnd2NFRZRE9tQkE?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-20T08:00:00.000Z",
+      "tags": [
+        "นนทบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
       "id": "nonthaburi_news_a49de6d831ee7e3f6ec97048",
@@ -1527,23 +1527,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
-      "id": "nonthaburi_news_0463fef2abcd92c33ce04a45",
+      "id": "nonthaburi_news_0a16aa99fbfe8bf897589fd6",
       "province_slug": "nonthaburi",
       "source_id": "nonthaburi_news_rss",
-      "title": "การแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่น ครั้งที่ 41 “นครนนท์เกมส์ 2026”: จัดขึ้นระหว่างวันที่ 19–30 พฤศจิกายน 2569 โดยใช้สนามกีฬาภายในเขตเทศบาลนครนนทบุรีและจังหวัดนนทบุรี ชิงชัย ถนนบางกรวย-ไทรน้อย ไปซอยวัดสวนแก้ว - ซอยบางกร่าง ติดขัด เข้าสนามกีฬาจังหวัดนนทบุรี และถนนสามัคคี รถติด เข้าศูนย์เยาวชนเฉลิมพระเกียรติ เทศบาลนครนนทบุรี โปรดวางแผนการเดินทาง และเผื่อเวลา #ข่าวจราจรสวพFM91 #นครนนท์เกมส์2026 - Facebook",
-      "summary": "การแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่น ครั้งที่ 41 “นครนนท์เกมส์ 2026”: จัดขึ้นระหว่างวันที่ 19–30 พฤศจิกายน 2569 โดยใช้สนามกีฬาภายในเขตเทศบาลนครนนทบุรีและจังหวัดนนทบุรี ชิงชัย ถนนบางกรวย-ไทรน้อย ไปซอยวัดสวนแก้ว - ซอยบางกร่าง ติดขัด เข้าสนามกีฬาจังหวัดนนทบุรี และถนนสามัคคี รถติด เข้าศูนย์เยาวชนเฉลิมพระเกียรติ เทศบาลนครนนทบุรี โปรดวางแผนการเดินทาง และเผื่อเวลา #ข่าวจราจรสวพFM91 #นครนนท์เกมส์2026 Facebook",
-      "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxNQ0JySTF6cGtRVFFCWFBTb0k1YmhaanJSR3gyQnFQUjZJUGdZOExKN1lEMHQ2QTRDMVlzM0xYZzQ3ekJaTUVaRk91QUZMYUxzOC1kQXIzQy1EZHJjTDBGRkxhMnFjY1JFc0xfU1VVSHVmdDRwOFJvVHh5RnlLYnlQd21PUFBZa04zZnZsemRwVE43OWNSb0hWWUk4MldMX1hfN3IzWnNoUkxhQ0t0OFRmX214TnRoOS13WHVFV0ttalNpcm9yTGNhc2I0R21kdk1KVVNLMzQ0cjBfSlYzbnZBbWJfTXpnNW5tQWVUVl9ZZGRzTlo2dXh0anU5RUtkU2Y0RjZBZGs5ZjNjV2pIRThjOFJMcDVPUE05dmZNUjNhX0dEMVREVV9WaTJsY2p2alZEMjhvdUVBek9BODdUWnU0eFREZEl5M0JHYWIxZXdJOVkxV1ZEZ2NsQ3JKNFl4UU9DSk1pR3J0aVFiZ0dNeWNqM3gxTGZ1WXloZUVLYjNERkNGXy1uOTk0eHdJam1taWNreUFZaU9hN0lFSlhNOENuZUJFNG5HT3VGWlFBeURrYlNQTVVSazhzd2N1X09JRnB2Tzk4Rkw3d1FOZ1Iwd0FoYXRXLWJKQjFyM2dmLVZvWGxiMzNBem90SnUzY0hXems1YVFxb0FqbU5sWlI5eGgxanp2MjVoQlFWQXo0bGhNeXByZkliOXcxSkRCX2pfaHBpRzJGQzFBYmMycUh0SmYzc0Z4OEZKeWd5OXFpNWRHZG5xRUVoaHBNcDQ5a2YydG5HQzZxT3ltYzhQeWNYNWtRSFJYczV4LTFzOWdMRW8wTEx1c045aFBraWY3WGZzS095cGIzd3FmdHBpb2Fpa0NGTVJ2OWpqUl9vWEE3NVJMWUN0SEQzc3haQktpbjlwaVVqZ29fLTBZM3NVMXNfZUU5akFkOUFsVEJqSnpyOUdheVRndlg3a3hjNzdBWVk4US1yNW1lcmZmRlBTb1k2WFY2Q01qbUNkaTMwUV9LalRnU2tLZTcyeWdDWnBxQ2xYS2xtbWFHUXRTckR2Q052MzdrRWdrMGQ0MzZvQXFMWHY0Q1ZJeWhGU0E5d1lSMG1BMDhWVTZmZngzLXNPMEhJNDlueVdvQVR6NWpHYjhiM2UyVHhqX0ZreGo5bGkxZU9VZjBZSUNJdHM5ZWQzNHlGU0lpUmpkbmxpY1dHZHE4N2l4VGY2dHlINmVTU3JmOF9xX21QcW5Td2xnSTVyWEtaYUdaazJETGZUVFRJQkV2bw?oc=5",
+      "title": "CRIME: ‘ผู้ว่าฯ นนทบุรี’ เผยแจ้งข้อหาหนัก \"เจตนาฆ่า\" นายก อบจ.นนทบุรี ยันปฏิบัติตามกฎหมาย ไร้สิทธิพิเศษ หลังมีการวิพากษ์วิจารณ์ปมนั่งสูบบุหรี่ แจงผู้ต้องหาร้องขอ เหตุมีอาการเครียดหนัก มือไม้สั่น ยัน จนท.เร่งตรวจค้น ก่อนฝากขังพรุ่งนี้ เชื่อ พนง.สส.ค้านประกันตัว วันนี้ (10 ส.ค.69) นายเชษฐา โมสิกรัตน์ ผู้ว่าราชการจังหวัดนนทบุรี เปิดเผยถึงความคืบหน้าว่า ขณะนี้หลังจากนายก อบจ.เสียชีวิต จะต้องมีการแจ้งข้อกล่าวหาใหม่ว่าเป็นการเจตนาฆ่า พยายามฆ่า และพกอาวุธปืนมาในที่สาธารณะ และใช้อาวุธปืนในที่สาธารณะ ซึ่งต้องสอบสวนและใช้เวลา ส่วนเรื่องการดำเนินการขณะนี้ ตำรวจมีการออกหมายศาลค้นบ้าน ว่าจะมีอาวุธปืนหรือวัตถุอื่นสำหรับใช้ในการก่อเหตุหรือไม่ ซึ่งขณะนี้ก็กำลังอยู่ระหว่างการค้น ส่วนการดำเนินคดีต่อไปนั้น ผู้การได้ดำเนินการเร่งในการสอบสวน เพื่อที่จะให้ทันการฝากขังต่อศาลในวันพรุ่งนี้ เพราะคดีดังกล่าวมีภาพวงจรปิด มีพยาน และผู้ต้องหาก็ให้การรับสารภาพเอง แต่ก็ยังยืนยันว่าเป็นเรื่องส่วนตัว ทางตำรวจต้องรวบรวมพยานหลักฐาน เตรียมส่งฟ้องศาลและฝากขัง สำหรับการยกระดับความปลอดภัย นายกรัฐมนตรี ได้สั่งการตั้งแต่เกิ - Facebook",
+      "summary": "CRIME: ‘ผู้ว่าฯ นนทบุรี’ เผยแจ้งข้อหาหนัก \"เจตนาฆ่า\" นายก อบจ.นนทบุรี ยันปฏิบัติตามกฎหมาย ไร้สิทธิพิเศษ หลังมีการวิพากษ์วิจารณ์ปมนั่งสูบบุหรี่ แจงผู้ต้องหาร้องขอ เหตุมีอาการเครียดหนัก มือไม้สั่น ยัน จนท.เร่งตรวจค้น ก่อนฝากขังพรุ่งนี้ เชื่อ พนง.สส.ค้านประกันตัว วันนี้ (10 ส.ค.69) นายเชษฐา โมสิกรัตน์ ผู้ว่าราชการจังหวัดนนทบุรี เปิดเผยถึงความคืบหน้าว่า ขณะนี้หลังจากนายก อบจ.เสียชีวิต จะต้องมีการแจ้งข้อกล่าวหาใหม่ว่าเป็นการเจตนาฆ่า พยายามฆ่า และพกอาวุธปืนมาในที่สาธารณะ และใช้อาวุธปืนในที่สาธารณะ ซึ่งต้องสอบสวนและใช้เวลา ส่วนเรื่องการดำเนินการขณะนี้ ตำรวจมีการออกหมายศาลค้นบ้าน ว่าจะมีอาวุธปืนหรือวั",
+      "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxONjFuNHA4ZkdHd1YyZHpveXJfc3Zib1J6SWRTa0Jkc2Y5bVdVTzFHZDNVY2FNQUhhVTMxd3otbU1MMUVIclNWVEt6a18ycFhkTlVHRnV2cXF5NUJ3Y0h1R01veVJlOVdKZW1Zb3VSRDBySkVUOVhqVjJ4REZGV2FlTTdvVGQ2dFNFTDlrdU41bU5KQldYLXlRUW01dnJSMGlnT284ZWpGRy1EVnpRbUxUMGt0WV9DM0NJY2p4VXVSLTlqWkdzWnBwV29yTkxBcDZEeDdYUy1VYll0X3FKc0p5a25FY3hrdzNvYkx5VVIxc1dzcXZfSkM0bEVBV2tJWHA5dE9XT1p3MVpaclNZZ2x2NXUxOTIzUTNRdW1JYkUxVkZPcmpZdjJ1ZkRKa3BuSm9DdHVuY0pPV05YSmNRZF9pME84ZzRtYVlKSk5fdkdGNGhTNzItSXpqNWI3M2Z3Vk91aUhZRnQ1TzdLQnQwbVExMTR6NmNXTl9ZdHg0TXNNSnJoTkJBVWpMSkp3emRuQy1kTEhXUUpzeVFmYVkyak5UMFJYaWhIQjVpamJMOGp2U3BlX0dKdWVCcHFOckgtN2pRZF8wVkw5MmhFRmlnUWdtN3V4dS1tQnFrZllzZnU5ZkFuVEdNQl9qaXVxMFZ1aU1aZTU2QzZOVTJyWnFNQXFiMmNnSVlPdnNSRGhubHhMcnFzZ1djMFBaOUlLVmhDRVJEaEhHX2h0SmdWR1lFcGhuY01rXzlYLUUyS0QtSmh1R2l5RHhEeU9EdzQ3aHJFNXphbnctUzNZak1WZGJpR0JybUM0ZGh0THlSQzVfOGluZjdPZHBNMlNNcFQ0S1hCSGRjOFRFWXdoSFl6ZklFVG5uNVhkQ1NDRm4zaXpmZDFtRlVKVzk0MnJhOUtqSWxkNVptNk5Gb25DRURkOTlLSFJoQTVYZXBQMl9YeUxoX1JVaEFrUkhtLTZUUnFEUUk1ME9XYUVieWlrWTQ2UFJVVHVaNms5ZUl4TFRCYVdyQklsdHdUdVp5QUFJNVhhM1cxeUtDSkI3QmlLdWI2QXpEQ0h1U1drRjRCYmRCZ3dCYUIyc2JIWGk0bGJxZno4SlEwMXM0aWVFRjY0V3ZDQlVPbEplQlhiNTMzUjVxQ0tEY2ItWGRvREJhSnh0UEwxY3BfaWJ2MWJxc24tMWNmLUJua3k4MTVsbmsxQnp2TFBjWUhGRGZQNUt2ZzA2Q0JTR19tNmFOVDFEQk0yVFFxeXNiS2Nybk93?oc=5",
       "agency": "Facebook",
-      "published_at": "2026-11-19T08:00:00.000Z",
+      "published_at": "2026-08-10T07:00:00.000Z",
       "tags": [
         "นนทบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
       "id": "nonthaburi_news_16ec4e8d2615bb0540eb4c97",
@@ -1559,23 +1559,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
-    },
-    {
-      "id": "nonthaburi_news_d981f7e1f331f29c8770c3fb",
-      "province_slug": "nonthaburi",
-      "source_id": "nonthaburi_news_rss",
-      "title": "POLITICS:'ปชน.'ขนทัพหาเสียงโค้งสุดท้าย หวังคนนนท์สนใจเลือกตั้งท้องถิ่น ส่ง ‘เดชรัต’ เป็นนายก อบจ. นนทบุรี วันที่ 19 กันยายน 2569 พรรคประชาชนจัดกิจกรรมรถแห่ประชาสัมพันธ์ครั้งสุดท้ายของแคมเปญ ก่อนยุติการหาเสียงในการเลือกตั้งซ่อมนายกองค์การบริหารส่วนจังหวัดนนทบุรีในช่วงเย็น แม้จะมีฝนโปรยปรายลงมาในบางช่วงของกิจกรรมครั้งนี้ แต่ก็ไม่มีใครถอย หวังชวนประชาชนชาวนนทบุรีออกมาใช้สิทธิให้มากที่สุด ซึ่งกิจกรรมก็ได้รับการตอบรับจากประชาชนในพื้นที่อย่างอบอุ่น กิจกรรมรถแห่ครั้งนี้ มีแกนนำของพรรค ไม่ว่าจะเป็น ณัฐพงษ์ เรืองปัญญาวุฒิ หัวหน้าพรรค, ศิริกัญญา ตันสกุล รองหัวหน้าพรรค, กันต์พงษ์ ประยูรศักดิ์ สส. กทม. เขต 19, กรุณพล เทียนสุวรรณ สส. บัญชีรายชื่อ, ศุภณัฐ มีนชัยนันท์ สส. กทม. เขต 9, สส. เขตนนทบุรีของพรรคประชาชน, สส.แบบบัญชีรายชื่อ, และผู้ช่วยหาเสียงอีกหลายคน รวมขึ้นขบวนรถแห่ในครั้งนี้ด้วย แกนนำของพรรคประชาชนได้ขึ้นขบวนรถแห่ครอบคลุมพื้นที่ทั่วจังหวัดนนทบุรี โดยเริ่มต้นที่ตลาดร่มไทร อำเภอปากเกร็ด ก่อนเคลื่อนตัวผ่านจุดสำคัญ ได้แก่ ห้าแยกปากเกร็ด, ถนนแจ้งวัฒนะ, เซ็นทรัลแจ้งวัฒนะ, เมืองทองธานี, ประชา - Facebook",
-      "summary": "POLITICS:'ปชน.'ขนทัพหาเสียงโค้งสุดท้าย หวังคนนนท์สนใจเลือกตั้งท้องถิ่น ส่ง ‘เดชรัต’ เป็นนายก อบจ. นนทบุรี วันที่ 19 กันยายน 2569 พรรคประชาชนจัดกิจกรรมรถแห่ประชาสัมพันธ์ครั้งสุดท้ายของแคมเปญ ก่อนยุติการหาเสียงในการเลือกตั้งซ่อมนายกองค์การบริหารส่วนจังหวัดนนทบุรีในช่วงเย็น แม้จะมีฝนโปรยปรายลงมาในบางช่วงของกิจกรรมครั้งนี้ แต่ก็ไม่มีใครถอย หวังชวนประชาชนชาวนนทบุรีออกมาใช้สิทธิให้มากที่สุด ซึ่งกิจกรรมก็ได้รับการตอบรับจากประชาชนในพื้นที่อย่างอบอุ่น กิจกรรมรถแห่ครั้งนี้ มีแกนนำของพรรค ไม่ว่าจะเป็น ณัฐพงษ์ เรืองปัญญาวุฒิ หัวหน้าพรรค, ศิริกัญญา ตันสกุล รองหัวหน้าพรรค, กันต์พงษ์ ประยูรศักดิ์ สส. กทม. เข",
-      "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxQQVRCNS1XdXZ4bTJTQTBSd1hpTkZVUTZXVHVaY3JubkJTd3MtdDNWZW9xcmJXTjA4SDgwbURYc1MtckpuNzJOY1pmY3NTNDZXRS1pVTZ2alhGTGVFeUhubzZSZVlwVVN1cWM1czUtcXkxQ01VbGc1VV9va1o5dVY5R21OeC14S0N0VmpxTHFvQk9pNUx3M0RMR2VhQzJ0MTdSaEt6akFzX1c1N1Vub2pxTHg5Y25qZ21VTmhqVG9JY3JGemswdGZEbUh2anV5Q0x5RUU1MU16Z0NhdEFTM2d5eDZERnZiNUJyNmVPNnJtUzVIRFlsdmVsNnJXd2VJZDAxc3VuUVgtTDBqOFNuZ001UGlBVC11M0VYUGgySDV6ODlQMWNZcHRlY1h1bDRwSWRjcFNYQU9lelNpRjc0UHdGRUQ2QzFQc191bjlPTDBLNThtWV91NmhRU1FSazdNaVk1SFRoSFFFYVdTc2JQZlRoam13dEVkMHY4UDZEVzUyWENXdzBXWXd0LVRhQXFZUnJoQl8yRFkwSjdUbld6S2IxOVNWQkpCYVpwZnVXUkNpcnhFSV9GVGllN095S0xBTTdLM29WRXF3d0NZM283QTl4UFV3dmdmS1VCRXNJczdhZU9iMjZLMjgzMnZDb0JWT3lMaG03RUdDTW4xbW1LM1pCTXFTcW81YW9kLU1MN00zZko3Z2lPM2dfSWJKQ1dPQnNWa0NtTHJtaG40dlBmdmpKVmlhQndUbHRMY0t0NXZCdXg0VVUtLVVXNm9paDR0SlVtc180Q3BzNXpWQjR2TXJHSVZ4dU9peEtHeFpFSG9oVEJlR0RXbkVsMjVsalh5Sk1ieWtsdFJLakdiTDRCaXZ5YXZQNkNtT0h3OWpmdTRfdzhuOTU2MHREOFJmaGV5YTVSalVRUDF3S3BVQ25vTFpOS3RiU1R4TTJEYzN1VjdEa2NnMkp4UlRGSFRnZm5BQnlTS29uTTdrS09yd0tZVWhCNVprVzhHYThjdnNWemhWal80UjNyUW9uZTJIMzFDYXVibV9hb1N1RUQzZUxhM3E3cHZmUi1ZTlhHeGE2SXM2bFlXZkw5NXlubkVfMl9yZlhSUUZITEktMnlhSDVadEtTclkzYWRSVHJ1UE1jOWIwQTZYd05XYV8wUEc2WjRXTl9xeDRKUnU1RlpONm1OdjBkOVJfZmMxSTdyS2JENUd0RVpuODhDWFExeEV6TE9fcndJalNEaXl1LTFkWWVBQVRuWWVn?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-09-19T07:00:00.000Z",
-      "tags": [
-        "นนทบุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     },
     {
       "id": "nonthaburi_news_4966e26b694f5cca2665e4a5",
@@ -1591,7 +1575,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T05:44:11.446Z"
+      "fetched_at": "2026-12-31T14:16:38.467Z"
+    },
+    {
+      "id": "nonthaburi_news_d981f7e1f331f29c8770c3fb",
+      "province_slug": "nonthaburi",
+      "source_id": "nonthaburi_news_rss",
+      "title": "POLITICS:'ปชน.'ขนทัพหาเสียงโค้งสุดท้าย หวังคนนนท์สนใจเลือกตั้งท้องถิ่น ส่ง ‘เดชรัต’ เป็นนายก อบจ. นนทบุรี วันที่ 19 กันยายน 2569 พรรคประชาชนจัดกิจกรรมรถแห่ประชาสัมพันธ์ครั้งสุดท้ายของแคมเปญ ก่อนยุติการหาเสียงในการเลือกตั้งซ่อมนายกองค์การบริหารส่วนจังหวัดนนทบุรีในช่วงเย็น แม้จะมีฝนโปรยปรายลงมาในบางช่วงของกิจกรรมครั้งนี้ แต่ก็ไม่มีใครถอย หวังชวนประชาชนชาวนนทบุรีออกมาใช้สิทธิให้มากที่สุด ซึ่งกิจกรรมก็ได้รับการตอบรับจากประชาชนในพื้นที่อย่างอบอุ่น กิจกรรมรถแห่ครั้งนี้ มีแกนนำของพรรค ไม่ว่าจะเป็น ณัฐพงษ์ เรืองปัญญาวุฒิ หัวหน้าพรรค, ศิริกัญญา ตันสกุล รองหัวหน้าพรรค, กันต์พงษ์ ประยูรศักดิ์ สส. กทม. เขต 19, กรุณพล เทียนสุวรรณ สส. บัญชีรายชื่อ, ศุภณัฐ มีนชัยนันท์ สส. กทม. เขต 9, สส. เขตนนทบุรีของพรรคประชาชน, สส.แบบบัญชีรายชื่อ, และผู้ช่วยหาเสียงอีกหลายคน รวมขึ้นขบวนรถแห่ในครั้งนี้ด้วย แกนนำของพรรคประชาชนได้ขึ้นขบวนรถแห่ครอบคลุมพื้นที่ทั่วจังหวัดนนทบุรี โดยเริ่มต้นที่ตลาดร่มไทร อำเภอปากเกร็ด ก่อนเคลื่อนตัวผ่านจุดสำคัญ ได้แก่ ห้าแยกปากเกร็ด, ถนนแจ้งวัฒนะ, เซ็นทรัลแจ้งวัฒนะ, เมืองทองธานี, ประชา - Facebook",
+      "summary": "POLITICS:'ปชน.'ขนทัพหาเสียงโค้งสุดท้าย หวังคนนนท์สนใจเลือกตั้งท้องถิ่น ส่ง ‘เดชรัต’ เป็นนายก อบจ. นนทบุรี วันที่ 19 กันยายน 2569 พรรคประชาชนจัดกิจกรรมรถแห่ประชาสัมพันธ์ครั้งสุดท้ายของแคมเปญ ก่อนยุติการหาเสียงในการเลือกตั้งซ่อมนายกองค์การบริหารส่วนจังหวัดนนทบุรีในช่วงเย็น แม้จะมีฝนโปรยปรายลงมาในบางช่วงของกิจกรรมครั้งนี้ แต่ก็ไม่มีใครถอย หวังชวนประชาชนชาวนนทบุรีออกมาใช้สิทธิให้มากที่สุด ซึ่งกิจกรรมก็ได้รับการตอบรับจากประชาชนในพื้นที่อย่างอบอุ่น กิจกรรมรถแห่ครั้งนี้ มีแกนนำของพรรค ไม่ว่าจะเป็น ณัฐพงษ์ เรืองปัญญาวุฒิ หัวหน้าพรรค, ศิริกัญญา ตันสกุล รองหัวหน้าพรรค, กันต์พงษ์ ประยูรศักดิ์ สส. กทม. เข",
+      "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxQQVRCNS1XdXZ4bTJTQTBSd1hpTkZVUTZXVHVaY3JubkJTd3MtdDNWZW9xcmJXTjA4SDgwbURYc1MtckpuNzJOY1pmY3NTNDZXRS1pVTZ2alhGTGVFeUhubzZSZVlwVVN1cWM1czUtcXkxQ01VbGc1VV9va1o5dVY5R21OeC14S0N0VmpxTHFvQk9pNUx3M0RMR2VhQzJ0MTdSaEt6akFzX1c1N1Vub2pxTHg5Y25qZ21VTmhqVG9JY3JGemswdGZEbUh2anV5Q0x5RUU1MU16Z0NhdEFTM2d5eDZERnZiNUJyNmVPNnJtUzVIRFlsdmVsNnJXd2VJZDAxc3VuUVgtTDBqOFNuZ001UGlBVC11M0VYUGgySDV6ODlQMWNZcHRlY1h1bDRwSWRjcFNYQU9lelNpRjc0UHdGRUQ2QzFQc191bjlPTDBLNThtWV91NmhRU1FSazdNaVk1SFRoSFFFYVdTc2JQZlRoam13dEVkMHY4UDZEVzUyWENXdzBXWXd0LVRhQXFZUnJoQl8yRFkwSjdUbld6S2IxOVNWQkpCYVpwZnVXUkNpcnhFSV9GVGllN095S0xBTTdLM29WRXF3d0NZM283QTl4UFV3dmdmS1VCRXNJczdhZU9iMjZLMjgzMnZDb0JWT3lMaG03RUdDTW4xbW1LM1pCTXFTcW81YW9kLU1MN00zZko3Z2lPM2dfSWJKQ1dPQnNWa0NtTHJtaG40dlBmdmpKVmlhQndUbHRMY0t0NXZCdXg0VVUtLVVXNm9paDR0SlVtc180Q3BzNXpWQjR2TXJHSVZ4dU9peEtHeFpFSG9oVEJlR0RXbkVsMjVsalh5Sk1ieWtsdFJLakdiTDRCaXZ5YXZQNkNtT0h3OWpmdTRfdzhuOTU2MHREOFJmaGV5YTVSalVRUDF3S3BVQ25vTFpOS3RiU1R4TTJEYzN1VjdEa2NnMkp4UlRGSFRnZm5BQnlTS29uTTdrS09yd0tZVWhCNVprVzhHYThjdnNWemhWal80UjNyUW9uZTJIMzFDYXVibV9hb1N1RUQzZUxhM3E3cHZmUi1ZTlhHeGE2SXM2bFlXZkw5NXlubkVfMl9yZlhSUUZITEktMnlhSDVadEtTclkzYWRSVHJ1UE1jOWIwQTZYd05XYV8wUEc2WjRXTl9xeDRKUnU1RlpONm1OdjBkOVJfZmMxSTdyS2JENUd0RVpuODhDWFExeEV6TE9fcndJalNEaXl1LTFkWWVBQVRuWWVn?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-09-19T07:00:00.000Z",
+      "tags": [
+        "นนทบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:16:38.467Z"
     }
   ]
 }

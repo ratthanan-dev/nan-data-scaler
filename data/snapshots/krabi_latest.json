@@ -1,6 +1,6 @@
 {
   "province": "krabi",
-  "generated_at": "2026-12-31T06:07:45.162Z",
+  "generated_at": "2026-12-31T14:38:51.258Z",
   "stats": {
     "checked": 438,
     "inserted": 438,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T05:28:53.049Z",
-      "source_modified_at": "2026-12-31T05:28:53.049Z",
+      "source_created_at": "2026-12-31T14:00:43.364Z",
+      "source_modified_at": "2026-12-31T14:00:43.364Z",
       "content_hash": "8f231df3b4e685b50c6499a9203a104f065ce6dde1e8d8ed81630c39bc06eb3f",
       "search_text": "รายชื่ออำเภอจังหวัดกระบี่ Krabi 8 อำเภอ 53 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 8101 อำเภอเมืองกระบี่ Mueang Krabi 81000 ปากน้ำ, กระบี่ใหญ่, กระบี่น้อย, เขาคราม, เขาทอง, ทับปริก, ไสไทย, อ่าวนาง, หนองทะเล, คลองประสงค์ 8102 อำเภอเขาพนม Khao Phanom 81140 เขาพนม, เขาดิน, สินปุน, พรุเตียว, หน้าเขา, โคกหาร 8103 อำเภอเกาะลันตา Ko Lanta 81150 เกาะลันตาใหญ่, เกาะลันตาน้อย, เกาะกลาง, คลองยาง, ศาลาด่าน 8104 อำเภอคลองท่อม Khlong Thom 81120 คลองท่อมใต้, คลองท่อมเหนือ, คลองพน, ทรายขาว, ห้วยน้ำขาว, พรุดินนา, เพหลา 8105 อำเภออ่าวลึก Ao Luek 81110 อ่าวลึกใต้, แหลมสัก, นาเหนือ, คลองหิน, อ่าวลึกน้อย, อ่าวลึกเหนือ, เขาใหญ่, คลองยา, บ้านกลาง 8106 อำเภอปลายพระยา Plai Phraya 81160 ปลายพระยา, เขาเขน, เขาต่อ, คีรีวง 8107 อำเภอลำทับ Lam Thap 81190 ลำทับ, ดินอุดม, ทุ่งไทรทอง, ดินแดง 8108 อำเภอเหนือคลอง Nuea Khlong 81130 เหนือคลอง, เกาะศรีบอยา, คลองขนาน, คลองเขม้า, โคกยาง, ตลิ่งชัน, ปกาสัย, ห้วยยูง",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 53,
         "province_code": "81"
       },
-      "fetched_at": "2026-12-31T05:28:53.049Z",
-      "updated_at": "2026-12-31T05:28:53.049Z"
+      "fetched_at": "2026-12-31T14:00:43.364Z",
+      "updated_at": "2026-12-31T14:00:43.364Z"
     },
     {
       "id": "krabi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://kbi.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T05:29:05.954Z",
-      "source_modified_at": "2026-12-31T05:29:05.954Z",
+      "source_created_at": "2026-12-31T14:00:57.072Z",
+      "source_modified_at": "2026-12-31T14:00:57.072Z",
       "content_hash": "6de12272ee622ce5ab0825e4dd703939cb56318c46b2caeadeb61366d27977b9",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดกระบี่ กระบี่ อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลเกาะกลาง เกาะลันตา เกาะกลาง องค์การบริหารส่วนตำบลเกาะลันตาน้อย เกาะลันตา เกาะลันตาน้อย องค์การบริหารส่วนตำบลเกาะลันตาใหญ่ เกาะลันตา เกาะลันตาใหญ่ องค์การบริหารส่วนตำบลคลองยาง เกาะลันตา คลองยาง องค์การบริหารส่วนตำบลเขาดิน เขาพนม เขาดิน องค์การบริหารส่วนตำบลเขาพนม เขาพนม เขาพนม องค์การบริหารส่วนตำบลโคกหาร เขาพนม โคกหาร องค์การบริหารส่วนตำบลพรุเตียว เขาพนม พรุเตียว องค์การบริหารส่วนตำบลสินปุน เขาพนม สินปุน องค์การบริหารส่วนตำบลหน้าเขา เขาพนม หน้าเขา องค์การบริหารส่วนตำบลคลองท่อมใต้ คลองท่อม คลองท่อมใต้ องค์การบริหารส่วนตำบลคลองท่อมเหนือ คลองท่อม คลองท่อมเหนือ องค์การบริหารส่วนตำบลพรุดินนา คลองท่อม พรุดินนา องค์การบริหารส่วนตำบลเพหลา คลองท่อม เพหลา องค์การบริหารส่วนตำบลเขาเขน ปลายพระยา เขาเขน องค์การบริหารส่วนตำบลเขาต่อ ปลายพระยา เขาต่อ องค์การบริหารส่วนตำบลคีรีวง ปลายพระยา คีรีวง องค์การบริหารส่วนตำบลปลายพระยา ปลายพระยา ปลายพระยา องค์การบริหารส่วนตำบลเขาคราม เมืองกระบี่ เขาคราม องค์การบริหารส่วนตำบลเขาทอง เมืองกระบี่ เขาทอง องค์การบริหารส่วนตำบลคลองประสงค์ เมืองกระบี่ คลองประสงค์ องค์การบริหารส่วนตำบลทับปริก เมืองกระบี่ ทับปริก องค์การบริหารส่วนตำบลไสไทย เมืองกระบี่ ไสไทย องค์การบริหารส่วนตำบลหนองทะเล เมืองกระบี่ หนองทะเล องค์การบริหารส่วนตำบลอ่าวนาง เมืองกระบี่ อ่าวนาง องค์การบริหารส่วนตำบลดินแดง ลำทับ ดินแดง องค์การบริหารส่วนตำบลดินอุดม ลำทับ ดินอุดม องค์การบริหารส่วนตำบลทุ่งไทรทอง ลำทับ ทุ่งไทรทอง องค์การบริหารส่วนตำบลลำทับ ลำทับ ลำทับ องค์การบริหารส่วนตำบลเกาะศรีบอยา เหนือคลอง เกาะศรีบอยา องค์การบริหารส่วนตำบลคลองขนาน เหนือคลอง คลองขนาน องค์การบริหารส่วนตำบลคลองเขม้า เหนือคลอง คลองเขม้า องค์การบริหารส่วนตำบลโคกยาง เหนือคลอง โคกยาง องค์การบริหารส่วนตำบลตลิ่งชัน เหนือคลอง ตลิ่งชัน องค์การบริหารส่วนตำบลปกาสัย เหนือคลอง ปกาสัย องค์การบริหารส่วนตำบลห้วยยูง เหนือคลอง ห้วยยูง องค์การบริหารส่วนตำบลเหนือคลอง เหนือคลอง เหนือคลอง องค์การบริหารส่วนตำบลเขาใหญ่ อ่าวลึก เขาใหญ่ องค์การบริหารส่วนตำบลคลองยา อ่าวลึก คลองยา องค์การบริหารส่วนตำบลคลองหิน อ่าวลึก คลองหิน องค์การบริหารส่วนตำบลนาเหนือ อ่าวลึก นาเหนือ องค์การบริหารส่วนตำบลบ้านกลาง อ่าวลึก บ้านกลาง องค์การบริหารส่วนตำบลแหลมสัก อ่าวลึก แหลมสัก องค์การบริหารส่วนตำบลอ่าวลึกใต้ อ่าวลึก อ่าวลึกใต้ องค์การบริหารส่วนตำบลอ่าวลึกน้อย อ่าวลึก อ่าวลึกน้อย องค์การบริหารส่วนตำบลอ่าวลึกเหนือ อ่าวลึก อ่าวลึกเหนือ เทศบาลตำบลเกาะลันตาใหญ่ เกาะลันตา เกาะลันตาใหญ่ เทศบาลตำบลศาลาด่าน เกาะลันตา ศาลาด่าน เทศบาลตำบลเขาพนม เขาพนม เขาพนม เทศบาลตำบลกระบี่น้อย เมืองกระบี่ กระบี่น้อย เทศบาลตำบลเหนือคลอง เหนือคลอง เหนือคลอง เทศบาลตำบลคลองท่อมใต้ คลองท่อม คลองท่อมใต้ เทศบาลตำบลคลองพน คลองท่อม คลองพน เทศบาลตำบลห้วยน้ำขาว คลองท่อม ห้วยน้ำขาว เทศบาลตำบลทรายขาว คลองท่อม ทรายขาว เทศบาลตำบลคลองพนพัฒนา คลองท่อม คลองพนพัฒนา เทศบาลตำบลปลายพระยา ปลายพระยา ปลายพระยา เทศบาลตำบลลำทับ ลำทับ ลำทับ เทศบาลตำบลแหลมสัก อ่าวลึก แหลมสัก เทศบาลตำบลอ่าวลึกใต้ อ่าวลึก อ่าวลึกใต้",
       "raw_metadata": {
         "entity_count": 64,
         "subdomain": "kbi"
       },
-      "fetched_at": "2026-12-31T05:29:05.954Z",
-      "updated_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z",
+      "updated_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://kbi.audit.go.th/",
-      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_created_at": "2026-12-31T14:00:57.072Z",
       "source_modified_at": "2023-10-11T07:00:00.000Z",
       "content_hash": "555224f3b5280c09b990ccc8e70eada8d2ad87ef2686934ef64d3e6e06d1908e",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดกระบี่ กระบี่ กิจกรรมตรวจสอบ สตง. แก้ปัญหาตามสตง.แล้ว! หน.สนง.กระบี่ แจง POG TANKS บ.เจ้าเดียวคว้างาน ส่วนกลางกำหนดมาให้ สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. สตง.เจออีก! ท่าเรือมารีน่า-กระบี่ใช้งบท่องเที่ยวเหลว-ให้เอกชนเช่ายาว 9 ปี สตง. / สำนักข่าวอิศรา",
@@ -172,8 +172,8 @@
         "report_count": 2,
         "region": "rao14"
       },
-      "fetched_at": "2026-12-31T05:29:05.954Z",
-      "updated_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z",
+      "updated_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_created_at": "2026-12-31T14:00:57.072Z",
       "source_modified_at": "2026-09-08T07:00:00.000Z",
       "content_hash": "470079bb8c4cc3a506d8bb2556a62f00b2058484d4b95ae23ebbdbf0c9e80a1a",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดกระบี่ กระบี่ ลงพื้นที่ตรวจสอบ/ไต่สวน “รมว.สุชาติ” เปิดปฏิบัติการเชิงรุก! ทส. ผนึก ป.ป.ช.–กระบี่ ลุยสอบโฉนดอ่าวนาง 13 แปลงกว่า 70 ไร่ มูลค่าทะลุ 1,000 ล้าน ส่อทับป่า–อุทยานฯ - พรรคภูมิใจไทย : พูดแล้วทำ ภูมิใจ ไทย ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ฟัน \"สฤษฎ์พงษ์\"อดีตส.สกระบี่เขต 3 ภท.ผิดมาตรฐานจริยธรรมร้ายแรงปมที่ดินภบท 5 thansettakij",
@@ -208,8 +208,8 @@
         "item_count": 2,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T05:29:05.954Z",
-      "updated_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z",
+      "updated_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T05:32:28.953Z",
-      "source_modified_at": "2026-12-31T05:32:28.953Z",
+      "source_created_at": "2026-12-31T14:05:23.494Z",
+      "source_modified_at": "2026-12-31T14:05:23.494Z",
       "content_hash": "ba3df591ec20044ba972e7e29fdf60d036f5fa5435d952afd46cbcab324b7c75",
       "search_text": "สถิติท่องเที่ยว จังหวัดกระบี่ Krabi ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 6335295 คน รายได้ 105852.91 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T05:32:28.953Z",
-      "updated_at": "2026-12-31T05:32:28.953Z"
+      "fetched_at": "2026-12-31T14:05:23.494Z",
+      "updated_at": "2026-12-31T14:05:23.494Z"
     },
     {
       "id": "krabi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -291,8 +291,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:ba70fce2-1a2b-45af-91fa-4f0919e5a401",
@@ -325,8 +325,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:b6eb7d34-5b9d-4c32-929a-85b843eb3b2c",
@@ -358,8 +358,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:ec7f41e2-f725-4ba8-add7-26caa0918f51",
@@ -392,8 +392,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -424,8 +424,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:a6ea91f0-14f4-464a-afa0-f28d47c09999",
@@ -458,8 +458,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -494,8 +494,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:059d97f2-d0fb-4d0f-b04a-86bdb3267d3e",
@@ -528,8 +528,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:e4e35afe-45e8-42ac-9c26-37ad72f69446",
@@ -563,8 +563,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:704cbd8d-7fff-468a-a90b-fdbe830e85c8",
@@ -595,8 +595,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:9ba1d8cc-a6fb-42c2-952f-9d110452a9f8",
@@ -628,8 +628,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:11edf298-a1f9-4a0e-9f5c-0f8596d26d3b",
@@ -662,8 +662,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:43ea0c76-edff-4efc-ae9d-0b5d6a9d7bd1",
@@ -698,8 +698,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:3d7a7961-d917-465c-88c4-1d26eab4507d",
@@ -732,8 +732,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:34d6cc53-dbdd-4431-a38e-697a3c11b879",
@@ -765,8 +765,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:31360a2d-9168-46e1-97ef-ba10405ee456",
@@ -797,8 +797,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:299d2b85-c0a1-48e0-9007-bc4513c9018e",
@@ -828,8 +828,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:2748f515-9299-4d30-bda6-48954604d180",
@@ -864,8 +864,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:1de7e341-f6fa-43cc-8826-91e6a87a77e3",
@@ -897,8 +897,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     },
     {
       "id": "krabi:ckan:1c54bce5-9fc5-4062-99e2-e981e5c9961d",
@@ -928,8 +928,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T06:07:20.167Z",
-      "updated_at": "2026-12-31T06:07:20.167Z"
+      "fetched_at": "2026-12-31T14:38:25.788Z",
+      "updated_at": "2026-12-31T14:38:25.788Z"
     }
   ],
   "env_readings": [
@@ -943,22 +943,22 @@
       "district": "ต.ปากน้ำ อ.เมือง",
       "latitude": 8.0506237,
       "longitude": 98.9180489,
-      "primary_value": 18.2,
+      "primary_value": 17.1,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 18.2,
+        "pm25": 17.1,
         "pm10": null,
         "aqi": 43,
         "o3": 46,
-        "co": 0.5,
-        "no2": 1,
+        "co": 0.4,
+        "no2": 2,
         "so2": 1,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ปากน้ำ อ.เมือง, กระบี่"
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:air_quality:open_meteo:krabi_center",
@@ -970,19 +970,19 @@
       "district": "อ.เมืองกระบี่",
       "latitude": 8.099998,
       "longitude": 98.899994,
-      "primary_value": 13.6,
+      "primary_value": 17.8,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดีมาก",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 13.6,
-        "pm10": 16.7,
-        "us_aqi": 51,
-        "ozone": 129,
-        "no2": 1.1,
+        "pm25": 17.8,
+        "pm10": 20.4,
+        "us_aqi": 56,
+        "ozone": 83,
+        "no2": 7.4,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T14:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:water_level:thaiwater:1109491",
@@ -994,22 +994,22 @@
       "district": "อ.เมืองกระบี่",
       "latitude": 8.187541,
       "longitude": 98.87916,
-      "primary_value": 23.57,
+      "primary_value": 23.56,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 23.57,
+        "waterlevel_msl": 23.56,
         "waterlevel_m": null,
-        "storage_percent": 28.62,
+        "storage_percent": 28.34,
         "situation_level": 2,
         "river": "คลองกระบี่ใหญ่",
-        "diff_wl_bank": 2.59,
+        "diff_wl_bank": 2.6,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทับปริก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:10:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T11:50:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:water_level:thaiwater:1109492",
@@ -1021,22 +1021,22 @@
       "district": "อ.ปลายพระยา",
       "latitude": 8.525791,
       "longitude": 98.88188,
-      "primary_value": 36.68,
+      "primary_value": 36.69,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 36.68,
+        "waterlevel_msl": 36.69,
         "waterlevel_m": null,
-        "storage_percent": 20.21,
+        "storage_percent": 20.36,
         "situation_level": 2,
         "river": "คลองปันโตน",
-        "diff_wl_bank": 5.51,
+        "diff_wl_bank": 5.5,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปลายพระยา",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:10:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:40:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:water_level:thaiwater:1109490",
@@ -1062,8 +1062,8 @@
         "tambon": "ปากน้ำ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:10:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:40:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:water_level:thaiwater:1317158",
@@ -1075,22 +1075,22 @@
       "district": "อ.ปลายพระยา",
       "latitude": 8.554306,
       "longitude": 98.908611,
-      "primary_value": 33.7,
+      "primary_value": 33.68,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 33.7,
+        "waterlevel_msl": 33.68,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 33.7,
+        "diff_wl_bank": 33.68,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ปลายพระยา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1081074",
@@ -1107,34 +1107,12 @@
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "ปลายพระยา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
-    },
-    {
-      "id": "krabi:rainfall:thaiwater:1119537",
-      "province_slug": "krabi",
-      "source_id": "krabi_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "WB13",
-      "station_name": "บ้านแหลมสัก",
-      "district": "อ.อ่าวลึก",
-      "latitude": 8.276975,
-      "longitude": 98.651688,
-      "primary_value": 0.1,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0.1,
-        "rain_1h": null,
-        "tambon": "แหลมสัก",
-        "agency": "ปภ."
-      },
-      "observed_at": "2026-12-31T04:50:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:799",
@@ -1155,8 +1133,8 @@
         "tambon": "สินปุน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:800",
@@ -1177,8 +1155,8 @@
         "tambon": "คลองหิน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T05:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1872",
@@ -1195,12 +1173,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "ทับปริก",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1873",
@@ -1217,12 +1195,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "กระบี่น้อย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1874",
@@ -1239,12 +1217,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "หน้าเขา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1875",
@@ -1261,12 +1239,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "คลองท่อมเหนือ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1876",
@@ -1283,12 +1261,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "พรุดินนา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1877",
@@ -1305,12 +1283,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "แหลมสัก",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1878",
@@ -1327,12 +1305,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "คลองหิน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1879",
@@ -1349,12 +1327,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "ปลายพระยา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1880",
@@ -1371,12 +1349,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "เขาต่อ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1881",
@@ -1393,12 +1371,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "เขาต่อ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:rainfall:thaiwater:1883",
@@ -1415,12 +1393,34 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "ดินแดง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T04:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
+    },
+    {
+      "id": "krabi:rainfall:thaiwater:3743",
+      "province_slug": "krabi",
+      "source_id": "krabi_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48563",
+      "station_name": "กระบี่",
+      "district": "อ.เหนือคลอง",
+      "latitude": 8.10361,
+      "longitude": 98.97528,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "เหนือคลอง",
+        "agency": "อต."
+      },
+      "observed_at": "2026-12-31T12:00:00.000Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:weather:tmd:48566",
@@ -1446,7 +1446,7 @@
         "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
       "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:weather:tmd:48563",
@@ -1472,7 +1472,7 @@
         "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
       "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     },
     {
       "id": "krabi:hotspot:firms_viirs:krabi",
@@ -1502,8 +1502,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-31T05:28:38.988Z",
-      "fetched_at": "2026-12-31T05:28:38.988Z"
+      "observed_at": "2026-12-31T14:00:29.056Z",
+      "fetched_at": "2026-12-31T14:00:29.056Z"
     }
   ],
   "news": [
@@ -1522,7 +1522,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi_sao_a1bf4722edfc539e38691e35",
@@ -1539,7 +1539,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi_nacc_b8ebda4a37d4c0b98ef475c9",
@@ -1556,7 +1556,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi_nacc_124194ec7c99c930ee8d1dd6",
@@ -1573,23 +1573,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T05:29:05.954Z"
-    },
-    {
-      "id": "krabi_news_8a3db509c85f2a9b8eba4610",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "HUMANRIGHTS: UNHCR ลงพื้นที่ จ.กระบี่ ติดตามการคัดแยกผู้เสียหายจากการค้ามนุษย์ชาวบังคลาเทศ-โรฮิงญา ชื่นชม จ.กระบี่ช่วยเหลือทางมนุษยธรรม การจัดระบบคัดแยกที่ดี ห่วงการส่งกลับผู้ลี้ภัยโรฮิงญากลับสู่การประหัตประหาร วันนี้ (29 ธ.ค. 69) เวลา 11.00 น.นายอังกูร ศีลาเทวากูล ผู้ว่าราชการจังหวัดกระบี่ ได้ให้การต้อนรับ นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ (UNHCR) ประจำประเทศไทย และผู้แทน IOM โดยผู้ว่าราชการจังหวัดกระบี่ ได้รายงานสถานการณ์ตั้งแต่พบชาวบังคลาเทศ 2 คน เมื่อวันที่ 17 ธ.ค.หนีออกมาจากเกาะเตาถ่าน จนพบค่ายกักกัน ที่เกาะเตาถ่าน ต.ห้วยน้ำขาว อ.คลองท่อม จ.กระบี่ ในวันที่ 18 ธ.ค. และ ช่วยเหลือชาวต่างชาติได้จากเกาะกำ และเกาะหมา จำนวน 240 คน เมื่อวันที่ 19-20 คน นำมายังศูนย์บูรณาการคัดแยกผู้เสียหายจากการค้ามนุษย์ที่ จำนวน 3 แห่ง เป็นชาย 233 คน หญิง 4 คน เด็กเล็ก 3 คน พบว่า เป็นชาวบังคลาเทศ 193 คน เมียนมานับถือศาสนาอิสลาม 47 คน สำหรับการคัดแยกแบ่งเป็น 3 ส่วนในส่วนแรก เป็นกลุ่มเหยื่อการค้ามนุษย์ ที่ถูกข่มเหง ขูดรีดเพื่อไปทำงานในประเทศที่ 3 อีกกลุ่มสมัครใจไปทำงาน และ กล - Facebook",
-      "summary": "HUMANRIGHTS: UNHCR ลงพื้นที่ จ.กระบี่ ติดตามการคัดแยกผู้เสียหายจากการค้ามนุษย์ชาวบังคลาเทศ-โรฮิงญา ชื่นชม จ.กระบี่ช่วยเหลือทางมนุษยธรรม การจัดระบบคัดแยกที่ดี ห่วงการส่งกลับผู้ลี้ภัยโรฮิงญากลับสู่การประหัตประหาร วันนี้ (29 ธ.ค. 69) เวลา 11.00 น.นายอังกูร ศีลาเทวากูล ผู้ว่าราชการจังหวัดกระบี่ ได้ให้การต้อนรับ นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ (UNHCR) ประจำประเทศไทย และผู้แทน IOM โดยผู้ว่าราชการจังหวัดกระบี่ ได้รายงานสถานการณ์ตั้งแต่พบชาวบังคลาเทศ 2 คน เมื่อวันที่ 17 ธ.ค.หนีออกมาจากเกาะเตาถ่าน จนพบค่ายกักกัน ที่เกาะเตาถ่าน ต.ห้วยน้ำขาว อ.คลองท่อม จ.กระบี่ ในวันที่ 18 ธ",
-      "url": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxPM3FHUHRaY3l2akMyd1BxR2VZNzlaUVY1SkR6OEJ0TU8zbm9HLWVkUTF0SXZsbDlhZWU4cHlIMGNhZ0c0Q0cxU0dyYzFJNXk3elU1dGROQ3RtT1d5ZjVaTWVIX3R0Q1FGRmdkT3dLWUdCTllqYml0bE5Cc1NqeXNrMktzMWFQanRlX3MzSWFOM25mQzZJSGtxUXEtcXJiSk9MVU40aDRHV00yeldBTWp6LVJnaTRoWjZuZDJDcW1YSVlSVTU5bHBIUnJjdmh5Qy1yc29hRGpWektTekZhczNFeUdMdG9IYXl6cFdKSTRtd1FXMmtfVlNVd3QyQ2MxWGxIVXdRWEdMQUNMNlBHbkFIX0hZbElWd2U2Q3dCUjVrTEdVYlZveGltOU04NmdDakUySHpBaHRSSmlHTFNJMndiMVpIajY4cHpLaVJ6R2M3c1VfYzgtSWxpcVJSRzFBcnVRck9ra2FtejZGZUpxMUJMTU5YaUhwdUxaQzBaYWtldi0xdUhpNWVhNDZSLXJ5UlFqelRrcXk5MVo5RG1KWlMyUHlNWXVZbkx1eEJhQVBhUlBkNXdNZW9rUm9ZcmRzb3B3ZXFDdXpZWnFGbm9JR09jcTk4VmZNSkQ0c1NLMVJSUVRDbS1ONlFrdlFWZURpMXFfdExsX1RZVm1SdnlMZ0VFclRhWThhczJLN2s3QWdrUWpTOE1IQ2tGUjFxOF96WjNkaVhwc3lETjdfQWdacjV2MmhVX3lyMjdUWWhQeldVYUtrOGRyLVhZVVVvNlhOdUFQOEdoS0hMYlFvUVNNX3ZQRENHWWtHRlBNSGtycWg1QURkT3JsS25zbHhwMnpXdU95NXZLNGJQVFRIczJMMGFIQ1pjY2NvVGExa3ZkczZWX3Z5akxIdC1wZDZWTTVKejlTSGUxZ3JZRXRVZ25MUUV3SzVtejJXcWp5TktlN0xacFkwODduVkhyN3kweHZkZE9PTUlOWFNJVHJTeFU1eUdqeDBYMHVNUVZMMUZiVFVuTk9XNXIzMEF6bXNrbmNtQXBzQkFZSXp4NkRpZkY3UjJNU2tBbEt2MEJ4RVVBUEJwSG80VFp3WVJTWjdBcFA4ZTNaOWpmam1hcXdGbjRmRk9zdEJfYzlid0xTSjdyUA?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-12-29T07:58:36.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:00:57.072Z"
     },
     {
       "id": "krabi_news_d9e0406d744acfd6033ab3bd",
@@ -1605,23 +1589,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
-      "id": "krabi_news_9bb1c3233fa7d783f9056947",
+      "id": "krabi_news_8a3db509c85f2a9b8eba4610",
       "province_slug": "krabi",
       "source_id": "krabi_news_rss",
-      "title": "จังหวัดกระบี่ประกอบพิธีลอยเถ้าดอกไม้จันทน์ ณ เรือหลวงคลองใหญ่ ปากร่องน้ำกระบี่ พร้อมโปรยดอกไม้ น้อมส่ง สมเด็จฯ พระบรมราชชนนีพันปีหลวง สู่สวรรคาลัย - NBT CONNEXT",
-      "summary": "จังหวัดกระบี่ประกอบพิธีลอยเถ้าดอกไม้จันทน์ ณ เรือหลวงคลองใหญ่ ปากร่องน้ำกระบี่ พร้อมโปรยดอกไม้ น้อมส่ง สมเด็จฯ พระบรมราชชนนีพันปีหลวง สู่สวรรคาลัย NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92ZzFrS1BpMjd6WkZjSFVCU0VjLXRPZXlZZXdJa1JWQmY4VWR2N1NrZDV1eVFwcEVQdUdaaDJfOTdWMlVpaVlVVE9udmFBNHBOdHV6RFdaOTJKanZmVWhOOFRObTBheHI2MVJjbWJ2WQ?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-30T01:00:28.000Z",
+      "title": "HUMANRIGHTS: UNHCR ลงพื้นที่ จ.กระบี่ ติดตามการคัดแยกผู้เสียหายจากการค้ามนุษย์ชาวบังคลาเทศ-โรฮิงญา ชื่นชม จ.กระบี่ช่วยเหลือทางมนุษยธรรม การจัดระบบคัดแยกที่ดี ห่วงการส่งกลับผู้ลี้ภัยโรฮิงญากลับสู่การประหัตประหาร วันนี้ (29 ธ.ค. 69) เวลา 11.00 น.นายอังกูร ศีลาเทวากูล ผู้ว่าราชการจังหวัดกระบี่ ได้ให้การต้อนรับ นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ (UNHCR) ประจำประเทศไทย และผู้แทน IOM โดยผู้ว่าราชการจังหวัดกระบี่ ได้รายงานสถานการณ์ตั้งแต่พบชาวบังคลาเทศ 2 คน เมื่อวันที่ 17 ธ.ค.หนีออกมาจากเกาะเตาถ่าน จนพบค่ายกักกัน ที่เกาะเตาถ่าน ต.ห้วยน้ำขาว อ.คลองท่อม จ.กระบี่ ในวันที่ 18 ธ.ค. และ ช่วยเหลือชาวต่างชาติได้จากเกาะกำ และเกาะหมา จำนวน 240 คน เมื่อวันที่ 19-20 คน นำมายังศูนย์บูรณาการคัดแยกผู้เสียหายจากการค้ามนุษย์ที่ จำนวน 3 แห่ง เป็นชาย 233 คน หญิง 4 คน เด็กเล็ก 3 คน พบว่า เป็นชาวบังคลาเทศ 193 คน เมียนมานับถือศาสนาอิสลาม 47 คน สำหรับการคัดแยกแบ่งเป็น 3 ส่วนในส่วนแรก เป็นกลุ่มเหยื่อการค้ามนุษย์ ที่ถูกข่มเหง ขูดรีดเพื่อไปทำงานในประเทศที่ 3 อีกกลุ่มสมัครใจไปทำงาน และ กล - Facebook",
+      "summary": "HUMANRIGHTS: UNHCR ลงพื้นที่ จ.กระบี่ ติดตามการคัดแยกผู้เสียหายจากการค้ามนุษย์ชาวบังคลาเทศ-โรฮิงญา ชื่นชม จ.กระบี่ช่วยเหลือทางมนุษยธรรม การจัดระบบคัดแยกที่ดี ห่วงการส่งกลับผู้ลี้ภัยโรฮิงญากลับสู่การประหัตประหาร วันนี้ (29 ธ.ค. 69) เวลา 11.00 น.นายอังกูร ศีลาเทวากูล ผู้ว่าราชการจังหวัดกระบี่ ได้ให้การต้อนรับ นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ (UNHCR) ประจำประเทศไทย และผู้แทน IOM โดยผู้ว่าราชการจังหวัดกระบี่ ได้รายงานสถานการณ์ตั้งแต่พบชาวบังคลาเทศ 2 คน เมื่อวันที่ 17 ธ.ค.หนีออกมาจากเกาะเตาถ่าน จนพบค่ายกักกัน ที่เกาะเตาถ่าน ต.ห้วยน้ำขาว อ.คลองท่อม จ.กระบี่ ในวันที่ 18 ธ",
+      "url": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxPM3FHUHRaY3l2akMyd1BxR2VZNzlaUVY1SkR6OEJ0TU8zbm9HLWVkUTF0SXZsbDlhZWU4cHlIMGNhZ0c0Q0cxU0dyYzFJNXk3elU1dGROQ3RtT1d5ZjVaTWVIX3R0Q1FGRmdkT3dLWUdCTllqYml0bE5Cc1NqeXNrMktzMWFQanRlX3MzSWFOM25mQzZJSGtxUXEtcXJiSk9MVU40aDRHV00yeldBTWp6LVJnaTRoWjZuZDJDcW1YSVlSVTU5bHBIUnJjdmh5Qy1yc29hRGpWektTekZhczNFeUdMdG9IYXl6cFdKSTRtd1FXMmtfVlNVd3QyQ2MxWGxIVXdRWEdMQUNMNlBHbkFIX0hZbElWd2U2Q3dCUjVrTEdVYlZveGltOU04NmdDakUySHpBaHRSSmlHTFNJMndiMVpIajY4cHpLaVJ6R2M3c1VfYzgtSWxpcVJSRzFBcnVRck9ra2FtejZGZUpxMUJMTU5YaUhwdUxaQzBaYWtldi0xdUhpNWVhNDZSLXJ5UlFqelRrcXk5MVo5RG1KWlMyUHlNWXVZbkx1eEJhQVBhUlBkNXdNZW9rUm9ZcmRzb3B3ZXFDdXpZWnFGbm9JR09jcTk4VmZNSkQ0c1NLMVJSUVRDbS1ONlFrdlFWZURpMXFfdExsX1RZVm1SdnlMZ0VFclRhWThhczJLN2s3QWdrUWpTOE1IQ2tGUjFxOF96WjNkaVhwc3lETjdfQWdacjV2MmhVX3lyMjdUWWhQeldVYUtrOGRyLVhZVVVvNlhOdUFQOEdoS0hMYlFvUVNNX3ZQRENHWWtHRlBNSGtycWg1QURkT3JsS25zbHhwMnpXdU95NXZLNGJQVFRIczJMMGFIQ1pjY2NvVGExa3ZkczZWX3Z5akxIdC1wZDZWTTVKejlTSGUxZ3JZRXRVZ25MUUV3SzVtejJXcWp5TktlN0xacFkwODduVkhyN3kweHZkZE9PTUlOWFNJVHJTeFU1eUdqeDBYMHVNUVZMMUZiVFVuTk9XNXIzMEF6bXNrbmNtQXBzQkFZSXp4NkRpZkY3UjJNU2tBbEt2MEJ4RVVBUEJwSG80VFp3WVJTWjdBcFA4ZTNaOWpmam1hcXdGbjRmRk9zdEJfYzlid0xTSjdyUA?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-29T07:58:36.000Z",
       "tags": [
         "กระบี่",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_121d4899ee7fa3db1b25de3d",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "ผู้ว่าฯ กระบี่ ตรวจศูนย์คัดแยกเหยื่อค้ามนุษย์ บริจาคสิ่งของช่วยเหลือ ดูแลตามหลักมนุษยธรรม ควบคู่มาตรการทางกฎหมายอย่างเคร่งครัด - NBT CONNEXT",
+      "summary": "ผู้ว่าฯ กระบี่ ตรวจศูนย์คัดแยกเหยื่อค้ามนุษย์ บริจาคสิ่งของช่วยเหลือ ดูแลตามหลักมนุษยธรรม ควบคู่มาตรการทางกฎหมายอย่างเคร่งครัด NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kN05PdUg1eXlDbVFVT3pDeDdVWEZsNFlvQTZ4MDZSSGIyZ29HQlRqXy1oTzB2VlV0dWZrMlpDZ0N5c0NVLUJoUXg0Q3JpYnJ1VjZqV3pLQnljUGJYR0tmdmFoZThuc1Jpc0haUFR3bw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-30T17:33:44.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
       "id": "krabi_news_c7a65981730aed5bdebd4975",
@@ -1637,87 +1637,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
-    },
-    {
-      "id": "krabi_news_c686d6faf715324e4ff9bd95",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "UnHCR พร้อมช่วยเหลือเหยื่อค้ามนุษย์ที่กระบี่ เผยออกหมายจับผู้ร่วมขบวนการอีก 7 คน | Khaosod - LINE TODAY",
-      "summary": "UnHCR พร้อมช่วยเหลือเหยื่อค้ามนุษย์ที่กระบี่ เผยออกหมายจับผู้ร่วมขบวนการอีก 7 คน | Khaosod LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42LWs5cG9jaFZEQVM2SHcwWlZRbDg2LXgzaWpWREFIVG14S3JyQ3d3N3FUbjdnX3lMQmk3enRtcHltTmZnc1J4dGsyU0tWdU40NnFUUmp3?oc=5",
-      "agency": "LINE TODAY",
-      "published_at": "2026-12-29T10:06:42.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
-    },
-    {
-      "id": "krabi_news_25d5ae0244008de6bb5e49b9",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "มูลนิธิราชประชานุเคราะห์ฯ -เหล่ากาชาดจังหวัดกระบี่ มอบเงินสงเคราะห์ครอบครัวผู้เสียชีวิตจากภัยฟ้าผ่า อ.คลองท่อม - NBT CONNEXT",
-      "summary": "มูลนิธิราชประชานุเคราะห์ฯ -เหล่ากาชาดจังหวัดกระบี่ มอบเงินสงเคราะห์ครอบครัวผู้เสียชีวิตจากภัยฟ้าผ่า อ.คลองท่อม NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jRnI1aG9iMlllaFU4Y2M3WmVncV94UVlZOGlmYTdDMTlFa2QtSS11SFNwWE11T2FRSnZVZHhkY2pMXy1UN2ticUU3MDh0WFNvQzhIY3dSaTFIUTVxUEdjVTBZdGl4SEhKRC1BcUhKNA?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-30T00:37:22.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
-    },
-    {
-      "id": "krabi_news_03ae9df6ed8ef92af196784f",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "อัปเดต ! แนวทางการดำเนินงานของจังหวัดกระบี่ กรณีคนต่างด้าวผู้เสียหายจากการค้ามนุษย์ - กรมประชาสัมพันธ์",
-      "summary": "อัปเดต ! แนวทางการดำเนินงานของจังหวัดกระบี่ กรณีคนต่างด้าวผู้เสียหายจากการค้ามนุษย์ กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1saVpuSGphMFFBUHR3ZWNPY2p6dFVVU0ljM1ZzTlRkUlFBb1lvaERNeU9PM0w3Qm1KVGxDMDNxY3RQQ0N3SEQ2V0tZUzQ0ZmV0MUFYdWNjQ2FlS2VOaVR6dk1OVUlmeDQ0cGVDYnliZmhpMHRSc3c?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-22T11:54:57.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
-    },
-    {
-      "id": "krabi_news_f65800ceb8da01ac4a959ac8",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "POLITICS: ‘วรศิษฎ์’ ติดตามศูนย์คัดแยกผู้เสียหายฯ ค้ามนุษย์ จ.กระบี่ ชื่นชมการทำงานไร้รอยต่อ คัดกรองเหยื่อค้ามนุษย์ ย้ำหลัก \"ทำช้าแล้วถูกต้อง ดีกว่าทำเร็วแล้วผิดพลาด ในกรอบเวลาที่กฎหมายกำหนด\" ปักธงปราบปรามตรงไปตรงมา วันนี้ (27 ธ.ค. 69) เวลา 10.30 น. ที่ห้องประชุมพนมเบญจา ชั้น 5 ศาลากลางจังหวัดกระบี่ อ.เมืองกระบี่ จ.กระบี่ นายวรศิษฎ์ เลียงประสิทธิ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย ลงพื้นที่ตรวจติดตามการดำเนินงานศูนย์บูรณาการคัดแยกผู้เสียหายจากการค้ามนุษย์จังหวัดกระบี่ โดยมีนายอังกูร ศีลาเทวากูล ผู้ว่าราชการจังหวัดกระบี่ นายเรืองลักษณ์ เรืองยังมี ผู้อำนวยการสำนักอำนวยการกองอาสารักษาดินแดน กรมการปกครอง พลตำรวจตรี พิษณุ อัชนะพรกุล ผู้บังคับการตำรวจภูธรจังหวัดกระบี่ นายวิรุจเทพ รัฐการวงศ์ หัวหน้าสำนักงานจังหวัดกระบี่ นางปริญาติ แขกเพ็ง พัฒนาสังคมและความมั่นคงของมนุษย์จังหวัดกระบี่ นาวาเอก สมเกียรติ ทรงสวัสดิ์ รองผู้อำนวยการศูนย์อำนวยการรักษาผลประโยชน์ของชาติทางทะเลจังหวัดกระบี่ พร้อมหัวหน้าส่วนราชการ นายอำเภอ และเจ้าหน้าที่ที่เกี่ยวข้อง รวมถึงนายกิตติ กิตติธรกุล นายถิรเดช ตั้งมั่นก่อกิจ นาย - Facebook",
-      "summary": "POLITICS: ‘วรศิษฎ์’ ติดตามศูนย์คัดแยกผู้เสียหายฯ ค้ามนุษย์ จ.กระบี่ ชื่นชมการทำงานไร้รอยต่อ คัดกรองเหยื่อค้ามนุษย์ ย้ำหลัก \"ทำช้าแล้วถูกต้อง ดีกว่าทำเร็วแล้วผิดพลาด ในกรอบเวลาที่กฎหมายกำหนด\" ปักธงปราบปรามตรงไปตรงมา วันนี้ (27 ธ.ค. 69) เวลา 10.30 น. ที่ห้องประชุมพนมเบญจา ชั้น 5 ศาลากลางจังหวัดกระบี่ อ.เมืองกระบี่ จ.กระบี่ นายวรศิษฎ์ เลียงประสิทธิ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย ลงพื้นที่ตรวจติดตามการดำเนินงานศูนย์บูรณาการคัดแยกผู้เสียหายจากการค้ามนุษย์จังหวัดกระบี่ โดยมีนายอังกูร ศีลาเทวากูล ผู้ว่าราชการจังหวัดกระบี่ นายเรืองลักษณ์ เรืองยังมี ผู้อำนวยการสำนักอำนวยการกองอาสารักษาดินแดน กรมการป",
-      "url": "https://news.google.com/rss/articles/CBMipwdBVV95cUxPSnB3UEVDSjdxOURjYVlUbFkzb1FDT3F1cWRkbEVKU3d6enJDQnk1V3Zmd1hnU3lhWXI5bjZ6ckJTak80TzhXaTJva0pMWmpBNl95eF9ET1RMV2RoOWwzS1NyeTdNZmhKOEgwanJLeG1uT2tDeER4YmlWdDlsNVNrajdoSDg2NEFPYjVCT3dhcmtJQkRqUFdBTk5qTnhUVVVsZTdvN0pwUkNhQVVBYi1kRlBfZHlibWlKSUJ6YTlxLUJ2akkyMUNicXJVWjh2dDFGdkx2aV95cXJfdFlXRkI1TERUcENPaGNZWHUwTDlQMHJ0VEI3OWRlNjdHdG15bmpvTnpHWWFlbjJia08yaWtSMnR0T0VzUkcxeFcyMDByQnp6YXpyWjVwYy1NOHNKSTBXb1dOVUo0ckZhNm5EczJKQ1pjemt4WjYxeU05OUV4RWltUFEyMTg3SHBQMmYycHZwbFNmcmhid2h3NkUxQmlvRU5hZ0E4ZlFHVlFHS2E2STNfOGlySWhCOTNEZUxVcEdBcEpjSXlBVExiXy0xWVh0MEh0M2JrM1lUN0M1QlFtZm5KYkZMWlM0dzVTTm5jSXlRaWVDc3ZaM28yc0RWUzl4OUdJR2JpZ2huYXQwMmdwdFpERGZXakMwZlNFVzhXdUdnQ0c3WEE0ZzM4ejVXdjdvRHdCaE13V3R6MUJwTFQzVmoyUFpETWxEcVNOa3B3SGExSThKOFh6QUgydTVjdXNPSzE1RW5JNGlCTzk4SEdodEh3eGxvMlA3Umx0N0RDOUhfVUswZHd4c1dHX09vRTh6d0N2VWNWeUFlX1BaN0VQcWNyWVYxSkg4VXdpSHNPS010dE40VllLUWdpeEVrRmQwTHNyY3lXRnl3d2VjclJtRXRlQzVVcmxkeFlsSDJGNG0yZUt5Y3BPMlhhcFl3QXZwREpJLTR2WnJlU3hBYWFqQUV4dzg5b0s4dHdfWVZsVzRnYzcxTjQzUDFVNEs0RkdXaGNxQldzMThuTmw2SldLN1RFeXRJeUFaODd6TzRublgtdE0tYXRXVDg3RUR1NGw4WXRoRXVDaEdUN0o1MXM5bm83QXJCd0RySEV2RGtDVXpRTmtOVm1iejZUeHRNMlg5aEZnTjIyTndDUEtLTlQxb0ZTRnRUX3FveGw4OGtsMUFiQnZ1blJlSUkzck56bGdOcUxma0Q1eG16RDQ3a2dwY3JBb3JudE10MU4wMW04dkJHY0x0UnRkbw?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-12-27T11:51:19.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
-    },
-    {
-      "id": "krabi_news_799b3e7fbb096306cba68438",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "The Reporters. . LIVE:นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ UNHCR ประจำประเทศไทย ให้สัมภาษณ์ หลังหารือกับผู้ว่าราชการจังหวัดกระบี่ #TheReporters #เดอะรีพอร์ตเตอร์ #UNHCR - Facebook",
-      "summary": "The Reporters. . LIVE:นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ UNHCR ประจำประเทศไทย ให้สัมภาษณ์ หลังหารือกับผู้ว่าราชการจังหวัดกระบี่ #TheReporters #เดอะรีพอร์ตเตอร์ #UNHCR Facebook",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMHJHY2NCcjFhX1ZYU3MtRmRra2FLMzdoTG56b1ZNQlo1SDBTVGdMTmR6VVVjLWhpUi1tMjEyejQxdXRsYnRsQUthZWRGY3pVdlJkZjNfSlI1Uk82UWl2Rlg2RHFGWW9JZldzZzBPTWxEaWZ1VzdDWW54TllUWldabklhVWtBZG8xUmlWUExDN0xOTzV6bFd4NjE0RUZyUzB3WlBsZFRFakY0dnZiRXB0N3VXeE1pYmpCVHRQd1hCVzJ3MHNYSi1WT19Bb2d3ZGJBMkUzUC00bzlWWDc5U3VRd2NEdXJEc3g5Y3V0SG43YlpYQ1g2MWFramRId21adlNKODI4emJlZE1ZeHI0YUZmMER2b0VIUlJfQUpBQ2FMSTFUYXc4VkJ0SFNOaU80ZDhMNHlKUHNZU01wRlBn?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-12-29T09:12:54.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
       "id": "krabi_news_bf4a5227e2e24160be184016",
@@ -1733,7 +1653,87 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_9bb1c3233fa7d783f9056947",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "จังหวัดกระบี่ประกอบพิธีลอยเถ้าดอกไม้จันทน์ ณ เรือหลวงคลองใหญ่ ปากร่องน้ำกระบี่ พร้อมโปรยดอกไม้ น้อมส่ง สมเด็จฯ พระบรมราชชนนีพันปีหลวง สู่สวรรคาลัย - NBT CONNEXT",
+      "summary": "จังหวัดกระบี่ประกอบพิธีลอยเถ้าดอกไม้จันทน์ ณ เรือหลวงคลองใหญ่ ปากร่องน้ำกระบี่ พร้อมโปรยดอกไม้ น้อมส่ง สมเด็จฯ พระบรมราชชนนีพันปีหลวง สู่สวรรคาลัย NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92ZzFrS1BpMjd6WkZjSFVCU0VjLXRPZXlZZXdJa1JWQmY4VWR2N1NrZDV1eVFwcEVQdUdaaDJfOTdWMlVpaVlVVE9udmFBNHBOdHV6RFdaOTJKanZmVWhOOFRObTBheHI2MVJjbWJ2WQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-30T01:00:28.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_25d5ae0244008de6bb5e49b9",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "มูลนิธิราชประชานุเคราะห์ฯ -เหล่ากาชาดจังหวัดกระบี่ มอบเงินสงเคราะห์ครอบครัวผู้เสียชีวิตจากภัยฟ้าผ่า อ.คลองท่อม - NBT CONNEXT",
+      "summary": "มูลนิธิราชประชานุเคราะห์ฯ -เหล่ากาชาดจังหวัดกระบี่ มอบเงินสงเคราะห์ครอบครัวผู้เสียชีวิตจากภัยฟ้าผ่า อ.คลองท่อม NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jRnI1aG9iMlllaFU4Y2M3WmVncV94UVlZOGlmYTdDMTlFa2QtSS11SFNwWE11T2FRSnZVZHhkY2pMXy1UN2ticUU3MDh0WFNvQzhIY3dSaTFIUTVxUEdjVTBZdGl4SEhKRC1BcUhKNA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-30T00:37:22.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_03ae9df6ed8ef92af196784f",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "อัปเดต ! แนวทางการดำเนินงานของจังหวัดกระบี่ กรณีคนต่างด้าวผู้เสียหายจากการค้ามนุษย์ - กรมประชาสัมพันธ์",
+      "summary": "อัปเดต ! แนวทางการดำเนินงานของจังหวัดกระบี่ กรณีคนต่างด้าวผู้เสียหายจากการค้ามนุษย์ กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1saVpuSGphMFFBUHR3ZWNPY2p6dFVVU0ljM1ZzTlRkUlFBb1lvaERNeU9PM0w3Qm1KVGxDMDNxY3RQQ0N3SEQ2V0tZUzQ0ZmV0MUFYdWNjQ2FlS2VOaVR6dk1OVUlmeDQ0cGVDYnliZmhpMHRSc3c?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-22T11:54:57.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_799b3e7fbb096306cba68438",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "The Reporters. . LIVE:นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ UNHCR ประจำประเทศไทย ให้สัมภาษณ์ หลังหารือกับผู้ว่าราชการจังหวัดกระบี่ #TheReporters #เดอะรีพอร์ตเตอร์ #UNHCR - Facebook",
+      "summary": "The Reporters. . LIVE:นายคีน ซัม รักษาการ ผู้แทนข้าหลวงใหญ่ผู้ลี้ภัยแห่งสหประชาชาติ UNHCR ประจำประเทศไทย ให้สัมภาษณ์ หลังหารือกับผู้ว่าราชการจังหวัดกระบี่ #TheReporters #เดอะรีพอร์ตเตอร์ #UNHCR Facebook",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMHJHY2NCcjFhX1ZYU3MtRmRra2FLMzdoTG56b1ZNQlo1SDBTVGdMTmR6VVVjLWhpUi1tMjEyejQxdXRsYnRsQUthZWRGY3pVdlJkZjNfSlI1Uk82UWl2Rlg2RHFGWW9JZldzZzBPTWxEaWZ1VzdDWW54TllUWldabklhVWtBZG8xUmlWUExDN0xOTzV6bFd4NjE0RUZyUzB3WlBsZFRFakY0dnZiRXB0N3VXeE1pYmpCVHRQd1hCVzJ3MHNYSi1WT19Bb2d3ZGJBMkUzUC00bzlWWDc5U3VRd2NEdXJEc3g5Y3V0SG43YlpYQ1g2MWFramRId21adlNKODI4emJlZE1ZeHI0YUZmMER2b0VIUlJfQUpBQ2FMSTFUYXc4VkJ0SFNOaU80ZDhMNHlKUHNZU01wRlBn?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-29T09:12:54.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_c686d6faf715324e4ff9bd95",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "UnHCR พร้อมช่วยเหลือเหยื่อค้ามนุษย์ที่กระบี่ เผยออกหมายจับผู้ร่วมขบวนการอีก 7 คน | Khaosod - LINE TODAY",
+      "summary": "UnHCR พร้อมช่วยเหลือเหยื่อค้ามนุษย์ที่กระบี่ เผยออกหมายจับผู้ร่วมขบวนการอีก 7 คน | Khaosod LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42LWs5cG9jaFZEQVM2SHcwWlZRbDg2LXgzaWpWREFIVG14S3JyQ3d3N3FUbjdnX3lMQmk3enRtcHltTmZnc1J4dGsyU0tWdU40NnFUUmp3?oc=5",
+      "agency": "LINE TODAY",
+      "published_at": "2026-12-29T10:06:42.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
       "id": "krabi_news_1d577dc26ab632fbd020a924",
@@ -1749,7 +1749,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
       "id": "krabi_news_8653f61136ac22ff9fdf9244",
@@ -1765,7 +1765,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
+    },
+    {
+      "id": "krabi_news_cc33cdc1e645d0625302f97b",
+      "province_slug": "krabi",
+      "source_id": "krabi_news_rss",
+      "title": "งานเข้า มท.1! อดีตรองผู้ว่าฯ กระบี่ กางกฎหมายทะเบียนราษฎร โต้คำชี้แจงอนุทิน ชี้เข้าข่ายแจ้งเท็จ มีโทษทั้งจำทั้งปรับ! นายสมโภช โชติชูช่วง อดีตรองผู้ว่าราชการจังหวัดกระบี่ สิงห์แดงรุ่น 30 ออกมาแสดงความคิดเห็นภายหลังการอภิปรายไม่ไว้วางใจของ พล.ต.อ.เสรีพิศุทธิ์ เตมียเวส กรณีกล่าวหานายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย กระทำผิดกฎหมายเกี่ยวกับการแจ้งย้ายที่อยู่ พร้อมกางข้อกฎหมายโต้คำชี้แจงของนายอนุทินอย่างละเอียด อดีตรองผู้ว่าฯ ระบุว่า ตนมีประสบการณ์ปฏิบัติหน้าที่เกี่ยวกับงานทะเบียนราษฎรโดยตรง ตั้งแต่ดำรงตำแหน่งปลัดอำเภอ นายอำเภอ ปลัดจังหวัด จนถึงรองผู้ว่าราชการจังหวัด โดยได้จำแนกประเด็นข้อกฎหมายที่เกี่ยวข้องออกเป็น 2 ประเด็นสำคัญ ประเด็นแรก กรณีนายอนุทินแจ้งย้ายทะเบียนบ้านไปยังบ้านเลขที่ 30/2 ต.อีสาน อ.เมืองบุรีรัมย์ ทั้งที่ตามข้อกล่าวหายังคงพำนักอาศัยอยู่เป็นประจำในกรุงเทพมหานคร ซึ่งนายสมโภชมองว่าเข้าข่ายแจ้งข้อความอันเป็นเท็จต่อพนักงานเจ้าหน้าที่ มีโทษทั้งจำคุกและปรับตามประมวลกฎหมายอาญา รวมถึงอาจมีความผิดตามกฎหมายทะเบียนราษฎร กรณีไม่แจ้งย้ายเข้าและย้ายออกภายใน - Facebook",
+      "summary": "งานเข้า มท.1! อดีตรองผู้ว่าฯ กระบี่ กางกฎหมายทะเบียนราษฎร โต้คำชี้แจงอนุทิน ชี้เข้าข่ายแจ้งเท็จ มีโทษทั้งจำทั้งปรับ! นายสมโภช โชติชูช่วง อดีตรองผู้ว่าราชการจังหวัดกระบี่ สิงห์แดงรุ่น 30 ออกมาแสดงความคิดเห็นภายหลังการอภิปรายไม่ไว้วางใจของ พล.ต.อ.เสรีพิศุทธิ์ เตมียเวส กรณีกล่าวหานายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย กระทำผิดกฎหมายเกี่ยวกับการแจ้งย้ายที่อยู่ พร้อมกางข้อกฎหมายโต้คำชี้แจงของนายอนุทินอย่างละเอียด อดีตรองผู้ว่าฯ ระบุว่า ตนมีประสบการณ์ปฏิบัติหน้าที่เกี่ยวกับงานทะเบียนราษฎรโดยตรง ตั้งแต่ดำรงตำแหน่งปลัดอำเภอ นายอำเภอ ปลัดจังหวัด จนถึงรองผู้ว่าราชการจังหวัด โดยไ",
+      "url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxOM0loR0RpV19qVmNkenEtb1JUM0R3bTV2ZkhWdG8tcWZSVncwQ3FnMm9LdzdOVUQyc2wtUXhQblFjSkRaNHpHTEFQeHFNTHB2UTI2MTI3bWZESlUtMlhRNUxrbXFEUkx4U0dIWmJvQXBYc0M2RTVsMTFxeGRsamFPM1dvRmlwcVlTN0FJd01hNHBUTjI0Yk9kSVNQdEtYVXJFaVUtZjNSNDlMNEVNY09HMTBwWjNGeng3NVRITFNESVdMeDRYTTdtNGlxU3B3dmJQS09KdXRuUlVoNlc2ay04NnNHaHpZZ01qSzk4NGlYOVRpV1ZqaFZvR3Naa0U3eng0Zll0TEgxOFRYOEJnNHVmNGlkeGVOVTVnRkwxUFZUNnRtNEd3TjJwM1ctUDl6QXFNNzZOZkxjVmZ5Z0pkeUgtNElEMTJqXy1MM1dzSmVwbmpBalpPbUNLeTNUZlpLYnFZbWk5X0FTNDl5SmpsZ3ZKQ3ZsVTEycktpY2o3YS1FYlRjVkExZDd1YkxnZHllMHNRekl1aVVtNzdyZHh5YXhzVFAxSGVQSjl5OFJYN1JDMnM0djllVU9tVUJ5bUthSUlodUVYUnZMaVczalp1bjRuLVlVZ2lYNUVIbExiUVBEQU5TLWRKdm1ZR1FHeGJuWjg3QjdxOTlpcl9iclk4Ui0yU0c4QmpmMkgzSXlzNm0tNms5NEJOTWZXMmZ1OHhrbTlKQzdabFRfWUNIN2F4YXpuRUtDVUlqNHdmdDJzN25SZF9GczZCeXY2T0ZORjlQaEhWanVmTlhaTl9FUndpMHBkNGp6M3ZoYTZYZlNBcTV0dXpVN3VEbEM0cjd2VEtaeEdTN3pHUm1nY2pUQlBxVF9MNmRndS1SY1FDRlozOExRdkxEZGF2SWNsX3ZMSDJQSlM3LWpURXZMVjZkdnRnVGI4bmVjNllGNEluWlZveW9KQnhXblNwWm13dnNnODV6eFBrUk9pV1ZnUFExSlNkeUwzOUVHM00zWVlfZ3A1aHlBN0J6OVVDTXRxbmlWakdrYktBVTM2YUhNWjFXRVo3NDllOFdTTVYtMzItdUhPbHpaMG04U3hlZS00Z2p2SU1UdldFZDRMeUNoTHhSdy1tenhVMzJDTHRYNk01VjMxVzltSlRmd0t2US1aUl92bDBFR3NJYlUxenp6LWx5czBxUTBuX0YzZVVkc0k5YXV5RUV0ZjBQS3hFcEJHVzgzcHhCM0NEbndVV2x5Wm90R1JKWElOSDNqcU1lbnp6QlRoM2F0NEYtZVRxa3U1Nm56LWNaWm5PbWtSNkZ3QlQ4SEpSYjFZ?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "tags": [
+        "กระบี่",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
       "id": "krabi_news_0a629e268b003f6e2ef1f25e",
@@ -1781,23 +1797,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
-    },
-    {
-      "id": "krabi_news_b9abcf25e3d41b9265d74a5f",
-      "province_slug": "krabi",
-      "source_id": "krabi_news_rss",
-      "title": "กระบี่ประชุมเตรียมพร้อมจัดงานปีใหม่และงานกาชาด มอบความสุขส่งท้ายปีเก่า เปิดจำหน่ายสลากกาชาด ฉบับละ 100 ลุ้นรางวัลใหญ่ รถเก๋งโตโยต้า Yaris Cross 1.5 HEV Smart - NBT CONNEXT",
-      "summary": "กระบี่ประชุมเตรียมพร้อมจัดงานปีใหม่และงานกาชาด มอบความสุขส่งท้ายปีเก่า เปิดจำหน่ายสลากกาชาด ฉบับละ 100 ลุ้นรางวัลใหญ่ รถเก๋งโตโยต้า Yaris Cross 1.5 HEV Smart NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHhwV1ZrREp5djdzM05yZE1RY01tVS1PQ0hpdnNGSk9VaXhXYXd6Q3Q4WjhKTzBnVmlNYUxBdkVXMUdJVER0UW9MdDFpN3RLSC1TV2ZVb0p3UUNsLUY0MmNNRy1wVTFmZm5Mcw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "tags": [
-        "กระบี่",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
       "id": "krabi_news_ee6d00f4a4477a9ab039ea5c",
@@ -1813,23 +1813,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     },
     {
-      "id": "krabi_news_ab4dd9b44e333e6cefaec0ad",
+      "id": "krabi_news_b9abcf25e3d41b9265d74a5f",
       "province_slug": "krabi",
       "source_id": "krabi_news_rss",
-      "title": "สะเทือนวงการสื่อ! อดีตรองผู้ว่าฯ กระบี่ร่ายกลอนเหน็บสื่อระยำ ประจบสอพลอ! นายสมโภช โชติชูช่วง อดีตรองผู้ว่าราชการจังหวัดกระบี่ สิงห์แดง รุ่น 30 เผยแพร่ข้อความถึงบุคคลในวงการสื่อมวลชนหลายราย โดยฝากให้อ่านและคิดตามว่าสิ่งที่เขาเขียนนั้นเป็นความจริงหรือไม่ ผ่านบทกลอนเสียดสีอิทธิพลของเงินที่มีต่อคุณธรรมและจริยธรรมของสื่อ ระบุว่า “เงิน ตกใส่เหล็ก เหล็กบิ่น\\ ตกใส่หิน หินลอย\\ ตกใส่หอย หอยอ้า\\ ตกใส่หญ้า หญ้าตาย\\ ตกใส่ทราย ทรายทรุด\\ ตกใส่มนุษย์ มนุษย์ไร้คุณธรรม\\ ตกใส่ ‘สื่อระยำ’ มันก็ทำแต่เรื่องประจบสอพลอ” นับเป็นการวิพากษ์วิจารณ์วงการสื่ออย่างเผ็ดร้อนผ่านบทกลอน พร้อมตั้งคำถามถึงความสัมพันธ์ระหว่างอำนาจเงินกับจริยธรรมของผู้ประกอบวิชาชีพสื่อมวลชน #NEWS1 รายงาน - Facebook",
-      "summary": "สะเทือนวงการสื่อ! อดีตรองผู้ว่าฯ กระบี่ร่ายกลอนเหน็บสื่อระยำ ประจบสอพลอ! นายสมโภช โชติชูช่วง อดีตรองผู้ว่าราชการจังหวัดกระบี่ สิงห์แดง รุ่น 30 เผยแพร่ข้อความถึงบุคคลในวงการสื่อมวลชนหลายราย โดยฝากให้อ่านและคิดตามว่าสิ่งที่เขาเขียนนั้นเป็นความจริงหรือไม่ ผ่านบทกลอนเสียดสีอิทธิพลของเงินที่มีต่อคุณธรรมและจริยธรรมของสื่อ ระบุว่า “เงิน ตกใส่เหล็ก เหล็กบิ่น\\ ตกใส่หิน หินลอย\\ ตกใส่หอย หอยอ้า\\ ตกใส่หญ้า หญ้าตาย\\ ตกใส่ทราย ทรายทรุด\\ ตกใส่มนุษย์ มนุษย์ไร้คุณธรรม\\ ตกใส่ ‘สื่อระยำ’ มันก็ทำแต่เรื่องประจบสอพลอ” นับเป็นการวิพากษ์วิจารณ์วงการสื่ออย่างเผ็ดร้อนผ่านบทกลอน พร้อมตั้งคำถามถึงความสัมพันธ์ระหว่างอำนาจ",
-      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxPTk0xUHpsR01WU1ZOaDhxdnlCUW84UEtJaDZob094Wl9WVFZqUWI3NV9VWGFWMEU1S2NXd3pMUU5xYVV1NnNlaVFMblVVTmNVLURLUm5jeFdPU21CV0NZdHdVeUFXcG5MLV9yVEg0eVNjUnFEcEJUQjRYdWdxMEJiSS1ZVVhWbi1hcDNJSGRHSW5RUG53MXh0VFRpNkZXa2hkS0toOWppU3NMdFpfSEtYdV9zclNnTDNRT2xmdkFkYi1XTVZDek5BUTNKVkdPZlA3al9yeHNGSy1palBfMEs0UkpCaW9PeVh0b05VWnBCeW9ub0ZmVGY0YXFKYzRyQ3cxSkg1VFQ5N085cU9iXy1wSzF2VUVEUC1wY0psZUFLY1NzTTVoczFudTFTdHlQVUsyeWwzNEZrSGRzRExKQzVOVkpFYXhOU3JHZzhBNC05YWUwWW9LRVRuSlRvZnBmYWt1TDRsMV9BT2dQMExWZm1zU21MX0kza2xCQ2tRYVBMZC1OWkN3U3Jla29ERlhBelZpM1FwOENNbDg4Sy01NjlFMmtTbWRmR0xWTGVocnNvQlFzU1p6TFZNMlh4ZTFQRW9ITmlFS202UzlLUno0MEkzb1Vma2FMcnBiMkVJOTQ3SHhQaE9oNlczZ3hTcmFxaVZwbVFHR1JSazZROFBhOFNwMkx3dzAzSUdSc1N0ZlE0b1RLVmJraHkyZHhUS2pFUFJ4bWpzcmZYczhTa3RzOXRrbmpmUkFBcmZXYTVUMkFQbHFJaE1aei1jRnV0MXl4Qk5rSlljYkR1dE9HQ3VYTjB1d0lUaTJrYnE4ZWhwbHJiQ3hyVHRlZF9Sbk04S3JBa1QyWERrY0laWXpnM1JQeGlnQUc1ZzkzaXRsODQtX050ejFYb0NGa0JKWlh0Uk5DdE5MS25WRldBSkwzdExhalhGRXJNeldHNEdRQnNEelVhdlFZdGp2cUh1Z010Y0pkQlZwTzVTbTZ4cWtDSEU3ZHlXRTVkTHgtTVJnM083Sk9uS2FqaUFxYUxBVXEzdWk5dmlta0E4YnlmWUxhSnNNR3BLTE5mMU5UVVY5YTlzQXBNc0x0NThOM3BPZnF3TW5obnU2ZE15ZTkwT21xOHlJM3JhOXdsa1F0NU03amE1cVVWU3R6Y29DalFRS2hxS2xzbzVnNWhhdHVpU2IwYzd1Q0JrUGRNTDdZSmE2c0RodFlXUEFzWk12MVQ3dmloQVM2dlNQaE1EbXYwSHZDR3oyVEdMVm0xMU9ZVm9EY29BRHA4bFZldGdBaUdlNFZjQ2g3SkxvLTFvYnRDTWp6VkkzSTFJSWlSZkM5WW5lQndxY3B6SmQ4ODIyMGU1eHQ3c2wxWWM?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-11-23T08:00:00.000Z",
+      "title": "กระบี่ประชุมเตรียมพร้อมจัดงานปีใหม่และงานกาชาด มอบความสุขส่งท้ายปีเก่า เปิดจำหน่ายสลากกาชาด ฉบับละ 100 ลุ้นรางวัลใหญ่ รถเก๋งโตโยต้า Yaris Cross 1.5 HEV Smart - NBT CONNEXT",
+      "summary": "กระบี่ประชุมเตรียมพร้อมจัดงานปีใหม่และงานกาชาด มอบความสุขส่งท้ายปีเก่า เปิดจำหน่ายสลากกาชาด ฉบับละ 100 ลุ้นรางวัลใหญ่ รถเก๋งโตโยต้า Yaris Cross 1.5 HEV Smart NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHhwV1ZrREp5djdzM05yZE1RY01tVS1PQ0hpdnNGSk9VaXhXYXd6Q3Q4WjhKTzBnVmlNYUxBdkVXMUdJVER0UW9MdDFpN3RLSC1TV2ZVb0p3UUNsLUY0MmNNRy1wVTFmZm5Mcw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-09T08:00:00.000Z",
       "tags": [
         "กระบี่",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T06:07:43.188Z"
+      "fetched_at": "2026-12-31T14:38:49.218Z"
     }
   ]
 }
