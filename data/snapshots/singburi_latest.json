@@ -1,6 +1,6 @@
 {
   "province": "singburi",
-  "generated_at": "2026-12-30T14:08:06.168Z",
+  "generated_at": "2026-12-31T00:11:52.367Z",
   "stats": {
     "checked": 421,
     "inserted": 421,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-30T13:49:37.390Z",
-      "source_modified_at": "2026-12-30T13:49:37.390Z",
+      "source_created_at": "2026-12-30T23:54:29.577Z",
+      "source_modified_at": "2026-12-30T23:54:29.577Z",
       "content_hash": "3221c852d5aba2cbd7ae81c712bfacdfc5ac0aa4dab841d713a250eec4c0d793",
       "search_text": "รายชื่ออำเภอจังหวัดสิงห์บุรี Sing Buri 6 อำเภอ 43 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 1701 อำเภอเมืองสิงห์บุรี Mueang Sing Buri 16000 บางพุทรา, บางมัญ, โพกรวม, ม่วงหมู่, หัวไผ่, ต้นโพธิ์, จักรสีห์, บางกระบือ 1702 อำเภอบางระจัน Bang Rachan 16130 สิงห์, ไม้ดัด, เชิงกลัด, โพชนไก่, แม่ลา, บ้านจ่า, พักทัน, สระแจง 1703 อำเภอค่ายบางระจัน Khai Bang Rachan 16150 โพทะเล, บางระจัน, โพสังโฆ, ท่าข้าม, คอทราย, หนองกระทุ่ม 1704 อำเภอพรหมบุรี Phrom Buri 16120 พระงาม, พรหมบุรี, บางน้ำเชี่ยว, บ้านหม้อ, บ้านแป้ง, หัวป่า, โรงช้าง 1705 อำเภอท่าช้าง Tha Chang 16140 ถอนสมอ, โพประจักษ์, วิหารขาว, พิกุลทอง 1706 อำเภออินทร์บุรี In Buri 16110 อินทร์บุรี, ประศุก, ทับยา, งิ้วราย, ชีน้ำร้าย, ท่างาม, น้ำตาล, ทองเอน, ห้วยชัน, โพธิ์ชัย",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 43,
         "province_code": "17"
       },
-      "fetched_at": "2026-12-30T13:49:37.390Z",
-      "updated_at": "2026-12-30T13:49:37.390Z"
+      "fetched_at": "2026-12-30T23:54:29.577Z",
+      "updated_at": "2026-12-30T23:54:29.577Z"
     },
     {
       "id": "singburi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://sbr.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-30T13:49:58.599Z",
-      "source_modified_at": "2026-12-30T13:49:58.599Z",
+      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_modified_at": "2026-12-30T23:54:43.898Z",
       "content_hash": "63025aed37b04a555e07d569c6c4ef53d5bc32efbc6bbe9e06f5605dcb9d4295",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสิงห์บุรี สิงห์บุรี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลคอทราย อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน คอทราย องค์การบริหารส่วนตำบลค่ายบางระจัน อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน ค่ายบางระจัน องค์การบริหารส่วนตำบลท่าข้าม อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน ท่าข้าม องค์การบริหารส่วนตำบลโพทะเล อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน โพทะเล องค์การบริหารส่วนตำบลโพสังโฆ อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน โพสังโฆ องค์การบริหารส่วนตำบลหนองกระทุ่ม อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน หนองกระทุ่ม องค์การบริหารส่วนตำบลโพประจักษ์ อ.ท่าช้าง จ.สิงห์บุรี ท่าช้าง โพประจักษ์ องค์การบริหารส่วนตำบลวิหารขาว อ.ท่าช้าง จ.สิงห์บุรี ท่าช้าง วิหารขาว องค์การบริหารส่วนตำบลบ้านจ่า อ.บางระจัน จ.สิงห์บุรี บางระจัน บ้านจ่า องค์การบริหารส่วนตำบลพักทัน อ.บางระจัน จ.สิงห์บุรี บางระจัน พักทัน องค์การบริหารส่วนตำบลแม่ลา อ.บางระจัน จ.สิงห์บุรี บางระจัน แม่ลา องค์การบริหารส่วนตำบลไม้ดัด อ.บางระจัน จ.สิงห์บุรี บางระจัน ไม้ดัด องค์การบริหารส่วนตำบลสระแจง อ.บางระจัน จ.สิงห์บุรี บางระจัน สระแจง องค์การบริหารส่วนตำบลบ้านแป้ง อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี บ้านแป้ง องค์การบริหารส่วนตำบลบ้านหม้อ อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี บ้านหม้อ องค์การบริหารส่วนตำบลพระงาม อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี พระงาม องค์การบริหารส่วนตำบลโรงช้าง อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี โรงช้าง องค์การบริหารส่วนตำบลจักรสีห์ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี จักรสีห์ องค์การบริหารส่วนตำบลต้นโพธิ์ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี ต้นโพธิ์ องค์การบริหารส่วนตำบลบางกระบือ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี บางกระบือ องค์การบริหารส่วนตำบลบางมัญ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี บางมัญ องค์การบริหารส่วนตำบลโพกรวม อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี โพกรวม องค์การบริหารส่วนตำบลม่วงหมู่ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี ม่วงหมู่ องค์การบริหารส่วนตำบลหัวไผ่ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี หัวไผ่ องค์การบริหารส่วนตำบลงิ้วราย อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี งิ้วราย องค์การบริหารส่วนตำบลชีน้ำร้าย อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ชีน้ำร้าย องค์การบริหารส่วนตำบลทองเอน อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ทองเอน องค์การบริหารส่วนตำบลท่างาม อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ท่างาม องค์การบริหารส่วนตำบลน้ำตาล อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี น้ำตาล องค์การบริหารส่วนตำบลประศุก อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ประศุก องค์การบริหารส่วนตำบลโพธิ์ชัย อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี โพธิ์ชัย องค์การบริหารส่วนตำบลห้วยชัน อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ห้วยชัน องค์การบริหารส่วนตำบลอินทร์บุรี อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี อินทร์บุรี เทศบาลตำบลโพสังโฆ อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน เทศบาลตำบลโพสังโฆ เทศบาลตำบลถอนสมอ อ.ท่าช้าง จ.สิงห์บุรี ท่าช้าง เทศบาลตำบลถอนสมอ เทศบาลตำบลบางน้ำเชี่ยว อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี เทศบาลตำบลบางน้ำเชี่ยว เทศบาลตำบลพรหมบุรี อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี เทศบาลตำบลพรหมบุรี เทศบาลตำบลอินทร์บุรี อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี เทศบาลตำบลอินทร์บุรี เทศบาลตำบลทับยา อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี เทศบาลตำบลทับยา เทศบาลเมืองสิงห์บุรี อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี เทศบาลเมืองสิงห์บุรี เทศบาลเมืองบางระจัน อ.บางระจัน จ.สิงห์บุรี บางระจัน เทศบาลเมืองบางระจัน องค์การบริหารส่วนจังหวัดสิงห์บุรี อ.- จ.สิงห์บุรี - สิงห์บุรี จังหวัดสิงห์บุรี สิงห์บุรี เมืองสิงห์บุรี เมืองสิงห์บุรี NULL เหล่ากาชาดจังหวัดสิงห์บุรี เมือง NULL",
       "raw_metadata": {
         "entity_count": 44,
         "subdomain": "sbr"
       },
-      "fetched_at": "2026-12-30T13:49:58.599Z",
-      "updated_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z",
+      "updated_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://sbr.audit.go.th/",
-      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_created_at": "2026-12-30T23:54:43.898Z",
       "source_modified_at": "2026-09-25T08:15:47Z",
       "content_hash": "da1e0f5abf91e8f4be4eba07b043c67b8fb48d4ea48dfef41382732d9ae1d524",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสิงห์บุรี สิงห์บุรี ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์)",
@@ -172,8 +172,8 @@
         "report_count": 2,
         "region": "rao11"
       },
-      "fetched_at": "2026-12-30T13:49:58.599Z",
-      "updated_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z",
+      "updated_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-30T13:49:58.599Z",
+      "source_created_at": "2026-12-30T23:54:43.898Z",
       "source_modified_at": "2024-10-05T07:00:00.000Z",
       "content_hash": "3f489dbe3df00c67f8f3021ff9f4188e0cbc942530b3adcf8dab59b7095d2223",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสิงห์บุรี สิงห์บุรี ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. รุด ขนส่งสิงห์บุรี ตรวจสอบใบอนุญาตติดถังก๊าซ CNG รถบัสเครือ ‘ชินบุตร’ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ดูชัดๆ นายกเทศมนตรีพรหมบุรี จ.สิงห์บุรี-เมีย โยกหุ้น 2 บ.12 ล้าน - ไม่แจ้ง ป.ป.ช. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต โผล่อีกบริษัท! นายกเทศมนตรี ต.พรหมบุรี สิงห์บุรี ถือหุ้น 9.8 ล. ไม่แจ้ง ป.ป.ช. สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ศาลฎีกาฯฟันนายกเทศมนตรีพรหมบุรี จ.สิงห์บุรี ซุก ป.ป.ช. เงินฝาก 10 ล. ที่ดิน 3 แปลง สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 4,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-30T13:49:58.599Z",
-      "updated_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z",
+      "updated_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-30T13:53:30.866Z",
-      "source_modified_at": "2026-12-30T13:53:30.866Z",
+      "source_created_at": "2026-12-30T23:57:55.275Z",
+      "source_modified_at": "2026-12-30T23:57:55.275Z",
       "content_hash": "edec60bf62b795cf05ecae35b284ed8e7f6eb4a54e20298992ee93edaa4d4f99",
       "search_text": "สถิติท่องเที่ยว จังหวัดสิงห์บุรี Sing Buri ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 943505 คน รายได้ 1673.44 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,525 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-30T13:53:30.866Z",
-      "updated_at": "2026-12-30T13:53:30.866Z"
+      "fetched_at": "2026-12-30T23:57:55.275Z",
+      "updated_at": "2026-12-30T23:57:55.275Z"
+    },
+    {
+      "id": "singburi:ckan:dbd7225c-cdb4-44fd-8995-2ef4ad241e01",
+      "external_id": "dbd7225c-cdb4-44fd-8995-2ef4ad241e01",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T01:11:31.559Z",
+      "source_modified_at": "2026-12-30T18:43:51.995Z",
+      "content_hash": "7967a537f2b2c57bea7b059f8fd72537c7374899ae5f93ab554dc57dd5221515",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_07",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:c8dc9fd3-09f2-469d-9a4e-1fb4da3e2d96",
+      "external_id": "c8dc9fd3-09f2-469d-9a4e-1fb4da3e2d96",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "การมีส่วนร่วม",
+        "ชุมชนต้นน้ำ",
+        "ป่าอนุรักษ์",
+        "สสอ.",
+        "หมู่บ้าน"
+      ],
+      "formats": [
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
+      "source_created_at": "2022-05-22T01:09:40.038Z",
+      "source_modified_at": "2026-12-30T18:43:49.327Z",
+      "content_hash": "da64bfdeb664060a25b8109becadaf3545d5eb953777d6ea9b96ca8222067bda",
+      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-watershed_villages_2564",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "กรมปศุสัตว์",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:33:54.672Z",
+      "source_modified_at": "2026-12-30T18:43:43.491Z",
+      "content_hash": "b42da25d5d77b04f600416daba6bb8cff98a5191ec9c39b7345e68a33fddfcc0",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:908e2340-6209-4c65-a912-d5f1d620e1df",
+      "external_id": "908e2340-6209-4c65-a912-d5f1d620e1df",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:07:15.309Z",
+      "source_modified_at": "2026-12-30T18:41:03.440Z",
+      "content_hash": "9337c6d0f2eca00052607a06fcfd8549f014463801cdc909a6bbcf87bcafa8e4",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:a6a3ca5e-a2ea-4cf4-b839-bfd6c0dcdf52",
+      "external_id": "a6a3ca5e-a2ea-4cf4-b839-bfd6c0dcdf52",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:07:08.141Z",
+      "source_modified_at": "2026-12-30T18:40:50.047Z",
+      "content_hash": "14af00085a7f100c5a803339fc20060b5ecfe5ae92f31840032d0e683f653ff2",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:743e561e-7f34-4ca8-8d4b-5588e2d03b67",
+      "external_id": "743e561e-7f34-4ca8-8d4b-5588e2d03b67",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:07:12.006Z",
+      "source_modified_at": "2026-12-30T18:40:36.425Z",
+      "content_hash": "56343f6735f87d80005eae8423d6fd7d3cf3cf5b4f5f2a63cfa7aa965e05f223",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "pcd-13_8_waste_commu_recover",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:3d216629-e4e1-4b31-95c2-9e2a8007291d",
+      "external_id": "3d216629-e4e1-4b31-95c2-9e2a8007291d",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T01:08:35.750Z",
+      "source_modified_at": "2026-12-30T18:39:20.138Z",
+      "content_hash": "469d848e8668f5bf98861e1aed70c977dec89d6c6c4941e2ac14b54cabcb1f0c",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:214e896b-2965-4555-b1c4-a6a2c135a32e",
+      "external_id": "214e896b-2965-4555-b1c4-a6a2c135a32e",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T01:11:13.422Z",
+      "source_modified_at": "2026-12-30T18:39:00.837Z",
+      "content_hash": "0c14379d53540cdd54848d6c706b2f27802be2fe1ae3917c19ea2df08b0d2d69",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:ebb1a22a-4c58-4837-968f-69687af1976f",
+      "external_id": "ebb1a22a-4c58-4837-968f-69687af1976f",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "SDG12",
+        "SDG12.b",
+        "จำนวนนักท่องเที่ยว",
+        "นักท่องเที่ยวชาวไทย",
+        "นักท่องเที่ยวต่างชาติ",
+        "สถิตินักท่องเที่ยว"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-stat-tourism",
+      "source_created_at": "2022-05-22T01:07:51.256Z",
+      "source_modified_at": "2026-12-30T18:38:58.112Z",
+      "content_hash": "b74b41f9cc4b8d71da7ad094dfddcb742929742b74ee07438d5c8d8097470b9f",
+      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-stat-tourism",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:781e1482-2a62-47b3-b380-7bfb3b58f571",
+      "external_id": "781e1482-2a62-47b3-b380-7bfb3b58f571",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T01:11:17.804Z",
+      "source_modified_at": "2026-12-30T18:38:35.512Z",
+      "content_hash": "36d0b14e36ee549e3234ae1e0d5709de8598b165cce9eef547fca485cbfda6b8",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_05",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:f6af21d3-4ada-441d-8874-86d571eabe0d",
+      "external_id": "f6af21d3-4ada-441d-8874-86d571eabe0d",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T01:07:12.047Z",
+      "source_modified_at": "2026-12-30T18:38:32.050Z",
+      "content_hash": "e4a67f35b869f9a0205ccf4807fac17bd1a294fa32d0691e50b9c13f13a0a0ce",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:c79bf8a0-85d1-44ff-a0af-fd5a8536b1b4",
+      "external_id": "c79bf8a0-85d1-44ff-a0af-fd5a8536b1b4",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T01:11:38.476Z",
+      "source_modified_at": "2026-12-30T18:38:27.997Z",
+      "content_hash": "d18c9e4fbd9710dc43a71f64ae5834b54d36646069b31cb3e6c1798fc90ced82",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:ccdc484c-6c04-4bb8-82a3-4f3aaa309487",
+      "external_id": "ccdc484c-6c04-4bb8-82a3-4f3aaa309487",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T01:11:24.968Z",
+      "source_modified_at": "2026-12-30T18:38:24.759Z",
+      "content_hash": "9395b7321ed0d61034b3cc43c9a62db53d0d6e814495bdff0613bb182c40024e",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
+      "category": "agriculture",
+      "tags": [
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:33:46.986Z",
+      "source_modified_at": "2026-12-30T18:38:21.407Z",
+      "content_hash": "c3470c92fcb64ed2387e6003eb32348db27fe35c42e4f1c867dcef9a4a90b21a",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
+    },
+    {
+      "id": "singburi:ckan:b684828c-f5cc-4e69-9f14-63be78828aa8",
+      "external_id": "b684828c-f5cc-4e69-9f14-63be78828aa8",
+      "province_slug": "singburi",
+      "source_id": "singburi_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T01:07:06.061Z",
+      "source_modified_at": "2026-12-30T18:38:17.472Z",
+      "content_hash": "a30e310b8cde40f31f1192e80b36190f9d3fc869f93f25ced3bdd51c6845d01b",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX สิงห์บุรี",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
     },
     {
       "id": "singburi:ckan:453f4d7a-9d48-4acd-9999-17c280209cdc",
@@ -292,317 +809,8 @@
           "ปลาช่อนแม่ลา"
         ]
       },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:b684828c-f5cc-4e69-9f14-63be78828aa8",
-      "external_id": "b684828c-f5cc-4e69-9f14-63be78828aa8",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T01:07:06.061Z",
-      "source_modified_at": "2026-12-29T18:40:33.031Z",
-      "content_hash": "9392a8110babb9942dd34f21042869ba4e8a912bfdb1ea62892e52df28783281",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:33:46.986Z",
-      "source_modified_at": "2026-12-29T18:40:28.912Z",
-      "content_hash": "a1b63258f7ccf8c7678c870968b9477af65f8c19f45a7d40bd738100fa3d849d",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:ccdc484c-6c04-4bb8-82a3-4f3aaa309487",
-      "external_id": "ccdc484c-6c04-4bb8-82a3-4f3aaa309487",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T01:11:24.968Z",
-      "source_modified_at": "2026-12-29T18:40:25.268Z",
-      "content_hash": "f63031d0db84fe1c46d32509d84a9e0cfb3e19d35f2db9ea022c11a601f34d0f",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:c79bf8a0-85d1-44ff-a0af-fd5a8536b1b4",
-      "external_id": "c79bf8a0-85d1-44ff-a0af-fd5a8536b1b4",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T01:11:38.476Z",
-      "source_modified_at": "2026-12-29T18:40:21.845Z",
-      "content_hash": "bda16cf557e459150e84d63405a149dfcb383acabacb1bfc22f1409d4d4dfb92",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:f6af21d3-4ada-441d-8874-86d571eabe0d",
-      "external_id": "f6af21d3-4ada-441d-8874-86d571eabe0d",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T01:07:12.047Z",
-      "source_modified_at": "2026-12-29T18:40:18.613Z",
-      "content_hash": "5b927761497b9679a5bd3503d9ef8a8c21811b57d54163e6205557239623b99c",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:781e1482-2a62-47b3-b380-7bfb3b58f571",
-      "external_id": "781e1482-2a62-47b3-b380-7bfb3b58f571",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T01:11:17.804Z",
-      "source_modified_at": "2026-12-29T18:40:14.889Z",
-      "content_hash": "5125d2aa625f78b0d12670ba768f0fbc8ea3a5839bb59cc9483efefaca1365ea",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:ebb1a22a-4c58-4837-968f-69687af1976f",
-      "external_id": "ebb1a22a-4c58-4837-968f-69687af1976f",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "SDG12",
-        "SDG12.b",
-        "จำนวนนักท่องเที่ยว",
-        "นักท่องเที่ยวชาวไทย",
-        "นักท่องเที่ยวต่างชาติ",
-        "สถิตินักท่องเที่ยว"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-stat-tourism",
-      "source_created_at": "2022-05-22T01:07:51.256Z",
-      "source_modified_at": "2026-12-29T18:40:11.453Z",
-      "content_hash": "a18ca149529d65159968aea7ea6eec25fbdd5454bef6e37f1d3fc0b84d448f12",
-      "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-stat-tourism",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:214e896b-2965-4555-b1c4-a6a2c135a32e",
-      "external_id": "214e896b-2965-4555-b1c4-a6a2c135a32e",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
-      "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
-      ],
-      "formats": [
-        "XLS"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T01:11:13.422Z",
-      "source_modified_at": "2026-12-29T18:39:49.099Z",
-      "content_hash": "28dcceb420f98d38749cb099fdcc5a1ec9e90095c4497bb9daef6541523f41c4",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:3d216629-e4e1-4b31-95c2-9e2a8007291d",
-      "external_id": "3d216629-e4e1-4b31-95c2-9e2a8007291d",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T01:08:35.750Z",
-      "source_modified_at": "2026-12-29T18:39:46.366Z",
-      "content_hash": "b8b3a53894bb50fdc5f62d2781d011a59b8f4bac7b0573f1cc8ae2a152031da0",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
     },
     {
       "id": "singburi:ckan:6b107145-8bec-4bc9-8adc-3cf795c1f773",
@@ -635,109 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:743e561e-7f34-4ca8-8d4b-5588e2d03b67",
-      "external_id": "743e561e-7f34-4ca8-8d4b-5588e2d03b67",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:07:12.006Z",
-      "source_modified_at": "2026-12-29T18:39:21.904Z",
-      "content_hash": "eb7fe7cc4c40699c4f4965d43d5cf8840e324b7083daf188771b39283490d911",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:a6a3ca5e-a2ea-4cf4-b839-bfd6c0dcdf52",
-      "external_id": "a6a3ca5e-a2ea-4cf4-b839-bfd6c0dcdf52",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:07:08.141Z",
-      "source_modified_at": "2026-12-29T18:39:08.514Z",
-      "content_hash": "37263bbd7ac4e8a633ec1bff279b6d277ae447eac3b266c1ac970146bf83a67c",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:908e2340-6209-4c65-a912-d5f1d620e1df",
-      "external_id": "908e2340-6209-4c65-a912-d5f1d620e1df",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:07:15.309Z",
-      "source_modified_at": "2026-12-29T18:38:54.766Z",
-      "content_hash": "db60393dcd937d957de07ec57c847051253a8e406039b01e7a8c6e19bae9668e",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
     },
     {
       "id": "singburi:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -772,115 +879,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "กรมปศุสัตว์",
-      "category": "agriculture",
-      "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:33:54.672Z",
-      "source_modified_at": "2026-12-29T18:38:25.835Z",
-      "content_hash": "25bf4049ad8ec96fdf0110ab0dc445da932c2f51e357bce52d485fc418cf7d4a",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ กรมปศุสัตว์ agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:c8dc9fd3-09f2-469d-9a4e-1fb4da3e2d96",
-      "external_id": "c8dc9fd3-09f2-469d-9a4e-1fb4da3e2d96",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
-      "tags": [
-        "การมีส่วนร่วม",
-        "ชุมชนต้นน้ำ",
-        "ป่าอนุรักษ์",
-        "สสอ.",
-        "หมู่บ้าน"
-      ],
-      "formats": [
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
-      "source_created_at": "2022-05-22T01:09:40.038Z",
-      "source_modified_at": "2026-12-29T18:38:22.674Z",
-      "content_hash": "8519c028e6b898dda53452fb2a4f934967aeceda3154d2daca1a25c93e120a41",
-      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-watershed_villages_2564",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
-    },
-    {
-      "id": "singburi:ckan:dbd7225c-cdb4-44fd-8995-2ef4ad241e01",
-      "external_id": "dbd7225c-cdb4-44fd-8995-2ef4ad241e01",
-      "province_slug": "singburi",
-      "source_id": "singburi_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://singburi.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T01:11:31.559Z",
-      "source_modified_at": "2026-12-29T18:38:16.801Z",
-      "content_hash": "26e6661a37af1e8b54479be3e929005f9de6ab84b7bd3d757eb29440d32c5c3a",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX สิงห์บุรี",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
     },
     {
       "id": "singburi:ckan:131a66f1-1348-4644-a898-aa8b7145102d",
@@ -910,8 +910,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
     },
     {
       "id": "singburi:ckan:84c8ed2d-d379-4d5e-aa3a-2163485f3443",
@@ -945,8 +945,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-30T14:07:30.255Z",
-      "updated_at": "2026-12-30T14:07:30.255Z"
+      "fetched_at": "2026-12-31T00:11:16.953Z",
+      "updated_at": "2026-12-31T00:11:16.953Z"
     }
   ],
   "env_readings": [
@@ -960,22 +960,22 @@
       "district": "ต.บางมัญ อ.เมือง",
       "latitude": 14.8933874,
       "longitude": 100.4130773,
-      "primary_value": 51.9,
+      "primary_value": 61.5,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 51.9,
+        "pm25": 61.5,
         "pm10": null,
-        "aqi": 139,
-        "o3": 58,
-        "co": 0.5,
-        "no2": 36,
-        "so2": 2,
+        "aqi": 164,
+        "o3": 1,
+        "co": 0.9,
+        "no2": 21,
+        "so2": 1,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บางมัญ อ.เมือง, สิงห์บุรี"
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:air_quality:open_meteo:singburi_center",
@@ -987,19 +987,19 @@
       "district": "อ.เมืองสิงห์บุรี",
       "latitude": 14.900002,
       "longitude": 100.399994,
-      "primary_value": 34.2,
+      "primary_value": 61.5,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 34.2,
-        "pm10": 34.6,
-        "us_aqi": 96,
-        "ozone": 60,
-        "no2": 41.3,
+        "pm25": 61.5,
+        "pm10": 61.9,
+        "us_aqi": 115,
+        "ozone": 19,
+        "no2": 36.8,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:water_level:thaiwater:1106457",
@@ -1011,22 +1011,22 @@
       "district": "อ.อินทร์บุรี",
       "latitude": 15.05502,
       "longitude": 100.32081,
-      "primary_value": 9.94,
+      "primary_value": 9.95,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 9.94,
+        "waterlevel_msl": 9.95,
         "waterlevel_m": null,
-        "storage_percent": 80.81,
+        "storage_percent": 80.89,
         "situation_level": 4,
         "river": "คลองบางโฉมศรี",
-        "diff_wl_bank": 2.36,
+        "diff_wl_bank": 2.35,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ชีน้ำร้าย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:30:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:40:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:water_level:thaiwater:1373273",
@@ -1038,22 +1038,22 @@
       "district": "อ.ค่ายบางระจัน",
       "latitude": 14.815288,
       "longitude": 100.36448,
-      "primary_value": 8.21,
+      "primary_value": 8.22,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 8.21,
+        "waterlevel_msl": 8.22,
         "waterlevel_m": null,
-        "storage_percent": 79.71,
+        "storage_percent": 79.84,
         "situation_level": 4,
         "river": null,
-        "diff_wl_bank": 1.58,
+        "diff_wl_bank": 1.57,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โพสังโฆ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:30:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:40:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:water_level:thaiwater:2723",
@@ -1080,7 +1080,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T05:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:water_level:thaiwater:68",
@@ -1092,22 +1092,22 @@
       "district": "อ.พรหมบุรี",
       "latitude": 14.79091,
       "longitude": 100.45184,
-      "primary_value": 1.04,
+      "primary_value": 0.92,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 1.04,
+        "waterlevel_msl": 0.92,
         "waterlevel_m": null,
-        "storage_percent": 19.24,
+        "storage_percent": 18.26,
         "situation_level": 2,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 9.89,
+        "diff_wl_bank": 10.01,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "พรหมบุรี",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:30:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:40:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:water_level:thaiwater:1373272",
@@ -1119,22 +1119,22 @@
       "district": "อ.เมืองสิงห์บุรี",
       "latitude": 14.870205,
       "longitude": 100.408585,
-      "primary_value": 1.58,
+      "primary_value": 1.53,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 1.58,
+        "waterlevel_msl": 1.53,
         "waterlevel_m": null,
-        "storage_percent": 13,
+        "storage_percent": 12.59,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 10.57,
+        "diff_wl_bank": 10.62,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ต้นโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:30:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:40:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:water_level:thaiwater:71",
@@ -1146,22 +1146,22 @@
       "district": "อ.อินทร์บุรี",
       "latitude": 15.00602,
       "longitude": 100.33088,
-      "primary_value": 3.1,
+      "primary_value": 3.11,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 3.1,
+        "waterlevel_msl": 3.11,
         "waterlevel_m": null,
-        "storage_percent": 12.28,
+        "storage_percent": 12.36,
         "situation_level": 2,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 12,
+        "diff_wl_bank": 11.99,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "อินทร์บุรี",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:30:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:40:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492363",
@@ -1182,8 +1182,8 @@
         "tambon": "เชิงกลัด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492364",
@@ -1204,8 +1204,8 @@
         "tambon": "เชิงกลัด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492365",
@@ -1226,8 +1226,8 @@
         "tambon": "พิกุลทอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492366",
@@ -1248,8 +1248,8 @@
         "tambon": "พิกุลทอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1106457",
@@ -1270,8 +1270,8 @@
         "tambon": "ชีน้ำร้าย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1316395",
@@ -1292,8 +1292,8 @@
         "tambon": "ต้นโพธิ์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T12:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T22:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1373272",
@@ -1314,8 +1314,8 @@
         "tambon": "ต้นโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1373273",
@@ -1336,8 +1336,8 @@
         "tambon": "โพสังโฆ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:68",
@@ -1358,8 +1358,8 @@
         "tambon": "พรหมบุรี",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:71",
@@ -1380,8 +1380,8 @@
         "tambon": "อินทร์บุรี",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:72",
@@ -1402,8 +1402,8 @@
         "tambon": "โพธิ์ชัย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T13:00:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     },
     {
       "id": "singburi:hotspot:firms_viirs:singburi",
@@ -1459,7 +1459,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-30T07:20:00.000Z",
-      "fetched_at": "2026-12-30T13:49:25.598Z"
+      "fetched_at": "2026-12-30T23:54:17.450Z"
     }
   ],
   "news": [
@@ -1478,7 +1478,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi_sao_a47eb9e23f1e7c4d388736b8",
@@ -1495,7 +1495,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi_nacc_a5ad936f0e84bea9bd0d2082",
@@ -1512,7 +1512,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi_nacc_09fb429293063e60ad24a2c6",
@@ -1529,7 +1529,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi_nacc_aefd353084c03e3277ef3485",
@@ -1546,7 +1546,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi_nacc_5674a5d22227b7f34f10507d",
@@ -1563,7 +1563,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T13:49:58.599Z"
+      "fetched_at": "2026-12-30T23:54:43.898Z"
     },
     {
       "id": "singburi_news_da2933917e9bfe6cdbeebeed",
@@ -1579,7 +1579,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_49b6a1b38a62b78d5872acd8",
@@ -1595,7 +1595,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_61820d7e9fa6a115b5120b40",
@@ -1611,7 +1611,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_fee4321d530106a6c32f90d4",
@@ -1627,7 +1627,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_e46f9a69843dcf70bc61e0b0",
@@ -1643,23 +1643,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
-      "id": "singburi_news_f1ae4448dfc06b1e03cbdf65",
+      "id": "singburi_news_cd8107b5451ee951117fec97",
       "province_slug": "singburi",
       "source_id": "singburi_news_rss",
-      "title": "ผู้ว่าฯ สิงห์บุรีเร่งให้ความช่วยเหลือ ลูกสาวเผยแม่ปลอดภัยแล้ว หลังถูกสามีหึงโหดใช้มีดแทงปางตาย - NBT CONNEXT",
-      "summary": "ผู้ว่าฯ สิงห์บุรีเร่งให้ความช่วยเหลือ ลูกสาวเผยแม่ปลอดภัยแล้ว หลังถูกสามีหึงโหดใช้มีดแทงปางตาย NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTlJybVZzQzBUNmp5dkh0RTlkcURQdVVjWVBhRTViV01PVUI2WERqaE1lcGJ4emdHb0VETjR6QmdnaVdjazNSbU1BNEo1RjhwZzgxNGJhajR0TGlQd2pud1V5OVdvZTBBdnUzMQ?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-08-27T07:00:00.000Z",
+      "title": "“ภัทรพงศ์” ลงพื้นที่สิงห์บุรี ติดตามการก่อสร้างสะพานบางระจัน 3 เร่งเสริมความแข็งแรงเขื่อนป้องกันตลิ่ง พร้อมรับฤดูน้ำหลาก - กรมประชาสัมพันธ์ - thailand.go.th",
+      "summary": "“ภัทรพงศ์” ลงพื้นที่สิงห์บุรี ติดตามการก่อสร้างสะพานบางระจัน 3 เร่งเสริมความแข็งแรงเขื่อนป้องกันตลิ่ง พร้อมรับฤดูน้ำหลาก - กรมประชาสัมพันธ์ thailand.go.th",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96eXAwa04wN1NxRUdEdG9CbFQyVkh6S2VxXzJFNlEtZW5zVGdQNExmR2lfaU9Za0Z3dFc2UG5CeXIxVzF1ZS1Tak1aa1E3Vmh4RmRMZkdRbkV3OTI5bnhCSGRTTG10cEw5MTd5Y05md25ONFVESmc?oc=5",
+      "agency": "thailand.go.th",
+      "published_at": "2026-07-16T07:00:00.000Z",
       "tags": [
         "สิงห์บุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_da9e3eb4ca207c07f6212010",
@@ -1675,7 +1675,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_e7a64acc6c5c902bec14391c",
@@ -1691,39 +1691,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
-    },
-    {
-      "id": "singburi_news_b98ec75243c6478011cacaec",
-      "province_slug": "singburi",
-      "source_id": "singburi_news_rss",
-      "title": "หัวหน้าผู้ตรวจฯ แรงงาน ลงพื้นที่ จ.สิงห์บุรี ตรวจติดตามความก้าวหน้าผลการดำเนินงานตามแผนการตรวจฯ รอบที่ 2 - กระทรวงแรงงาน",
-      "summary": "หัวหน้าผู้ตรวจฯ แรงงาน ลงพื้นที่ จ.สิงห์บุรี ตรวจติดตามความก้าวหน้าผลการดำเนินงานตามแผนการตรวจฯ รอบที่ 2 กระทรวงแรงงาน",
-      "url": "https://news.google.com/rss/articles/CBMiywlBVV95cUxQdGhnMndMUkl1YjY1ZkRwVlF1NWFsZmZGT1NqanVkQW0zdUN1SkF2UTlWY0RaWGdRQ29IQUd6SWZQWlBLZ1lsVGprY2kwNmdvQW9IU0NxOWpJNUg5QV9ZZkgwOWxrcmxsUGZheUtQVkNnSXdqOEJ2ekxWZHZZS091SG9FT3gxeldIN3hQRjl5ZS1DTWdFdjZxWFJSdGMwMGFtWWRyemFEbWNNU3M5MVUyY3RoZWpIVW9CTnUxMGRIWDdwQ2JjV09VT21wRWxkUEZpZlBZdnY2ZVhlaTk5RDhzcGhUNGF3RmRKZkltTkJzNWUtZXhtb1FudFVmcHFZNTV1VGl4OGxrUGprRUtxVENCTVdRSFR4aTVkQjlURy1YR094SFdZa3VhVWxTX3A1alUycDZIVmN6NkplcERHLUgtb3JGUU1fV0hublFMdjBocGhhd0dJZGp3MHZJVlVRZmVUei15RWc3MTg0ZmlZWUYzeFc2QUt3NHg2MjFta2VlVDlINHh1THN4OFMxbEZndzlNaWpNUGJkMTdzY2xKSE5NUElvUzRNT3NsV2NhV2trVnVETEVNT3BQMzJ6cGQydjRZbXJsVGhQTEZTNWFydWdSLXlnS3FkNjFXMS1iak1aYkU5U0p2TnFuYW53RXNxNmgyZXVCVWhkYlk5WkJhcUZDbGZzVjZNSURBZTVrcWRMX1ZLWjJTMWVQdVgzRnVtQUdodDA5MzNRT0lJajlRa0dCeUZacmJBeUhtQUZTSmo0aXpLU3ZOemw2TXVPQkVXVFBuMWZiTlRWU0JseElnWDdGdXBQT0NmcFhUb0pWTmY2VDFkY2FQaFV1RUtBNnBlRGRLUTJZbGU0Z0d4NVdIQ1RNSmJiZHc3ZTh5cm90MXB1UDVWR0FUTm5jRnBzdkNEY1hDcmo4bjJFRnc4Y05hV1Y5U3ZZREhrdldWcUhxMmg5ZDYxNURMU2JYd3JGN3ZsWFZ0eUhpWEV6YzRTMFgxVC1CQTNiSTdCd1lhdWttMWdFVmRHZl9hclZRVDNhLUd1M3RHQ2ZEbk1xdUZHdVQ0cENsNGNtY1N4S19qcDQ5SjBpYmZJZWNZUWxDaTR5elNyLVYxNkhHeGFldWJHRlZjajlPZmJfUC1jSWFkTkpQVWw5RE92ei1KdjdVanN3VVk0UDlzQ0VXb29uOGVaVzZleFMyOERqbFJWeDVWNy0yZ2JRLXhwQklxeV8yaVlhVTdoelE1TWEyU2ZQUVpwajhtVHg0cl9Tc183WHIyRldyR1hienNrckdsN044a24tRFctbGVKRjY0b0ozR0NzanBCSUhqOXdJeDNIdFpoSXhfY1k2RjAzU2tDZjJWQzVvYm45YmFEend2Wl9KVjAxQy1COG5nWGVmYXk2ZU0xNE90eFZ2eDhNWkd5clpicnJ5MzM2cTR6ZVg0c2M2d1BNUTF0THlfejlCRUhsYkZFbnprNWJvT3R2ZW5WalJsNm1xb2dtSWJnQUMwWVRwelNZZ29iaW5reDdTdWR0cl9vbFJtcE54MFBkVTl2QnQyZV8xU1BPNzRPclA3SzBMNXRyNkV4bHlia3hGektyWV9IOVJrekFhbmhMVWZRS2pNM2ZoMVYyVFNZazJsc0w1a2owUkE?oc=5",
-      "agency": "กระทรวงแรงงาน",
-      "published_at": "2026-03-26T11:45:13.000Z",
-      "tags": [
-        "สิงห์บุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
-    },
-    {
-      "id": "singburi_news_fba5ff4d1be8fbf2c252a48b",
-      "province_slug": "singburi",
-      "source_id": "singburi_news_rss",
-      "title": "เตรียม กกต.อบจ.สิงห์บุรี - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "เตรียม กกต.อบจ.สิงห์บุรี สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mbllOYS1NR0Y1SlBET0x5dkd6S1hSbnVDamZMQXNyMkZReWZ4RWp2VlM1WU5NaEZSOGJ6Q0ZZbXZ0TFEtaTBjWDA1QUw3YmlmcXloUnNmc2ZwRlkzWHd1WFM2cGVwQU41R2l2NUw2MG4?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2024-10-10T07:00:00.000Z",
-      "tags": [
-        "สิงห์บุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_1e379dfa8a1284eb3447005a",
@@ -1739,7 +1707,55 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
+    },
+    {
+      "id": "singburi_news_b98ec75243c6478011cacaec",
+      "province_slug": "singburi",
+      "source_id": "singburi_news_rss",
+      "title": "หัวหน้าผู้ตรวจฯ แรงงาน ลงพื้นที่ จ.สิงห์บุรี ตรวจติดตามความก้าวหน้าผลการดำเนินงานตามแผนการตรวจฯ รอบที่ 2 - กระทรวงแรงงาน",
+      "summary": "หัวหน้าผู้ตรวจฯ แรงงาน ลงพื้นที่ จ.สิงห์บุรี ตรวจติดตามความก้าวหน้าผลการดำเนินงานตามแผนการตรวจฯ รอบที่ 2 กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMiywlBVV95cUxQdGhnMndMUkl1YjY1ZkRwVlF1NWFsZmZGT1NqanVkQW0zdUN1SkF2UTlWY0RaWGdRQ29IQUd6SWZQWlBLZ1lsVGprY2kwNmdvQW9IU0NxOWpJNUg5QV9ZZkgwOWxrcmxsUGZheUtQVkNnSXdqOEJ2ekxWZHZZS091SG9FT3gxeldIN3hQRjl5ZS1DTWdFdjZxWFJSdGMwMGFtWWRyemFEbWNNU3M5MVUyY3RoZWpIVW9CTnUxMGRIWDdwQ2JjV09VT21wRWxkUEZpZlBZdnY2ZVhlaTk5RDhzcGhUNGF3RmRKZkltTkJzNWUtZXhtb1FudFVmcHFZNTV1VGl4OGxrUGprRUtxVENCTVdRSFR4aTVkQjlURy1YR094SFdZa3VhVWxTX3A1alUycDZIVmN6NkplcERHLUgtb3JGUU1fV0hublFMdjBocGhhd0dJZGp3MHZJVlVRZmVUei15RWc3MTg0ZmlZWUYzeFc2QUt3NHg2MjFta2VlVDlINHh1THN4OFMxbEZndzlNaWpNUGJkMTdzY2xKSE5NUElvUzRNT3NsV2NhV2trVnVETEVNT3BQMzJ6cGQydjRZbXJsVGhQTEZTNWFydWdSLXlnS3FkNjFXMS1iak1aYkU5U0p2TnFuYW53RXNxNmgyZXVCVWhkYlk5WkJhcUZDbGZzVjZNSURBZTVrcWRMX1ZLWjJTMWVQdVgzRnVtQUdodDA5MzNRT0lJajlRa0dCeUZacmJBeUhtQUZTSmo0aXpLU3ZOemw2TXVPQkVXVFBuMWZiTlRWU0JseElnWDdGdXBQT0NmcFhUb0pWTmY2VDFkY2FQaFV1RUtBNnBlRGRLUTJZbGU0Z0d4NVdIQ1RNSmJiZHc3ZTh5cm90MXB1UDVWR0FUTm5jRnBzdkNEY1hDcmo4bjJFRnc4Y05hV1Y5U3ZZREhrdldWcUhxMmg5ZDYxNURMU2JYd3JGN3ZsWFZ0eUhpWEV6YzRTMFgxVC1CQTNiSTdCd1lhdWttMWdFVmRHZl9hclZRVDNhLUd1M3RHQ2ZEbk1xdUZHdVQ0cENsNGNtY1N4S19qcDQ5SjBpYmZJZWNZUWxDaTR5elNyLVYxNkhHeGFldWJHRlZjajlPZmJfUC1jSWFkTkpQVWw5RE92ei1KdjdVanN3VVk0UDlzQ0VXb29uOGVaVzZleFMyOERqbFJWeDVWNy0yZ2JRLXhwQklxeV8yaVlhVTdoelE1TWEyU2ZQUVpwajhtVHg0cl9Tc183WHIyRldyR1hienNrckdsN044a24tRFctbGVKRjY0b0ozR0NzanBCSUhqOXdJeDNIdFpoSXhfY1k2RjAzU2tDZjJWQzVvYm45YmFEend2Wl9KVjAxQy1COG5nWGVmYXk2ZU0xNE90eFZ2eDhNWkd5clpicnJ5MzM2cTR6ZVg0c2M2d1BNUTF0THlfejlCRUhsYkZFbnprNWJvT3R2ZW5WalJsNm1xb2dtSWJnQUMwWVRwelNZZ29iaW5reDdTdWR0cl9vbFJtcE54MFBkVTl2QnQyZV8xU1BPNzRPclA3SzBMNXRyNkV4bHlia3hGektyWV9IOVJrekFhbmhMVWZRS2pNM2ZoMVYyVFNZazJsc0w1a2owUkE?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-03-26T11:45:13.000Z",
+      "tags": [
+        "สิงห์บุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T00:11:50.427Z"
+    },
+    {
+      "id": "singburi_news_f1ae4448dfc06b1e03cbdf65",
+      "province_slug": "singburi",
+      "source_id": "singburi_news_rss",
+      "title": "ผู้ว่าฯ สิงห์บุรีเร่งให้ความช่วยเหลือ ลูกสาวเผยแม่ปลอดภัยแล้ว หลังถูกสามีหึงโหดใช้มีดแทงปางตาย - NBT CONNEXT",
+      "summary": "ผู้ว่าฯ สิงห์บุรีเร่งให้ความช่วยเหลือ ลูกสาวเผยแม่ปลอดภัยแล้ว หลังถูกสามีหึงโหดใช้มีดแทงปางตาย NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTlJybVZzQzBUNmp5dkh0RTlkcURQdVVjWVBhRTViV01PVUI2WERqaE1lcGJ4emdHb0VETjR6QmdnaVdjazNSbU1BNEo1RjhwZzgxNGJhajR0TGlQd2pud1V5OVdvZTBBdnUzMQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-08-27T07:00:00.000Z",
+      "tags": [
+        "สิงห์บุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T00:11:50.427Z"
+    },
+    {
+      "id": "singburi_news_fba5ff4d1be8fbf2c252a48b",
+      "province_slug": "singburi",
+      "source_id": "singburi_news_rss",
+      "title": "เตรียม กกต.อบจ.สิงห์บุรี - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เตรียม กกต.อบจ.สิงห์บุรี สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mbllOYS1NR0Y1SlBET0x5dkd6S1hSbnVDamZMQXNyMkZReWZ4RWp2VlM1WU5NaEZSOGJ6Q0ZZbXZ0TFEtaTBjWDA1QUw3YmlmcXloUnNmc2ZwRlkzWHd1WFM2cGVwQU41R2l2NUw2MG4?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2024-10-10T07:00:00.000Z",
+      "tags": [
+        "สิงห์บุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_7f31e3b9a2540b58e3a6741a",
@@ -1755,7 +1771,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     },
     {
       "id": "singburi_news_3f93bb11f857a427f9e11778",
@@ -1771,23 +1787,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
-    },
-    {
-      "id": "singburi_news_1926de4aa957ef9a2f02cb29",
-      "province_slug": "singburi",
-      "source_id": "singburi_news_rss",
-      "title": "รณรงค์เลือกตั้ง เทศบาลเมืองสิงห์บุรี - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "รณรงค์เลือกตั้ง เทศบาลเมืองสิงห์บุรี สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0Yzh2QTQwZ0ZpbEdIeGV1X2JtRmlvQXRzLXpuU2N0OW5FdmMybjIwWXFmZTFlWV9sOFN3YVgtaExoZ1lpTG9VRVdpNTdCNWlNMFMyMW80YzVaU2FSYmVmRU16UHJ1ZzlnSXdHRFFJOA?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2025-05-01T07:00:00.000Z",
-      "tags": [
-        "สิงห์บุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-30T14:08:04.293Z"
+      "fetched_at": "2026-12-31T00:11:50.427Z"
     }
   ]
 }
