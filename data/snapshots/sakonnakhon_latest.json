@@ -1,9 +1,9 @@
 {
   "province": "sakonnakhon",
-  "generated_at": "2026-12-31T00:25:35.086Z",
+  "generated_at": "2026-12-31T06:02:48.961Z",
   "stats": {
-    "checked": 544,
-    "inserted": 544,
+    "checked": 545,
+    "inserted": 545,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "sakonnakhon_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "sakonnakhon_nasa_firms": {
       "ok": true,
@@ -54,7 +54,7 @@
     },
     "sakonnakhon_gdcatalog": {
       "ok": true,
-      "count": 477
+      "count": 476
     },
     "sakonnakhon_data_go_th": {
       "ok": true,
@@ -66,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 482,
+  "datasets_count": 481,
   "datasets_preview": [
     {
       "id": "sakonnakhon:ref:dopa_districts_47",
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-30T23:54:29.577Z",
-      "source_modified_at": "2026-12-30T23:54:29.577Z",
+      "source_created_at": "2026-12-31T05:28:53.049Z",
+      "source_modified_at": "2026-12-31T05:28:53.049Z",
       "content_hash": "a8407ee2a405ba8ce18abc7cf4b0e6f6ae6cd78ea3e3298ca509de8ab66ea20e",
       "search_text": "รายชื่ออำเภอจังหวัดสกลนคร Sakon Nakhon 18 อำเภอ 125 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 4701 อำเภอเมืองสกลนคร Mueang Sakon Nakhon 47000 ธาตุเชิงชุม, ขมิ้น, งิ้วด่อน, โนนหอม, เชียงเครือ, ท่าแร่, ม่วงลาย, ดงชน, ห้วยยาง, พังขว้าง, ดงมะไฟ, ธาตุนาเวง, เหล่าปอแดง, หนองลาด, ฮางโฮง, โคกก่อง 4702 อำเภอกุสุมาลย์ Kusuman 47210 กุสุมาลย์, นาโพธิ์, นาเพียง, โพธิไพศาล, อุ่มจาน 4703 อำเภอกุดบาก Kut Bak 47180 กุดบาก, นาม่อง, กุดไห 4704 อำเภอพรรณานิคม Phanna Nikhom 47130 พรรณา, วังยาง, พอกน้อย, นาหัวบ่อ, ไร่, ช้างมิ่ง, นาใน, สว่าง, บะฮี, เชิงชุม 4705 อำเภอพังโคน Phang Khon 47160 พังโคน, ม่วงไข่, แร่, ไฮหย่อง, ต้นผึ้ง 4706 อำเภอวาริชภูมิ Waritchaphum 47150 วาริชภูมิ, ปลาโหล, หนองลาด, คำบ่อ, ค้อเขียว 4707 อำเภอนิคมน้ำอูน Nikhom Nam Un 47270 นิคมน้ำอูน, หนองปลิง, หนองบัว, สุวรรณคาม 4708 อำเภอวานรนิวาส Wanon Niwat 47120 วานรนิวาส, เดื่อศรีคันไชย, ขัวก่าย, หนองสนม, คูสะคาม, ธาตุ, หนองแวง, ศรีวิชัย, นาซอ, อินทร์แปลง, นาคำ, คอนสวรรค์, กุดเรือคำ, หนองแวงใต้ 4709 อำเภอคำตากล้า Kham Ta Kla 47250 คำตากล้า, หนองบัวสิม, นาแต้, แพด 4710 อำเภอบ้านม่วง Ban Muang 47140 ม่วง, มาย, ดงหม้อทอง, ดงเหนือ, ดงหม้อทองใต้, ห้วยหลัว, โนนสะอาด, หนองกวั่ง, บ่อแก้ว 4711 อำเภออากาศอำนวย Akat Amnuai 47170 อากาศ, โพนแพง, วาใหญ่, โพนงาม, ท่าก้อน, นาฮี, บะหว้า, สามัคคีพัฒนา 4712 อำเภอสว่างแดนดิน Sawang Daen Din 47110 สว่างแดนดิน, คำสะอาด, บ้านต้าย, บงเหนือ, โพนสูง, โคกสี, หนองหลวง, บงใต้, ค้อใต้, พันนา, แวง, ทรายมูล, ตาลโกน, ตาลเนิ้ง, ธาตุทอง, บ้านถ่อน 4713 อำเภอส่องดาว Song Dao 47190 ส่องดาว, ท่าศิลา, วัฒนา, ปทุมวาปี 4714 อำเภอเต่างอย Tao Ngoi 47260 เต่างอย, บึงทวาย, นาตาล, จันทร์เพ็ญ 4715 อำเภอโคกศรีสุพรรณ Khok Si Suphan 47280 ตองโขบ, เหล่าโพนค้อ, ด่านม่วงคำ, แมดนาท่ม 4716 อำเภอเจริญศิลป์ Charoen Sin 47290 บ้านเหล่า, เจริญศิลป์, ทุ่งแก, โคกศิลา, หนองแปน 4717 อำเภอโพนนาแก้ว Phon Na Kaeo 47230 บ้านโพน, นาแก้ว, นาตงวัฒนา, บ้านแป้น, เชียงสือ 4718 อำเภอภูพาน Phu Phan 47310 สร้างค้อ, หลุบเลา, โคกภู, กกปลาซิว",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 125,
         "province_code": "47"
       },
-      "fetched_at": "2026-12-30T23:54:29.577Z",
-      "updated_at": "2026-12-30T23:54:29.577Z"
+      "fetched_at": "2026-12-31T05:28:53.049Z",
+      "updated_at": "2026-12-31T05:28:53.049Z"
     },
     {
       "id": "sakonnakhon:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://snk.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
-      "source_modified_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_modified_at": "2026-12-31T05:29:05.954Z",
       "content_hash": "bf319cef7d6296154cdd8f6fb8d71d0a41f6b73945940379148fd486f6f1eee6",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสกลนคร สกลนคร อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกุสุมาลย์ อ.กุสุมาลย์ จ.สกลนคร กุสุมาลย์ กุสุมาลย์ องค์การบริหารส่วนตำบลนาเพียง อ.กุสุมาลย์ จ.สกลนคร กุสุมาลย์ นาเพียง องค์การบริหารส่วนตำบลนาโพธิ์ อ.กุสุมาลย์ จ.สกลนคร กุสุมาลย์ นาโพธิ์ องค์การบริหารส่วนตำบลโพธิไพศาล อ.กุสุมาลย์ จ.สกลนคร กุสุมาลย์ โพธิไพศาล องค์การบริหารส่วนตำบลอุ่มจาน อ.กุสุมาลย์ จ.สกลนคร กุสุมาลย์ อุ่มจาน องค์การบริหารส่วนตำบลคำตากล้า อ.คำตากล้า จ.สกลนคร คำตากล้า คำตากล้า องค์การบริหารส่วนตำบลนาแต้ อ.คำตากล้า จ.สกลนคร คำตากล้า นาแต้ องค์การบริหารส่วนตำบลหนองบัวสิม อ.คำตากล้า จ.สกลนคร คำตากล้า หนองบัวสิม องค์การบริหารส่วนตำบลด่านม่วงคำ อ.โคกศรีสุพรรณ จ.สกลนคร โคกศรีสุพรรณ ด่านม่วงคำ องค์การบริหารส่วนตำบลแมดนาท่ม อ.โคกศรีสุพรรณ จ.สกลนคร โคกศรีสุพรรณ แมดนาท่ม องค์การบริหารส่วนตำบลเหล่าโพนค้อ อ.โคกศรีสุพรรณ จ.สกลนคร โคกศรีสุพรรณ เหล่าโพนค้อ องค์การบริหารส่วนตำบลโคกศิลา อ.เจริญศิลป์ จ.สกลนคร เจริญศิลป์ โคกศิลา องค์การบริหารส่วนตำบลเจริญศิลป์ อ.เจริญศิลป์ จ.สกลนคร เจริญศิลป์ เจริญศิลป์ องค์การบริหารส่วนตำบลทุ่งแก อ.เจริญศิลป์ จ.สกลนคร เจริญศิลป์ ทุ่งแก องค์การบริหารส่วนตำบลบ้านเหล่า อ.เจริญศิลป์ จ.สกลนคร เจริญศิลป์ บ้านเหล่า องค์การบริหารส่วนตำบลหนองแปน อ.เจริญศิลป์ จ.สกลนคร เจริญศิลป์ หนองแปน องค์การบริหารส่วนตำบลจันทร์เพ็ญ อ.เต่างอย จ.สกลนคร เต่างอย จันทร์เพ็ญ องค์การบริหารส่วนตำบลเต่างอย อ.เต่างอย จ.สกลนคร เต่างอย เต่างอย องค์การบริหารส่วนตำบลนาตาล อ.เต่างอย จ.สกลนคร เต่างอย นาตาล องค์การบริหารส่วนตำบลบึงทวาย อ.เต่างอย จ.สกลนคร เต่างอย บึงทวาย องค์การบริหารส่วนตำบลนิคมน้ำอูน อ.นิคมน้ำอูน จ.สกลนคร นิคมน้ำอูน นิคมน้ำอูน องค์การบริหารส่วนตำบลสุวรรณคาม อ.นิคมน้ำอูน จ.สกลนคร นิคมน้ำอูน สุวรรณคาม องค์การบริหารส่วนตำบลหนองบัว อ.นิคมน้ำอูน จ.สกลนคร นิคมน้ำอูน หนองบัว องค์การบริหารส่วนตำบลหนองปลิง อ.นิคมน้ำอูน จ.สกลนคร นิคมน้ำอูน หนองปลิง องค์การบริหารส่วนตำบลดงหม้อทอง อ.บ้านม่วง จ.สกลนคร บ้านม่วง ดงหม้อทอง องค์การบริหารส่วนตำบลดงหม้อทองใต้ อ.บ้านม่วง จ.สกลนคร บ้านม่วง ดงหม้อทองใต้ องค์การบริหารส่วนตำบลดงเหนือ อ.บ้านม่วง จ.สกลนคร บ้านม่วง ดงเหนือ องค์การบริหารส่วนตำบลโนนสะอาด อ.บ้านม่วง จ.สกลนคร บ้านม่วง โนนสะอาด องค์การบริหารส่วนตำบลบ่อแก้ว อ.บ้านม่วง จ.สกลนคร บ้านม่วง บ่อแก้ว องค์การบริหารส่วนตำบลม่วง อ.บ้านม่วง จ.สกลนคร บ้านม่วง ม่วง องค์การบริหารส่วนตำบลมาย อ.บ้านม่วง จ.สกลนคร บ้านม่วง มาย องค์การบริหารส่วนตำบลหนองกวั่ง อ.บ้านม่วง จ.สกลนคร บ้านม่วง หนองกวั่ง องค์การบริหารส่วนตำบลช้างมิ่ง อ.พรรณานิคม จ.สกลนคร พรรณานิคม ช้างมิ่ง องค์การบริหารส่วนตำบลเชิงชุม อ.พรรณานิคม จ.สกลนคร พรรณานิคม เชิงชุม องค์การบริหารส่วนตำบลบะฮี อ.พรรณานิคม จ.สกลนคร พรรณานิคม บะฮี องค์การบริหารส่วนตำบลต้นผึ้ง อ.พังโคน จ.สกลนคร พังโคน ต้นผึ้ง องค์การบริหารส่วนตำบลม่วงไข่ อ.พังโคน จ.สกลนคร พังโคน ม่วงไข่ องค์การบริหารส่วนตำบลนาตงวัฒนา อ.โพนนาแก้ว จ.สกลนคร โพนนาแก้ว นาตงวัฒนา องค์การบริหารส่วนตำบลบ้านแป้น อ.โพนนาแก้ว จ.สกลนคร โพนนาแก้ว บ้านแป้น องค์การบริหารส่วนตำบลกกปลาซิว อ.ภูพาน จ.สกลนคร ภูพาน กกปลาซิว องค์การบริหารส่วนตำบลหลุบเลา อ.ภูพาน จ.สกลนคร ภูพาน หลุบเลา องค์การบริหารส่วนตำบลขมิ้น อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร ขมิ้น องค์การบริหารส่วนตำบลโคกก่อง อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร โคกก่อง องค์การบริหารส่วนตำบลดงชน อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร ดงชน องค์การบริหารส่วนตำบลดงมะไฟ อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร ดงมะไฟ องค์การบริหารส่วนตำบลโนนหอม อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร โนนหอม องค์การบริหารส่วนตำบลพังขว้าง อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร พังขว้าง องค์การบริหารส่วนตำบลม่วงลาย อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร ม่วงลาย องค์การบริหารส่วนตำบลห้วยยาง อ.เมืองสกลนคร จ.สกลนคร เมืองสกลนคร ห้วยยาง องค์การบริหารส่วนตำบลขัวก่าย อ.วานรนิวาส จ.สกลนคร วานรนิวาส ขัวก่าย องค์การบริหารส่วนตำบลคอนสวรรค์ อ.วานรนิวาส จ.สกลนคร วานรนิวาส คอนสวรรค์ องค์การบริหารส่วนตำบลเดื่อศรีคันไชย อ.วานรนิวาส จ.สกลนคร วานรนิวาส เดื่อศรีคันไชย องค์การบริหารส่วนตำบลธาตุ อ.วานรนิวาส จ.สกลนคร วานรนิวาส ธาตุ องค์การบริหารส่วนตำบลนาคำ อ.วานรนิวาส จ.สกลนคร วานรนิวาส นาคำ องค์การบริหารส่วนตำบลวานรนิวาส อ.วานรนิวาส จ.สกลนคร วานรนิวาส วานรนิวาส องค์การบริหารส่วนตำบลศรีวิชัย อ.วานรนิวาส จ.สกลนคร วานรนิวาส ศรีวิชัย องค์การบริหารส่วนตำบลหนอง",
       "raw_metadata": {
         "entity_count": 145,
         "subdomain": "snk"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://snk.audit.go.th/",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
       "source_modified_at": "2026-12-29T07:00:47Z",
       "content_hash": "ebb0582fe6b7a6abd1b246534fad5be5299823f817acbed65000bb2c40abd1dc",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสกลนคร สกลนคร ตรวจสอบรายงานการเงิน การรับงบการเงินประจำปี ณ วันที่ 26 พฤศจิกายน 2569 สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร กิจกรรมตรวจสอบ สตง. ฉบับประจำวันที่ 1 ธันวาคม 2569 สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร กิจกรรมตรวจสอบ สตง. ฉบับประจำวันที่ 26 พฤศจิกายน 2569 สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร กิจกรรมตรวจสอบ สตง. สตภ.6 จัดพิธีมอบโล่รางวัล FFDA ประจำปีงบประมาณ 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 6 (อุดรธานี) กิจกรรมตรวจสอบ สตง. ฉบับประจำวันที่ 11 สิงหาคม 2569 สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร ตรวจสอบรายงานการเงิน สรุปผลการตรวจสอบรายงานการเงินประจำปี 2568 สำนักตรวจเงินแผ่นดินจังหวัดสกลนคร",
@@ -172,8 +172,8 @@
         "report_count": 6,
         "region": "rao6"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
       "source_modified_at": "2026-10-06T07:00:00.000Z",
       "content_hash": "51729608dcff8e205bc12dd5f67483133727e716f592d6e64218e9a5a1a768b8",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสกลนคร สกลนคร ภารกิจป้องกันการทุจริต \"ป.ป.ช. สกลนคร\" รุดตรวจเสาไฟนวัตกรรม ต้นละ 7 หมื่นบาท หลังโซเชียลแฉใช้ 3 ปีพัง ดับแล้ว 4 ต้น topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. สกลนคร\" ลงพื้นที่เชิงรุก ติดตามโครงการสร้างทางหลวงหมายเลข 2218 อ.วาริชภูมิ-อ.กุดบาก \"งบกว่า 399 ล้านบาท\" สแกนงานช่าง-วัสดุอุปกรณ์ สกัดช่องโหว่ล็อกสเปก topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. สกลนคร\" ลุยตรวจสถานีสูบน้ำบ้านพังฮอ 30 ล้าน สร้างเสร็จข้ามปีแต่ยังไม่ได้ใช้ จี้ชลประทานเร่งทดสอบระบบ-คุมเข้มสเปกก่อนส่งมอบ topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. สกลนคร ลุยตรวจ ปมเสาไฟนวัตกรรมต้นละ 7 หมื่นบาท พังซ้ำซาก หลังโซเชียลแฉ ใช้แค่ 3 ปีพัง ดับแล้ว 4 ต้น จี้เทศบาลเคลียร์ปัญหา เหตุใช้งบไม่คุ้มค่า NBT CONNEXT ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.สกลนครลงพื้นที่ตรวจ “เสาไฟนวัตกรรม” ต้นละ 7 หมื่น หลังใช้ 3 ปีพัง สยามรัฐ ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ฟันอดีตนายก อบจ.สกลนคร ฉวยโอกาสช่วงภัยหนาว ฮั้วซื้อผ้าห่มแจก Workpoint TV ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลฯ‘อดีตนายก อบจ.สกลนคร-พวก’ ปมทุจริตจัดซื้อ‘ผ้าห่มนวมกันหนาว’เสียหาย 3 ล้าน สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ฟัน อดีตนายก อบจ.สกลนคร-พวก คดีทุจริตจัดซื้อผ้าห่มกันหนาว วงเงิน 11 ล้าน ข่าวสด ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลอดีตนายก อบจ.สกลนคร ทุจริตจัดซื้อผ้ากันหนาว 11 ล้าน เสียหาย 3 ล้าน NBT CONNEXT ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.สกลนครลงพื้นที่เชิงรุก ตรวจธรรมาภิบาลโรงงาน ลดทุจริต-ดูแลสิ่งแวดล้อม สยามรัฐ ภารกิจป้องกันการทุจริต ข่าว Like สาระ - ป.ป.ช.สั่งรื้อแก้ด่วน ท่อระบายน้ำคร่อมเสาไฟสกลนคร ย้ำจบในงบเดิม 49 ล้าน แนวหน้า ภารกิจป้องกันการทุจริต ป.ป.ช. สกลนคร มอบรางวัลนวัตกรรมต้านทุจริตศึกษา เชิดชูสถานศึกษาต้นแบบสร้างเยาวชนคนดี เดลินิวส์ บัญชีทรัพย์สิน/ร่ำรวยผิดปกติ ป.ป.ช. ลงพื้นที่สอบ ขนส่งสกลนคร ปม ตรวจสภาพรถยนต์ทิพย์-ร่ำรวยผิดปกติ Matichon Online",
@@ -208,8 +208,8 @@
         "item_count": 13,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-30T23:57:55.275Z",
-      "source_modified_at": "2026-12-30T23:57:55.275Z",
+      "source_created_at": "2026-12-31T05:32:28.953Z",
+      "source_modified_at": "2026-12-31T05:32:28.953Z",
       "content_hash": "87cf03a75ae79eafe60cfcf6ccf09a2aaa6f9eb8a7d31394e1cf25883a5d9a1a",
       "search_text": "สถิติท่องเที่ยว จังหวัดสกลนคร Sakon Nakhon ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1962886 คน รายได้ 3577.4 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-30T23:57:55.275Z",
-      "updated_at": "2026-12-30T23:57:55.275Z"
+      "fetched_at": "2026-12-31T05:32:28.953Z",
+      "updated_at": "2026-12-31T05:32:28.953Z"
     },
     {
       "id": "sakonnakhon:ckan:ce916aa1-882b-459c-9e96-61568be28030",
@@ -291,8 +291,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -326,8 +326,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:600748c2-1cc1-4275-8617-ed8e37bb5003",
@@ -360,8 +360,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:eb374b60-a1df-42ea-8f16-39821938f5e7",
@@ -398,8 +398,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:a1a21e11-22ce-45dc-878b-9c3911f2cc6d",
@@ -433,8 +433,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:5e11396d-8c97-48e8-a629-2f35a169c291",
@@ -468,8 +468,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:9ab62df4-c6a3-42d7-97d2-db724c2a074b",
@@ -503,8 +503,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:44523969-da1f-40ba-ab2a-d355dec6bff7",
@@ -535,8 +535,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:fe57ea92-9493-4566-8246-035d577f7e2d",
@@ -568,8 +568,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:5c9461fb-05af-400c-9e57-379ba20cc12f",
@@ -602,8 +602,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:0a8efb75-4149-45cc-81aa-efa54b19c1ce",
@@ -635,8 +635,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:ec504cd5-4393-4006-ad5e-c5d4df085b77",
@@ -669,8 +669,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:65d17ea1-73a8-43e4-a26f-f243e5173f61",
@@ -704,8 +704,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -736,8 +736,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:6b08367e-0423-4aad-8572-4aa7f59a1b70",
@@ -773,8 +773,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:205824c0-26c6-4ff5-bfad-373d3c30ef26",
@@ -807,8 +807,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -843,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:1ef1b855-9737-4b78-9176-0d27a8f3fcc4",
@@ -878,8 +878,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:3ad145d4-8d16-4000-b363-a1d932bd3f00",
@@ -909,8 +909,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     },
     {
       "id": "sakonnakhon:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
@@ -943,8 +943,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:24:56.398Z",
-      "updated_at": "2026-12-31T00:24:56.398Z"
+      "fetched_at": "2026-12-31T06:02:05.262Z",
+      "updated_at": "2026-12-31T06:02:05.262Z"
     }
   ],
   "env_readings": [
@@ -958,13 +958,13 @@
       "district": "ต.ธาตุนาเวง อ.เมือง",
       "latitude": 17.15662,
       "longitude": 104.133216,
-      "primary_value": 26.5,
+      "primary_value": 29.5,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 26.5,
-        "pm10": 48,
-        "aqi": 57,
+        "pm25": 29.5,
+        "pm10": 51,
+        "aqi": 68,
         "o3": null,
         "co": null,
         "no2": null,
@@ -972,8 +972,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ธาตุนาเวง อ.เมือง, สกลนคร"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:air_quality:open_meteo:sakonnakhon_center",
@@ -985,19 +985,19 @@
       "district": "อ.เมืองสกลนคร",
       "latitude": 17.200005,
       "longitude": 104.100006,
-      "primary_value": 16.8,
+      "primary_value": 8.8,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 16.8,
-        "pm10": 17.3,
-        "us_aqi": 67,
-        "ozone": 35,
-        "no2": 35.1,
+        "pm25": 8.8,
+        "pm10": 9.1,
+        "us_aqi": 63,
+        "ozone": 151,
+        "no2": 1.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:3122",
@@ -1023,8 +1023,8 @@
         "tambon": "คำตากล้า",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T03:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:1109519",
@@ -1036,22 +1036,22 @@
       "district": "อ.เมืองสกลนคร",
       "latitude": 17.126015,
       "longitude": 104.140945,
-      "primary_value": 160.65,
+      "primary_value": 160.63,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 160.65,
+        "waterlevel_msl": 160.63,
         "waterlevel_m": null,
-        "storage_percent": 3.17,
+        "storage_percent": 2.46,
         "situation_level": 1,
         "river": "ห้วยเดียก",
-        "diff_wl_bank": 2.75,
+        "diff_wl_bank": 2.77,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ดงมะไฟ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:395",
@@ -1063,22 +1063,22 @@
       "district": "อ.อากาศอำนวย",
       "latitude": 17.777582,
       "longitude": 104.01503,
-      "primary_value": 135.09,
+      "primary_value": 135.08,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 135.09,
+        "waterlevel_msl": 135.08,
         "waterlevel_m": null,
-        "storage_percent": 26.89,
+        "storage_percent": 26.81,
         "situation_level": 2,
         "river": "แม่น้ำสงคราม",
-        "diff_wl_bank": 8.77,
+        "diff_wl_bank": 8.78,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โพนงาม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:11648470",
@@ -1090,22 +1090,22 @@
       "district": "อ.สว่างแดนดิน",
       "latitude": 17.39577,
       "longitude": 103.30043,
-      "primary_value": 163.78,
+      "primary_value": 163.76,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 163.78,
+        "waterlevel_msl": 163.76,
         "waterlevel_m": null,
-        "storage_percent": 20.63,
+        "storage_percent": 20.23,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 2.99,
+        "diff_wl_bank": 3.01,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บงใต้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:1109522",
@@ -1117,49 +1117,22 @@
       "district": "อ.เมืองสกลนคร",
       "latitude": 17.166727,
       "longitude": 104.118996,
-      "primary_value": 157.59,
+      "primary_value": 157.56,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 157.59,
+        "waterlevel_msl": 157.56,
         "waterlevel_m": null,
-        "storage_percent": 19.66,
+        "storage_percent": 18.93,
         "situation_level": 2,
         "river": "ห้วยโมง",
-        "diff_wl_bank": 3.31,
+        "diff_wl_bank": 3.34,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ธาตุเชิงชุม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "sakonnakhon:water_level:thaiwater:1109523",
-      "province_slug": "sakonnakhon",
-      "source_id": "sakonnakhon_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "ONE034",
-      "station_name": "สะพานข้ามห้วยสมอ",
-      "district": "อ.เมืองสกลนคร",
-      "latitude": 17.208937,
-      "longitude": 104.101845,
-      "primary_value": 159.63,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 159.63,
-        "waterlevel_m": null,
-        "storage_percent": 18.03,
-        "situation_level": 2,
-        "river": "ห้วยทราย",
-        "diff_wl_bank": 2.1,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ธาตุนาเวง",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:479238",
@@ -1171,22 +1144,49 @@
       "district": "อ.เต่างอย",
       "latitude": 16.996609,
       "longitude": 104.17364,
-      "primary_value": 168.57,
+      "primary_value": 168.55,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 168.57,
+        "waterlevel_msl": 168.55,
         "waterlevel_m": null,
-        "storage_percent": 17.92,
+        "storage_percent": 17.69,
         "situation_level": 2,
         "river": "ลำน้ำพุง",
-        "diff_wl_bank": 7.08,
+        "diff_wl_bank": 7.1,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เต่างอย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "sakonnakhon:water_level:thaiwater:1109523",
+      "province_slug": "sakonnakhon",
+      "source_id": "sakonnakhon_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "ONE034",
+      "station_name": "สะพานข้ามห้วยสมอ",
+      "district": "อ.เมืองสกลนคร",
+      "latitude": 17.208937,
+      "longitude": 104.101845,
+      "primary_value": 159.6,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 159.6,
+        "waterlevel_m": null,
+        "storage_percent": 16.86,
+        "situation_level": 2,
+        "river": "ห้วยทราย",
+        "diff_wl_bank": 2.13,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ธาตุนาเวง",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:1119916",
@@ -1212,8 +1212,8 @@
         "tambon": "โคกก่อง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:396",
@@ -1225,22 +1225,22 @@
       "district": "อ.สว่างแดนดิน",
       "latitude": 17.594717,
       "longitude": 103.38448,
-      "primary_value": 153.38,
+      "primary_value": 153.37,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 153.38,
+        "waterlevel_msl": 153.37,
         "waterlevel_m": null,
-        "storage_percent": 63.75,
+        "storage_percent": 63.63,
         "situation_level": 3,
         "river": "แม่น้ำสงคราม",
-        "diff_wl_bank": 2.85,
+        "diff_wl_bank": 2.86,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โพนสูง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:479235",
@@ -1252,22 +1252,22 @@
       "district": "อ.พรรณานิคม",
       "latitude": 17.322742,
       "longitude": 103.97923,
-      "primary_value": 152.29,
+      "primary_value": 152.28,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 152.29,
+        "waterlevel_msl": 152.28,
         "waterlevel_m": null,
-        "storage_percent": 61.35,
+        "storage_percent": 61.2,
         "situation_level": 3,
         "river": "ลำน้ำอูน",
-        "diff_wl_bank": 2.56,
+        "diff_wl_bank": 2.57,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สว่าง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:529399",
@@ -1279,22 +1279,22 @@
       "district": "อ.อากาศอำนวย",
       "latitude": 17.594904,
       "longitude": 103.969406,
-      "primary_value": 147.54,
+      "primary_value": 147.53,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 147.54,
+        "waterlevel_msl": 147.53,
         "waterlevel_m": null,
-        "storage_percent": 54.4,
+        "storage_percent": 54.31,
         "situation_level": 3,
         "river": "ลำน้ำยาม",
-        "diff_wl_bank": 4.95,
+        "diff_wl_bank": 4.96,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "อากาศ",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:3085",
@@ -1306,49 +1306,76 @@
       "district": "อ.สว่างแดนดิน",
       "latitude": 17.557489,
       "longitude": 103.335228,
-      "primary_value": 155.03,
+      "primary_value": 155.02,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 155.03,
+        "waterlevel_msl": 155.02,
         "waterlevel_m": null,
-        "storage_percent": 39.34,
+        "storage_percent": 39.2,
         "situation_level": 3,
         "river": "แม่น้ำสงคราม",
-        "diff_wl_bank": 4.07,
+        "diff_wl_bank": 4.08,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "คำสะอาด",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
-      "id": "sakonnakhon:water_level:thaiwater:558661",
+      "id": "sakonnakhon:water_level:thaiwater:1316807",
       "province_slug": "sakonnakhon",
       "source_id": "sakonnakhon_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "NPNPD02",
-      "station_name": "วัดศิริมังคละเต่างอย ",
-      "district": "อ.เต่างอย",
-      "latitude": 16.994,
-      "longitude": 104.172,
-      "primary_value": 172.04,
+      "station_id": "TKS.116",
+      "station_name": "บ้านสุขสำราญ",
+      "district": "อ.บ้านม่วง",
+      "latitude": 17.95482,
+      "longitude": 103.680739,
+      "primary_value": 146.36,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 172.04,
+        "waterlevel_msl": 146.36,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
-        "river": "ลำน้ำพุง",
-        "diff_wl_bank": 172.04,
+        "river": null,
+        "diff_wl_bank": 146.36,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เต่างอย",
-        "agency": "กฟผ."
+        "tambon": "โนนสะอาด",
+        "agency": "ชป."
       },
-      "observed_at": "2026-12-30T20:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "sakonnakhon:water_level:thaiwater:1316803",
+      "province_slug": "sakonnakhon",
+      "source_id": "sakonnakhon_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKS.107",
+      "station_name": "เขื่อนน้ำอูน",
+      "district": "อ.พังโคน",
+      "latitude": 17.308556,
+      "longitude": 103.737882,
+      "primary_value": 181.46,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 181.46,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 181.46,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "แร่",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:1316801",
@@ -1374,62 +1401,8 @@
         "tambon": "พันนา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "sakonnakhon:water_level:thaiwater:1316803",
-      "province_slug": "sakonnakhon",
-      "source_id": "sakonnakhon_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKS.107",
-      "station_name": "เขื่อนน้ำอูน",
-      "district": "อ.พังโคน",
-      "latitude": 17.308556,
-      "longitude": 103.737882,
-      "primary_value": 181.47,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 181.47,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 181.47,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "แร่",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "sakonnakhon:water_level:thaiwater:1316807",
-      "province_slug": "sakonnakhon",
-      "source_id": "sakonnakhon_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKS.116",
-      "station_name": "บ้านสุขสำราญ",
-      "district": "อ.บ้านม่วง",
-      "latitude": 17.95482,
-      "longitude": 103.680739,
-      "primary_value": 146.35,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 146.35,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 146.35,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "โนนสะอาด",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:water_level:thaiwater:558658",
@@ -1455,30 +1428,79 @@
         "tambon": "หลุบเลา",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
-      "id": "sakonnakhon:rainfall:thaiwater:1109517",
+      "id": "sakonnakhon:water_level:thaiwater:558661",
+      "province_slug": "sakonnakhon",
+      "source_id": "sakonnakhon_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NPNPD02",
+      "station_name": "วัดศิริมังคละเต่างอย ",
+      "district": "อ.เต่างอย",
+      "latitude": 16.994,
+      "longitude": 104.172,
+      "primary_value": 171.9,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 171.9,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": "ลำน้ำพุง",
+        "diff_wl_bank": 171.9,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เต่างอย",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "sakonnakhon:rainfall:thaiwater:396",
       "province_slug": "sakonnakhon",
       "source_id": "sakonnakhon_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "ONE028",
-      "station_name": "ปตร. บ้านหนองบึง-เหนือน้ำ",
-      "district": "อ.โคกศรีสุพรรณ",
-      "latitude": 17.081032,
-      "longitude": 104.36085,
+      "station_id": "SKM005",
+      "station_name": "สว่างแดนดิน",
+      "district": "อ.สว่างแดนดิน",
+      "latitude": 17.594717,
+      "longitude": 103.38448,
       "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
-        "rain_1h": 0.2,
-        "tambon": "ด่านม่วงคำ",
+        "rain_1h": 0,
+        "tambon": "โพนสูง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "sakonnakhon:rainfall:thaiwater:529399",
+      "province_slug": "sakonnakhon",
+      "source_id": "sakonnakhon_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FOP014",
+      "station_name": "สะพานลำน้ำยาม",
+      "district": "อ.อากาศอำนวย",
+      "latitude": 17.594904,
+      "longitude": 103.969406,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "อากาศ",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:479235",
@@ -1499,30 +1521,30 @@
         "tambon": "สว่าง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
-      "id": "sakonnakhon:rainfall:thaiwater:396",
+      "id": "sakonnakhon:rainfall:thaiwater:1109517",
       "province_slug": "sakonnakhon",
       "source_id": "sakonnakhon_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "SKM005",
-      "station_name": "สว่างแดนดิน",
-      "district": "อ.สว่างแดนดิน",
-      "latitude": 17.594717,
-      "longitude": 103.38448,
+      "station_id": "ONE028",
+      "station_name": "ปตร. บ้านหนองบึง-เหนือน้ำ",
+      "district": "อ.โคกศรีสุพรรณ",
+      "latitude": 17.081032,
+      "longitude": 104.36085,
       "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.2,
-        "rain_1h": 0.2,
-        "tambon": "โพนสูง",
+        "rain_1h": 0,
+        "tambon": "ด่านม่วงคำ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:395",
@@ -1543,8 +1565,8 @@
         "tambon": "โพนงาม",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:11648470",
@@ -1565,8 +1587,8 @@
         "tambon": "บงใต้",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:3546",
@@ -1587,8 +1609,8 @@
         "tambon": "โคกภู",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:3655",
@@ -1609,8 +1631,8 @@
         "tambon": "ห้วยยาง",
         "agency": "อต."
       },
-      "observed_at": "2026-12-30T21:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T03:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:3656",
@@ -1631,8 +1653,8 @@
         "tambon": "ธาตุเชิงชุม",
         "agency": "อต."
       },
-      "observed_at": "2026-12-30T21:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T03:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:479238",
@@ -1653,30 +1675,8 @@
         "tambon": "เต่างอย",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "sakonnakhon:rainfall:thaiwater:529399",
-      "province_slug": "sakonnakhon",
-      "source_id": "sakonnakhon_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "FOP014",
-      "station_name": "สะพานลำน้ำยาม",
-      "district": "อ.อากาศอำนวย",
-      "latitude": 17.594904,
-      "longitude": 103.969406,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "อากาศ",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:558658",
@@ -1697,8 +1697,8 @@
         "tambon": "หลุบเลา",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:558659",
@@ -1719,8 +1719,8 @@
         "tambon": "สร้างค้อ",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T02:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:558661",
@@ -1741,8 +1741,8 @@
         "tambon": "เต่างอย",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-30T20:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:740724",
@@ -1763,8 +1763,8 @@
         "tambon": "วาใหญ่",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:rainfall:thaiwater:740725",
@@ -1785,8 +1785,8 @@
         "tambon": "วาใหญ่",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:dam_storage:thaiwater:42",
@@ -1798,22 +1798,22 @@
       "district": "อ.พังโคน",
       "latitude": 17.3,
       "longitude": 103.75,
-      "primary_value": 49.22,
+      "primary_value": 49.11,
       "primary_unit": "% ความจุ",
       "status_label": "น้ำปานกลาง",
       "metrics": {
-        "dam_storage_mcm": 255.93,
-        "dam_storage_percent": 49.22,
-        "dam_inflow": 0.08,
-        "dam_released": 0.36,
-        "dam_uses_water": 210.93,
+        "dam_storage_mcm": 255.36,
+        "dam_storage_percent": 49.11,
+        "dam_inflow": 0,
+        "dam_released": 0,
+        "dam_uses_water": 210.36,
         "basin": "ลุ่มน้ำโขงตะวันออกเฉียงเหนือ",
-        "dam_date": "2026-12-30",
+        "dam_date": "2026-12-31",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2026-12-30T00:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:dam_storage:thaiwater:8",
@@ -1831,16 +1831,68 @@
       "metrics": {
         "dam_storage_mcm": 83.44,
         "dam_storage_percent": 50.57,
-        "dam_inflow": 0.03,
-        "dam_released": 0.1,
+        "dam_inflow": 0.07,
+        "dam_released": 0,
         "dam_uses_water": 74.76,
         "basin": "ลุ่มน้ำโขงตะวันออกเฉียงเหนือ",
-        "dam_date": "2026-12-30",
+        "dam_date": "2026-12-31",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2026-12-30T00:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "sakonnakhon:weather:tmd:48356",
+      "province_slug": "sakonnakhon",
+      "source_id": "sakonnakhon_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48356",
+      "station_name": "สถานีอุตุนิยมวิทยา สกลนคร",
+      "district": "สถานีสกลนคร",
+      "latitude": 17.15,
+      "longitude": 104.13333,
+      "primary_value": 14.6,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 14.6,
+        "max_temp_c": 29.6,
+        "min_temp_c": 14.1,
+        "relative_humidity_pct": 93,
+        "pressure_hpa": 1014.29,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "sakonnakhon:weather:tmd:48355",
+      "province_slug": "sakonnakhon",
+      "source_id": "sakonnakhon_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48355",
+      "station_name": "สถานีอุตุนิยมวิทยา สกลนคร สกษ.",
+      "district": "สถานีสกลนคร สกษ.",
+      "latitude": 17.12503,
+      "longitude": 104.061,
+      "primary_value": 14,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 14,
+        "max_temp_c": 30.8,
+        "min_temp_c": 13.5,
+        "relative_humidity_pct": 99,
+        "pressure_hpa": 1014.61,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "sakonnakhon:hotspot:firms_viirs:sakonnakhon",
@@ -1952,7 +2004,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-30T18:13:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     }
   ],
   "news": [
@@ -1971,7 +2023,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_sao_241341e0159307fb9ae368cd",
@@ -1988,7 +2040,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_sao_428f2828ac1f6905ec4fc504",
@@ -2005,7 +2057,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_sao_e26be555d2e8238a3a892356",
@@ -2022,7 +2074,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_sao_5ba4a34079ebf211b600f80f",
@@ -2039,7 +2091,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_sao_cafa637d60505db17e26fb58",
@@ -2056,7 +2108,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_nacc_398e52c471aa9e7a9962dbc5",
@@ -2073,7 +2125,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_nacc_3adaf9116c971008b2babb94",
@@ -2090,7 +2142,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_nacc_c335f29c27c96e0491f834de",
@@ -2107,7 +2159,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_nacc_c91e619e8513593f8a5aaf97",
@@ -2124,7 +2176,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_nacc_28620cfd8967f8c178f6e1c3",
@@ -2141,7 +2193,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_nacc_c39391094f9db028e9483eaf",
@@ -2158,7 +2210,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "sakonnakhon_news_409f6ab27dcd125acd3d02c8",
@@ -2174,7 +2226,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_248ac119ccb9e2c2e928b199",
@@ -2190,7 +2242,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_ce5511557a41626a770070f1",
@@ -2206,7 +2258,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_a35968eeb4dbe158853c0aa6",
@@ -2222,7 +2274,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_8819ab1178245a7433d096ff",
@@ -2238,7 +2290,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_d3af3d613cd4aee90397edb8",
@@ -2254,7 +2306,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_2c5108070a6273755895c520",
@@ -2270,7 +2322,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     },
     {
       "id": "sakonnakhon_news_a954b40b2fc80a1a59398778",
@@ -2286,7 +2338,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:25:33.107Z"
+      "fetched_at": "2026-12-31T06:02:46.982Z"
     }
   ]
 }

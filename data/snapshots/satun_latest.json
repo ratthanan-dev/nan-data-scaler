@@ -1,9 +1,9 @@
 {
   "province": "satun",
-  "generated_at": "2026-12-31T00:34:07.809Z",
+  "generated_at": "2026-12-31T06:11:49.516Z",
   "stats": {
-    "checked": 379,
-    "inserted": 379,
+    "checked": 380,
+    "inserted": 380,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "satun_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "satun_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-30T23:54:29.577Z",
-      "source_modified_at": "2026-12-30T23:54:29.577Z",
+      "source_created_at": "2026-12-31T05:28:53.049Z",
+      "source_modified_at": "2026-12-31T05:28:53.049Z",
       "content_hash": "cec0ac7c4727581a6197a872960afbb1918bdbfe9595b54570831f1ea176735b",
       "search_text": "รายชื่ออำเภอจังหวัดสตูล Satun 7 อำเภอ 36 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 9101 อำเภอเมืองสตูล Mueang Satun 91000 พิมาน, คลองขุด, ควนขัน, บ้านควน, ฉลุง, เกาะสาหร่าย, ตันหยงโป, เจ๊ะบิลัง, ตำมะลัง, ปูยู, ควนโพธิ์, เกตรี 9102 อำเภอควนโดน Khuan Don 91160 ควนโดน, ควนสตอ, ย่านซื่อ, วังประจัน 9103 อำเภอควนกาหลง Khuan Kalong 91130 ทุ่งนุ้ย, ควนกาหลง, อุใดเจริญ 9104 อำเภอท่าแพ Tha Phae 91150 ท่าแพ, แป-ระ, สาคร, ท่าเรือ 9105 อำเภอละงู La-Ngu 91110 กำแพง, ละงู, เขาขาว, ปากน้ำ, น้ำผุด, แหลมสน 9106 อำเภอทุ่งหว้า Thung Wa 91120 ทุ่งหว้า, นาทอน, ขอนคลาน, ทุ่งบุหลัง, ป่าแก่บ่อหิน 9107 อำเภอมะนัง Manang 91130 ปาล์มพัฒนา, นิคมพัฒนา",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 36,
         "province_code": "91"
       },
-      "fetched_at": "2026-12-30T23:54:29.577Z",
-      "updated_at": "2026-12-30T23:54:29.577Z"
+      "fetched_at": "2026-12-31T05:28:53.049Z",
+      "updated_at": "2026-12-31T05:28:53.049Z"
     },
     {
       "id": "satun:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://stn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
-      "source_modified_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_modified_at": "2026-12-31T05:29:05.954Z",
       "content_hash": "390fcf9d0060f0481b35b56631c01c8951cd1c9fead9260cfbf0c11759d78831",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสตูล สตูล อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลควนกาหลง อ.ควนกาหลง จ.สตูล ควนกาหลง ควนกาหลง องค์การบริหารส่วนตำบลทุ่งนุ้ย อ.ควนกาหลง จ.สตูล ควนกาหลง ทุ่งนุ้ย องค์การบริหารส่วนตำบลอุใดเจริญ อ.ควนกาหลง จ.สตูล ควนกาหลง อุใดเจริญ องค์การบริหารส่วนตำบลควนโดน อ.ควนโดน จ.สตูล ควนโดน ควนโดน องค์การบริหารส่วนตำบลควนสตอ อ.ควนโดน จ.สตูล ควนโดน ควนสตอ องค์การบริหารส่วนตำบลย่านซื่อ อ.ควนโดน จ.สตูล ควนโดน ย่านซื่อ องค์การบริหารส่วนตำบลวังประจัน อ.ควนโดน จ.สตูล ควนโดน วังประจัน องค์การบริหารส่วนตำบลท่าแพ อ.ท่าแพ จ.สตูล ท่าแพ ท่าแพ องค์การบริหารส่วนตำบลท่าเรือ อ.ท่าแพ จ.สตูล ท่าแพ ท่าเรือ องค์การบริหารส่วนตำบลแป-ระ อ.ท่าแพ จ.สตูล ท่าแพ แป-ระ องค์การบริหารส่วนตำบลสาคร อ.ท่าแพ จ.สตูล ท่าแพ สาคร องค์การบริหารส่วนตำบลขอนคลาน อ.ทุ่งหว้า จ.สตูล ทุ่งหว้า ขอนคลาน องค์การบริหารส่วนตำบลทุ่งบุหลัง อ.ทุ่งหว้า จ.สตูล ทุ่งหว้า ทุ่งบุหลัง องค์การบริหารส่วนตำบลทุ่งหว้า อ.ทุ่งหว้า จ.สตูล ทุ่งหว้า ทุ่งหว้า องค์การบริหารส่วนตำบลนาทอน อ.ทุ่งหว้า จ.สตูล ทุ่งหว้า นาทอน องค์การบริหารส่วนตำบลป่าแก่บ่อหิน อ.ทุ่งหว้า จ.สตูล ทุ่งหว้า ป่าแก่บ่อหิน องค์การบริหารส่วนตำบลนิคมพัฒนา อ.มะนัง จ.สตูล มะนัง นิคมพัฒนา องค์การบริหารส่วนตำบลปาล์มพัฒนา อ.มะนัง จ.สตูล มะนัง ปาล์มพัฒนา องค์การบริหารส่วนตำบลเกตรี อ.เมืองสตูล จ.สตูล เมืองสตูล เกตรี องค์การบริหารส่วนตำบลเกาะสาหร่าย อ.เมืองสตูล จ.สตูล เมืองสตูล เกาะสาหร่าย องค์การบริหารส่วนตำบลควนขัน อ.เมืองสตูล จ.สตูล เมืองสตูล ควนขัน องค์การบริหารส่วนตำบลควนโพธิ์ อ.เมืองสตูล จ.สตูล เมืองสตูล ควนโพธิ์ องค์การบริหารส่วนตำบลเจ๊ะบิลัง อ.เมืองสตูล จ.สตูล เมืองสตูล เจ๊ะบิลัง องค์การบริหารส่วนตำบลฉลุง อ.เมืองสตูล จ.สตูล เมืองสตูล ฉลุง องค์การบริหารส่วนตำบลตันหยงโป อ.เมืองสตูล จ.สตูล เมืองสตูล ตันหยงโป องค์การบริหารส่วนตำบลตำมะลัง อ.เมืองสตูล จ.สตูล เมืองสตูล ตำมะลัง องค์การบริหารส่วนตำบลบ้านควน อ.เมืองสตูล จ.สตูล เมืองสตูล บ้านควน องค์การบริหารส่วนตำบลปูยู อ.เมืองสตูล จ.สตูล เมืองสตูล ปูยู องค์การบริหารส่วนตำบลกำแพง อ.ละงู จ.สตูล ละงู กำแพง องค์การบริหารส่วนตำบลเขาขาว อ.ละงู จ.สตูล ละงู เขาขาว องค์การบริหารส่วนตำบลน้ำผุด อ.ละงู จ.สตูล ละงู น้ำผุด องค์การบริหารส่วนตำบลปากน้ำ อ.ละงู จ.สตูล ละงู ปากน้ำ องค์การบริหารส่วนตำบลละงู อ.ละงู จ.สตูล ละงู ละงู องค์การบริหารส่วนตำบลแหลมสน อ.ละงู จ.สตูล ละงู แหลมสน เทศบาลตำบลเจ๊ะบิลัง อ.เมืองสตูล จ.สตูล เมืองสตูล เจ๊ะบิลัง เทศบาลตำบลฉลุง อ.เมืองสตูล จ.สตูล เมืองสตูล ฉลุง เทศบาลตำบลคลองขุด อ.เมืองสตูล จ.สตูล เมืองสตูล คลองขุด เทศบาลตำบลควนโดน อ.ควนโดน จ.สตูล ควนโดน ควนโดน เทศบาลตำบลทุ่งหว้า อ.ทุ่งหว้า จ.สตูล ทุ่งหว้า ทุ่งหว้า เทศบาลตำบลกำแพง อ.ละงู จ.สตูล ละงู กำแพง เทศบาลเมืองสตูล อ.เมืองสตูล จ.สตูล เมืองสตูล พิมาน องค์การบริหารส่วนจังหวัดสตูล อ.เมืองสตูล จ.สตูล เมืองสตูล คลองขุด งบจังหวัดสตูล อ.เมืองสตูล จ.สตูล เมืองสตูล พิมาน เหล่ากาชาดจังหวัดสตูล อ.เมืองสตูล จ.สตูล เมืองสตูล พิมาน",
       "raw_metadata": {
         "entity_count": 44,
         "subdomain": "stn"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://stn.audit.go.th/",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
       "source_modified_at": "2026-11-04T04:17:24Z",
       "content_hash": "121fcf11b9440d2e51c39c71b44604117b45c4002cabed6141fe4fdc1ace07a4",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสตูล สตูล ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 15 ร่วมหารือจังหวัดสตูล ขับเคลื่อนระบบสำนักงานอิเล็กทรอนิกส์ GDCC e-Office พร้อมซักซ้อมความเข้าใจแนวทางการตรวจสอบด้วยวิธีการทางอิเล็กทรอนิกส์ มุ่งยกระดับประสิทธิภาพการบริหารจัดการข้อมูลภาครัฐ สู่การตรวจสอบที่โปร่งใสและตรวจส สำนักตรวจเงินแผ่นดินจังหวัดสตูล ตรวจสอบการปฏิบัติตามกฎหมาย คลินิกบูรณาการความรู้เพื่อเสริมสร้างวินัยการเงินการคลังของรัฐสำนักตรวจเงินแผ่นดินจังหวัดสตูล สำนักตรวจเงินแผ่นดินจังหวัดสตูล ตรวจสอบรายงานการเงิน พิธีมอบเกียรติบัตร แก่หน่วยงานของรัฐในจังหวัดสตูล ที่มีผลการประเมินวินัยการเงินการคลัง ด้านการจัดทำรายงานการเงิน ระดับ “ดีเด่น” สำนักตรวจเงินแผ่นดินจังหวัดสตูล กิจกรรมตรวจสอบ สตง. ลงพื้นที่เพื่อตรวจสอบข้อมูลเบื้องต้นโครงการก่อสร้างถนน และคูระบายน้ำคอนกรีตเสริมเหล็กของหน่วยรับตรวจ หน่วยงานหนึ่งภายในจังหวัดสตูล สำนักตรวจเงินแผ่นดินจังหวัดสตูล กิจกรรมตรวจสอบ สตง. การบรรยายให้ความรู้ตามโครงการส่งเสริมการบริหารงานตามหลักธรรมาภิบาลเพื่อป้องกันการทุจริต ประจำปีงบประมาณ พ.ศ. ๒๕๖๙ เพื่อส่งเสริมความรู้ ความเข้าใจเกี่ยวกับหลักธรรมาภิบาล การบริหารงานภาครัฐอย่างโปร่งใส และแนวทางการป้องกันการทุจริต สำนักตรวจเงินแผ่นดินจังหวัดสตูล กิจกรรมตรวจสอบ สตง. การประชุมคณะกรรมการธรรมาภิบาลจังหวัดสตูล ครั้งที่ 2/2569 สำนักตรวจเงินแผ่นดินจังหวัดสตูล",
@@ -172,8 +172,8 @@
         "report_count": 6,
         "region": "rao15"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
       "source_modified_at": "2026-07-07T07:00:00.000Z",
       "content_hash": "75e19f3a1c60e7d3e203c6aa6e3422dd58e535d50df2760a006ac5ba97d287d0",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสตูล สตูล ชี้มูลความผิด/ดำเนินคดี จุดเริ่มของจุดจบ“โจ๊ก” หลังรับทราบข้อกล่าวหาคดีสินบนทองคำ 246 บาท ** คลองหลอดเน่า! ป.ป.ช.สั่งฟันอีก 3 รายรวด บ้านใหญ่สตูล รวมทั้งพ่อ รมช.มหาดไทย โดนด้วย ผู้จัดการออนไลน์ ชี้มูลความผิด/ดำเนินคดี จุดเริ่มของจุดจบ “โจ๊ก” หลังรับทราบข้อกล่าวหาคดีสินบนทองคำ 246 บาท ** คลองหลอดเน่า! ป.ป.ช.สั่งฟันอีก 3 รายรวด บ้านใหญ่สตูล รวมทั้งพ่อ รมช.มหาดไทย โดนด้วย SondhiX ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ฟัน อดีตนายก อบจ.สตูล พร้อมพ่อ 'รมช.วรศิษฎ์' คดีไม่บอกเลิกสัญญาจ้างเอกชนก่อสร้างล่าช้า Thaipost.net ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ชี้มูลนายก อบจ.สตูล ปมผ่อนปรนสัญญาจ้าง 29.8 ล้าน ทั้งที่ผู้รับจ้างล่าช้ากว่า 6 ปี พบหุ้นส่วนผู้จัดการเป็นน้องชาย thestandard.co ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ลุยตรวจการ์ดเรลแขวงทางหลวงสตูล หลังพบเบาะแสอาจสร้างไม่ได้มาตรฐาน ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต ป.ป.ช.ตีตกข้อกล่าวหาผู้ว่าฯสตูล พร้อมพวกรวม 7 ราย คดีก่อสร้างโรงผลิตเนื้อ 17ล.ไม่คุ้มงบฯ สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลอดีตผู้ว่าฯสตูล นำโมเดลปูก้ามดาบ ทรัพย์สินราชการไปไว้รีสอร์ทส่วนตัว สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต สำนักงาน ป.ป.ช. ประจำจังหวัดสตูล การประชุมเชิงปฏิบัติการปักหมุดพื้นที่เสี่ยงต่อการทุจริตในพื้นที่จังหวัด โครงการปักหมุดพื้นที่เสี่ยงต่อการทุจริต (โครงการต่อเนื่องขยายผล) NBT CONNEXT ลงพื้นที่ตรวจสอบ/ไต่สวน ในประเทศ - ป.ป.ช.ภาค 9 ลงตรวจโครงการโคบาลชายแดนสตูล พบพิรุธ 2 ประเด็นขอ 'ศอ.บต.' ชี้แจง แนวหน้า ลงพื้นที่ตรวจสอบ/ไต่สวน ในประเทศ - ปปช.สตูลลุยตรวจศูนย์บริการนักท่องเที่ยวงบเกือบ 30 ล้านสร้างมา 6 ปียังไม่เสร็จ แนวหน้า ลงพื้นที่ตรวจสอบ/ไต่สวน ในประเทศ - ปปช.ลงสตูลตรวจสอบ 'ก่อสร้างถนนฝายคลองท่าแพ' มูลค่า 9 ล้านสร้างเสร็จไม่ถึงปีพัง แนวหน้า",
@@ -208,8 +208,8 @@
         "item_count": 11,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-30T23:57:55.275Z",
-      "source_modified_at": "2026-12-30T23:57:55.275Z",
+      "source_created_at": "2026-12-31T05:32:28.953Z",
+      "source_modified_at": "2026-12-31T05:32:28.953Z",
       "content_hash": "84e8fa1ecd197738fbd02ff6b6adac970acb797fa3de6348dccb1994924d6ee6",
       "search_text": "สถิติท่องเที่ยว จังหวัดสตูล Satun ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 2374987 คน รายได้ 13508.58 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-30T23:57:55.275Z",
-      "updated_at": "2026-12-30T23:57:55.275Z"
+      "fetched_at": "2026-12-31T05:32:28.953Z",
+      "updated_at": "2026-12-31T05:32:28.953Z"
     },
     {
       "id": "satun:ckan:cae13d18-1206-4443-be96-bed3a8b8eb64",
@@ -291,8 +291,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:0e0cd29e-2916-4511-b9a2-13a598e3b2ed",
@@ -326,8 +326,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -361,8 +361,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:7a7efc0f-a4b8-4392-a685-bf85dee780a5",
@@ -399,8 +399,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:390221c0-70dd-4886-89f0-f60780e428b3",
@@ -433,8 +433,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:4da846ac-dd0f-41b5-ab6b-9bf84ad3e587",
@@ -468,8 +468,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:53ae75b8-f7bc-4c54-ba27-8d90e4be59d1",
@@ -503,8 +503,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:220296a0-89ff-4429-94fe-cd2c3efddd07",
@@ -536,8 +536,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:03861f7c-9571-45a5-beec-f8f011dadaa4",
@@ -571,8 +571,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:3145ce56-adb3-4f1d-8100-79a1ddaa0864",
@@ -603,8 +603,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:4f4c08b9-ea5e-4d55-b577-1910ebdf5eac",
@@ -636,8 +636,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:7c27d393-da57-4555-b5af-9b368e4422b6",
@@ -670,8 +670,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:3b3d0ffa-0bcf-4b36-a7cd-eac9c0fb42be",
@@ -703,8 +703,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:f1a76179-1cd8-4572-89e5-5fee815f0b94",
@@ -737,8 +737,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -769,8 +769,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:ae661209-54ca-4d74-8870-8b7297539a13",
@@ -806,8 +806,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -842,8 +842,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:ece7c4d7-7e85-471b-a7d1-41c5536c4d6e",
@@ -876,8 +876,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:95e3c94f-f971-44a0-8130-cabcdf6c70e7",
@@ -911,8 +911,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     },
     {
       "id": "satun:ckan:caae2902-02f4-413f-a28f-3541dab9ef44",
@@ -945,8 +945,8 @@
           "สาธารณภัย"
         ]
       },
-      "fetched_at": "2026-12-31T00:33:28.073Z",
-      "updated_at": "2026-12-31T00:33:28.073Z"
+      "fetched_at": "2026-12-31T06:11:05.697Z",
+      "updated_at": "2026-12-31T06:11:05.697Z"
     }
   ],
   "env_readings": [
@@ -960,13 +960,13 @@
       "district": "ต.พิมาน อ.เมือง",
       "latitude": 6.624747,
       "longitude": 100.066159,
-      "primary_value": 21,
+      "primary_value": 17.4,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 21,
+        "pm25": 17.4,
         "pm10": null,
-        "aqi": 40,
+        "aqi": 32,
         "o3": null,
         "co": null,
         "no2": null,
@@ -974,8 +974,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.พิมาน อ.เมือง, สตูล"
       },
-      "observed_at": "2026-12-30T10:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:air_quality:open_meteo:satun_center",
@@ -987,19 +987,19 @@
       "district": "อ.เมืองสตูล",
       "latitude": 6.5999985,
       "longitude": 100.100006,
-      "primary_value": 5.9,
+      "primary_value": 10.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 5.9,
-        "pm10": 8.2,
-        "us_aqi": 41,
-        "ozone": 57,
-        "no2": 3.4,
+        "pm25": 10.3,
+        "pm10": 12.6,
+        "us_aqi": 37,
+        "ozone": 116,
+        "no2": 1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:1095880",
@@ -1026,34 +1026,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "satun:water_level:thaiwater:12481",
-      "province_slug": "satun",
-      "source_id": "satun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "STU002",
-      "station_name": "ละงู",
-      "district": "อ.ละงู",
-      "latitude": 6.885757,
-      "longitude": 99.804344,
-      "primary_value": 0.45,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 0.45,
-        "waterlevel_m": null,
-        "storage_percent": 70.85,
-        "situation_level": 4,
-        "river": "คลองละงู",
-        "diff_wl_bank": 3.77,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ละงู",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:1095881",
@@ -1080,7 +1053,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:12349",
@@ -1092,22 +1065,22 @@
       "district": "อ.ควนกาหลง",
       "latitude": 6.928349,
       "longitude": 99.936035,
-      "primary_value": 21.43,
+      "primary_value": 21.41,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 21.43,
+        "waterlevel_msl": 21.41,
         "waterlevel_m": null,
-        "storage_percent": 28.07,
+        "storage_percent": 27.76,
         "situation_level": 2,
         "river": "คลองลำโลน",
-        "diff_wl_bank": 4.61,
+        "diff_wl_bank": 4.63,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "อุใดเจริญ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:2584",
@@ -1134,7 +1107,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:2561",
@@ -1161,7 +1134,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:12474",
@@ -1173,49 +1146,49 @@
       "district": "อ.มะนัง",
       "latitude": 6.940811,
       "longitude": 99.872925,
-      "primary_value": 5.83,
+      "primary_value": 5.82,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 5.83,
+        "waterlevel_msl": 5.82,
         "waterlevel_m": null,
-        "storage_percent": 19.29,
+        "storage_percent": 19.18,
         "situation_level": 2,
         "river": "คลองละงู",
-        "diff_wl_bank": 7.05,
+        "diff_wl_bank": 7.06,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นิคมพัฒนา",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
-      "id": "satun:water_level:thaiwater:505072",
+      "id": "satun:water_level:thaiwater:12481",
       "province_slug": "satun",
       "source_id": "satun_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "X.231A",
-      "station_name": "ชุมชนประชาบำรุง",
+      "station_id": "STU002",
+      "station_name": "ละงู",
       "district": "อ.ละงู",
-      "latitude": 6.87577,
-      "longitude": 99.78264,
-      "primary_value": 0.19,
+      "latitude": 6.885757,
+      "longitude": 99.804344,
+      "primary_value": -0.47,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.19,
+        "waterlevel_msl": -0.47,
         "waterlevel_m": null,
-        "storage_percent": 63.93,
+        "storage_percent": 63.74,
         "situation_level": 3,
         "river": "คลองละงู",
-        "diff_wl_bank": 2.81,
+        "diff_wl_bank": 4.69,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ละงู",
-        "agency": "ชป."
+        "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:861",
@@ -1227,22 +1200,49 @@
       "district": "อ.เมืองสตูล",
       "latitude": 6.726527,
       "longitude": 100.06259,
-      "primary_value": 13.5,
+      "primary_value": 13.49,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 13.5,
+        "waterlevel_msl": 13.49,
         "waterlevel_m": null,
-        "storage_percent": 52.6,
+        "storage_percent": 52.34,
         "situation_level": 3,
         "river": "คลองน้ำพระ",
-        "diff_wl_bank": 1.78,
+        "diff_wl_bank": 1.79,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ฉลุง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "satun:water_level:thaiwater:505072",
+      "province_slug": "satun",
+      "source_id": "satun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "X.231A",
+      "station_name": "ชุมชนประชาบำรุง",
+      "district": "อ.ละงู",
+      "latitude": 6.87577,
+      "longitude": 99.78264,
+      "primary_value": -0.93,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": -0.93,
+        "waterlevel_m": null,
+        "storage_percent": 49.55,
+        "situation_level": 3,
+        "river": "คลองละงู",
+        "diff_wl_bank": 3.93,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ละงู",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:726698",
@@ -1269,7 +1269,61 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "satun:water_level:thaiwater:1316989",
+      "province_slug": "satun",
+      "source_id": "satun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "LA03 (TX.333)",
+      "station_name": "บ้านนาข่าเหนือ",
+      "district": "อ.ละงู",
+      "latitude": 6.914998,
+      "longitude": 99.851331,
+      "primary_value": 3.02,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 3.02,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 3.02,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เขาขาว",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "satun:water_level:thaiwater:1316993",
+      "province_slug": "satun",
+      "source_id": "satun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "LA07 (TX.336)",
+      "station_name": "บ้านผังปาล์ม 1",
+      "district": "อ.มะนัง",
+      "latitude": 6.998849,
+      "longitude": 99.911013,
+      "primary_value": 14.3,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 14.3,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 14.3,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ปาล์มพัฒนา",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:2586",
@@ -1296,61 +1350,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "satun:water_level:thaiwater:1316989",
-      "province_slug": "satun",
-      "source_id": "satun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "LA03 (TX.333)",
-      "station_name": "บ้านนาข่าเหนือ",
-      "district": "อ.ละงู",
-      "latitude": 6.914998,
-      "longitude": 99.851331,
-      "primary_value": 3.04,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 3.04,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 3.04,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เขาขาว",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "satun:water_level:thaiwater:1316993",
-      "province_slug": "satun",
-      "source_id": "satun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "LA07 (TX.336)",
-      "station_name": "บ้านผังปาล์ม 1",
-      "district": "อ.มะนัง",
-      "latitude": 6.998849,
-      "longitude": 99.911013,
-      "primary_value": 14.31,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 14.31,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 14.31,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ปาล์มพัฒนา",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:water_level:thaiwater:1316990",
@@ -1376,8 +1376,8 @@
         "tambon": "อุใดเจริญ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:12349",
@@ -1398,8 +1398,8 @@
         "tambon": "อุใดเจริญ",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:861",
@@ -1420,8 +1420,8 @@
         "tambon": "ฉลุง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:862",
@@ -1442,8 +1442,8 @@
         "tambon": "เจ๊ะบิลัง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:864",
@@ -1464,8 +1464,8 @@
         "tambon": "ป่าแก่บ่อหิน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2025",
@@ -1482,12 +1482,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ปาล์มพัฒนา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2034",
@@ -1504,12 +1504,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ควนโดน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2035",
@@ -1526,12 +1526,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "วังประจัน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2036",
@@ -1548,12 +1548,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทุ่งนุ้ย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2037",
@@ -1570,12 +1570,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ทุ่งนุ้ย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2038",
@@ -1592,12 +1592,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "กำแพง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:2039",
@@ -1614,12 +1614,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "นิคมพัฒนา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:3750",
@@ -1640,8 +1640,8 @@
         "tambon": "คลองขุด",
         "agency": "อต."
       },
-      "observed_at": "2026-12-30T21:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T03:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:12474",
@@ -1662,8 +1662,8 @@
         "tambon": "นิคมพัฒนา",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:12481",
@@ -1684,8 +1684,8 @@
         "tambon": "ละงู",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:rainfall:thaiwater:13902",
@@ -1706,8 +1706,34 @@
         "tambon": "น้ำผุด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "satun:weather:tmd:48570",
+      "province_slug": "satun",
+      "source_id": "satun_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48570",
+      "station_name": "สถานีอุตุนิยมวิทยา สตูล",
+      "district": "สถานีสตูล",
+      "latitude": 6.65,
+      "longitude": 100.08333,
+      "primary_value": 28.3,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 28.3,
+        "max_temp_c": 34.5,
+        "min_temp_c": 25.7,
+        "relative_humidity_pct": 88,
+        "pressure_hpa": 1011.48,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 8,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "satun:hotspot:firms_viirs:satun",
@@ -1747,7 +1773,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-30T18:15:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     }
   ],
   "news": [
@@ -1766,7 +1792,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_sao_86b391eceb546b8c38288584",
@@ -1783,7 +1809,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_sao_0906bbd1a733ab1660914e6d",
@@ -1800,7 +1826,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_sao_e83a03972e53b4f53e06a52a",
@@ -1817,7 +1843,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_sao_776feb56224633b85583ffb5",
@@ -1834,7 +1860,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_sao_f427e87c2af73c3af655b819",
@@ -1851,7 +1877,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_nacc_92abaae4970097d60607b296",
@@ -1868,7 +1894,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_nacc_c8be6799fe4a5441e88e6506",
@@ -1885,7 +1911,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_nacc_39f3d6212ca69d4e07719183",
@@ -1902,7 +1928,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_nacc_50a0a2098e72f45f7d531c53",
@@ -1919,7 +1945,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_nacc_09c06bacf73792abe944fb0d",
@@ -1936,7 +1962,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_nacc_9ef50441ab684537a732b483",
@@ -1953,7 +1979,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "satun_news_690a46db12c8a5cc1daefba1",
@@ -1969,7 +1995,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_b72f3147e94d89cef9ab4e75",
@@ -1985,7 +2011,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_4247bd43a45760c4add47d05",
@@ -2001,7 +2027,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_8515a55ae014437c94b94d55",
@@ -2017,7 +2043,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_8040baa4fa18b7179a14444d",
@@ -2033,7 +2059,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_3b03583fddf268073db63220",
@@ -2049,7 +2075,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_f003997489480d4cafbdd29f",
@@ -2065,7 +2091,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     },
     {
       "id": "satun_news_4d307f72d017cbefd8bc511e",
@@ -2081,7 +2107,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:34:05.872Z"
+      "fetched_at": "2026-12-31T06:11:47.549Z"
     }
   ]
 }

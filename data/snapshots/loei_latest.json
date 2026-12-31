@@ -1,9 +1,9 @@
 {
   "province": "loei",
-  "generated_at": "2026-12-31T00:22:59.343Z",
+  "generated_at": "2026-12-31T05:59:42.334Z",
   "stats": {
-    "checked": 400,
-    "inserted": 400,
+    "checked": 402,
+    "inserted": 402,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "loei_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "loei_nasa_firms": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "loei_nacc_watch": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "loei_mots_tourism": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-30T23:54:29.577Z",
-      "source_modified_at": "2026-12-30T23:54:29.577Z",
+      "source_created_at": "2026-12-31T05:28:53.049Z",
+      "source_modified_at": "2026-12-31T05:28:53.049Z",
       "content_hash": "299dae0143ffc44d2b8295f31962d92374190dfe07c3ed6e8c39c6d15bd7049e",
       "search_text": "รายชื่ออำเภอจังหวัดเลย Loei 14 อำเภอ 90 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 4201 อำเภอเมืองเลย Mueang Loei 42000 กุดป่อง, เมือง, นาอ้อ, กกดู่, น้ำหมาน, เสี้ยว, นาอาน, นาโป่ง, นาดินดำ, น้ำสวย, ชัยพฤกษ์, นาแขม, ศรีสองรัก, กกทอง 4202 อำเภอนาด้วง Na Duang 42210 นาด้วง, นาดอกคำ, ท่าสะอาด, ท่าสวรรค์ 4203 อำเภอเชียงคาน Chiang Khan 42110 เชียงคาน, ธาตุ, นาซ่าว, เขาแก้ว, ปากตม, บุฮม, จอมศรี, หาดทรายขาว 4204 อำเภอปากชม Pak Chom 42150 ปากชม, เชียงกลม, หาดคัมภีร์, ห้วยบ่อซืน, ห้วยพิชัย, ชมเจริญ 4205 อำเภอด่านซ้าย Dan Sai 42120 ด่านซ้าย, ปากหมัน, นาดี, โคกงาม, โพนสูง, อิปุ่ม, กกสะทอน, โป่ง, วังยาว, นาหอ 4206 อำเภอนาแห้ว Na Haeo 42170 นาแห้ว, แสงภา, นาพึง, นามาลา, เหล่ากอหก 4207 อำเภอภูเรือ Phu Ruea 42160 หนองบัว, ท่าศาลา, ร่องจิก, ปลาบ่า, ลาดค่าง, สานตม 4208 อำเภอท่าลี่ Tha Li 42140 ท่าลี่, หนองผือ, อาฮี, น้ำแคม, โคกใหญ่, น้ำทูน 4209 อำเภอวังสะพุง Wang Saphung 42130 วังสะพุง, ทรายขาว, หนองหญ้าปล้อง, หนองงิ้ว, ปากปวน, ผาน้อย, ผาบิ้ง, เขาหลวง, โคกขมิ้น, ศรีสงคราม 4210 อำเภอภูกระดึง Phu Kradueng 42180 ศรีฐาน, ผานกเค้า, ภูกระดึง, ห้วยส้ม 4211 อำเภอภูหลวง Phu Luang 42230 ภูหอ, หนองคัน, ห้วยสีเสียด, เลยวังไสย์, แก่งศรีภูมิ 4212 อำเภอผาขาว Pha Khao 42240 ผาขาว, ท่าช้างคล้อง, โนนปอแดง, โนนป่าซาง, บ้านเพิ่ม 4213 อำเภอเอราวัณ Erawan 42220 เอราวัณ, ผาอินทร์แปลง, ผาสามยอด, ทรัพย์ไพวัลย์ 4214 อำเภอหนองหิน Nong Hin 42190 หนองหิน, ตาดข่า, ปวนพุ",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 90,
         "province_code": "42"
       },
-      "fetched_at": "2026-12-30T23:54:29.577Z",
-      "updated_at": "2026-12-30T23:54:29.577Z"
+      "fetched_at": "2026-12-31T05:28:53.049Z",
+      "updated_at": "2026-12-31T05:28:53.049Z"
     },
     {
       "id": "loei:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://lei.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
-      "source_modified_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
+      "source_modified_at": "2026-12-31T05:29:05.954Z",
       "content_hash": "ff2965225b72434166882585a8ea63436f0542cda116bc9d545b2ff81d3827c4",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดเลย เลย อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลจอมศรี อ.เชียงคาน จ.เลย เชียงคาน จอมศรี องค์การบริหารส่วนตำบลเชียงคาน อ.เชียงคาน จ.เลย เชียงคาน เชียงคาน องค์การบริหารส่วนตำบลนาซ่าว อ.เชียงคาน จ.เลย เชียงคาน นาซ่าว องค์การบริหารส่วนตำบลบุฮม อ.เชียงคาน จ.เลย เชียงคาน บุฮม องค์การบริหารส่วนตำบลปากตม อ.เชียงคาน จ.เลย เชียงคาน ปากตม องค์การบริหารส่วนตำบลหาดทรายขาว อ.เชียงคาน จ.เลย เชียงคาน หาดทรายขาว องค์การบริหารส่วนตำบลกกสะทอน อ.ด่านซ้าย จ.เลย ด่านซ้าย กกสะทอน องค์การบริหารส่วนตำบลโคกงาม อ.ด่านซ้าย จ.เลย ด่านซ้าย โคกงาม องค์การบริหารส่วนตำบลนาดี อ.ด่านซ้าย จ.เลย ด่านซ้าย นาดี องค์การบริหารส่วนตำบลนาหอ อ.ด่านซ้าย จ.เลย ด่านซ้าย นาหอ องค์การบริหารส่วนตำบลปากหมัน อ.ด่านซ้าย จ.เลย ด่านซ้าย ปากหมัน องค์การบริหารส่วนตำบลโป่ง อ.ด่านซ้าย จ.เลย ด่านซ้าย โป่ง องค์การบริหารส่วนตำบลโพนสูง อ.ด่านซ้าย จ.เลย ด่านซ้าย โพนสูง องค์การบริหารส่วนตำบลวังยาว อ.ด่านซ้าย จ.เลย ด่านซ้าย วังยาว องค์การบริหารส่วนตำบลอิปุ่ม อ.ด่านซ้าย จ.เลย ด่านซ้าย อิปุ่ม องค์การบริหารส่วนตำบลโคกใหญ่ อ.ท่าลี่ จ.เลย ท่าลี่ โคกใหญ่ องค์การบริหารส่วนตำบลท่าลี่ อ.ท่าลี่ จ.เลย ท่าลี่ ท่าลี่ องค์การบริหารส่วนตำบลน้ำแคม อ.ท่าลี่ จ.เลย ท่าลี่ น้ำแคม องค์การบริหารส่วนตำบลหนองผือ อ.ท่าลี่ จ.เลย ท่าลี่ หนองผือ องค์การบริหารส่วนตำบลอาฮี อ.ท่าลี่ จ.เลย ท่าลี่ อาฮี องค์การบริหารส่วนตำบลท่าสวรรค์ อ.นาด้วง จ.เลย นาด้วง ท่าสวรรค์ องค์การบริหารส่วนตำบลท่าสะอาด อ.นาด้วง จ.เลย นาด้วง ท่าสะอาด องค์การบริหารส่วนตำบลแก้วเมธี อ.นาด้วง จ.เลย นาด้วง นาด้วง องค์การบริหารส่วนตำบลนาพึง อ.นาแห้ว จ.เลย นาแห้ว นาพึง องค์การบริหารส่วนตำบลนามาลา อ.นาแห้ว จ.เลย นาแห้ว นามาลา องค์การบริหารส่วนตำบลแสงภา อ.นาแห้ว จ.เลย นาแห้ว แสงภา องค์การบริหารส่วนตำบลเหล่ากอหก อ.นาแห้ว จ.เลย นาแห้ว เหล่ากอหก องค์การบริหารส่วนตำบลชมเจริญ อ.ปากชม จ.เลย ปากชม ชมเจริญ องค์การบริหารส่วนตำบลนครหงษ์ อ.ปากชม จ.เลย ปากชม นครหงษ์ องค์การบริหารส่วนตำบลห้วยบ่อซืน อ.ปากชม จ.เลย ปากชม ห้วยบ่อซืน องค์การบริหารส่วนตำบลห้วยพิชัย อ.ปากชม จ.เลย ปากชม ห้วยพิชัย องค์การบริหารส่วนตำบลหาดคัมภีร์ อ.ปากชม จ.เลย ปากชม หาดคัมภีร์ องค์การบริหารส่วนตำบลโนนป่าซาง อ.ผาขาว จ.เลย ผาขาว โนนป่าซาง องค์การบริหารส่วนตำบลบ้านเพิ่ม อ.ผาขาว จ.เลย ผาขาว บ้านเพิ่ม องค์การบริหารส่วนตำบลผาขาว อ.ผาขาว จ.เลย ผาขาว ผาขาว องค์การบริหารส่วนตำบลผานกเค้า อ.ภูกระดึง จ.เลย ภูกระดึง ผานกเค้า องค์การบริหารส่วนตำบลภูกระดึง อ.ภูกระดึง จ.เลย ภูกระดึง ภูกระดึง องค์การบริหารส่วนตำบลศรีฐาน อ.ภูกระดึง จ.เลย ภูกระดึง ศรีฐาน องค์การบริหารส่วนตำบลห้วยส้ม อ.ภูกระดึง จ.เลย ภูกระดึง ห้วยส้ม องค์การบริหารส่วนตำบลท่าศาลา อ.ภูเรือ จ.เลย ภูเรือ ท่าศาลา องค์การบริหารส่วนตำบลปลาบ่า อ.ภูเรือ จ.เลย ภูเรือ ปลาบ่า องค์การบริหารส่วนตำบลลาดค่าง อ.ภูเรือ จ.เลย ภูเรือ ลาดค่าง องค์การบริหารส่วนตำบลสานตม อ.ภูเรือ จ.เลย ภูเรือ สานตม องค์การบริหารส่วนตำบลหนองบัว อ.ภูเรือ จ.เลย ภูเรือ หนองบัว องค์การบริหารส่วนตำบลแก่งศรีภูมิ อ.ภูหลวง จ.เลย ภูหลวง แก่งศรีภูมิ องค์การบริหารส่วนตำบลภูหอ อ.ภูหลวง จ.เลย ภูหลวง ภูหอ องค์การบริหารส่วนตำบลเลยวังไสย์ อ.ภูหลวง จ.เลย ภูหลวง เลยวังไสย์ องค์การบริหารส่วนตำบลหนองคัน อ.ภูหลวง จ.เลย ภูหลวง หนองคัน องค์การบริหารส่วนตำบลห้วยสีเสียด อ.ภูหลวง จ.เลย ภูหลวง ห้วยสีเสียด องค์การบริหารส่วนตำบลกกดู่ อ.เมืองเลย จ.เลย เมืองเลย กกดู่ องค์การบริหารส่วนตำบลกกทอง อ.เมืองเลย จ.เลย เมืองเลย กกทอง องค์การบริหารส่วนตำบลชัยพฤกษ์ อ.เมืองเลย จ.เลย เมืองเลย ชัยพฤกษ์ องค์การบริหารส่วนตำบลนาแขม อ.เมืองเลย จ.เลย เมืองเลย นาแขม องค์การบริหารส่วนตำบลน้ำสวย อ.เมืองเลย จ.เลย เมืองเลย น้ำสวย องค์การบริหารส่วนตำบลน้ำหมาน อ.เมืองเลย จ.เลย เมืองเลย น้ำหมาน องค์การบริหารส่วนตำบลเมือง อ.เมืองเลย จ.เลย เมืองเลย เมือง องค์การบริหารส่วนตำบลศรีสองรัก อ.เมืองเลย จ.เลย เมืองเลย ศรีสองรัก องค์การบริหารส่วนตำบลเสี้ยว อ.เมืองเลย จ.เลย เมืองเลย เสี้ยว องค์การบริหารส่วนตำบลเขาหลวง อ.วังสะพุง จ.เลย วังสะพุง เขาหลวง องค์การบริหารส่วนตำบลโคกขมิ้น อ.วังสะพุง จ.เลย วังสะพุง โคกขมิ้น",
       "raw_metadata": {
         "entity_count": 104,
         "subdomain": "lei"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://lei.audit.go.th/",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
       "source_modified_at": "2026-12-30T02:17:15Z",
       "content_hash": "6f3ac3060053592b414c58c10f38c2617b8b52e976b7922e81d811ca70e731a8",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดเลย เลย กิจกรรมตรวจสอบ สตง. สตจ.เลย ส่งต่อพลังแห่งการให้ในโครงการ “สตง. จิตอาสา เราทำความดีด้วยใจ” ณ ศูนย์การศึกษาพิเศษ ประจำจังหวัดเลย สำนักตรวจเงินแผ่นดินจังหวัดเลย ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ สตจ.เลย ประชุมถอดบทเรียนและรับฟังความคิดเห็นการจัดงานประเพณีบุญซำฮะ สักการะศาลหลักเมืองเจ้าพ่อกุดป่อง และบูชาพญานาคปู่ไหลคำมา ประจำปี พ.ศ. 2569 สำนักตรวจเงินแผ่นดินจังหวัดเลย ตรวจสอบรายงานการเงิน สำนักตรวจเงินแผ่นดินจังหวัดเลย จัดโครงการให้ คำปรึกษา แนะนำ และข้อเสนอแนะแก่หน่วยรับตรวจ ครั้งที่ 1 ประจำปีงบประมาณ พ.ศ. 2569 ภายใต้หัวข้อ “เพิ่มประสิทธิภาพการจัดทำรายงานการเงินของ อปท. งวดปีงบประมาณ พ.ศ. 2569 .. Check ก่อนส่ง งบถูก Sure ..” สำนักตรวจเงินแผ่นดินจังหวัดเลย กิจกรรมตรวจสอบ สตง. สตภ.6 จัดพิธีมอบโล่รางวัล FFDA ประจำปีงบประมาณ 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 6 (อุดรธานี) กิจกรรมตรวจสอบ สตง. สตจ.เลย ตรวจสอบกรณีที่กำลังเป็นข่าวเกี่ยวกับการควบคุมพัสดุครุภัณฑ์ทางการแพทย์ ของ รพ.เลย สำนักตรวจเงินแผ่นดินจังหวัดเลย จัดซื้อจัดจ้าง/โครงการ สตจ.เลย เข้าตรวจสอบเรื่องที่ประชาชนร้องเรียน กรณีการจัดซื้อจัดจ้างหลายฎีกา ในพื้นที่อำเภอภูเรือ สำนักตรวจเงินแผ่นดินจังหวัดเลย กิจกรรมตรวจสอบ สตง. เทศบาลพุทธบาทเชียงคาน เงินขาดบัญชี 2.74 ล.! สตง.ชี้เบิกจ่ายมิชอบ-ตั้งกก.สอบชดใช้แล้ว สตง. / สำนักข่าวอิศรา",
@@ -172,8 +172,8 @@
         "report_count": 7,
         "region": "rao6"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei:nacc:cases_and_ita",
@@ -200,16 +200,16 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-30T23:54:43.898Z",
+      "source_created_at": "2026-12-31T05:29:05.954Z",
       "source_modified_at": "2026-11-23T08:00:00.000Z",
-      "content_hash": "84ba036deace8a4a2c91517276873401b67057885f22aa51a4d1ead00ecb6ea9",
-      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดเลย เลย ภารกิจป้องกันการทุจริต ยกฟ้องคดี‘อดีตนายก อบจ.เลย-พวก’จัดซื้อครุภัณฑ์ราคาสูงเกินจริง-‘ป.ป.ช.’ขอ‘อสส.’อุทธรณ์ สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.เลย ฟันอดีตนายก อบต. ผิดทางวินัยไม่ร้ายแรง ฐานไม่ปฏิบัติหน้าที่ราชการ Matichon Online ประเมิน ITA/ความโปร่งใส จังหวัดเลย ประชุมการประเมินคุณธรรมและความโปร่งใสในการดำเนินงานของหน่วยงานภาครัฐ (ITA) ประจำปีงบประมาณ พ.ศ.2568 NBT CONNEXT ภารกิจป้องกันการทุจริต ป.ป.ช. แถลงผลสอบ คดีสร้างหุ่นผีตาโขน ด่านซ้าย-วังสะพุง จำคุกอดีตท่องเที่ยวและกีฬาจังหวัดเลย 4 ปี มติชนออนไลน์ ประเมิน ITA/ความโปร่งใส จังหวัดเลย ประชุมคณะกรรมการกำกับ ติดตามและดูแลการประเมิน ITA NBT CONNEXT ลงพื้นที่ตรวจสอบ/ไต่สวน ปปช.เลย รุกหนักทำงานตรวจสอบทุจริต ในพื้นที่จังหวัดเลย banmuang.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.รับลูกชมรม Strong ลง พท.สอบฝายบ้านวังสะพุง หลังมีเบาะแสขนดินถมที่เอกชน สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.ขออุทธรณ์สู้! รอลงอาญาโทษคุก10ปี อดีตปศุสัตว์จังหวัดเลย คดีใช้รถหลวงส่วนตัว สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี เบื้องลึก! มติ ป.ป.ช.ชี้มูล 'ธนาวุฒิ' นายก อบจ.เลย-พวก คดีจัดซื้ออุปกรณ์วิทย์ สกสค. 5 ล. สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ชี้มูล 'ธนาวุฒิ ทิมสุวรรณ' นายก อบจ.เลย -พวก คดีจัดซื้ออุปกรณ์วิทย์ สกสค. สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ไล่ออก! อดีตปศุสัตว์จังหวัดเลย โดน ป.ป.ช.ชี้มูลนำรถหลวงไปใช้ประโยชน์ส่วนตัว สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลนักการเมืองท้องถิ่น จ.เลย3รายผิดอาญา-วินัย โกงเงินโบนัส/กินหินทราย ผู้จัดการออนไลน์",
+      "content_hash": "7bcd1a6452a5820779daeb3879b24e74999383de5d69d7a473edbbe3973680c8",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดเลย เลย ภารกิจป้องกันการทุจริต ยกฟ้องคดี‘อดีตนายก อบจ.เลย-พวก’จัดซื้อครุภัณฑ์ราคาสูงเกินจริง-‘ป.ป.ช.’ขอ‘อสส.’อุทธรณ์ สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.เลย ฟันอดีตนายก อบต. ผิดทางวินัยไม่ร้ายแรง ฐานไม่ปฏิบัติหน้าที่ราชการ Matichon Online ประเมิน ITA/ความโปร่งใส จังหวัดเลย ประชุมการประเมินคุณธรรมและความโปร่งใสในการดำเนินงานของหน่วยงานภาครัฐ (ITA) ประจำปีงบประมาณ พ.ศ.2568 NBT CONNEXT ภารกิจป้องกันการทุจริต ป.ป.ช. แถลงผลสอบ คดีสร้างหุ่นผีตาโขน ด่านซ้าย-วังสะพุง จำคุกอดีตท่องเที่ยวและกีฬาจังหวัดเลย 4 ปี มติชนออนไลน์ ประเมิน ITA/ความโปร่งใส จังหวัดเลย ประชุมคณะกรรมการกำกับ ติดตามและดูแลการประเมิน ITA NBT CONNEXT ลงพื้นที่ตรวจสอบ/ไต่สวน ปปช.เลย รุกหนักทำงานตรวจสอบทุจริต ในพื้นที่จังหวัดเลย banmuang.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.รับลูกชมรม Strong ลง พท.สอบฝายบ้านวังสะพุง หลังมีเบาะแสขนดินถมที่เอกชน สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.ขออุทธรณ์สู้! รอลงอาญาโทษคุก10ปี อดีตปศุสัตว์จังหวัดเลย คดีใช้รถหลวงส่วนตัว สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี เบื้องลึก! มติ ป.ป.ช.ชี้มูล 'ธนาวุฒิ' นายก อบจ.เลย-พวก คดีจัดซื้ออุปกรณ์วิทย์ สกสค. 5 ล. สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ชี้มูล 'ธนาวุฒิ ทิมสุวรรณ' นายก อบจ.เลย -พวก คดีจัดซื้ออุปกรณ์วิทย์ สกสค. สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลนักการเมืองท้องถิ่น จ.เลย3รายผิดอาญา-วินัย โกงเงินโบนัส/กินหินทราย ผู้จัดการออนไลน์",
       "raw_metadata": {
-        "item_count": 12,
+        "item_count": 11,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-30T23:54:43.898Z",
-      "updated_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z",
+      "updated_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-30T23:57:55.275Z",
-      "source_modified_at": "2026-12-30T23:57:55.275Z",
+      "source_created_at": "2026-12-31T05:32:28.953Z",
+      "source_modified_at": "2026-12-31T05:32:28.953Z",
       "content_hash": "aa5c560375fcb3e9578453f7e489153f99d35a5863c5ec9aabb16ef3028b1b22",
       "search_text": "สถิติท่องเที่ยว จังหวัดเลย Loei ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 2521435 คน รายได้ 6423.88 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-30T23:57:55.275Z",
-      "updated_at": "2026-12-30T23:57:55.275Z"
+      "fetched_at": "2026-12-31T05:32:28.953Z",
+      "updated_at": "2026-12-31T05:32:28.953Z"
     },
     {
       "id": "loei:ckan:025617d7-a4e6-4b3d-a94b-39cbe3f24904",
@@ -288,8 +288,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:2f6d3ca4-34db-4111-a642-c1272351a159",
@@ -320,8 +320,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:d30bcc52-c457-4b6f-ab24-54c800e3640c",
@@ -353,8 +353,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:266e607e-0cda-4cb2-869d-daa7fc88005e",
@@ -385,8 +385,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:d9fecea0-4cdc-4efb-8c75-1facf8b6f88e",
@@ -417,8 +417,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:54f1f506-4e67-48ef-9d52-822bc3e7e263",
@@ -449,8 +449,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:b0a75d48-fefd-4ef6-b836-7e6612d92aca",
@@ -481,8 +481,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:022b6693-be05-4f27-9111-39dc7b6a80da",
@@ -513,8 +513,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:7b8b5a67-e392-4dc2-b866-9bffdb1d39ff",
@@ -545,8 +545,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:f0c8ee97-0bdb-4818-a18f-e885bb539f5d",
@@ -578,8 +578,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:1c42a0b7-1109-4fea-9504-20961c065895",
@@ -610,8 +610,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:0add88d9-8ddc-4a84-b6f3-10f462bd08cd",
@@ -642,8 +642,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:57c0d396-8f31-4d65-9222-3e6d0e0d2b10",
@@ -677,8 +677,8 @@
           "ท่องเที่ยวเชิงวัฒนธรรม"
         ]
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:cf33bbe6-eaf6-4124-84d7-c36a00873213",
@@ -710,8 +710,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:3f33dac3-f255-4e58-a6bc-20108d9cbf18",
@@ -742,8 +742,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:b3100dd2-e8fc-49bd-984c-ed726333d09d",
@@ -775,8 +775,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:9616155f-98a8-4768-b30c-4cfafbdd0d1c",
@@ -806,8 +806,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:439fd6fd-1c3c-43f1-abd3-a4e6eb3dd762",
@@ -839,8 +839,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:0ddff3ec-a04b-42e1-a862-ec4e285de5af",
@@ -872,8 +872,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     },
     {
       "id": "loei:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -908,8 +908,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T00:22:30.682Z",
-      "updated_at": "2026-12-31T00:22:30.682Z"
+      "fetched_at": "2026-12-31T05:59:10.728Z",
+      "updated_at": "2026-12-31T05:59:10.728Z"
     }
   ],
   "env_readings": [
@@ -923,13 +923,13 @@
       "district": "ต.กุดป่อง อ.เมือง",
       "latitude": 17.48462,
       "longitude": 101.732734,
-      "primary_value": 55.6,
+      "primary_value": 57,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 55.6,
-        "pm10": 74,
-        "aqi": 149,
+        "pm25": 57,
+        "pm10": 76,
+        "aqi": 152,
         "o3": null,
         "co": null,
         "no2": 0,
@@ -937,8 +937,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.กุดป่อง อ.เมือง, เลย"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:air_quality:open_meteo:loei_center",
@@ -950,19 +950,19 @@
       "district": "อ.เมืองเลย",
       "latitude": 17.5,
       "longitude": 101.70001,
-      "primary_value": 8.9,
+      "primary_value": 6.7,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 8.9,
-        "pm10": 9,
-        "us_aqi": 64,
-        "ozone": 8,
-        "no2": 22.4,
+        "pm25": 6.7,
+        "pm10": 6.7,
+        "us_aqi": 56,
+        "ozone": 148,
+        "no2": 0.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:8269859",
@@ -974,49 +974,22 @@
       "district": "อ.ภูหลวง",
       "latitude": 17.0542,
       "longitude": 101.51778,
-      "primary_value": 503.71,
+      "primary_value": 503.67,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 503.71,
+        "waterlevel_msl": 503.67,
         "waterlevel_m": null,
-        "storage_percent": 9.67,
+        "storage_percent": 9,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 5.02,
+        "diff_wl_bank": 5.05,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เลยวังไสย์",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "loei:water_level:thaiwater:3128",
-      "province_slug": "loei",
-      "source_id": "loei_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "Kh.97",
-      "station_name": "บ้านเชียงคาน",
-      "district": "อ.เชียงคาน",
-      "latitude": 15.24679,
-      "longitude": 101.19583,
-      "primary_value": 39.39,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
-      "metrics": {
-        "waterlevel_msl": 39.39,
-        "waterlevel_m": null,
-        "storage_percent": 2.58,
-        "situation_level": 1,
-        "river": "แม่น้ำโขง",
-        "diff_wl_bank": 174.11,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "เชียงคาน",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:3014",
@@ -1028,22 +1001,22 @@
       "district": "อ.ภูหลวง",
       "latitude": 15.20761,
       "longitude": 101.16851,
-      "primary_value": 33.03,
+      "primary_value": 259.8,
       "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
+      "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 33.03,
+        "waterlevel_msl": 259.8,
         "waterlevel_m": null,
-        "storage_percent": 0.6,
-        "situation_level": 1,
+        "storage_percent": 96.98,
+        "situation_level": 4,
         "river": "แม่น้ำเลย",
-        "diff_wl_bank": 233.87,
+        "diff_wl_bank": 7.1,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หนองคัน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:3044",
@@ -1069,8 +1042,35 @@
         "tambon": "ศรีสงคราม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-29T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:water_level:thaiwater:3128",
+      "province_slug": "loei",
+      "source_id": "loei_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "Kh.97",
+      "station_name": "บ้านเชียงคาน",
+      "district": "อ.เชียงคาน",
+      "latitude": 15.24679,
+      "longitude": 101.19583,
+      "primary_value": 199.2,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 199.2,
+        "waterlevel_m": null,
+        "storage_percent": 92,
+        "situation_level": 4,
+        "river": "แม่น้ำโขง",
+        "diff_wl_bank": 14.3,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เชียงคาน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-30T23:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:348",
@@ -1097,7 +1097,7 @@
         "agency": "สสน."
       },
       "observed_at": "2026-12-30T23:30:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:342",
@@ -1109,22 +1109,22 @@
       "district": "อ.เมืองเลย",
       "latitude": 17.509344,
       "longitude": 101.73663,
-      "primary_value": 229.89,
+      "primary_value": 229.88,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 229.89,
+        "waterlevel_msl": 229.88,
         "waterlevel_m": null,
-        "storage_percent": 16,
+        "storage_percent": 15.9,
         "situation_level": 2,
         "river": "แม่น้ำเลย",
-        "diff_wl_bank": 8.29,
+        "diff_wl_bank": 8.3,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ชัยพฤกษ์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:508035",
@@ -1136,22 +1136,22 @@
       "district": "อ.ภูกระดึง",
       "latitude": 16.847639,
       "longitude": 101.94426,
-      "primary_value": 229.43,
+      "primary_value": 229.55,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 229.43,
+        "waterlevel_msl": 229.55,
         "waterlevel_m": null,
-        "storage_percent": 14.22,
+        "storage_percent": 15.36,
         "situation_level": 2,
         "river": "น้ำพอง",
-        "diff_wl_bank": 9.07,
+        "diff_wl_bank": 8.95,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ผานกเค้า",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T08:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T03:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:3519",
@@ -1163,22 +1163,22 @@
       "district": "อ.ภูกระดึง",
       "latitude": 16.847333,
       "longitude": 101.943603,
-      "primary_value": 226.68,
+      "primary_value": 227,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 226.68,
+        "waterlevel_msl": 227,
         "waterlevel_m": null,
-        "storage_percent": 10.1,
+        "storage_percent": 12.77,
         "situation_level": 2,
         "river": "น้ำพอง",
-        "diff_wl_bank": 10.71,
+        "diff_wl_bank": 10.39,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ผานกเค้า",
         "agency": "กฟผ."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:8269894",
@@ -1190,22 +1190,22 @@
       "district": "อ.ผาขาว",
       "latitude": 17.0403,
       "longitude": 102.09082,
-      "primary_value": 230.33,
+      "primary_value": 230.29,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 230.33,
+        "waterlevel_msl": 230.29,
         "waterlevel_m": null,
-        "storage_percent": 56.13,
+        "storage_percent": 55.33,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 2.34,
+        "diff_wl_bank": 2.38,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าช้างคล้อง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:740532",
@@ -1217,130 +1217,22 @@
       "district": "อ.เชียงคาน",
       "latitude": 17.860956,
       "longitude": 101.61144,
-      "primary_value": 200.22,
+      "primary_value": 200.18,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 200.22,
+        "waterlevel_msl": 200.18,
         "waterlevel_m": null,
-        "storage_percent": 36.99,
+        "storage_percent": 36.6,
         "situation_level": 3,
         "river": "แม่น้ำเลย",
-        "diff_wl_bank": 6.4,
+        "diff_wl_bank": 6.44,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เชียงคาน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T23:40:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "loei:water_level:thaiwater:1316781",
-      "province_slug": "loei",
-      "source_id": "loei_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKL.122",
-      "station_name": "บ้านเลยวังไสย์",
-      "district": "อ.ภูหลวง",
-      "latitude": 17.056541,
-      "longitude": 101.516053,
-      "primary_value": 507.43,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 507.43,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 507.43,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เลยวังไสย์",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "loei:water_level:thaiwater:1316784",
-      "province_slug": "loei",
-      "source_id": "loei_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKL.28A",
-      "station_name": "บ้านฟากเลย",
-      "district": "อ.วังสะพุง",
-      "latitude": 17.299521,
-      "longitude": 101.77633,
-      "primary_value": 240.52,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 240.52,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 240.52,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ศรีสงคราม",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "loei:water_level:thaiwater:1316790",
-      "province_slug": "loei",
-      "source_id": "loei_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKL.86",
-      "station_name": "บ้านไร่ม่วง",
-      "district": "อ.เมืองเลย",
-      "latitude": 17.490452,
-      "longitude": 101.687589,
-      "primary_value": 252.07,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 252.07,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 252.07,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "น้ำหมาน",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
-    },
-    {
-      "id": "loei:water_level:thaiwater:1316792",
-      "province_slug": "loei",
-      "source_id": "loei_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKL.125",
-      "station_name": "บ้านเพีย",
-      "district": "อ.เมืองเลย",
-      "latitude": 17.531059,
-      "longitude": 101.834182,
-      "primary_value": 275.85,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 275.85,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 275.85,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "น้ำสวย",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:10:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:1316788",
@@ -1366,8 +1258,89 @@
         "tambon": "นาโป่ง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:water_level:thaiwater:1316790",
+      "province_slug": "loei",
+      "source_id": "loei_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKL.86",
+      "station_name": "บ้านไร่ม่วง",
+      "district": "อ.เมืองเลย",
+      "latitude": 17.490452,
+      "longitude": 101.687589,
+      "primary_value": 252.07,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 252.07,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 252.07,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "น้ำหมาน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:water_level:thaiwater:1316784",
+      "province_slug": "loei",
+      "source_id": "loei_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKL.28A",
+      "station_name": "บ้านฟากเลย",
+      "district": "อ.วังสะพุง",
+      "latitude": 17.299521,
+      "longitude": 101.77633,
+      "primary_value": 240.51,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 240.51,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 240.51,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ศรีสงคราม",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:water_level:thaiwater:1316781",
+      "province_slug": "loei",
+      "source_id": "loei_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKL.122",
+      "station_name": "บ้านเลยวังไสย์",
+      "district": "อ.ภูหลวง",
+      "latitude": 17.056541,
+      "longitude": 101.516053,
+      "primary_value": 507.43,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 507.43,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 507.43,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เลยวังไสย์",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:water_level:thaiwater:1316793",
@@ -1394,7 +1367,56 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-28T01:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:water_level:thaiwater:1316792",
+      "province_slug": "loei",
+      "source_id": "loei_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKL.125",
+      "station_name": "บ้านเพีย",
+      "district": "อ.เมืองเลย",
+      "latitude": 17.531059,
+      "longitude": 101.834182,
+      "primary_value": 275.84,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 275.84,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 275.84,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "น้ำสวย",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:rainfall:thaiwater:501120",
+      "province_slug": "loei",
+      "source_id": "loei_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1079",
+      "station_name": "บ้านท่าแพ",
+      "district": "อ.เมืองเลย",
+      "latitude": 17.492346,
+      "longitude": 101.699451,
+      "primary_value": 3,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 3,
+        "rain_1h": null,
+        "tambon": "เมือง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:348",
@@ -1415,8 +1437,8 @@
         "tambon": "วังสะพุง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T05:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1111",
@@ -1433,12 +1455,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "กกดู่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1112",
@@ -1455,12 +1477,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "กกดู่",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1113",
@@ -1477,12 +1499,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เสี้ยว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1114",
@@ -1499,12 +1521,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "น้ำสวย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1115",
@@ -1521,12 +1543,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "นาแขม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1116",
@@ -1543,12 +1565,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ศรีสองรัก",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1117",
@@ -1565,12 +1587,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ศรีสองรัก",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1118",
@@ -1587,12 +1609,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "กกทอง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1120",
@@ -1609,12 +1631,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "นาดอกคำ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1124",
@@ -1631,12 +1653,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เขาแก้ว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1125",
@@ -1653,12 +1675,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "เขาแก้ว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1126",
@@ -1675,12 +1697,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "บุฮม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:rainfall:thaiwater:1127",
@@ -1697,34 +1719,64 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "หาดทรายขาว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T04:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
-      "id": "loei:rainfall:thaiwater:1128",
+      "id": "loei:weather:tmd:48353",
       "province_slug": "loei",
-      "source_id": "loei_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0956",
-      "station_name": "บ้านห้วยอ้อย",
-      "district": "อ.ด่านซ้าย",
-      "latitude": 17.280431,
-      "longitude": 101.113088,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "source_id": "loei_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48353",
+      "station_name": "สถานีอุตุนิยมวิทยา เลย",
+      "district": "สถานีเลย",
+      "latitude": 17.45,
+      "longitude": 101.73333,
+      "primary_value": 13.8,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
       "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ด่านซ้าย",
-        "agency": "ทน."
+        "temperature_c": 13.8,
+        "max_temp_c": 32.2,
+        "min_temp_c": 13.8,
+        "relative_humidity_pct": 99,
+        "pressure_hpa": 1013.71,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
-      "observed_at": "2026-12-30T22:00:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
+    },
+    {
+      "id": "loei:weather:tmd:48350",
+      "province_slug": "loei",
+      "source_id": "loei_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48350",
+      "station_name": "สถานีอุตุนิยมวิทยา เลย สกษ.",
+      "district": "สถานีเลย สกษ.",
+      "latitude": 17.4,
+      "longitude": 101.73333,
+      "primary_value": 14.5,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 14.5,
+        "max_temp_c": 30.7,
+        "min_temp_c": 13.3,
+        "relative_humidity_pct": 99,
+        "pressure_hpa": 1014.47,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 2,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2026-12-31T00:00:00.000Z",
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     },
     {
       "id": "loei:hotspot:firms_viirs:loei",
@@ -1836,7 +1888,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-30T19:51:00.000Z",
-      "fetched_at": "2026-12-30T23:54:17.450Z"
+      "fetched_at": "2026-12-31T05:28:38.988Z"
     }
   ],
   "news": [
@@ -1855,7 +1907,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_sao_745dca5cc6ec941ece81a59e",
@@ -1872,7 +1924,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_sao_e72872722375b00acda7025b",
@@ -1889,7 +1941,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_sao_caabfe2530688d559b9eb1f4",
@@ -1906,7 +1958,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_sao_135e66391519c1533db1c290",
@@ -1923,7 +1975,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_sao_1b565b457ff61dcbdfc9068b",
@@ -1940,7 +1992,7 @@
         "ตรวจสอบงบประมาณ",
         "จัดซื้อจัดจ้าง/โครงการ"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_nacc_56ae88610cf3a214906ff2c3",
@@ -1957,7 +2009,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_nacc_01f33edd59cb01bf39154f62",
@@ -1974,7 +2026,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_nacc_845520a81fcb047dd5821c96",
@@ -1991,7 +2043,7 @@
         "ต้านทุจริต",
         "ประเมิน ITA/ความโปร่งใส"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_nacc_6d1b156abd9612a49f38a945",
@@ -2008,7 +2060,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_nacc_95b2c60cf2c11ac4323dfc8d",
@@ -2025,7 +2077,7 @@
         "ต้านทุจริต",
         "ประเมิน ITA/ความโปร่งใส"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_nacc_1b521965ebf323d93108c8c7",
@@ -2042,55 +2094,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-30T23:54:43.898Z"
-    },
-    {
-      "id": "loei_news_bc22d311164e0a1105508816",
-      "province_slug": "loei",
-      "source_id": "loei_news_rss",
-      "title": "จังหวัดเลย ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทยและนายอำเภอ ประจำเดือนธันวาคม 2569 - กรมประชาสัมพันธ์",
-      "summary": "จังหวัดเลย ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทยและนายอำเภอ ประจำเดือนธันวาคม 2569 กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJdGRLdnRScnctdDcxdTBDSk0xRy1NWHUxLW9ESXVPSkY0RGhiNXlBOVpMVzlDWFhrVEphWHlKUUFaQ1RKSXdnZXJ0TElDXzNMWktKVEM5MkxqVWU4elRVUTVUVFU3NzFnUHBDMkdBdTdCRlR2T3c?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-29T06:16:30.000Z",
-      "tags": [
-        "เลย",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
-    },
-    {
-      "id": "loei_news_4514f6184a09069717c3652f",
-      "province_slug": "loei",
-      "source_id": "loei_news_rss",
-      "title": "มท.ออก 5 คำสั่ง ย้าย-โอน-แต่งตั้ง รองผู้ว่าฯ 59 ราย มีผล 4 ม.ค. 2570 - bangkokbiznews",
-      "summary": "มท.ออก 5 คำสั่ง ย้าย-โอน-แต่งตั้ง รองผู้ว่าฯ 59 ราย มีผล 4 ม.ค. 2570 bangkokbiznews",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DdHZJaFVHQ0RwYk5xaWlwdjIyNmhFR1BBQVRRdXJESkVuQTZZbTNZVGQ0ZzZsTFpyTEFsNTBEVnBDT1ZWSkxfQTIzb09KakNUeDU2cU1HNUU1Wms?oc=5",
-      "agency": "bangkokbiznews",
-      "published_at": "2026-12-30T16:33:00.000Z",
-      "tags": [
-        "เลย",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
-    },
-    {
-      "id": "loei_news_092d4b27582edb27296e3c85",
-      "province_slug": "loei",
-      "source_id": "loei_news_rss",
-      "title": "“สสจ.เลย” จัดประชุม กวป. ครั้งที่ 12/2569 พร้อมลงนามคำรับรองการปฏิบัติราชการ ปีงบประมาณ 2570 ขับเคลื่อนระบบสุขภาพจังหวัด และเตรียมความพร้อมรับเทศกาลปีใหม่ - สำนัก สารนิเทศ",
-      "summary": "“สสจ.เลย” จัดประชุม กวป. ครั้งที่ 12/2569 พร้อมลงนามคำรับรองการปฏิบัติราชการ ปีงบประมาณ 2570 ขับเคลื่อนระบบสุขภาพจังหวัด และเตรียมความพร้อมรับเทศกาลปีใหม่ สำนัก สารนิเทศ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pc0pSQXRDQjlJckdSUFNWWWV4WkRyNG9Gc0FvTVJlZi15TFFEZUlvNGFzOFNHVFN3SVZuS0Q4c1ZBRXNyNDk4aFFkY3hoNGNuVTUtRVlJUzU3QQ?oc=5",
-      "agency": "สำนัก สารนิเทศ",
-      "published_at": "2026-12-29T09:56:17.000Z",
-      "tags": [
-        "เลย",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
+      "fetched_at": "2026-12-31T05:29:05.954Z"
     },
     {
       "id": "loei_news_d54d2a7329b1536ceb900dc4",
@@ -2106,7 +2110,55 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
+      "fetched_at": "2026-12-31T05:59:40.392Z"
+    },
+    {
+      "id": "loei_news_4514f6184a09069717c3652f",
+      "province_slug": "loei",
+      "source_id": "loei_news_rss",
+      "title": "มท.ออก 5 คำสั่ง ย้าย-โอน-แต่งตั้ง รองผู้ว่าฯ 59 ราย มีผล 4 ม.ค. 2570 - bangkokbiznews",
+      "summary": "มท.ออก 5 คำสั่ง ย้าย-โอน-แต่งตั้ง รองผู้ว่าฯ 59 ราย มีผล 4 ม.ค. 2570 bangkokbiznews",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DdHZJaFVHQ0RwYk5xaWlwdjIyNmhFR1BBQVRRdXJESkVuQTZZbTNZVGQ0ZzZsTFpyTEFsNTBEVnBDT1ZWSkxfQTIzb09KakNUeDU2cU1HNUU1Wms?oc=5",
+      "agency": "bangkokbiznews",
+      "published_at": "2026-12-30T16:33:00.000Z",
+      "tags": [
+        "เลย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T05:59:40.392Z"
+    },
+    {
+      "id": "loei_news_092d4b27582edb27296e3c85",
+      "province_slug": "loei",
+      "source_id": "loei_news_rss",
+      "title": "“สสจ.เลย” จัดประชุม กวป. ครั้งที่ 12/2569 พร้อมลงนามคำรับรองการปฏิบัติราชการ ปีงบประมาณ 2570 ขับเคลื่อนระบบสุขภาพจังหวัด และเตรียมความพร้อมรับเทศกาลปีใหม่ - สำนัก สารนิเทศ",
+      "summary": "“สสจ.เลย” จัดประชุม กวป. ครั้งที่ 12/2569 พร้อมลงนามคำรับรองการปฏิบัติราชการ ปีงบประมาณ 2570 ขับเคลื่อนระบบสุขภาพจังหวัด และเตรียมความพร้อมรับเทศกาลปีใหม่ สำนัก สารนิเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pc0pSQXRDQjlJckdSUFNWWWV4WkRyNG9Gc0FvTVJlZi15TFFEZUlvNGFzOFNHVFN3SVZuS0Q4c1ZBRXNyNDk4aFFkY3hoNGNuVTUtRVlJUzU3QQ?oc=5",
+      "agency": "สำนัก สารนิเทศ",
+      "published_at": "2026-12-29T09:56:17.000Z",
+      "tags": [
+        "เลย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T05:59:40.392Z"
+    },
+    {
+      "id": "loei_news_cb43a736ddf2da9070a7344b",
+      "province_slug": "loei",
+      "source_id": "loei_news_rss",
+      "title": "จังหวัดเลย ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทยและนายอำเภอ ประจำเดือนธันวาคม 2569 - NBT CONNEXT",
+      "summary": "จังหวัดเลย ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทยและนายอำเภอ ประจำเดือนธันวาคม 2569 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15bjFpRHF5WjNfOVM4S3paazg4YU4tNEZ1QjZ2eVlMeFRkb21abzdIVmpsSGlYanpYTGFvRVFYb1R1Q3ZWX3RFQkZ1RnhDLUlGQWgyeWFjSWFhbzA1cnpBWUlwTE5TM05RdkNDOA?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-29T06:17:19.000Z",
+      "tags": [
+        "เลย",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T05:59:40.392Z"
     },
     {
       "id": "loei_news_e77834ffaea432eba4e8eaec",
@@ -2122,7 +2174,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
+      "fetched_at": "2026-12-31T05:59:40.392Z"
     },
     {
       "id": "loei_news_848997871b40741d2317b2e4",
@@ -2138,7 +2190,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
+      "fetched_at": "2026-12-31T05:59:40.392Z"
     },
     {
       "id": "loei_news_13afbe1fe180fd5687f49141",
@@ -2154,7 +2206,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
+      "fetched_at": "2026-12-31T05:59:40.392Z"
     },
     {
       "id": "loei_news_a2443ee4528f6fcbf3bcb90c",
@@ -2170,7 +2222,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T00:22:57.317Z"
+      "fetched_at": "2026-12-31T05:59:40.392Z"
     }
   ]
 }
