@@ -1,9 +1,9 @@
 {
   "province": "samutsongkhram",
-  "generated_at": "2026-12-31T14:23:56.958Z",
+  "generated_at": "2026-12-31T23:38:57.093Z",
   "stats": {
-    "checked": 470,
-    "inserted": 470,
+    "checked": 469,
+    "inserted": 469,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "samutsongkhram_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "samutsongkhram_nasa_firms": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "samutsongkhram_nacc_watch": {
       "ok": true,
-      "count": 1
+      "count": 17
     },
     "samutsongkhram_mots_tourism": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T14:00:43.364Z",
-      "source_modified_at": "2026-12-31T14:00:43.364Z",
+      "source_created_at": "2026-12-31T23:15:10.482Z",
+      "source_modified_at": "2026-12-31T23:15:10.482Z",
       "content_hash": "88555aa00fc9804f47a8b96b8ab4d8c3d39dbcec3a6d939d60a0a710f071ad8e",
       "search_text": "รายชื่ออำเภอจังหวัดสมุทรสงคราม Samut Songkhram 3 อำเภอ 36 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 7501 อำเภอเมืองสมุทรสงคราม Mueang Samut Songkhram 75000 แม่กลอง, บางขันแตก, ลาดใหญ่, บ้านปรก, บางแก้ว, ท้ายหาด, แหลมใหญ่, คลองเขิน, คลองโคน, นางตะเคียน, บางจะเกร็ง 7502 อำเภอบางคนที Bang Khonthi 75120 กระดังงา, บางสะแก, บางยี่รงค์, โรงหีบ, บางคนที, ดอนมะโนรา, บางพรม, บางกุ้ง, จอมปลวก, บางนกแขวก, ยายแพง, บางกระบือ, บ้านปราโมทย์ 7503 อำเภออัมพวา Amphawa 75110 อัมพวา, สวนหลวง, ท่าคา, วัดประดู่, เหมืองใหม่, บางช้าง, แควอ้อม, ปลายโพงพาง, บางแค, แพรกหนามแดง, ยี่สาร, บางนางลี่",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 36,
         "province_code": "75"
       },
-      "fetched_at": "2026-12-31T14:00:43.364Z",
-      "updated_at": "2026-12-31T14:00:43.364Z"
+      "fetched_at": "2026-12-31T23:15:10.482Z",
+      "updated_at": "2026-12-31T23:15:10.482Z"
     },
     {
       "id": "samutsongkhram:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://skm.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T14:00:57.072Z",
-      "source_modified_at": "2026-12-31T14:00:57.072Z",
+      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_modified_at": "2026-12-31T23:15:33.117Z",
       "content_hash": "dab84d0f84bde3fdc00d3fda887eb519c5b2089ada8195f6f629cb8edf248591",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสมุทรสงคราม สมุทรสงคราม อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกระดังงา อ.บางคนที จ.สมุทรสงคราม บางคนที กระดังงา องค์การบริหารส่วนตำบลจอมปลวก อ.บางคนที จ.สมุทรสงคราม บางคนที จอมปลวก องค์การบริหารส่วนตำบลดอนมะโนรา อ.บางคนที จ.สมุทรสงคราม บางคนที ดอนมะโนรา องค์การบริหารส่วนตำบลบางคนที อ.บางคนที จ.สมุทรสงคราม บางคนที บางคนที องค์การบริหารส่วนตำบลบางพรม อ.บางคนที จ.สมุทรสงคราม บางคนที บางพรม องค์การบริหารส่วนตำบลบางสะแก อ.บางคนที จ.สมุทรสงคราม บางคนที บางสะแก องค์การบริหารส่วนตำบลโรงหีบ อ.บางคนที จ.สมุทรสงคราม บางคนที โรงหีบ องค์การบริหารส่วนตำบลคลองเขิน อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม คลองเขิน องค์การบริหารส่วนตำบลคลองโคน อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม คลองโคน องค์การบริหารส่วนตำบลท้ายหาด อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม ท้ายหาด องค์การบริหารส่วนตำบลนางตะเคียน อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม นางตะเคียน องค์การบริหารส่วนตำบลบางแก้ว อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บางแก้ว องค์การบริหารส่วนตำบลบางขันแตก อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บางขันแตก องค์การบริหารส่วนตำบลบ้านปรก อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บ้านปรก องค์การบริหารส่วนตำบลลาดใหญ่ อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม ลาดใหญ่ องค์การบริหารส่วนตำบลแหลมใหญ่ อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แหลมใหญ่ องค์การบริหารส่วนตำบลแควอ้อม อ.อัมพวา จ.สมุทรสงคราม อัมพวา แควอ้อม องค์การบริหารส่วนตำบลท่าคา อ.อัมพวา จ.สมุทรสงคราม อัมพวา ท่าคา องค์การบริหารส่วนตำบลบางแค อ.อัมพวา จ.สมุทรสงคราม อัมพวา บางแค องค์การบริหารส่วนตำบลบางช้าง อ.อัมพวา จ.สมุทรสงคราม อัมพวา บางช้าง องค์การบริหารส่วนตำบลบางนางลี่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา บางนางลี่ องค์การบริหารส่วนตำบลปลายโพงพาง อ.อัมพวา จ.สมุทรสงคราม อัมพวา ปลายโพงพาง องค์การบริหารส่วนตำบลแพรกหนามแดง อ.อัมพวา จ.สมุทรสงคราม อัมพวา แพรกหนามแดง องค์การบริหารส่วนตำบลยี่สาร อ.อัมพวา จ.สมุทรสงคราม อัมพวา ยี่สาร องค์การบริหารส่วนตำบลวัดประดู่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา วัดประดู่ องค์การบริหารส่วนตำบลเหมืองใหม่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา เหมืองใหม่ เทศบาลตำบลบางจะเกร็ง อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม บางจะเกร็ง เทศบาลตำบลกระดังงา อ.บางคนที จ.สมุทรสงคราม บางคนที กระดังงา เทศบาลตำบลบางนกแขวก อ.บางคนที จ.สมุทรสงคราม บางคนที บางนกแขวก เทศบาลตำบลบางยี่รงค์ อ.บางคนที จ.สมุทรสงคราม บางคนที บางยี่รงค์ เทศบาลตำบลบางกระบือ อ.บางคนที จ.สมุทรสงคราม บางคนที บางกระบือ เทศบาลตำบลเหมืองใหม่ อ.อัมพวา จ.สมุทรสงคราม อัมพวา เหมืองใหม่ เทศบาลตำบลอัมพวา อ.อัมพวา จ.สมุทรสงคราม อัมพวา อัมพวา เทศบาลตำบลสวนหลวง อ.อัมพวา จ.สมุทรสงคราม อัมพวา สวนหลวง เทศบาลเมืองสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง องค์การบริหารส่วนจังหวัดสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง สำนักงานเหล่ากาชาดจังหวัดสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง จังหวัดสมุทรสงคราม อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม เมืองสมุทรสงคราม แม่กลอง",
       "raw_metadata": {
         "entity_count": 38,
         "subdomain": "skm"
       },
-      "fetched_at": "2026-12-31T14:00:57.072Z",
-      "updated_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z",
+      "updated_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "samutsongkhram:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://skm.audit.go.th/",
-      "source_created_at": "2026-12-31T14:00:57.072Z",
+      "source_created_at": "2026-12-31T23:15:33.117Z",
       "source_modified_at": "2026-09-21T09:16:04Z",
       "content_hash": "26fc6ce52bc832b04c90ea1a49fe5e73eae4bc5c6a8ebf632f0a57cf6d5e7fc5",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสมุทรสงคราม สมุทรสงคราม ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การประชุมสัมมนาเพิ่มความรู้ และทักษะการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานของ สตภ.12 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 12 (เพชรบุรี) กิจกรรมตรวจสอบ สตง. 2569-07-20 ติดตามและเฝ้าระวังการทุจริต ร่วมกับ ป.ป.ช. ประจำจังหวัดสมุทรสงคราม สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม กิจกรรมตรวจสอบ สตง. สตง.ตรวจสอบระบบเตือนภัยล่วงหน้า (Early Warning System สำหรับพื้นที่เสี่ยงอุทกภัย-ดินถล่ม สำนักตรวจเงินแผ่นดินจังหวัดสมุทรสงคราม",
@@ -172,8 +172,8 @@
         "report_count": 3,
         "region": "rao12"
       },
-      "fetched_at": "2026-12-31T14:00:57.072Z",
-      "updated_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z",
+      "updated_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "samutsongkhram:nacc:cases_and_ita",
@@ -200,16 +200,16 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T14:00:57.072Z",
-      "source_modified_at": "2024-09-17T07:00:00.000Z",
-      "content_hash": "c8166817f039efac965904dfafb47c091cafa97b3676b610a67b92f77ee23c66",
-      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสมุทรสงคราม สมุทรสงคราม ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.สมุทรสงครามชี้มูลความผิดอดีตรองนายก อบต.ยื่นบัญชีทรัพย์สินเป็นเท็จ ผู้จัดการออนไลน์",
+      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_modified_at": "2026-12-22T08:00:00.000Z",
+      "content_hash": "a773bc901e6907b5b7ea057dccc31c49f80fbd508eb7fcf03449255586876e37",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสมุทรสงคราม สมุทรสงคราม ภารกิจป้องกันการทุจริต สมุทรสงคราม ผนึกกำลัง ป.ป.ช. และ สตง. จัดประชุมเชิงปฏิบัติการฯ สร้างเครือข่ายต้านทุจริต มุ่งอุดช่องโหว่จัดซื้อจัดจ้างภาครัฐ สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม ภารกิจป้องกันการทุจริต สมุทรสงคราม ป.ป.ช.จับมืออุตสาหกรรมจังหวัด เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 1 จุด เร่งติดตามผู้กระทำผิด www.topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.จับมืออุตสาหกรรมสมุทรสงคราม เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 6-8 ตัน เร่งตามตัวผู้เกี่ยวข้อง ผู้จัดการออนไลน์ ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูล ท้องถิ่นจังหวัดสมุทรสงคราม ใช้รถ-น้ำมันหลวง ทำกิจส่วนตัว รัฐเสียหาย 3.7 ล้าน มติชนออนไลน์ ภารกิจป้องกันการทุจริต สมุทรสงคราม จัดวันต่อต้านคอร์รัปชันสากล ป.ป.ช.ชูแนวคิดเชื่อมเส้นโกงเปิดโปงทุจริต พร้อมติดตาม 3 โครงการค้างคา www.topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม รื้อถอนป้ายโฆษณาเถื่อนรุกล้ำไหล่ทางตลอดแนวถนนสาย 3092 เดลินิวส์ ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม เร่งติดตาม “คิด ทำ ทิ้ง” จี้หน่วยงานแจง 3 โครงการรัฐ สร้างเสร็จแต่ถูกทิ้งร้าง หวั่นงบประมาณสูญเปล่า เดลินิวส์ ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.-สตง. สมุทรสงคราม ลุยตรวจ โครงการถนน 619 ล้าน ชาวบ้านร้องใช้ทรายไม่ตรงแบบ ข่าวสด ชี้มูลความผิด/ดำเนินคดี สมุทรสงคราม ป.ป.ช. เดินหน้าปักหมุดพื้นที่เสี่ยง มุ่งป้องกันทุจริตเชิงรุก เผยผลชี้มูลคดีสำคัญหลายคดี ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม เผยผลงานเชิงรุก 'ปักหมุดพื้นที่เสี่ยง' สร้างภูมิคุ้มกันทุจริตภาครัฐ ยกระดับโปร่งใส-เร่งดำเนินคดีผู้กระทำผิด เดลินิวส์ ภารกิจป้องกันการทุจริต สมุทรสงคราม ร้อง ป.ป.ช. สอบ โครงการผลิตประปา 7.9 ล้าน ปล่อยทิ้งร้าง 19 ปี ข่าวสด ภารกิจป้องกันการทุจริต ป.ป.ช.สมุทรสงคราม ลุยสางปมท้องฟ้าจำลองถูกทิ้งร้าง จี้ อบจ.เร่งปรับปรุง มติชนออนไลน์ ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.สมุทรสงครามชี้มูลความผิดอดีตรองนายก อบต.ยื่นบัญชีทรัพย์สินเป็นเท็จ ผู้จัดการออนไลน์ ประเมิน ITA/ความโปร่งใส อึ้ง! 5 สภ.สมุทรสงครามตกประเมิน ITA ยกจังหวัด ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต สำนักงาน ป.ป.ช.สมุทรสงครามแถลงข่าวผลการดำเนินงาน ประจำปี พ.ศ.2566 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.สมุทรสงคราม เผยยอดรับแจ้งกล่าวหาร้องเรียนภาครัฐทุจริต 5 ปี 59 ราย เดลินิวส์ ภารกิจป้องกันการทุจริต ป.ป.ช.ตรวจอาหารกลางวันเด็กร.ร.สังกัดเทศบาลเมืองแม่กลองส่อพิรุธ มติชนออนไลน์",
       "raw_metadata": {
-        "item_count": 1,
+        "item_count": 17,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T14:00:57.072Z",
-      "updated_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z",
+      "updated_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "samutsongkhram:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T14:05:23.494Z",
-      "source_modified_at": "2026-12-31T14:05:23.494Z",
+      "source_created_at": "2026-12-31T23:19:25.354Z",
+      "source_modified_at": "2026-12-31T23:19:25.354Z",
       "content_hash": "c87de208b1ad13a31d080acee589f3ada2c9f912261dbe2c0d82846d86b3b9ce",
       "search_text": "สถิติท่องเที่ยว จังหวัดสมุทรสงคราม Samut Songkhram ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 5433362 คน รายได้ 7656.07 ล้านบาท",
       "raw_metadata": {
@@ -256,282 +256,213 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T14:05:23.494Z",
-      "updated_at": "2026-12-31T14:05:23.494Z"
+      "fetched_at": "2026-12-31T23:19:25.354Z",
+      "updated_at": "2026-12-31T23:19:25.354Z"
     },
     {
-      "id": "samutsongkhram:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
-      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "id": "samutsongkhram:ckan:b4d1219b-5e36-42b7-b8fd-17a9e4a0bff3",
+      "external_id": "b4d1219b-5e36-42b7-b8fd-17a9e4a0bff3",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
-      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
-      "organization": "สำนักงานปศุสัตว์จังหวัดสมุทรสงคราม",
+      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "environment",
+      "tags": [
+        "การมีส่วนร่วม",
+        "ชุมชนต้นน้ำ",
+        "ป่าอนุรักษ์",
+        "สสอ.",
+        "หมู่บ้าน"
+      ],
+      "formats": [
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
+      "source_created_at": "2022-05-22T02:35:09.355Z",
+      "source_modified_at": "2026-12-31T18:34:33.513Z",
+      "content_hash": "600bfc09d90531e3bd402daefafce37dbc63193ddaf768d74c6b575ca822ec3d",
+      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-watershed_villages_2564",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
+      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
+      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
+      "organization": "กรมส่งเสริมการเกษตร",
       "category": "agriculture",
       "tags": [
-        "กระบือ",
-        "ฆ่าสัตว์",
-        "สัตว์ที่อนุญาตให้ฆ่า",
-        "สุกร",
-        "โค"
+        "การถือครองที่ดิน",
+        "ประเภทการถือครองที่ดิน"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "License not specified",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/doae-doae-area-type",
+      "source_created_at": "2025-03-11T15:33:31.424Z",
+      "source_modified_at": "2026-12-31T18:33:38.807Z",
+      "content_hash": "9ac5d582f01726a1152c4b54457fd5d448fd41246aad98599d13f0d042a70a2b",
+      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "doae-doae-area-type",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:60ba8514-0f05-4499-ab1f-b25bf5fca42c",
+      "external_id": "60ba8514-0f05-4499-ab1f-b25bf5fca42c",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
+      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
+      "tags": [
+        "กำจัดถูกต้อง",
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "รายจังหวัด"
       ],
       "formats": [
         "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dld-dld_sh",
-      "source_created_at": "2025-03-11T15:33:38.652Z",
-      "source_modified_at": "2026-12-30T18:35:43.798Z",
-      "content_hash": "e5c1ed940162f3943321f216ebeb2cffbadc3d6152b3a152dc859b4b5075cafc",
-      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ สำนักงานปศุสัตว์จังหวัดสมุทรสงคราม agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV สมุทรสงคราม",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
+      "source_created_at": "2026-03-17T04:06:54.366Z",
+      "source_modified_at": "2026-12-31T18:33:34.961Z",
+      "content_hash": "ff595cc81b00d66b4984917c52463d18d9505e855ed90c8fca41ef608fa54188",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV สมุทรสงคราม",
       "raw_metadata": {
-        "ckan_name": "dld-dld_sh",
+        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
-      "id": "samutsongkhram:ckan:150f8a15-5975-4f8c-b63a-db017d5b2a14",
-      "external_id": "150f8a15-5975-4f8c-b63a-db017d5b2a14",
+      "id": "samutsongkhram:ckan:05e38203-dfd5-464c-bcc4-275ec031ef76",
+      "external_id": "05e38203-dfd5-464c-bcc4-275ec031ef76",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "tourism",
+      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
+      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
       "tags": [
-        "จำนวนนักท่องเที่ยว",
-        "เขตรักษาพันธุ์สัตว์ป่า"
+        "ขยะมูลฝอย",
+        "ปริมาณขยะมูลฝอย",
+        "รายจังหวัด"
       ],
       "formats": [
-        "XLS"
+        "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset11_02",
-      "source_created_at": "2022-05-22T02:38:07.055Z",
-      "source_modified_at": "2026-12-30T18:35:40.721Z",
-      "content_hash": "dab94119666779b99da61871d33a648ef0a2ef39d30eb4ca02785c9f40b440bc",
-      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS สมุทรสงคราม",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
+      "source_created_at": "2026-03-17T04:06:46.869Z",
+      "source_modified_at": "2026-12-31T18:33:04.696Z",
+      "content_hash": "faecc4c6c28158254735b6f30bba9df79a7c6f6c7a6c9726cec2095dab06c092",
+      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV สมุทรสงคราม",
       "raw_metadata": {
-        "ckan_name": "dnp-dataset11_02",
+        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
-      "id": "samutsongkhram:ckan:9a5e7f04-052f-491c-ac69-1ebd5709359d",
-      "external_id": "9a5e7f04-052f-491c-ac69-1ebd5709359d",
+      "id": "samutsongkhram:ckan:3ad7d54d-4e97-435e-b92e-c883ed622572",
+      "external_id": "3ad7d54d-4e97-435e-b92e-c883ed622572",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
+      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
+      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
+      "organization": "กรมควบคุมมลพิษ",
+      "category": "environment",
       "tags": [
-        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
-        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+        "ขยะ",
+        "ขยะมูลฝอย",
+        "ถูกนำกลับมาใช้ประโยชน์",
+        "รายจังหวัด"
       ],
       "formats": [
-        "PDF",
-        "XLSX"
+        "CSV"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset11_09",
-      "source_created_at": "2022-05-22T02:38:45.348Z",
-      "source_modified_at": "2026-12-30T18:35:37.958Z",
-      "content_hash": "2af30b5423dc4a6a438b99ea82578100e42b8f2a8a7b545218258b281fb848cd",
-      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX สมุทรสงคราม",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
+      "source_created_at": "2026-03-17T04:06:50.089Z",
+      "source_modified_at": "2026-12-31T18:32:10.638Z",
+      "content_hash": "3618c11f7a35a16fdb5c87f6fa558be8f7928bc3e4f4756711a5eeacc96c8765",
+      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV สมุทรสงคราม",
       "raw_metadata": {
-        "ckan_name": "dnp-dataset11_09",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:d51585f1-61af-4838-a674-c713f25e14d8",
-      "external_id": "d51585f1-61af-4838-a674-c713f25e14d8",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "อุทยานแห่งชาติ"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-areaofnp",
-      "source_created_at": "2022-05-22T02:28:15.069Z",
-      "source_modified_at": "2026-12-30T18:35:34.434Z",
-      "content_hash": "622dca72efb7f3a3f71bdbe462ebe0b1fb5198b8c172509cb2d18cfb03e07f9f",
-      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofnp",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:21df6055-7fc3-4bed-96da-50629dd92441",
-      "external_id": "21df6055-7fc3-4bed-96da-50629dd92441",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนพื้นที่วนอุทยาน",
-      "description": "จำนวนพื้นที่วนอุทยาน",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "วนอุทยาน"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-areaofpark",
-      "source_created_at": "2022-05-22T02:28:31.148Z",
-      "source_modified_at": "2026-12-30T18:35:30.517Z",
-      "content_hash": "e5b9ef2d6ee002fd2e53664b5d1f23e235e1f07aed6406257c103fd7a74fd15c",
-      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "dnp-areaofpark",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:7aed4e06-f385-410d-8364-b225972d81f7",
-      "external_id": "7aed4e06-f385-410d-8364-b225972d81f7",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "พื้นที่",
-        "สวนพฤกษศาสตร์"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset31_07",
-      "source_created_at": "2022-05-22T02:39:02.334Z",
-      "source_modified_at": "2026-12-30T18:35:26.814Z",
-      "content_hash": "6dde3bd951a7a36129c49bd6de94f7549ec712ffa5dee786e565e1d4668735f5",
-      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset31_07",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:5a36cf79-97cb-45a8-aff9-6c7d46e08817",
-      "external_id": "5a36cf79-97cb-45a8-aff9-6c7d46e08817",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "general",
-      "tags": [
-        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
-        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
-      ],
-      "formats": [
-        "PDF",
-        "XLSX"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset11_05",
-      "source_created_at": "2022-05-22T02:38:25.191Z",
-      "source_modified_at": "2026-12-30T18:35:24.009Z",
-      "content_hash": "64a29095888938537571e599f9c172b16b4cec4a13e87e7cc06935a3d3faddfc",
-      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "dnp-dataset11_05",
-        "data_type": "ข้อมูลระเบียน",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": [
-          "สาขาทรัพยากรธรรมชาติ"
-        ]
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:59d0cb29-d59b-442c-b51b-0a0d1ea70863",
-      "external_id": "59d0cb29-d59b-442c-b51b-0a0d1ea70863",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
-      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
-      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "demographics",
-      "tags": [
-        "จำนวนยานพาหนะ",
-        "สถิติยานพาหนะ"
-      ],
-      "formats": [
-        "HTML",
-        "XLSX",
-        "PDF"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
-      "source_created_at": "2022-05-22T02:32:28.409Z",
-      "source_modified_at": "2026-12-30T18:35:20.640Z",
-      "content_hash": "3e8a2242e38e2934b1cc48d2067fef600dd9a75eb707c1a9ed95802317f6c230",
-      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "dnp-statvehiclesnp",
+        "ckan_name": "pcd-13_8_waste_commu_recover",
         "data_type": "ข้อมูลสถิติ",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:ded0a750-d1f5-4344-bc50-073e2d5a2ba3",
+      "external_id": "ded0a750-d1f5-4344-bc50-073e2d5a2ba3",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนพื้นที่สวนรุกขชาติ",
+      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "สวนรุกขชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset31_20",
+      "source_created_at": "2022-05-22T02:39:22.256Z",
+      "source_modified_at": "2026-12-31T18:31:23.013Z",
+      "content_hash": "57360a58d41857142e93313882fb6ff860586d1363c1256a7244e315ebc37a3a",
+      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset31_20",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
       "id": "samutsongkhram:ckan:ac989af3-f820-4d69-8f5d-2906a1ef7f47",
@@ -559,8 +490,8 @@
       "update_frequency": "",
       "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-stat-tourism",
       "source_created_at": "2022-05-22T02:30:36.598Z",
-      "source_modified_at": "2026-12-30T18:35:01.037Z",
-      "content_hash": "1d7acf3f191a244370bc64619a3407ff94b0fc388c756cd418aeb2963e58c068",
+      "source_modified_at": "2026-12-31T18:31:18.225Z",
+      "content_hash": "6725eff5a31dfee2cb831eb26636fe73564f2e23428f1ce05441649597c3adfd",
       "search_text": "จำนวนนักท่องเที่ยวในอุทยานแห่งชาติ ข้อมูลสถิตินักท่องเที่ยว รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism SDG12 SDG12.b จำนวนนักท่องเที่ยว นักท่องเที่ยวชาวไทย นักท่องเที่ยวต่างชาติ สถิตินักท่องเที่ยว HTML XLSX PDF สมุทรสงคราม",
       "raw_metadata": {
         "ckan_name": "dnp-stat-tourism",
@@ -568,21 +499,55 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
-      "id": "samutsongkhram:ckan:ded0a750-d1f5-4344-bc50-073e2d5a2ba3",
-      "external_id": "ded0a750-d1f5-4344-bc50-073e2d5a2ba3",
+      "id": "samutsongkhram:ckan:59d0cb29-d59b-442c-b51b-0a0d1ea70863",
+      "external_id": "59d0cb29-d59b-442c-b51b-0a0d1ea70863",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_gdcatalog",
-      "title": "จำนวนพื้นที่สวนรุกขชาติ",
-      "description": "จำนวนพื้นที่สวนรุกขชาติ",
+      "title": "จำนวนยานพาหนะในอุทยานแห่งชาติ",
+      "description": "ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th)",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "demographics",
+      "tags": [
+        "จำนวนยานพาหนะ",
+        "สถิติยานพาหนะ"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-statvehiclesnp",
+      "source_created_at": "2022-05-22T02:32:28.409Z",
+      "source_modified_at": "2026-12-31T18:30:53.456Z",
+      "content_hash": "2017475bed464465f26794d119e42d7868c34b7400b0754b39eaf0be17f28d88",
+      "search_text": "จำนวนยานพาหนะในอุทยานแห่งชาติ ข้อมูลสถิติยานพาหนะ รวบรวมจากระบบฐานข้อมูลเพื่อการตัดสินใจในการบริหารจัดการอุทยานแห่งชาติ (http://park.dnp.go.th) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช demographics จำนวนยานพาหนะ สถิติยานพาหนะ HTML XLSX PDF สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-statvehiclesnp",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:5a36cf79-97cb-45a8-aff9-6c7d46e08817",
+      "external_id": "5a36cf79-97cb-45a8-aff9-6c7d46e08817",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย",
       "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
       "category": "general",
       "tags": [
-        "พื้นที่",
-        "สวนรุกขชาติ"
+        "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า",
+        "รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า"
       ],
       "formats": [
         "PDF",
@@ -590,191 +555,226 @@
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset31_20",
-      "source_created_at": "2022-05-22T02:39:22.256Z",
-      "source_modified_at": "2026-12-30T18:34:38.902Z",
-      "content_hash": "cb802ef8424451022864e5688dacfd6c125ca538d6c2265c24605286c60aa9e4",
-      "search_text": "จำนวนพื้นที่สวนรุกขชาติ จำนวนพื้นที่สวนรุกขชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนรุกขชาติ PDF XLSX สมุทรสงคราม",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset11_05",
+      "source_created_at": "2022-05-22T02:38:25.191Z",
+      "source_modified_at": "2026-12-31T18:30:31.381Z",
+      "content_hash": "29d723754e19c7302341b4a45ddc39be4e3cea6cbd857b20ac0b7eb346f7dbde",
+      "search_text": "จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า และรายชื่อเขตรักษาพันธุ์สัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตรักษาพันธุ์สัตว์ป่า รายชื่อเขตรักษาพันธุ์ส้ตว์ป่า PDF XLSX สมุทรสงคราม",
       "raw_metadata": {
-        "ckan_name": "dnp-dataset31_20",
+        "ckan_name": "dnp-dataset11_05",
         "data_type": "ข้อมูลระเบียน",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
-      "id": "samutsongkhram:ckan:3ad7d54d-4e97-435e-b92e-c883ed622572",
-      "external_id": "3ad7d54d-4e97-435e-b92e-c883ed622572",
+      "id": "samutsongkhram:ckan:7aed4e06-f385-410d-8364-b225972d81f7",
+      "external_id": "7aed4e06-f385-410d-8364-b225972d81f7",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์",
-      "description": "ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "ถูกนำกลับมาใช้ประโยชน์",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/pcd-13_8_waste_commu_recover",
-      "source_created_at": "2026-03-17T04:06:50.089Z",
-      "source_modified_at": "2026-12-30T18:34:35.567Z",
-      "content_hash": "68da154c521ffe7b56652363efccc1d32a8768e4851489ae7208f7454843f5be",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์ ขยะมูลฝอยที่ถูกนำกลับมาใช้ประโยชน์รายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment ขยะ ขยะมูลฝอย ถูกนำกลับมาใช้ประโยชน์ รายจังหวัด CSV สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_8_waste_commu_recover",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:05e38203-dfd5-464c-bcc4-275ec031ef76",
-      "external_id": "05e38203-dfd5-464c-bcc4-275ec031ef76",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด",
-      "description": "ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "ขยะมูลฝอย",
-        "ปริมาณขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/pcd-13_7_waste_commu_generate_prov",
-      "source_created_at": "2026-03-17T04:06:46.869Z",
-      "source_modified_at": "2026-12-30T18:34:22.137Z",
-      "content_hash": "b9029797547c8786b38f02deb165df96e3c69341c624c4a6c3961ef6cb7c524d",
-      "search_text": "ข้อมูลปริมาณขยะมูลฝอยรายจังหวัด ข้อมูลปริมาณขยะมูลฝอยที่เกิดขึ้นในหน่วย ตัน/วัน/ปี กรมควบคุมมลพิษ environment ขยะมูลฝอย ปริมาณขยะมูลฝอย รายจังหวัด CSV สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_7_waste_commu_generate_prov",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:60ba8514-0f05-4499-ab1f-b25bf5fca42c",
-      "external_id": "60ba8514-0f05-4499-ab1f-b25bf5fca42c",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง",
-      "description": "ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน",
-      "organization": "กรมควบคุมมลพิษ",
-      "category": "environment",
-      "tags": [
-        "กำจัดถูกต้อง",
-        "ขยะ",
-        "ขยะมูลฝอย",
-        "รายจังหวัด"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "Open Data Common",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/pcd-13_9_waste_commu_dis_legal",
-      "source_created_at": "2026-03-17T04:06:54.366Z",
-      "source_modified_at": "2026-12-30T18:34:08.714Z",
-      "content_hash": "5bddb2d3fdfdae0b1747c028aec37530847d2a67721f0f791464f38560692692",
-      "search_text": "ข้อมูลขยะมูลฝอยที่ถูกกำจัดถูกต้อง ขยะมูลฝอยที่ถูกกำจัดถูกต้องรายจังหวัดในหน่วย ตัน/วัน กรมควบคุมมลพิษ environment กำจัดถูกต้อง ขยะ ขยะมูลฝอย รายจังหวัด CSV สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "pcd-13_9_waste_commu_dis_legal",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
-      "external_id": "b6e48d21-26d3-464f-b275-93a1060732eb",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง",
-      "description": "สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ",
-      "organization": "กรมส่งเสริมการเกษตร",
-      "category": "agriculture",
-      "tags": [
-        "การถือครองที่ดิน",
-        "ประเภทการถือครองที่ดิน"
-      ],
-      "formats": [
-        "CSV"
-      ],
-      "license": "License not specified",
-      "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/doae-doae-area-type",
-      "source_created_at": "2025-03-11T15:33:31.424Z",
-      "source_modified_at": "2026-12-30T18:30:15.143Z",
-      "content_hash": "e878e85b234c8ea7c4fd5f7b22611d99141fa66af2ae9222e5e2bd45a6a22a26",
-      "search_text": "การถือครองที่ดินเพื่อการเกษตร ตามประเภทการถือครอง สิทธิในการครอบครองหรือใช้ที่ดินเพื่อทำการเกษตร ในลักษณะต่างๆ ของผู้ถือครอง อาจเป็นเนื้อที่ของตนเอง หรือเป็นเนื้อที่ไม่ใช่ของตนเอง โดยแบ่งออกเป็น 3 ลักษณะคือ ของครัวเรือน เช่า และอื่นๆ กรมส่งเสริมการเกษตร agriculture การถือครองที่ดิน ประเภทการถือครองที่ดิน CSV สมุทรสงคราม",
-      "raw_metadata": {
-        "ckan_name": "doae-doae-area-type",
-        "data_type": "ข้อมูลสถิติ",
-        "data_category": "ข้อมูลสาธารณะ",
-        "groups": []
-      },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
-    },
-    {
-      "id": "samutsongkhram:ckan:b4d1219b-5e36-42b7-b8fd-17a9e4a0bff3",
-      "external_id": "b4d1219b-5e36-42b7-b8fd-17a9e4a0bff3",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_gdcatalog",
-      "title": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
-      "description": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.)",
+      "title": "จำนวนพื้นที่สวนพฤกษศาสตร์",
+      "description": "จำนวนพื้นที่สวนพฤกษศาสตร์",
       "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
-      "category": "environment",
+      "category": "general",
       "tags": [
-        "การมีส่วนร่วม",
-        "ชุมชนต้นน้ำ",
-        "ป่าอนุรักษ์",
-        "สสอ.",
-        "หมู่บ้าน"
+        "พื้นที่",
+        "สวนพฤกษศาสตร์"
       ],
       "formats": [
+        "PDF",
         "XLSX"
       ],
       "license": "Open Data Common",
       "update_frequency": "",
-      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-watershed_villages_2564",
-      "source_created_at": "2022-05-22T02:35:09.355Z",
-      "source_modified_at": "2026-12-30T18:30:11.480Z",
-      "content_hash": "331af5c21306eb9a39027ac523157ea6d929066a9d18f7a1008f7cbf235c9f53",
-      "search_text": "รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) รายชื่อหมู่บ้านที่เข้าร่วมกิจกรรมส่งเสริมและพัฒนาการมีส่วนร่วมของชุมชนในพื้นที่ป่าอนุรักษ์ (สสอ.) กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช environment การมีส่วนร่วม ชุมชนต้นน้ำ ป่าอนุรักษ์ สสอ. หมู่บ้าน XLSX สมุทรสงคราม",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset31_07",
+      "source_created_at": "2022-05-22T02:39:02.334Z",
+      "source_modified_at": "2026-12-31T18:30:27.804Z",
+      "content_hash": "ad11429414070e12032bee892bd7cceeada7551c2209080b1c4f89445c36fa75",
+      "search_text": "จำนวนพื้นที่สวนพฤกษศาสตร์ จำนวนพื้นที่สวนพฤกษศาสตร์ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ สวนพฤกษศาสตร์ PDF XLSX สมุทรสงคราม",
       "raw_metadata": {
-        "ckan_name": "dnp-watershed_villages_2564",
+        "ckan_name": "dnp-dataset31_07",
         "data_type": "ข้อมูลระเบียน",
         "data_category": "ข้อมูลสาธารณะ",
         "groups": [
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:21df6055-7fc3-4bed-96da-50629dd92441",
+      "external_id": "21df6055-7fc3-4bed-96da-50629dd92441",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนพื้นที่วนอุทยาน",
+      "description": "จำนวนพื้นที่วนอุทยาน",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "วนอุทยาน"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-areaofpark",
+      "source_created_at": "2022-05-22T02:28:31.148Z",
+      "source_modified_at": "2026-12-31T18:30:24.853Z",
+      "content_hash": "8ed0482514adf6c83ad12d88354435f582ad144a56fea0d87d35b4cc054a27ef",
+      "search_text": "จำนวนพื้นที่วนอุทยาน จำนวนพื้นที่วนอุทยาน กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ วนอุทยาน PDF XLSX สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofpark",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:d51585f1-61af-4838-a674-c713f25e14d8",
+      "external_id": "d51585f1-61af-4838-a674-c713f25e14d8",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "description": "จำนวนพื้นที่อุทยานแห่งชาติ",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "พื้นที่",
+        "อุทยานแห่งชาติ"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-areaofnp",
+      "source_created_at": "2022-05-22T02:28:15.069Z",
+      "source_modified_at": "2026-12-31T18:30:20.830Z",
+      "content_hash": "b26d73412ec09df3e66a93d8bb185e4105711a888fccc5cec4d90f96959a6e0c",
+      "search_text": "จำนวนพื้นที่อุทยานแห่งชาติ จำนวนพื้นที่อุทยานแห่งชาติ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general พื้นที่ อุทยานแห่งชาติ PDF XLSX สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-areaofnp",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:9a5e7f04-052f-491c-ac69-1ebd5709359d",
+      "external_id": "9a5e7f04-052f-491c-ac69-1ebd5709359d",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+      "description": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "general",
+      "tags": [
+        "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า",
+        "รายชื่อเขตห้ามล่าสัตว์ป่า"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset11_09",
+      "source_created_at": "2022-05-22T02:38:45.348Z",
+      "source_modified_at": "2026-12-31T18:30:16.771Z",
+      "content_hash": "fad0053ed2e0079a8a4533b755082aecc69f361e1ab75b930bbf1f7386d82650",
+      "search_text": "จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า และรายชื่อเขตห้ามล่าสัตว์ป่าในประเทศไทย กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช general จำนวนพื้นที่เขตห้ามล่าสัตว์ป่า รายชื่อเขตห้ามล่าสัตว์ป่า PDF XLSX สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_09",
+        "data_type": "ข้อมูลระเบียน",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": [
+          "สาขาทรัพยากรธรรมชาติ"
+        ]
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:150f8a15-5975-4f8c-b63a-db017d5b2a14",
+      "external_id": "150f8a15-5975-4f8c-b63a-db017d5b2a14",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "description": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า",
+      "organization": "กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช",
+      "category": "tourism",
+      "tags": [
+        "จำนวนนักท่องเที่ยว",
+        "เขตรักษาพันธุ์สัตว์ป่า"
+      ],
+      "formats": [
+        "XLS"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dnp-dataset11_02",
+      "source_created_at": "2022-05-22T02:38:07.055Z",
+      "source_modified_at": "2026-12-31T18:30:13.104Z",
+      "content_hash": "99187d7e98ca087dd4bbfffa57a4cb3cfb9f389dfc831ba0b5f1cdf154b5cbae",
+      "search_text": "จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า จำนวนนักท่องเที่ยวในเขตรักษาพันธุ์สัตว์ป่า กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช tourism จำนวนนักท่องเที่ยว เขตรักษาพันธุ์สัตว์ป่า XLS สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dnp-dataset11_02",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
+    },
+    {
+      "id": "samutsongkhram:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
+      "external_id": "986572e0-5560-432c-8755-7894c2fd2f8d",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_gdcatalog",
+      "title": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร",
+      "description": "ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ",
+      "organization": "สำนักงานปศุสัตว์จังหวัดสมุทรสงคราม",
+      "category": "agriculture",
+      "tags": [
+        "กระบือ",
+        "ฆ่าสัตว์",
+        "สัตว์ที่อนุญาตให้ฆ่า",
+        "สุกร",
+        "โค"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "Open Data Common",
+      "update_frequency": "",
+      "source_url": "https://samutsongkhram.gdcatalog.go.th/dataset/dld-dld_sh",
+      "source_created_at": "2025-03-11T15:33:38.652Z",
+      "source_modified_at": "2026-12-31T18:30:09.934Z",
+      "content_hash": "80fdd60b45cddd0c351a684cab80091f7a1dd38b23b30c6e25300efb4897133c",
+      "search_text": "จำนวนสัตว์ที่อนุญาตให้ฆ่าเป็นอาหาร ข้อมูล สถิติสัตว์ที่อนุญาต ให้ฆ่าตามอาชญาบัตร จากสำนักงานปศุสัตว์จังหวัดทั่วประเทศ สำนักงานปศุสัตว์จังหวัดสมุทรสงคราม agriculture กระบือ ฆ่าสัตว์ สัตว์ที่อนุญาตให้ฆ่า สุกร โค CSV สมุทรสงคราม",
+      "raw_metadata": {
+        "ckan_name": "dld-dld_sh",
+        "data_type": "ข้อมูลสถิติ",
+        "data_category": "ข้อมูลสาธารณะ",
+        "groups": []
+      },
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
       "id": "samutsongkhram:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -809,8 +809,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
       "id": "samutsongkhram:ckan:e70638cf-144e-47ca-b69e-d9cce6b4a893",
@@ -843,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
       "id": "samutsongkhram:ckan:e9eedaed-f2ab-4582-95a3-3f7ef4b60737",
@@ -878,8 +878,8 @@
           "การพัฒนาการท่องเที่ยว"
         ]
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
       "id": "samutsongkhram:ckan:7dcdca58-4ea5-45ae-b356-fe4baa081ec1",
@@ -907,8 +907,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     },
     {
       "id": "samutsongkhram:ckan:eba8b3d7-418e-4819-ba14-04d0a643593e",
@@ -942,8 +942,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:23:20.300Z",
-      "updated_at": "2026-12-31T14:23:20.300Z"
+      "fetched_at": "2026-12-31T23:38:19.934Z",
+      "updated_at": "2026-12-31T23:38:19.934Z"
     }
   ],
   "env_readings": [
@@ -957,13 +957,13 @@
       "district": "ต.ลาดใหญ่ อ.เมือง",
       "latitude": 13.428581,
       "longitude": 100.024664,
-      "primary_value": 43,
+      "primary_value": 39.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 43,
-        "pm10": 66,
-        "aqi": 115,
+        "pm25": 39.3,
+        "pm10": 65,
+        "aqi": 106,
         "o3": null,
         "co": null,
         "no2": null,
@@ -971,8 +971,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": " ต.ลาดใหญ่ อ.เมือง, สมุทรสงคราม"
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:air_quality:open_meteo:samutsongkhram_center",
@@ -984,19 +984,19 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.400002,
       "longitude": 100,
-      "primary_value": 33.2,
+      "primary_value": 23,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 33.2,
-        "pm10": 33.3,
-        "us_aqi": 133,
-        "ozone": 73,
-        "no2": 40.1,
+        "pm25": 23,
+        "pm10": 23,
+        "us_aqi": 87,
+        "ozone": 17,
+        "no2": 19.2,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T14:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:755",
@@ -1008,22 +1008,22 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.38362,
       "longitude": 99.9836,
-      "primary_value": 0.26,
+      "primary_value": 0.35,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 0.26,
+        "waterlevel_msl": 0.35,
         "waterlevel_m": null,
-        "storage_percent": 87.49,
+        "storage_percent": 88.15,
         "situation_level": 4,
         "river": "แม่น้ำแม่กลอง",
-        "diff_wl_bank": 1.73,
+        "diff_wl_bank": 1.64,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่กลอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:1373690",
@@ -1035,49 +1035,22 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.3319,
       "longitude": 99.96896,
-      "primary_value": 0.07,
+      "primary_value": 0.17,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.07,
+        "waterlevel_msl": 0.17,
         "waterlevel_m": null,
-        "storage_percent": 49.6,
+        "storage_percent": 52.28,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 1.88,
+        "diff_wl_bank": 1.78,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "คลองโคน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "samutsongkhram:water_level:thaiwater:1316753",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TK.57",
-      "station_name": "อ.บางคนที",
-      "district": "อ.บางคนที",
-      "latitude": 13.4689,
-      "longitude": 99.9401,
-      "primary_value": 0.46,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.46,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.46,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "กระดังงา",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:1316771",
@@ -1089,22 +1062,49 @@
       "district": "อ.บางคนที",
       "latitude": 13.4913,
       "longitude": 99.9445,
-      "primary_value": 0.77,
+      "primary_value": 0.5,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.77,
+        "waterlevel_msl": 0.5,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.77,
+        "diff_wl_bank": 0.5,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางคนที",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "samutsongkhram:water_level:thaiwater:1316753",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TK.57",
+      "station_name": "อ.บางคนที",
+      "district": "อ.บางคนที",
+      "latitude": 13.4689,
+      "longitude": 99.9401,
+      "primary_value": 0.28,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.28,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.28,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "กระดังงา",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:water_level:thaiwater:1316773",
@@ -1116,22 +1116,22 @@
       "district": "อ.เมืองสมุทรสงคราม",
       "latitude": 13.482,
       "longitude": 100.044,
-      "primary_value": 0.82,
+      "primary_value": 0.6,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.82,
+        "waterlevel_msl": 0.6,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.82,
+        "diff_wl_bank": 0.6,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ลาดใหญ่",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:755",
@@ -1152,8 +1152,8 @@
         "tambon": "แม่กลอง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:455219",
@@ -1174,8 +1174,8 @@
         "tambon": "บางแก้ว",
         "agency": "อต."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316753",
@@ -1196,8 +1196,8 @@
         "tambon": "กระดังงา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316756",
@@ -1218,8 +1218,8 @@
         "tambon": "บางจะเกร็ง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316758",
@@ -1240,8 +1240,8 @@
         "tambon": "บางคนที",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316771",
@@ -1262,8 +1262,8 @@
         "tambon": "บางคนที",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316772",
@@ -1284,8 +1284,8 @@
         "tambon": "กระดังงา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1316773",
@@ -1306,8 +1306,8 @@
         "tambon": "ลาดใหญ่",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:rainfall:thaiwater:1373690",
@@ -1328,34 +1328,8 @@
         "tambon": "คลองโคน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "samutsongkhram:weather:tmd:48438",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48438",
-      "station_name": "สถานีอุตุนิยมวิทยา สมุทรสงคราม",
-      "district": "สถานีสมุทรสงคราม",
-      "latitude": 13.40778,
-      "longitude": 100.03222,
-      "primary_value": 22,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
-      "metrics": {
-        "temperature_c": 22,
-        "max_temp_c": 31.1,
-        "min_temp_c": 21.8,
-        "relative_humidity_pct": 84,
-        "pressure_hpa": 1012.45,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 2,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "samutsongkhram:hotspot:firms_viirs:samutsongkhram",
@@ -1385,8 +1359,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-31T14:00:29.056Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:14:58.359Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     }
   ],
   "news": [
@@ -1405,7 +1379,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "samutsongkhram_sao_e5cf729dc75acba1b8796595",
@@ -1422,7 +1396,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "samutsongkhram_sao_23fd3bebffcfd14412d57d97",
@@ -1439,72 +1413,141 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
-      "id": "samutsongkhram_nacc_5c183dd6a7879e78fbdd8234",
+      "id": "samutsongkhram_nacc_85be32e211bd4155f0ac8aad",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_nacc_watch",
-      "title": "[ป.ป.ช.] ป.ป.ช.สมุทรสงครามชี้มูลความผิดอดีตรองนายก อบต.ยื่นบัญชีทรัพย์สินเป็นเท็จ",
-      "summary": "ชี้มูลความผิด/ดำเนินคดี — ป.ป.ช.สมุทรสงครามชี้มูลความผิดอดีตรองนายก อบต.ยื่นบัญชีทรัพย์สินเป็นเท็จ (แหล่งข่าว: ผู้จัดการออนไลน์)",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ra2M2TzZMOV9OMVZTdnNKLTVEZHdqMjh1TkU3NVZuYUpzeDM3dmRvZF9qMURaNDB2U19zNnV5NE8zUUpVYmJlOXo4X2lnN25lbUlvTF9nZ19PN0ZG?oc=5",
+      "title": "[ป.ป.ช.] สมุทรสงคราม ผนึกกำลัง ป.ป.ช. และ สตง. จัดประชุมเชิงปฏิบัติการฯ สร้างเครือข่ายต้านทุจริต มุ่งอุดช่องโหว่จัดซื้อจัดจ้างภาครัฐ",
+      "summary": "ภารกิจป้องกันการทุจริต — สมุทรสงคราม ผนึกกำลัง ป.ป.ช. และ สตง. จัดประชุมเชิงปฏิบัติการฯ สร้างเครือข่ายต้านทุจริต มุ่งอุดช่องโหว่จัดซื้อจัดจ้างภาครัฐ (แหล่งข่าว: สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDdCNl9FOW9WVVI3R2pWZFYta3JuVWFYWnpmZjlVcVVWZDByT1YyZDdySzRQdTZhbDFYWHk4X3JvbVRfUktta1d6SV9PbnEwNnpzWnRpQnRFdXpfU1RQRDNPUGotbXlaSkFfQ04xOVNCaEExWWdVS2JQTFE0eXE4RDNxM2Q?oc=5",
+      "agency": "ป.ป.ช. / สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ภารกิจป้องกันการทุจริต"
+      ],
+      "fetched_at": "2026-12-31T23:15:33.117Z"
+    },
+    {
+      "id": "samutsongkhram_nacc_e334b83ea3ef272634a83097",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_nacc_watch",
+      "title": "[ป.ป.ช.] สมุทรสงคราม ป.ป.ช.จับมืออุตสาหกรรมจังหวัด เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 1 จุด เร่งติดตามผู้กระทำผิด",
+      "summary": "ภารกิจป้องกันการทุจริต — สมุทรสงคราม ป.ป.ช.จับมืออุตสาหกรรมจังหวัด เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 1 จุด เร่งติดตามผู้กระทำผิด (แหล่งข่าว: www.topnews.co.th)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MQWo2Q20xai01aVctWGhUNUtGUEhoYVlNVXN3VW5mb3lrMk50RXVRSUtjTlNfSFFELVJLcGVBZ2hfUWNiMWpPbUdKUEhrR0U?oc=5",
+      "agency": "ป.ป.ช. / www.topnews.co.th",
+      "published_at": "2026-12-19T06:29:25.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ภารกิจป้องกันการทุจริต"
+      ],
+      "fetched_at": "2026-12-31T23:15:33.117Z"
+    },
+    {
+      "id": "samutsongkhram_nacc_4897740a61808829b1e314a6",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_nacc_watch",
+      "title": "[ป.ป.ช.] ป.ป.ช.จับมืออุตสาหกรรมสมุทรสงคราม เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 6-8 ตัน เร่งตามตัวผู้เกี่ยวข้อง",
+      "summary": "ภารกิจป้องกันการทุจริต — ป.ป.ช.จับมืออุตสาหกรรมสมุทรสงคราม เฝ้าระวังกากอุตสาหกรรมอันตราย พบลักลอบทิ้ง 6-8 ตัน เร่งตามตัวผู้เกี่ยวข้อง (แหล่งข่าว: ผู้จัดการออนไลน์)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Cc3loVVhvV1lCNDRDbGVYbDlRbWlTa1JFWnRLclJRNU9aZmF0WFRDNmRXM2dRWnpfUnMwMWY4RHB2WWVIVEtMRnFFMExaWnhPeGM1cDB3aGdQUXhZ?oc=5",
       "agency": "ป.ป.ช. / ผู้จัดการออนไลน์",
-      "published_at": "2024-09-17T07:00:00.000Z",
+      "published_at": "2026-12-18T11:35:00.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ภารกิจป้องกันการทุจริต"
+      ],
+      "fetched_at": "2026-12-31T23:15:33.117Z"
+    },
+    {
+      "id": "samutsongkhram_nacc_7316eb28d6e40104e77c6e48",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_nacc_watch",
+      "title": "[ป.ป.ช.] ป.ป.ช.ชี้มูล ท้องถิ่นจังหวัดสมุทรสงคราม ใช้รถ-น้ำมันหลวง ทำกิจส่วนตัว รัฐเสียหาย 3.7 ล้าน",
+      "summary": "ชี้มูลความผิด/ดำเนินคดี — ป.ป.ช.ชี้มูล ท้องถิ่นจังหวัดสมุทรสงคราม ใช้รถ-น้ำมันหลวง ทำกิจส่วนตัว รัฐเสียหาย 3.7 ล้าน (แหล่งข่าว: มติชนออนไลน์)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iTnZkOVNCTEdNZ3hQZDRhVG11amZqeTJGRFk2a2J1SVhCcGdFQzNqcUdxSTAzQUtabHk1NlBUTGdEUWdwZEhHVjRtcWhncHBPTkI4QlBFVjlQNEI3?oc=5",
+      "agency": "ป.ป.ช. / มติชนออนไลน์",
+      "published_at": "2026-12-17T07:54:42.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ป.ป.ช.",
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
-      "id": "samutsongkhram_news_780b8f1fec4403f14f7e334f",
+      "id": "samutsongkhram_nacc_3baff4c8a9d1083c28bdeae3",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_nacc_watch",
+      "title": "[ป.ป.ช.] สมุทรสงคราม จัดวันต่อต้านคอร์รัปชันสากล ป.ป.ช.ชูแนวคิดเชื่อมเส้นโกงเปิดโปงทุจริต พร้อมติดตาม 3 โครงการค้างคา",
+      "summary": "ภารกิจป้องกันการทุจริต — สมุทรสงคราม จัดวันต่อต้านคอร์รัปชันสากล ป.ป.ช.ชูแนวคิดเชื่อมเส้นโกงเปิดโปงทุจริต พร้อมติดตาม 3 โครงการค้างคา (แหล่งข่าว: www.topnews.co.th)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSUZIYXBwQ0V5Yjl2OTRyXzlZTjlJMG9uajlJS2JQX3F6SU1UekFiZE1GQy1HRGI3T1pNQ0I1WVF0eTlqRUs0cnNpVWlJZFE?oc=5",
+      "agency": "ป.ป.ช. / www.topnews.co.th",
+      "published_at": "2026-12-10T12:31:06.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ภารกิจป้องกันการทุจริต"
+      ],
+      "fetched_at": "2026-12-31T23:15:33.117Z"
+    },
+    {
+      "id": "samutsongkhram_nacc_6715f0b1213890693defee44",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_nacc_watch",
+      "title": "[ป.ป.ช.] ป.ป.ช.สมุทรสงคราม รื้อถอนป้ายโฆษณาเถื่อนรุกล้ำไหล่ทางตลอดแนวถนนสาย 3092",
+      "summary": "ภารกิจป้องกันการทุจริต — ป.ป.ช.สมุทรสงคราม รื้อถอนป้ายโฆษณาเถื่อนรุกล้ำไหล่ทางตลอดแนวถนนสาย 3092 (แหล่งข่าว: เดลินิวส์)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NYXp3dmd6MU9Dbnhla3AtcmNaQ01oaUJMczRuWGo3TW5JU1JiNjgxdjQwMUREcGYzSk5tN0hwb0NSOTFyRF94cVk2Y1pvT1VHaUNZ?oc=5",
+      "agency": "ป.ป.ช. / เดลินิวส์",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ป.ป.ช.",
+        "ต้านทุจริต",
+        "ภารกิจป้องกันการทุจริต"
+      ],
+      "fetched_at": "2026-12-31T23:15:33.117Z"
+    },
+    {
+      "id": "samutsongkhram_news_ff392144e02d9c656e36aa76",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_news_rss",
-      "title": "ผู้ว่าฯ สมุทรสงคราม ประชุมหัวหน้าส่วนราชการในสังกัดกระทรวงมหาดไทยฯ ติดตามงานสำคัญและกวดขันความปลอดภัยรับเทศกาลปีใหม่ 2570 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "ผู้ว่าฯ สมุทรสงคราม ประชุมหัวหน้าส่วนราชการในสังกัดกระทรวงมหาดไทยฯ ติดตามงานสำคัญและกวดขันความปลอดภัยรับเทศกาลปีใหม่ 2570 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcnlNMVk1VlpVRjhOd0JGREF3LTd5UlotVnhHelY1Yi1Ca2FQTjI0cl9fX05NZHJsOFNTeVFwWWFOSU9VbThXVWk0OXZUNlJGNzNKNk9ObnJUdDhvazZnVU9sbngtWjJYTnIxbDFNSE5DQ00wenJ5ajd5OW5ZOGRTbWJ2bnY?oc=5",
+      "title": "จังหวัดสมุทรสงคราม จัดพิธีสวดมนต์ข้ามปี พ.ศ. 2570 ณ วัดเพชรสมุทรวรวิหาร พุทธศาสนิกชนร่วมพิธีจำนวนมาก - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "summary": "จังหวัดสมุทรสงคราม จัดพิธีสวดมนต์ข้ามปี พ.ศ. 2570 ณ วัดเพชรสมุทรวรวิหาร พุทธศาสนิกชนร่วมพิธีจำนวนมาก สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFR3emduMEtGNUNJNC0wOGtjaWFkYlBUdmNKamxOYW9LQVBUWE15X3pfWmpIRl9WdmN1SC16bVlybW1naFo3ZnE0N0tzbl9WRG9jR0ZVWWg5T2sxYVlJNWpPZERXV182emVrdVhPQnZWU3FPcFc0TVp6anU2SWdZNg?oc=5",
       "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-25T04:08:05.000Z",
+      "published_at": "2026-12-31T19:17:47.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
-      "id": "samutsongkhram_news_648fd30efe06f3cccf863eec",
+      "id": "samutsongkhram_news_c8af76b952bec0751b8e4da4",
       "province_slug": "samutsongkhram",
       "source_id": "samutsongkhram_news_rss",
-      "title": "พิธีเจริญพระพุทธมนต์และบวงสรวงสมเด็จพระเจ้าตากสินมหาราช ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "พิธีเจริญพระพุทธมนต์และบวงสรวงสมเด็จพระเจ้าตากสินมหาราช ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lalV3emJmOXQtQVkxdzFUZGVhVHowY0VqWFRDMU16YnpPSC1TbEl3VXZmRk95cU8xQVlwTllGbXBCcmFjZG1FaFVUTk9VbkhwTjl4VjRZeC1KSnI2eXBTRlhpZ2Y5cVNpd3ZWTk42YzNUTFBlUE5zYVl3a2taYWM?oc=5",
+      "title": "พิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ ภาคประชาชน จังหวัดสมุทรสงคราม งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "พิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ ภาคประชาชน จังหวัดสมุทรสงคราม งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YTDRrTE1zRFExTDJWRmpVd2VXZExRNEF4UHlHWVBJWEx3eldtZlRqNDZKRU1naDBEY2lzbS1iVXR6LUhEZXNmcTBTaVg0a0daVkhpUmxkaThFLWxWY3ZfZ3ZmYjNla19ZcXlRd1lvcDctQ1ZTVmZabTZIaHhjTUU?oc=5",
       "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-12-16T10:24:53.000Z",
+      "published_at": "2026-12-16T08:00:00.000Z",
       "tags": [
         "สมุทรสงคราม",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_b70dfc7dad90a29c376fe3ac",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "สมุทรสงคราม ทายาทกองมรดก “รสสุคนธ์ ซีประเสริฐ” คืนกำไรสู่บ้านเกิด บริจาค 25 ล้านบาท หนุนโรงพยาบาล-โรงเรียน-องค์กรการกุศล 8 แห่ง - topnews.co.th",
-      "summary": "สมุทรสงคราม ทายาทกองมรดก “รสสุคนธ์ ซีประเสริฐ” คืนกำไรสู่บ้านเกิด บริจาค 25 ล้านบาท หนุนโรงพยาบาล-โรงเรียน-องค์กรการกุศล 8 แห่ง topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yN0tmcjZnWVB1OXFIRXQxYzl3eUVNVmF0S1l0OTZYQ3Fnb3NKejlDbU5vU29LWnZuczYyWTVIZUpRUEh1dmw3NW16cnlkdms?oc=5",
-      "agency": "topnews.co.th",
-      "published_at": "2026-12-29T15:17:18.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
       "id": "samutsongkhram_news_346982108e6b31cf0ab0f944",
@@ -1520,7 +1563,55 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
+    },
+    {
+      "id": "samutsongkhram_news_b70dfc7dad90a29c376fe3ac",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_news_rss",
+      "title": "สมุทรสงคราม ทายาทกองมรดก “รสสุคนธ์ ซีประเสริฐ” คืนกำไรสู่บ้านเกิด บริจาค 25 ล้านบาท หนุนโรงพยาบาล-โรงเรียน-องค์กรการกุศล 8 แห่ง - topnews.co.th",
+      "summary": "สมุทรสงคราม ทายาทกองมรดก “รสสุคนธ์ ซีประเสริฐ” คืนกำไรสู่บ้านเกิด บริจาค 25 ล้านบาท หนุนโรงพยาบาล-โรงเรียน-องค์กรการกุศล 8 แห่ง topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yN0tmcjZnWVB1OXFIRXQxYzl3eUVNVmF0S1l0OTZYQ3Fnb3NKejlDbU5vU29LWnZuczYyWTVIZUpRUEh1dmw3NW16cnlkdms?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-29T15:17:18.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:38:55.113Z"
+    },
+    {
+      "id": "samutsongkhram_news_780b8f1fec4403f14f7e334f",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_news_rss",
+      "title": "ผู้ว่าฯ สมุทรสงคราม ประชุมหัวหน้าส่วนราชการในสังกัดกระทรวงมหาดไทยฯ ติดตามงานสำคัญและกวดขันความปลอดภัยรับเทศกาลปีใหม่ 2570 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "summary": "ผู้ว่าฯ สมุทรสงคราม ประชุมหัวหน้าส่วนราชการในสังกัดกระทรวงมหาดไทยฯ ติดตามงานสำคัญและกวดขันความปลอดภัยรับเทศกาลปีใหม่ 2570 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcnlNMVk1VlpVRjhOd0JGREF3LTd5UlotVnhHelY1Yi1Ca2FQTjI0cl9fX05NZHJsOFNTeVFwWWFOSU9VbThXVWk0OXZUNlJGNzNKNk9ObnJUdDhvazZnVU9sbngtWjJYTnIxbDFNSE5DQ00wenJ5ajd5OW5ZOGRTbWJ2bnY?oc=5",
+      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "published_at": "2026-12-25T04:08:05.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:38:55.113Z"
+    },
+    {
+      "id": "samutsongkhram_news_648fd30efe06f3cccf863eec",
+      "province_slug": "samutsongkhram",
+      "source_id": "samutsongkhram_news_rss",
+      "title": "พิธีเจริญพระพุทธมนต์และบวงสรวงสมเด็จพระเจ้าตากสินมหาราช ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "พิธีเจริญพระพุทธมนต์และบวงสรวงสมเด็จพระเจ้าตากสินมหาราช ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lalV3emJmOXQtQVkxdzFUZGVhVHowY0VqWFRDMU16YnpPSC1TbEl3VXZmRk95cU8xQVlwTllGbXBCcmFjZG1FaFVUTk9VbkhwTjl4VjRZeC1KSnI2eXBTRlhpZ2Y5cVNpd3ZWTk42YzNUTFBlUE5zYVl3a2taYWM?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-16T10:24:53.000Z",
+      "tags": [
+        "สมุทรสงคราม",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
       "id": "samutsongkhram_news_a2b219670aed3e9fe5e823c7",
@@ -1536,23 +1627,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_ab509d16e4cb35cc7d7a58eb",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "งามไส้! ปลอดภัยอีกแล้ว! ผู้ว่าฯ ยุคอนุทินสไตล์ ตั้งโต๊ะแถลงลั่นปลาทูแม่กลองปลอดภัย กินได้ เปิดผลตรวจ 13 ตัวอย่างผ่านเกณฑ์ทั้งหมด! วันที่ 3 ธันวาคม 2569 ผู้ว่าราชการจังหวัดสมุทรสงคราม พร้อมด้วยหน่วยงานที่เกี่ยวข้องและภาคเอกชน ตั้งโต๊ะแถลงข่าวยืนยันความปลอดภัยของปลาทูแม่กลอง หลังปรากฏข้อมูลผลวิจัยที่พบสารแคดเมียมและตะกั่วในสัตว์น้ำบริเวณอ่าวแม่กลองเกินเกณฑ์อ้างอิง ซึ่งถูกนำเสนอในการประชุมคณะกรรมาธิการที่ดิน ทรัพยากรธรรมชาติและสิ่งแวดล้อม สภาผู้แทนราษฎร จนสร้างความกังวลให้กับประชาชน ผู้ว่าราชการจังหวัดสมุทรสงครามชี้แจงว่า ข้อมูลดังกล่าวเป็นข้อมูลจากงานวิจัยในอดีต ไม่ใช่ผลตรวจวิเคราะห์คุณภาพสัตว์น้ำล่าสุดของกรมประมง พร้อมเปิดเผยผลตรวจของกรมประมง ระหว่างเดือนมกราคม–กรกฎาคม 2569 ซึ่งเก็บตัวอย่างปลาทู ปลาลัง และปลาทูแขก จากท่าเทียบเรือ 6 แห่ง ในพื้นที่ 4 จังหวัด ได้แก่ เพชรบุรี ชลบุรี สมุทรสาคร และสมุทรสงคราม รวมทั้งสิ้น 13 ตัวอย่าง โดยตรวจวิเคราะห์โลหะหนัก 3 ชนิด ได้แก่ แคดเมียม ตะกั่ว และปรอท ซึ่งผลตรวจทั้ง 13 ตัวอย่างอยู่ในเกณฑ์มาตรฐานตามประกาศกระทรวงสาธารณสุข ฉบับที่ 414 พ.ศ. 2563 อย - Facebook",
-      "summary": "งามไส้! ปลอดภัยอีกแล้ว! ผู้ว่าฯ ยุคอนุทินสไตล์ ตั้งโต๊ะแถลงลั่นปลาทูแม่กลองปลอดภัย กินได้ เปิดผลตรวจ 13 ตัวอย่างผ่านเกณฑ์ทั้งหมด! วันที่ 3 ธันวาคม 2569 ผู้ว่าราชการจังหวัดสมุทรสงคราม พร้อมด้วยหน่วยงานที่เกี่ยวข้องและภาคเอกชน ตั้งโต๊ะแถลงข่าวยืนยันความปลอดภัยของปลาทูแม่กลอง หลังปรากฏข้อมูลผลวิจัยที่พบสารแคดเมียมและตะกั่วในสัตว์น้ำบริเวณอ่าวแม่กลองเกินเกณฑ์อ้างอิง ซึ่งถูกนำเสนอในการประชุมคณะกรรมาธิการที่ดิน ทรัพยากรธรรมชาติและสิ่งแวดล้อม สภาผู้แทนราษฎร จนสร้างความกังวลให้กับประชาชน ผู้ว่าราชการจังหวัดสมุทรสงครามชี้แจงว่า ข้อมูลดังกล่าวเป็นข้อมูลจากงานวิจัยในอดีต ไม่ใช่ผลตรวจวิเคราะห์คุณภาพสัตว์น",
-      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxQVUxQQnk4WUprNm1iakY3Vm41cjVNSzZqTUN4cENpOGlNdUFMYjk0bHlqYU1GbUdrdFgxaW9iaF9tLWhlM243bFgtcDdNa3VWX3FhdnN4b2hxMjFiNzNIZlVsSjE5Q0Q4Nlg2empkd0lieERGYnN6eE1IbzNwVXNpNHk0ZFZsbmV2LUFsdkE5bUNycG5tUlBPRWtzZWtfenlUc0FpMWNGbGNzS1lISllKVUxpTHNjZ2tubGkzS0xCek1nYWFqeHRfU3NkUmhqa3NHdTA5UlFBMzFnZzZ6eTJWeFU4aXhMWkg0VEl3VHNFbUZPT2lvTmZHQUlYTE1wTTRRcmFxcEhxeXFnVXlvUHJDMERHQld2cnFKTHpEdzRUZHQ5dkpyN0NUU3ZCOXo5MkE1d182cTFWNk1xeUlhWUNDMDRhVmN3dGN5SVVpSnhxM2tQeTIzOWpvOTN5VVQtVGVMdjFpcERwUVJKRmV2UWZ4VmluXzdrTVo3Ri1mQUhnRDZkQkxQbEowY05teFFPZHZ4NXJXNlROc1dMVWViTGgyc3ZYYnB3WmYyZ2JFMkZzbFp1LWRKWm5xOXk3SEpIdjBFY0k0T1hWUVFBdVlXek9vSDhmNGlNblBWZlNFbUNiVVNHR0FMUWFDa1l1SE5UUUJqdlVQMUlkSDZ2VG13YkRCSGJmWkVwamhCM0h6U280QlV4X3hWRGJfX1Y1S2kwOTdvd1kxYmpMUkduT0F2WElSMmNpX3JneU5fTGRnc21KMGhaTkE1UHUydXdnLW8zbHZBMi1VNVNKMzJxUTZFRy0wWUtwNTBnbjR0Y3dTZjNhRE04UThlR3RYeU8tWlN1eUdfenRvRUliaDdjYTFlcTZubTQ3S0h0N2RsLS1iZFYzRmhGbEY3UWpGeWR1LTZGTjJkUWdteHJHRG8tUGZTS3ItOGp2d1pEelFwdDRSWFlwWG8xVEl3NnV2eXVWMFZpUVBRd19nSTVPdEZFTEZTdzFJOWFBaGRlT2pWT1hNQi1yU3JjcDJ5NmRudzVkb21sSXlPZG9yU21nakhrU29JRHNMcEFXQmtta0YtMFM5Zm44cEtXazRnOGY1YnREdGcwYmh5RDE0eVkyTk9wQTVfQmhlZGM4WXRlSTdBX3psWUkyU1Z3NTBVSGp1RXlFYlRYRkl3QTB3TDJYZlZCRmRJRmt3TlJVSmpjNVJ0c0NJa2RPQ1MzWVAxNk43TjZDWVpXbXRMQ3Zzel9nR3YtWnBLOURSb05GeUttREJ0RDE1MTNaZGw3aFVYb3YxYVQtVDJCU2E5SEJpbkJsYWhoVlFwUEVFellIeUxjZnZ3UWhhXzNsZlA0RThRNjlvTmZJWm9VWEk?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
       "id": "samutsongkhram_news_524abd5786cf8963a4a5d433",
@@ -1568,7 +1643,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
       "id": "samutsongkhram_news_4344b11a43ea881805416f69",
@@ -1584,7 +1659,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
       "id": "samutsongkhram_news_c8cf7d33a8822d9b274dbbbc",
@@ -1600,7 +1675,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     },
     {
       "id": "samutsongkhram_news_94c6be9294333852154388fb",
@@ -1616,103 +1691,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_982344d215054e18dbdcff58",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "สมุทรสงคราม ผนึกกำลัง ป.ป.ช. และ สตง. จัดประชุมเชิงปฏิบัติการฯ สร้างเครือข่ายต้านทุจริต มุ่งอุดช่องโหว่จัดซื้อจัดจ้างภาครัฐ - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "สมุทรสงคราม ผนึกกำลัง ป.ป.ช. และ สตง. จัดประชุมเชิงปฏิบัติการฯ สร้างเครือข่ายต้านทุจริต มุ่งอุดช่องโหว่จัดซื้อจัดจ้างภาครัฐ สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWdjY1dVNlZiUW5tN2lEc1VDLVBRVWxHU25EZllOUG9EWFhiTjNYVEd3bXZpNFd1X2JYV2NjdWgyTVA4cWxYSnc2NUJ3N1dlVGNTQUpXRnRjQjA4c3VMNWQzbERZRUs1WVl5OXJ6OC1OUUNWYTd1VVhhNGZJQ0VXcA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-23T03:19:22.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_6109f3ac9bdf1d27d986dcda",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "ผู้ว่าฯ สมุทรสงคราม นำนักเรียนทุนฯ ม.ท.ศ. รุ่นที่ 18 เตรียมเข้าเฝ้าฯ รับพระราชทานทุนการศึกษา 28 ธันวาคมนี้ - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "ผู้ว่าฯ สมุทรสงคราม นำนักเรียนทุนฯ ม.ท.ศ. รุ่นที่ 18 เตรียมเข้าเฝ้าฯ รับพระราชทานทุนการศึกษา 28 ธันวาคมนี้ สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNThJZXE2MkZTMk9Kdl82bUtuN2wzTlhLZnR5MmdUc1dDOXNUMUpzOV9qVS1jakcyd2tIVldCTkhheFFIV0JLTVB5S1NOc3c0dmplUkFYNFc3aGRPRkZzVnZSOVFsSnhEOU0tVFZKRFQxaEFIM05mcklreUYxeTQ5TA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-23T03:24:40.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_2488ffcd5d8d21325c63c00c",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "นายกรกฎ วงษ์สุวรรณ รองผู้ว่าราชการจังหวัดสมุทรสงคราม เป็นประธานการประชุมคณะกรรมการข้าราชการองค์การบริหารส่วนจังหวัด จังหวัดสมุทรสงคราม (ก.จ.จ.สมุทรสงคราม) ครั้งที่ 10/2569 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "นายกรกฎ วงษ์สุวรรณ รองผู้ว่าราชการจังหวัดสมุทรสงคราม เป็นประธานการประชุมคณะกรรมการข้าราชการองค์การบริหารส่วนจังหวัด จังหวัดสมุทรสงคราม (ก.จ.จ.สมุทรสงคราม) ครั้งที่ 10/2569 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUhwdlJvYUxCVkI4UmR4V0NGaUY4OVR6cUw5ZjRDY3liOXZVUjNiV0UwMXZyUVVkckVlM18xQUdjdktsWFd2TW1OUWZ0RmtNRTJydEViYU5JaGFsSkN0bnUyN19ycEhrRk92ZFdDX1Qyb0VOU19NSVZXVmhhQ2l5OWhZTXQ?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-10-15T07:00:00.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_f894ac56b9ebcd2b1fdffe7c",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "จังหวัดสมุทรสงคราม บูรณาการทุกภาคส่วน ลงพื้นที่ฝึกซ้อมปฏิบัติงานเสมือนจริง เตรียมความพร้อมจัดงานพิธีถวายดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ให้สมพระเกียรติสูงสุด - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "จังหวัดสมุทรสงคราม บูรณาการทุกภาคส่วน ลงพื้นที่ฝึกซ้อมปฏิบัติงานเสมือนจริง เตรียมความพร้อมจัดงานพิธีถวายดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ให้สมพระเกียรติสูงสุด สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQW40QlZaWUlyR3ZZcW5oR0ZTbHBiSFJIbUM5SEVIWU1tNFFvTUpVRDE3ZUFSd2ptSFJNQlgtbUxHQU84ZUFVQmNsUHBIU2d6SWJJbG5kLVJOUnRzUGlXS0hKdHFOUTJDdXN2V2dxR1Rhem9Sd0pGdnB1ZDQxdFZYWFR4Si0?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_2672c47744c0d6a035dab71b",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "จังหวัดสมุทรสงคราม ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทย ประจำเดือนพฤศจิกายน 2569 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "จังหวัดสมุทรสงคราม ประชุมหัวหน้าส่วนราชการสังกัดกระทรวงมหาดไทย ประจำเดือนพฤศจิกายน 2569 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3ZqQWhMaUxPa1lvaXNoeV9FRVBUNTZ2aXRiZl9rTFYwY2IwVmI2NjVxbHpsMENhdVFpNUhyZ08za3JzRWxMekRPbU5NbnlrT3drZlNmY2xMRDhhLWRZdFl1Q0JXZWkwdEFVaFgwdTlyWGNTVDhZc2x1SU9EbHJJYjN3ek8?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-11-26T08:00:00.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
-    },
-    {
-      "id": "samutsongkhram_news_992b77989a18d9fd01ed79a7",
-      "province_slug": "samutsongkhram",
-      "source_id": "samutsongkhram_news_rss",
-      "title": "จังหวัดสมุทรสงคราม ประชาสัมพันธ์ขยายเวลารับสมัครบุคคลเข้ารับการสรรหาเพื่อแต่งตั้งเป็นที่ปรึกษาผู้ตรวจราชการภาคประชาชน (ทปษ.ภาคประชาชน) ชุดที่ 3 ถึงวันที่ 17 ธันวาคม 2569 - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "summary": "จังหวัดสมุทรสงคราม ประชาสัมพันธ์ขยายเวลารับสมัครบุคคลเข้ารับการสรรหาเพื่อแต่งตั้งเป็นที่ปรึกษาผู้ตรวจราชการภาคประชาชน (ทปษ.ภาคประชาชน) ชุดที่ 3 ถึงวันที่ 17 ธันวาคม 2569 สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTW41dFNsMEltelh5WUlWRDFqTmZpY2RTNmxsX3RqTmZQMXpaSlA1NHplNHVpME1kNGhhMUkzTENxSmw3N2k3ekxwa2hURFNyVXNiaTUyNERYWi0wc2pmdzh3ckxWMk5xUjZWbGdOUWNocThESGJJNm1zaFAwMjREWA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
-      "published_at": "2026-12-03T12:57:35.000Z",
-      "tags": [
-        "สมุทรสงคราม",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:23:54.761Z"
+      "fetched_at": "2026-12-31T23:38:55.113Z"
     }
   ]
 }

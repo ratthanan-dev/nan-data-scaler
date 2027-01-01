@@ -1,9 +1,9 @@
 {
   "province": "nakhonsithammarat",
-  "generated_at": "2026-12-31T14:38:25.787Z",
+  "generated_at": "2026-12-31T23:54:11.341Z",
   "stats": {
-    "checked": 372,
-    "inserted": 372,
+    "checked": 369,
+    "inserted": 369,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "nakhonsithammarat_tmd_weather": {
       "ok": true,
-      "count": 3
+      "count": 0
     },
     "nakhonsithammarat_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T14:00:43.364Z",
-      "source_modified_at": "2026-12-31T14:00:43.364Z",
+      "source_created_at": "2026-12-31T23:15:10.482Z",
+      "source_modified_at": "2026-12-31T23:15:10.482Z",
       "content_hash": "fc3e8ce47212ae787e60a0b01e581f78ce2e94c3c4bda73b976ca9313afcce35",
       "search_text": "รายชื่ออำเภอจังหวัดนครศรีธรรมราช Nakhon Si Thammarat 23 อำเภอ 170 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 8001 อำเภอเมืองนครศรีธรรมราช Mueang Nakhon Si Thammarat 80000 ในเมือง, ท่าวัง, คลัง, ท่าไร่, ปากนคร, นาทราย, กำแพงเซา, ไชยมนตรี, มะม่วงสองต้น, นาเคียน, ท่างิ้ว, โพธิ์เสด็จ, บางจาก, ปากพูน, ท่าซัก, ท่าเรือ 8002 อำเภอพรหมคีรี Phrom Khiri 80320 พรหมโลก, บ้านเกาะ, อินคีรี, ทอนหงส์, นาเรียง 8003 อำเภอลานสกา Lan Saka 80230 เขาแก้ว, ลานสกา, ท่าดี, กำโลน, ขุนทะเล 8004 อำเภอฉวาง Chawang 80150 ฉวาง, ละอาย, นาแว, ไม้เรียง, กะเปียด, นากะชะ, ห้วยปริก, ไสหร้า, นาเขลียง, จันดี 8005 อำเภอพิปูน Phipun 80270 พิปูน, กะทูน, เขาพระ, ยางค้อม, ควนกลาง 8006 อำเภอเชียรใหญ่ Chian Yai 80190 เชียรใหญ่, ท่าขนาน, บ้านกลาง, บ้านเนิน, ไสหมาก, ท้องลำเจียก, เสือหึง, การะเกด, เขาพระบาท, แม่เจ้าอยู่หัว 8007 อำเภอชะอวด Cha-Uat 80180 ชะอวด, ท่าเสม็ด, ท่าประจะ, เคร็ง, วังอ่าง, บ้านตูล, ขอนหาด, เกาะขันธ์, ควนหนองหงษ์, เขาพระทอง, นางหลง 8008 อำเภอท่าศาลา Tha Sala 80160 ท่าศาลา, กลาย, ท่าขึ้น, หัวตะพาน, สระแก้ว, โมคลาน, ไทยบุรี, ดอนตะโก, ตลิ่งชัน, โพธิ์ทอง 8009 อำเภอทุ่งสง Thung Song 80110 ปากแพรก, ชะมาย, หนองหงส์, ควนกรด, นาไม้ไผ่, นาหลวงเสน, เขาโร, กะปาง, ที่วัง, น้ำตก, ถ้ำใหญ่, นาโพธิ์, เขาขาว 8010 อำเภอนาบอน Na Bon 80220 นาบอน, ทุ่งสง, แก้วแสน 8011 อำเภอทุ่งใหญ่ Thung Yai 80240 ท่ายาง, ทุ่งสัง, ทุ่งใหญ่, กุแหระ, ปริก, บางรูป, กรุงหยัน 8012 อำเภอปากพนัง Pak Phanang 80140 ปากพนัง, คลองน้อย, ป่าระกำ, ชะเมา, คลองกระบือ, เกาะทวด, บ้านใหม่, หูล่อง, แหลมตะลุมพุก, ปากพนังฝั่งตะวันตก, บางศาลา, บางพระ, บางตะพง, ปากพนังฝั่งตะวันออก, บ้านเพิง, ท่าพยา, ปากแพรก, ขนาบนาก 8013 อำเภอร่อนพิบูลย์ Ron Phibun 80130 ร่อนพิบูลย์, หินตก, เสาธง, ควนเกย, ควนพัง, ควนชุม 8014 อำเภอสิชล Sichon 80120 สิชล, ทุ่งปรัง, ฉลอง, เสาเภา, เปลี่ยน, สี่ขีด, เทพราช, เขาน้อย, ทุ่งใส 8015 อำเภอขนอม Khanom 80210 ขนอม, ควนทอง, ท้องเนียน 8016 อำเภอหัวไทร Hua Sai 80170 หัวไทร, หน้าสตน, ทรายขาว, แหลม, เขาพังไกร, บ้านราม, บางนบ, ท่าซอม, ควนชะลิก, รามแก้ว, เกาะเพชร 8017 อำเภอบางขัน Bang Khan 80360 บางขัน, บ้านลำนาว, วังหิน, บ้านนิคม 8018 อำเภอถ้ำพรรณรา Tham Phannara 80260 ถ้ำพรรณรา, คลองเส, ดุสิต 8019 อำเภอจุฬาภรณ์ Chulabhorn 80130 บ้านควนมุด, บ้านชะอวด, ควนหนองคว้า, ทุ่งโพธิ์, นาหมอบุญ, สามตำบล 8020 อำเภอพระพรหม Phra Phrom 80000 นาพรุ, นาสาร, ท้ายสำเภา, ช้างซ้าย 8021 อำเภอนบพิตำ Nopphitam 80160 นบพิตำ, กรุงชิง, กะหรอ, นาเหรง 8022 อำเภอช้างกลาง Chang Klang 80250 ช้างกลาง, หลักช้าง, สวนขัน 8023 อำเภอเฉลิมพระเกียรติ Chaloem Phra Kiat 80190 เชียรเขา, ดอนตรอ, สวนหลวง, ทางพูน",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 170,
         "province_code": "80"
       },
-      "fetched_at": "2026-12-31T14:00:43.364Z",
-      "updated_at": "2026-12-31T14:00:43.364Z"
+      "fetched_at": "2026-12-31T23:15:10.482Z",
+      "updated_at": "2026-12-31T23:15:10.482Z"
     },
     {
       "id": "nakhonsithammarat:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://nrt.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T14:00:57.072Z",
-      "source_modified_at": "2026-12-31T14:00:57.072Z",
+      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_modified_at": "2026-12-31T23:15:33.117Z",
       "content_hash": "32d6be90c17dbc9fb33f7e4d30006378a0c57d1765c5fc2c95f65dbf479bbefe",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดนครศรีธรรมราช นครศรีธรรมราช อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลควนทอง อ.ขนอม จ.นครศรีธรรมราช ขนอม ควนทอง องค์การบริหารส่วนตำบลควนหนองคว้า อ.จุฬาภรณ์ จ.นครศรีธรรมราช จุฬาภรณ์ ควนหนองคว้า องค์การบริหารส่วนตำบลทุ่งโพธิ์ อ.จุฬาภรณ์ จ.นครศรีธรรมราช จุฬาภรณ์ ทุ่งโพธิ์ องค์การบริหารส่วนตำบลนาหมอบุญ อ.จุฬาภรณ์ จ.นครศรีธรรมราช จุฬาภรณ์ นาหมอบุญ องค์การบริหารส่วนตำบลบ้านชะอวด อ.จุฬาภรณ์ จ.นครศรีธรรมราช จุฬาภรณ์ บ้านชะอวด องค์การบริหารส่วนตำบลสามตำบล อ.จุฬาภรณ์ จ.นครศรีธรรมราช จุฬาภรณ์ สามตำบล องค์การบริหารส่วนตำบลกะเปียด อ.ฉวาง จ.นครศรีธรรมราช ฉวาง กะเปียด องค์การบริหารส่วนตำบลนากะชะ อ.ฉวาง จ.นครศรีธรรมราช ฉวาง นากะชะ องค์การบริหารส่วนตำบลนาเขลียง อ.ฉวาง จ.นครศรีธรรมราช ฉวาง นาเขลียง องค์การบริหารส่วนตำบลนาแว อ.ฉวาง จ.นครศรีธรรมราช ฉวาง นาแว องค์การบริหารส่วนตำบลไม้เรียง อ.ฉวาง จ.นครศรีธรรมราช ฉวาง ไม้เรียง องค์การบริหารส่วนตำบลละอาย อ.ฉวาง จ.นครศรีธรรมราช ฉวาง ละอาย องค์การบริหารส่วนตำบลไสหร้า อ.ฉวาง จ.นครศรีธรรมราช ฉวาง ไสหร้า องค์การบริหารส่วนตำบลห้วยปริก อ.ฉวาง จ.นครศรีธรรมราช ฉวาง ห้วยปริก องค์การบริหารส่วนตำบลเชียรเขา อ.เฉลิมพระเกียรติ จ.นครศรีธรรมราช เฉลิมพระเกียรติ เชียรเขา องค์การบริหารส่วนตำบลสวนหลวง อ.เฉลิมพระเกียรติ จ.นครศรีธรรมราช เฉลิมพระเกียรติ สวนหลวง องค์การบริหารส่วนตำบลเกาะขันธ์ อ.ชะอวด จ.นครศรีธรรมราช ชะอวด เกาะขันธ์ องค์การบริหารส่วนตำบลขอนหาด อ.ชะอวด จ.นครศรีธรรมราช ชะอวด ขอนหาด องค์การบริหารส่วนตำบลเขาพระทอง อ.ชะอวด จ.นครศรีธรรมราช ชะอวด เขาพระทอง องค์การบริหารส่วนตำบลควนหนองหงษ์ อ.ชะอวด จ.นครศรีธรรมราช ชะอวด ควนหนองหงษ์ องค์การบริหารส่วนตำบลเคร็ง อ.ชะอวด จ.นครศรีธรรมราช ชะอวด เคร็ง องค์การบริหารส่วนตำบลชะอวด อ.ชะอวด จ.นครศรีธรรมราช ชะอวด ชะอวด องค์การบริหารส่วนตำบลท่าเสม็ด อ.ชะอวด จ.นครศรีธรรมราช ชะอวด ท่าเสม็ด องค์การบริหารส่วนตำบลนางหลง อ.ชะอวด จ.นครศรีธรรมราช ชะอวด นางหลง องค์การบริหารส่วนตำบลบ้านตูล อ.ชะอวด จ.นครศรีธรรมราช ชะอวด บ้านตูล องค์การบริหารส่วนตำบลวังอ่าง อ.ชะอวด จ.นครศรีธรรมราช ชะอวด วังอ่าง องค์การบริหารส่วนตำบลช้างกลาง อ.ช้างกลาง จ.นครศรีธรรมราช ช้างกลาง ช้างกลาง องค์การบริหารส่วนตำบลเขาพระบาท อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ เขาพระบาท องค์การบริหารส่วนตำบลเชียรใหญ่ อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ เชียรใหญ่ องค์การบริหารส่วนตำบลท้องลำเจียก อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ ท้องลำเจียก องค์การบริหารส่วนตำบลท่าขนาน อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ ท่าขนาน องค์การบริหารส่วนตำบลบ้านเนิน อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ บ้านเนิน องค์การบริหารส่วนตำบลแม่เจ้าอยู่หัว อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ แม่เจ้าอยู่หัว องค์การบริหารส่วนตำบลเสือหึง อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ เสือหึง องค์การบริหารส่วนตำบลไสหมาก อ.เชียรใหญ่ จ.นครศรีธรรมราช เชียรใหญ่ ไสหมาก องค์การบริหารส่วนตำบลคลองเส อ.ถ้ำพรรณรา จ.นครศรีธรรมราช ถ้ำพรรณรา คลองเส องค์การบริหารส่วนตำบลดุสิต อ.ถ้ำพรรณรา จ.นครศรีธรรมราช ถ้ำพรรณรา ดุสิต องค์การบริหารส่วนตำบลถ้ำพรรณรา อ.ถ้ำพรรณรา จ.นครศรีธรรมราช ถ้ำพรรณรา ถ้ำพรรณรา องค์การบริหารส่วนตำบลกลาย อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา กลาย องค์การบริหารส่วนตำบลดอนตะโก อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา ดอนตะโก องค์การบริหารส่วนตำบลตลิ่งชัน อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา ตลิ่งชัน องค์การบริหารส่วนตำบลท่าขึ้น อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา ท่าขึ้น องค์การบริหารส่วนตำบลท่าศาลา อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา ท่าศาลา องค์การบริหารส่วนตำบลไทยบุรี อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา ไทยบุรี องค์การบริหารส่วนตำบลโพธิ์ทอง อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา โพธิ์ทอง องค์การบริหารส่วนตำบลโมคลาน อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา โมคลาน องค์การบริหารส่วนตำบลสระแก้ว อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา สระแก้ว องค์การบริหารส่วนตำบลหัวตะพาน อ.ท่าศาลา จ.นครศรีธรรมราช ท่าศาลา หัวตะพาน องค์การบริหารส่วนตำบลเขาขาว อ.ทุ่งสง จ.นครศรีธรรมราช ทุ่งสง เขาขาว องค์การบริหารส่วนตำบลเขาโร อ.ทุ่งสง จ.นครศรีธรรมราช ทุ่งสง เขาโร องค์การบริหารส่วนตำบลควนกรด อ.ทุ่งสง จ.นครศรีธรรมราช ทุ่งสง ควนกรด องค์การบริหารส่วนตำบลนาโพธิ์ อ.ทุ่งสง จ.นครศรีธรรมราช ทุ่งสง นาโพธิ์ องค์การบริหารส่วนตำบลนาไม้ไผ่ อ.ทุ่งสง จ.นครศรีธรรมราช ทุ่งสง นาไม้ไผ่ องค์การบริหารส่วนตำบลนาหลวงเสน อ.ทุ่งสง จ.นครศรีธรรมราช ทุ่งสง นาหลวงเสน องค์การบริหารส่วนตำบลน้",
       "raw_metadata": {
         "entity_count": 189,
         "subdomain": "nrt"
       },
-      "fetched_at": "2026-12-31T14:00:57.072Z",
-      "updated_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z",
+      "updated_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://nrt.audit.go.th/",
-      "source_created_at": "2026-12-31T14:00:57.072Z",
+      "source_created_at": "2026-12-31T23:15:33.117Z",
       "source_modified_at": "2026-11-05T12:45:16Z",
       "content_hash": "9ceeee83bee33b3b6e565931655a6e004451de28db37c0bad3fbb9beca120dc7",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดนครศรีธรรมราช นครศรีธรรมราช กิจกรรมตรวจสอบ สตง. สตง. กับการตรวจสอบ ททบ. สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานด้านการบริหารจัดการเกษตรและอุตสาหกรรมสู่มาตรฐานครบวงจรและเป็นมิตรกับสิ่งแวดล้อม ภายใต้แผนพัฒนาจังหวัด (พ.ศ. 2566 – 2570) ของ จ.นครศรีธรรมราช สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช กิจกรรมตรวจสอบ สตง. สตจ.นครศรีฯ ร่วมกับ สนง.ป.ป.ช. ภาค 8 ลงพื้นที่ โครงการก่อสร้างเขื่อนฯ สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช กิจกรรมตรวจสอบ สตง. สตง. เมืองคอน พบ นายก อบจ. สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช กิจกรรมตรวจสอบ สตง. สตจ.นครศรีฯ เข้าเปิดตรวจ ฯลฯ สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช กิจกรรมตรวจสอบ สตง. ภาพกิจกรรมวันนี้ สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช ตรวจสอบรายงานการเงิน สำหรับปีสิ้นสุดวันที่ 30 กันยายน 2568 สำนักตรวจเงินแผ่นดินจังหวัดนครศรีธรรมราช ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ เปิดกรุผลสอบสตง.(27) ตรวจสอบการประปาเทศบาลนครศรีธรรมราช ขาดประสิทธิภาพ-ไม่บรรลุวัตถุประสงค์ สตง. / สำนักข่าวอิศรา ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ Investigative - เปิดกรุผลสอบสตง.(18) ตรวจศูนย์เด็กเล็ก อปท.นครศรีธรรมราช ไร้ประสิทธิภาพ-ไม่ปลอดภัย สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. สตง.ชำแหละสเปก “ส้วมศูนย์เด็กเล็ก” 92 ล้าน อปท.นครศรีธรรมราช 37 แห่ง พบติดตั้ง “สเปกไซส์ผู้ใหญ่” พรึบ! สตง. / ผู้จัดการออนไลน์",
@@ -172,8 +172,8 @@
         "report_count": 10,
         "region": "rao14"
       },
-      "fetched_at": "2026-12-31T14:00:57.072Z",
-      "updated_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z",
+      "updated_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T14:00:57.072Z",
+      "source_created_at": "2026-12-31T23:15:33.117Z",
       "source_modified_at": "2026-12-04T08:00:00.000Z",
       "content_hash": "ce1773ebd9999691370a9ee0ffdaea1b0b0f13e9a59abbed1a5f2b69f2d9fb19",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดนครศรีธรรมราช นครศรีธรรมราช ภารกิจป้องกันการทุจริต ศรีสุวรรณ บุก ป.ป.ช.จี้สอบ นายก อบต. เมืองคอน ถูกกล่าวหาบุกรุกป่า คดีค้างกว่า2ปี ข่าวสด ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ภาค 8 มีมติชี้มูลความผิดนายวัฒนา แพกุล เมื่อครั้งดำรงตำแหน่ง ผอ.กองวิศวกรรมและบำรุงรักษา สำนักงานการไฟฟ้าส่วนภูมิภาค เขต 2 (ภาคใต้) จังหวัดนครศรีธรรมราช NBT CONNEXT ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ภาค 8 เผย ก.ย. 67 สามารถชี้มูลคดีทุจริต 7 คดี มูลค่าความเสียหายกว่า 7 ล้าน จ.นครศรีธรรมราช มีเรื่องร้องเรียนมากที่สุด NBT CONNEXT ภารกิจป้องกันการทุจริต ป.ป.ช. ผนึกกำลัง บุกจับ อัยการจังหวัดนครศรีธรรมราช คาสำนักงาน พร้อมเงินของกลาง 1.5 แสนบาท NBT CONNEXT ประเมิน ITA/ความโปร่งใส จังหวัดนครศรีธรรมราช จัดประชุมชี้แจงหน่วยงานที่เกี่ยวข้องในการยกระดับคะแนนการประเมินคุณธรรมและความโปร่งใสในการดำเนินงานของหน่วยงานภาครัฐ (ITA) NBT CONNEXT",
@@ -208,8 +208,8 @@
         "item_count": 5,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T14:00:57.072Z",
-      "updated_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z",
+      "updated_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T14:05:23.494Z",
-      "source_modified_at": "2026-12-31T14:05:23.494Z",
+      "source_created_at": "2026-12-31T23:19:25.354Z",
+      "source_modified_at": "2026-12-31T23:19:25.354Z",
       "content_hash": "70b36fe21ab473c2286336723aba5dff77c9958bf84e9a148ff1947434146afa",
       "search_text": "สถิติท่องเที่ยว จังหวัดนครศรีธรรมราช Nakhon Si Thammarat ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 4499104 คน รายได้ 17144.76 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T14:05:23.494Z",
-      "updated_at": "2026-12-31T14:05:23.494Z"
+      "fetched_at": "2026-12-31T23:19:25.354Z",
+      "updated_at": "2026-12-31T23:19:25.354Z"
     },
     {
       "id": "nakhonsithammarat:ckan:fbabafff-20f3-4608-b21c-ce9b37a3a853",
@@ -292,8 +292,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:b5675b65-a3ad-4094-a835-809277f09057",
@@ -327,8 +327,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:33f2c449-0e07-4e3d-8153-0c63bd245b52",
@@ -360,8 +360,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:9d8e9489-9cd2-4178-8476-c62af641a4ea",
@@ -393,8 +393,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:7a5ff22b-f1ec-47c3-8620-f41ef2abdb04",
@@ -425,8 +425,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:53e9f6a3-09d5-42ee-9363-efb4ebb88816",
@@ -457,8 +457,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:fcd8e9e6-b864-4161-9524-52acfbdf7f0d",
@@ -492,8 +492,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:415a1224-1a98-4008-bfa6-4095abb70c8d",
@@ -527,8 +527,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:f2676fed-f937-4784-be37-3424504ae1ad",
@@ -560,8 +560,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:c0bf817c-1f82-4410-978f-f146f5e5c513",
@@ -597,8 +597,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:10b2d8f4-4d56-47f8-ac1d-5c532bc8c29c",
@@ -633,8 +633,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:f7e723df-a796-4b76-b128-ad0e4daf36f7",
@@ -668,8 +668,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:ff0078d1-c207-43e7-9b6d-1b55b29f8dac",
@@ -702,8 +702,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:55dce04a-5f36-41b6-8a05-e996fc58fee3",
@@ -740,8 +740,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:c57e6c30-87c3-4b1c-bc9d-a9ebc14de5e6",
@@ -773,8 +773,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:d4fcb67c-07b2-4597-82d9-bf81dd87a34e",
@@ -806,8 +806,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:cc120d8c-c55a-423d-9b65-49c34fb5c6ad",
@@ -842,8 +842,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:543c3259-6208-46f4-bbcd-481e299639bc",
@@ -875,8 +875,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:e5dea8f8-9e69-4b4e-bd9d-f12d015fff94",
@@ -909,8 +909,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     },
     {
       "id": "nakhonsithammarat:ckan:12691c63-4256-4593-8c0d-b7d21f62ff56",
@@ -942,8 +942,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T14:38:00.323Z",
-      "updated_at": "2026-12-31T14:38:00.323Z"
+      "fetched_at": "2026-12-31T23:53:44.584Z",
+      "updated_at": "2026-12-31T23:53:44.584Z"
     }
   ],
   "env_readings": [
@@ -972,7 +972,7 @@
         "area": "ต.คลัง อ.เมือง, นครศรีธรรมราช"
       },
       "observed_at": "2026-12-31T10:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:air_quality:open_meteo:nakhonsithammarat_center",
@@ -984,19 +984,19 @@
       "district": "อ.เมืองนครศรีธรรมราช",
       "latitude": 8.400002,
       "longitude": 100,
-      "primary_value": 19.1,
+      "primary_value": 13.8,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 19.1,
-        "pm10": 22.2,
-        "us_aqi": 64,
-        "ozone": 77,
-        "no2": 4.3,
+        "pm25": 13.8,
+        "pm10": 16.9,
+        "us_aqi": 66,
+        "ozone": 48,
+        "no2": 7.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T14:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:795",
@@ -1022,8 +1022,8 @@
         "tambon": "ปากแพรก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1101568",
@@ -1035,49 +1035,22 @@
       "district": "อ.ทุ่งสง",
       "latitude": 8.212035,
       "longitude": 99.703316,
-      "primary_value": 66.76,
+      "primary_value": 66.75,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 66.76,
+        "waterlevel_msl": 66.75,
         "waterlevel_m": null,
-        "storage_percent": 6.75,
+        "storage_percent": 6.5,
         "situation_level": 1,
         "river": "คลองท่าเลา",
-        "diff_wl_bank": 3.65,
+        "diff_wl_bank": 3.66,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นาหลวงเสน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:water_level:thaiwater:740738",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "FOP037",
-      "station_name": "สะพานข้ามคลองห้วยกรวด",
-      "district": "อ.ชะอวด",
-      "latitude": 7.8768,
-      "longitude": 99.93328,
-      "primary_value": 13.61,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
-      "metrics": {
-        "waterlevel_msl": 13.61,
-        "waterlevel_m": null,
-        "storage_percent": 6.18,
-        "situation_level": 1,
-        "river": "คลองห้วยกรวด",
-        "diff_wl_bank": 6.91,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "เกาะขันธ์",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1120557",
@@ -1103,8 +1076,8 @@
         "tambon": "กำโลน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1130124",
@@ -1122,7 +1095,7 @@
       "metrics": {
         "waterlevel_msl": 42.37,
         "waterlevel_m": null,
-        "storage_percent": 5.72,
+        "storage_percent": 5.8,
         "situation_level": 1,
         "river": "คลองท่าดี",
         "diff_wl_bank": 6.05,
@@ -1130,8 +1103,35 @@
         "tambon": "กำโลน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:water_level:thaiwater:740738",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "FOP037",
+      "station_name": "สะพานข้ามคลองห้วยกรวด",
+      "district": "อ.ชะอวด",
+      "latitude": 7.8768,
+      "longitude": 99.93328,
+      "primary_value": 13.58,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 13.58,
+        "waterlevel_m": null,
+        "storage_percent": 5.77,
+        "situation_level": 1,
+        "river": "คลองห้วยกรวด",
+        "diff_wl_bank": 6.94,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เกาะขันธ์",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:740737",
@@ -1143,22 +1143,22 @@
       "district": "อ.ชะอวด",
       "latitude": 7.889575,
       "longitude": 99.87421,
-      "primary_value": 23.77,
+      "primary_value": 23.76,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 23.77,
+        "waterlevel_msl": 23.76,
         "waterlevel_m": null,
-        "storage_percent": 2.64,
+        "storage_percent": 2.56,
         "situation_level": 1,
         "river": "คลองไม้เสียบ",
-        "diff_wl_bank": 11.52,
+        "diff_wl_bank": 11.53,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เกาะขันธ์",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1373691",
@@ -1170,22 +1170,22 @@
       "district": "อ.เมืองนครศรีธรรมราช",
       "latitude": 8.438141,
       "longitude": 100.0304,
-      "primary_value": 0.38,
+      "primary_value": 0.61,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 0.38,
+        "waterlevel_msl": 0.61,
         "waterlevel_m": null,
-        "storage_percent": 93.28,
+        "storage_percent": 97.7,
         "situation_level": 4,
         "river": null,
-        "diff_wl_bank": 0.35,
+        "diff_wl_bank": 0.12,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าไร่",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:792",
@@ -1197,22 +1197,22 @@
       "district": "อ.เชียรใหญ่",
       "latitude": 8.089498,
       "longitude": 100.12784,
-      "primary_value": -0.06,
+      "primary_value": -0.2,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": -0.06,
+        "waterlevel_msl": -0.2,
         "waterlevel_m": null,
-        "storage_percent": 79.72,
+        "storage_percent": 78.88,
         "situation_level": 4,
         "river": "คลองชะอวด",
-        "diff_wl_bank": 3.38,
+        "diff_wl_bank": 3.52,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "การะเกด",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:13892",
@@ -1238,8 +1238,62 @@
         "tambon": "นาหลวงเสน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:30:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:water_level:thaiwater:2639",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "X.203",
+      "station_name": "บ้านนาป่า",
+      "district": "อ.เมืองนครศรีธรรมราช",
+      "latitude": 8.39629,
+      "longitude": 99.92013,
+      "primary_value": 8.16,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 8.16,
+        "waterlevel_m": null,
+        "storage_percent": 29.52,
+        "situation_level": 2,
+        "river": "คลองท่าดี",
+        "diff_wl_bank": 2.34,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ไชยมนตรี",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:water_level:thaiwater:726653",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "X.167",
+      "station_name": "บ้านเสาธง",
+      "district": "อ.ร่อนพิบูลย์",
+      "latitude": 8.28093,
+      "longitude": 99.90581,
+      "primary_value": 8.71,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 8.71,
+        "waterlevel_m": null,
+        "storage_percent": 27.76,
+        "situation_level": 2,
+        "river": "คลองเสาธง",
+        "diff_wl_bank": 2.94,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เสาธง",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:12483",
@@ -1265,35 +1319,8 @@
         "tambon": "ถ้ำพรรณรา",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:water_level:thaiwater:726656",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "X.243",
-      "station_name": "บ้านควนกลาง (1)",
-      "district": "อ.พิปูน",
-      "latitude": 8.55964,
-      "longitude": 99.53633,
-      "primary_value": 39.78,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 39.78,
-        "waterlevel_m": null,
-        "storage_percent": 27.2,
-        "situation_level": 2,
-        "river": "แม่น้ำตาปี",
-        "diff_wl_bank": 3.8,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "กะทูน",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1109512",
@@ -1319,8 +1346,35 @@
         "tambon": "ปากแพรก",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:water_level:thaiwater:726656",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "X.243",
+      "station_name": "บ้านควนกลาง (1)",
+      "district": "อ.พิปูน",
+      "latitude": 8.55964,
+      "longitude": 99.53633,
+      "primary_value": 39.74,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 39.74,
+        "waterlevel_m": null,
+        "storage_percent": 26.44,
+        "situation_level": 2,
+        "river": "แม่น้ำตาปี",
+        "diff_wl_bank": 3.84,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "กะทูน",
+        "agency": "ชป."
+      },
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1101569",
@@ -1346,8 +1400,8 @@
         "tambon": "นาหลวงเสน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:2641",
@@ -1374,7 +1428,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1095874",
@@ -1401,7 +1455,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1129758",
@@ -1427,8 +1481,8 @@
         "tambon": "ถ้ำใหญ่",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:1161516",
@@ -1455,7 +1509,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:water_level:thaiwater:740736",
@@ -1467,230 +1521,44 @@
       "district": "อ.ชะอวด",
       "latitude": 7.954553,
       "longitude": 99.896324,
-      "primary_value": 11.4,
+      "primary_value": 11.35,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 11.4,
+        "waterlevel_msl": 11.35,
         "waterlevel_m": null,
-        "storage_percent": 38.58,
+        "storage_percent": 37.92,
         "situation_level": 3,
         "river": "คลองวังเคียน",
-        "diff_wl_bank": 4.65,
+        "diff_wl_bank": 4.7,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังอ่าง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:40:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:water_level:thaiwater:2644",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "X.149",
-      "station_name": "บ้านท้ายนา",
-      "district": "อ.นบพิตำ",
-      "latitude": 8.73097,
-      "longitude": 99.74608,
-      "primary_value": 26.7,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 26.7,
-        "waterlevel_m": null,
-        "storage_percent": 36.34,
-        "situation_level": 3,
-        "river": "คลองกลาย",
-        "diff_wl_bank": 6.15,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "นบพิตำ",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:water_level:thaiwater:999405",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "X.289",
-      "station_name": "วัดถลุงทอง",
-      "district": "อ.ร่อนพิบูลย์",
-      "latitude": 8.3062,
-      "longitude": 99.85992,
-      "primary_value": 15.89,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 15.89,
-        "waterlevel_m": null,
-        "storage_percent": 32.05,
-        "situation_level": 3,
-        "river": "คลองเสาธง",
-        "diff_wl_bank": 3.71,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หินตก",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1123939",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1859",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN2102",
-      "station_name": "ชุมชนพรุชนใต้",
-      "district": "อ.พรหมคีรี",
-      "latitude": 8.52936,
-      "longitude": 99.798322,
-      "primary_value": 23,
+      "station_id": "STN0291",
+      "station_name": "บ้านเหนือคลอง",
+      "district": "อ.จุฬาภรณ์",
+      "latitude": 8.076932,
+      "longitude": 99.775356,
+      "primary_value": 10,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 23,
-        "rain_1h": 0,
-        "tambon": "พรหมโลก",
+        "rain_24h": 10,
+        "rain_1h": 0.5,
+        "tambon": "ทุ่งโพธิ์",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:3736",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "48552",
-      "station_name": "นครศรีธรรมราช",
-      "district": "อ.เมืองนครศรีธรรมราช",
-      "latitude": 8.53778,
-      "longitude": 99.94722,
-      "primary_value": 22.8,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
-      "metrics": {
-        "rain_24h": 22.8,
-        "rain_1h": null,
-        "tambon": "ปากพูน",
-        "agency": "อต."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1459082",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN2217",
-      "station_name": "บ้านในเขียว 1",
-      "district": "อ.พรหมคีรี",
-      "latitude": 8.553659,
-      "longitude": 99.808922,
-      "primary_value": 16,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
-      "metrics": {
-        "rain_24h": 16,
-        "rain_1h": 0,
-        "tambon": "ทอนหงส์",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1820",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0064",
-      "station_name": "บ้านในทับ",
-      "district": "อ.พรหมคีรี",
-      "latitude": 8.508941,
-      "longitude": 99.816407,
-      "primary_value": 16,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
-      "metrics": {
-        "rain_24h": 16,
-        "rain_1h": 0,
-        "tambon": "พรหมโลก",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1123930",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN2093",
-      "station_name": "บ้านต้นเลียบ",
-      "district": "อ.ท่าศาลา",
-      "latitude": 8.604779,
-      "longitude": 99.862646,
-      "primary_value": 12.5,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
-      "metrics": {
-        "rain_24h": 12.5,
-        "rain_1h": 0,
-        "tambon": "โมคลาน",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1317032",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TNA.04",
-      "station_name": "คลองนอกท่า",
-      "district": "อ.พรหมคีรี",
-      "latitude": 8.530108,
-      "longitude": 99.819844,
-      "primary_value": 12,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
-      "metrics": {
-        "rain_24h": 12,
-        "rain_1h": 0,
-        "tambon": "พรหมโลก",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1821",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0217",
-      "station_name": "บ้านวังลุง",
-      "district": "อ.พรหมคีรี",
-      "latitude": 8.591058,
-      "longitude": 99.777887,
-      "primary_value": 11,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกปานกลาง",
-      "metrics": {
-        "rain_24h": 11,
-        "rain_1h": 0,
-        "tambon": "ทอนหงส์",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:rainfall:thaiwater:740737",
@@ -1711,240 +1579,294 @@
         "tambon": "เกาะขันธ์",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1859",
+      "id": "nakhonsithammarat:rainfall:thaiwater:740738",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0291",
-      "station_name": "บ้านเหนือคลอง",
-      "district": "อ.จุฬาภรณ์",
-      "latitude": 8.076932,
-      "longitude": 99.775356,
-      "primary_value": 8.5,
+      "station_id": "FOP037",
+      "station_name": "สะพานข้ามคลองห้วยกรวด",
+      "district": "อ.ชะอวด",
+      "latitude": 7.8768,
+      "longitude": 99.93328,
+      "primary_value": 4.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 8.5,
+        "rain_24h": 4.2,
         "rain_1h": 0,
-        "tambon": "ทุ่งโพธิ์",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1819",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0747",
-      "station_name": "บ้านท่างาม",
-      "district": "อ.เมืองนครศรีธรรมราช",
-      "latitude": 8.442016,
-      "longitude": 99.83365,
-      "primary_value": 7.5,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 7.5,
-        "rain_1h": 0,
-        "tambon": "ท่างิ้ว",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1317030",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TNA.02",
-      "station_name": "คลองวัดหญ้า",
-      "district": "อ.เมืองนครศรีธรรมราช",
-      "latitude": 8.476777,
-      "longitude": 99.924205,
-      "primary_value": 7,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 7,
-        "rain_1h": 0,
-        "tambon": "นาทราย",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
-    },
-    {
-      "id": "nakhonsithammarat:rainfall:thaiwater:855519",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU129",
-      "station_name": "สถานีวิจัยต้นน้ำคีรีวง",
-      "district": "อ.ลานสกา",
-      "latitude": 8.43217,
-      "longitude": 99.76882,
-      "primary_value": 6.4,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 6.4,
-        "rain_1h": 0,
-        "tambon": "กำโลน",
+        "tambon": "เกาะขันธ์",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1317029",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1317055",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "TNA.01",
-      "station_name": "ฝายบ้านตาล",
-      "district": "อ.เมืองนครศรีธรรมราช",
-      "latitude": 8.430931,
-      "longitude": 99.879033,
-      "primary_value": 6,
+      "station_id": "TPN11",
+      "station_name": "ฝายไม้เสียบ",
+      "district": "อ.ชะอวด",
+      "latitude": 7.891563,
+      "longitude": 99.908885,
+      "primary_value": 3,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 6,
+        "rain_24h": 3,
         "rain_1h": 0,
-        "tambon": "กำแพงเซา",
+        "tambon": "เกาะขันธ์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1120557",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1100946",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "MOU494",
-      "station_name": "สะพานบ้านคีรีวง คลองท่าดี",
-      "district": "อ.ลานสกา",
-      "latitude": 8.432906,
-      "longitude": 99.782646,
-      "primary_value": 5.6,
+      "station_id": "TH25",
+      "station_name": "อาคาร กศน. หมู่ 10",
+      "district": "อ.ขนอม",
+      "latitude": 9.16228,
+      "longitude": 99.84988,
+      "primary_value": 1.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 5.6,
-        "rain_1h": 0,
-        "tambon": "กำโลน",
-        "agency": "พพภ"
+        "rain_24h": 1.5,
+        "rain_1h": null,
+        "tambon": "ขนอม",
+        "agency": "ปภ."
       },
-      "observed_at": "2026-12-31T13:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:50:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:rainfall:thaiwater:1825",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1850",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN0057",
-      "station_name": "บ้านคีรีวง",
-      "district": "อ.ลานสกา",
-      "latitude": 8.434325,
-      "longitude": 99.778012,
-      "primary_value": 5.5,
+      "station_id": "STN0745",
+      "station_name": "บ้านห้วยทรายทอง",
+      "district": "อ.สิชล",
+      "latitude": 9.053236,
+      "longitude": 99.888573,
+      "primary_value": 1,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 5.5,
+        "rain_24h": 1,
         "rain_1h": 0,
-        "tambon": "กำโลน",
+        "tambon": "ทุ่งใส",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T12:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:weather:tmd:48552",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1123944",
       "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48552",
-      "station_name": "สถานีอุตุนิยมวิทยา นครศรีธรรมราช",
-      "district": "สถานีนครศรีธรรมราช",
-      "latitude": 8.53778,
-      "longitude": 99.94722,
-      "primary_value": 24.4,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN2107",
+      "station_name": "บ้านไสเหรียง",
+      "district": "อ.สิชล",
+      "latitude": 8.844026,
+      "longitude": 99.862604,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "temperature_c": 24.4,
-        "max_temp_c": 32.3,
-        "min_temp_c": 23.9,
-        "relative_humidity_pct": 96,
-        "pressure_hpa": 1011.41,
-        "rainfall_mm": 23.2,
-        "wind_speed_kmh": 1,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+        "rain_24h": 0.5,
+        "rain_1h": 0,
+        "tambon": "เปลี่ยน",
+        "agency": "ทน."
       },
-      "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:weather:tmd:48554",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1123941",
       "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48554",
-      "station_name": "สถานีอุตุนิยมวิทยา นครศรีธรรมราช สกษ.",
-      "district": "สถานีนครศรีธรรมราช สกษ.",
-      "latitude": 8.35931,
-      "longitude": 100,
-      "primary_value": 24,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN2104",
+      "station_name": "บ้านตากแดด",
+      "district": "อ.เมืองนครศรีธรรมราช",
+      "latitude": 8.450014,
+      "longitude": 99.981058,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "temperature_c": 24,
-        "max_temp_c": 30.9,
-        "min_temp_c": 23.6,
-        "relative_humidity_pct": 99,
-        "pressure_hpa": 1011.63,
-        "rainfall_mm": 15,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+        "rain_24h": 0.5,
+        "rain_1h": 0,
+        "tambon": "ท่าซัก",
+        "agency": "ทน."
       },
-      "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
-      "id": "nakhonsithammarat:weather:tmd:48557",
+      "id": "nakhonsithammarat:rainfall:thaiwater:1123940",
       "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48557",
-      "station_name": "สถานีอุตุนิยมวิทยา ฉวาง",
-      "district": "สถานีฉวาง",
-      "latitude": 8.42472,
-      "longitude": 99.50667,
-      "primary_value": 23,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN2103",
+      "station_name": "บ้านหนองบัว",
+      "district": "อ.เมืองนครศรีธรรมราช",
+      "latitude": 8.393417,
+      "longitude": 99.900883,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "temperature_c": 23,
-        "max_temp_c": 33.8,
-        "min_temp_c": 22.5,
-        "relative_humidity_pct": 98,
-        "pressure_hpa": 1011.49,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+        "rain_24h": 0.5,
+        "rain_1h": 0,
+        "tambon": "ไชยมนตรี",
+        "agency": "ทน."
       },
-      "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:rainfall:thaiwater:1081005",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1716",
+      "station_name": "บ้านวังหอน",
+      "district": "อ.ชะอวด",
+      "latitude": 7.891836,
+      "longitude": 99.791607,
+      "primary_value": 0.5,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.5,
+        "rain_1h": 0,
+        "tambon": "วังอ่าง",
+        "agency": "ทน."
+      },
+      "observed_at": "2026-12-31T21:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:rainfall:thaiwater:855521",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU131",
+      "station_name": "หน่วยพิทักษ์ป่าควนนางเหวน",
+      "district": "อ.ชะอวด",
+      "latitude": 7.884335,
+      "longitude": 100.06661,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": 0,
+        "tambon": "ขอนหาด",
+        "agency": "พพภ"
+      },
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:rainfall:thaiwater:789",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "KTLE",
+      "station_name": "อบต.ขุนทะเล",
+      "district": "อ.ลานสกา",
+      "latitude": 8.33883,
+      "longitude": 99.8521,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ขุนทะเล",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:rainfall:thaiwater:791",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BTWN",
+      "station_name": "รร.วัดทายิการาม",
+      "district": "อ.เชียรใหญ่",
+      "latitude": 8.08212,
+      "longitude": 100.16427,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "การะเกด",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:rainfall:thaiwater:792",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NKO002",
+      "station_name": "เชียรใหญ่",
+      "district": "อ.เชียรใหญ่",
+      "latitude": 8.089498,
+      "longitude": 100.12784,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "การะเกด",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
+    },
+    {
+      "id": "nakhonsithammarat:rainfall:thaiwater:795",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "NKO001",
+      "station_name": "ทุ่งสง",
+      "district": "อ.ทุ่งสง",
+      "latitude": 8.174942,
+      "longitude": 99.67887,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ปากแพรก",
+        "agency": "สสน."
+      },
+      "observed_at": "2026-12-31T22:00:00.000Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     },
     {
       "id": "nakhonsithammarat:hotspot:firms_viirs:nakhonsithammarat",
@@ -1974,8 +1896,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-31T14:00:29.056Z",
-      "fetched_at": "2026-12-31T14:00:29.056Z"
+      "observed_at": "2026-12-31T23:14:58.359Z",
+      "fetched_at": "2026-12-31T23:14:58.359Z"
     }
   ],
   "news": [
@@ -1994,7 +1916,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_sao_7380bf0e846303211568f8be",
@@ -2011,7 +1933,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_sao_f22ff209264412417adadf8c",
@@ -2028,7 +1950,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_sao_1eb517cd62b9d26e0a48d4b4",
@@ -2045,7 +1967,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_sao_f79aac852b73b4e2727935e7",
@@ -2062,7 +1984,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_sao_e30975a54083d677590d0b5c",
@@ -2079,7 +2001,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_nacc_db0d86ad91a7037fa044a0ad",
@@ -2096,7 +2018,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_nacc_f198236e5a5061ad590a027c",
@@ -2113,7 +2035,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_nacc_40fc6cb5cfe677aa70893a82",
@@ -2130,7 +2052,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_nacc_9d5e6328aa25ded25e2d8184",
@@ -2147,7 +2069,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_nacc_96b77f4c7428ae64d6bee7cd",
@@ -2164,39 +2086,7 @@
         "ต้านทุจริต",
         "ประเมิน ITA/ความโปร่งใส"
       ],
-      "fetched_at": "2026-12-31T14:00:57.072Z"
-    },
-    {
-      "id": "nakhonsithammarat_news_f46126f0fec534ffafd64f66",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_news_rss",
-      "title": "จังหวัดนครศรีธรรมราช เดินหน้าจัดระเบียบผู้ประกอบการรอบวัดพระมหาธาตุฯ สร้างบรรยากาศท่องเที่ยวที่ดี รับเทศกาลปีใหม่ - NBT CONNEXT",
-      "summary": "จังหวัดนครศรีธรรมราช เดินหน้าจัดระเบียบผู้ประกอบการรอบวัดพระมหาธาตุฯ สร้างบรรยากาศท่องเที่ยวที่ดี รับเทศกาลปีใหม่ NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTRDl6R25PaWRtZ3BBRnpBZldUNnpnQXd5OVlHMVA1RWUzXzVQNmlmbGJpRGRFT2ZwTlV6bF9MekJiRmJ6VUR3Mm1wd1gyWUpHMFJ4VXRERVF2ZjFpcE5fZ0hDTzg1LUtEbDZITw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-31T09:04:16.000Z",
-      "tags": [
-        "นครศรีธรรมราช",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
-    },
-    {
-      "id": "nakhonsithammarat_news_2f5e2eb90517210e5b19acf5",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_news_rss",
-      "title": "\"ผู้ว่าฯ ศรีธรรม\"ลงพื้นที่ตรวจเยี่ยมจุดบริการปีใหม่ 2570 ให้กำลังใจเจ้าหน้าที่ - www.topnews.co.th",
-      "summary": "\"ผู้ว่าฯ ศรีธรรม\"ลงพื้นที่ตรวจเยี่ยมจุดบริการปีใหม่ 2570 ให้กำลังใจเจ้าหน้าที่ www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDWUk1OVd6RkpyVzJ1R2NxSjlKNVVsWGM5aG43SXVwbjFyWHlBRW9wZ2cwa2R6a2ZxTU5LVVk1N2c0cEVDUzhkZXpxVE1HS2s?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-30T16:44:50.000Z",
-      "tags": [
-        "นครศรีธรรมราช",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
+      "fetched_at": "2026-12-31T23:15:33.117Z"
     },
     {
       "id": "nakhonsithammarat_news_8f2065561b640e18a15f63da",
@@ -2212,71 +2102,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
+      "fetched_at": "2026-12-31T23:54:09.399Z"
     },
     {
-      "id": "nakhonsithammarat_news_d651946c80b2466d360effe5",
+      "id": "nakhonsithammarat_news_2f5e2eb90517210e5b19acf5",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_news_rss",
-      "title": "ผู้ว่าฯนครศรีธรรมราช เยี่ยมครอบครัว “น้องการ์ตูน” เด็กเก่งสู้ชีวิต มอบสิ่งของช่วยเหลือ ติดตามการก่อสร้างบ้านพระราชทาน - banmuang.co.th",
-      "summary": "ผู้ว่าฯนครศรีธรรมราช เยี่ยมครอบครัว “น้องการ์ตูน” เด็กเก่งสู้ชีวิต มอบสิ่งของช่วยเหลือ ติดตามการก่อสร้างบ้านพระราชทาน banmuang.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIcVNSUXlPZjFmelViXzZ4Y21CMlJjcWJHY0p3ZkJqeFg3VW5KWnA0ZTdzaVhLT2dSUGhVTk9DbWl4dmNQbU1QRUxZeHlZNG1SQlhtUzVOTno?oc=5",
-      "agency": "banmuang.co.th",
-      "published_at": "2026-12-29T12:37:00.000Z",
+      "title": "\"ผู้ว่าฯ ศรีธรรม\"ลงพื้นที่ตรวจเยี่ยมจุดบริการปีใหม่ 2570 ให้กำลังใจเจ้าหน้าที่ - www.topnews.co.th",
+      "summary": "\"ผู้ว่าฯ ศรีธรรม\"ลงพื้นที่ตรวจเยี่ยมจุดบริการปีใหม่ 2570 ให้กำลังใจเจ้าหน้าที่ www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDWUk1OVd6RkpyVzJ1R2NxSjlKNVVsWGM5aG43SXVwbjFyWHlBRW9wZ2cwa2R6a2ZxTU5LVVk1N2c0cEVDUzhkZXpxVE1HS2s?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-30T16:44:50.000Z",
       "tags": [
         "นครศรีธรรมราช",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
+      "fetched_at": "2026-12-31T23:54:09.399Z"
     },
     {
-      "id": "nakhonsithammarat_news_4b8ef56194ca9079cf322c4d",
+      "id": "nakhonsithammarat_news_f46126f0fec534ffafd64f66",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_news_rss",
-      "title": "กองทุนสื่อ ผนึกพลังเครือข่าย จ.นครศรีธรรมราช จัดเทศกาลวัฒนธรรมเมืองนคร “มาหานครเฟสติว้าว” - Sanook",
-      "summary": "กองทุนสื่อ ผนึกพลังเครือข่าย จ.นครศรีธรรมราช จัดเทศกาลวัฒนธรรมเมืองนคร “มาหานครเฟสติว้าว” Sanook",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85SXpiakY5bkZxSi1Ld0dYazFDeUJKUE1XMmJJMEZxMTg4U2ZsR0ZCUmJrdHhUV1d0X3NPdmtQaHg2eTlfT3B5QjhzdTQ?oc=5",
-      "agency": "Sanook",
-      "published_at": "2026-12-25T07:17:28.000Z",
+      "title": "จังหวัดนครศรีธรรมราช เดินหน้าจัดระเบียบผู้ประกอบการรอบวัดพระมหาธาตุฯ สร้างบรรยากาศท่องเที่ยวที่ดี รับเทศกาลปีใหม่ - NBT CONNEXT",
+      "summary": "จังหวัดนครศรีธรรมราช เดินหน้าจัดระเบียบผู้ประกอบการรอบวัดพระมหาธาตุฯ สร้างบรรยากาศท่องเที่ยวที่ดี รับเทศกาลปีใหม่ NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTRDl6R25PaWRtZ3BBRnpBZldUNnpnQXd5OVlHMVA1RWUzXzVQNmlmbGJpRGRFT2ZwTlV6bF9MekJiRmJ6VUR3Mm1wd1gyWUpHMFJ4VXRERVF2ZjFpcE5fZ0hDTzg1LUtEbDZITw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-31T09:04:16.000Z",
       "tags": [
         "นครศรีธรรมราช",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
-    },
-    {
-      "id": "nakhonsithammarat_news_41d9c08e063149a728a54ce6",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_news_rss",
-      "title": "ผู้ว่าฯ นครศรีธรรมราช ลงพื้นที่บัญชาการ เหตุไฟไหม้พื้นที่ท่าซัก เร่งควบคุมสถานการณ์ - เตือนประชาชนเลี่ยงเส้นทาง - สวพ.FM91",
-      "summary": "ผู้ว่าฯ นครศรีธรรมราช ลงพื้นที่บัญชาการ เหตุไฟไหม้พื้นที่ท่าซัก เร่งควบคุมสถานการณ์ - เตือนประชาชนเลี่ยงเส้นทาง สวพ.FM91",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wYi1USThubGNwSDVsRmc3TzI1dHBrUUtIODlzSmRPUUpvVnN6dmRrT242cTJIVE9GcGtnN2YtanVSamw1NEdEMVRsV3hvUQ?oc=5",
-      "agency": "สวพ.FM91",
-      "published_at": "2026-12-14T15:35:54.000Z",
-      "tags": [
-        "นครศรีธรรมราช",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
-    },
-    {
-      "id": "nakhonsithammarat_news_23ace7c60851835271064ec2",
-      "province_slug": "nakhonsithammarat",
-      "source_id": "nakhonsithammarat_news_rss",
-      "title": "‘ศาลปค.สูงสุด’ยืนไล่ออก‘อดีตหน.แล็บเจาะเลือด’ใช้อุปกรณ์‘รพ.’ทำงานจ้างส่วนตัว-ปลอมเอกสาร - สำนักข่าวอิศรา",
-      "summary": "‘ศาลปค.สูงสุด’ยืนไล่ออก‘อดีตหน.แล็บเจาะเลือด’ใช้อุปกรณ์‘รพ.’ทำงานจ้างส่วนตัว-ปลอมเอกสาร สำนักข่าวอิศรา",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeWg3Nk40eTJlWmpQWnlCdmVkQ0xVOGJXN2NKM3k3ajViTkF5d2hHRUdiSnlaSGJVWnYxcTBDOW1jeFhxbUZGLU5JYUl6YS03STB5cmJZdFB2MVM5S204WGxSQjNLeUVXQWJBUnByWVNjMjZha3VucmRQOThXM3prd0RNczdsQVYwZENBR2pfeWV0dHhzU3owNTJqX2l3R3dMRlJ6bERZejBlcDRoQWZaMjZ2RWZ4Ny1yUkJvcVplZHVaRXRZekUtTnAzeDFVb3JraDB6ODBBdWlYTlFuUFBscTZCX0RaN0E5VS1RYjZYaXZDV0szbWwtRkk3emE1QQ?oc=5",
-      "agency": "สำนักข่าวอิศรา",
-      "published_at": "2026-12-12T08:00:00.000Z",
-      "tags": [
-        "นครศรีธรรมราช",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
+      "fetched_at": "2026-12-31T23:54:09.399Z"
     },
     {
       "id": "nakhonsithammarat_news_ab032c03f658de3f95f72001",
@@ -2292,23 +2150,87 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
+      "fetched_at": "2026-12-31T23:54:09.399Z"
     },
     {
-      "id": "nakhonsithammarat_news_8a31a34cb0c0bf9abfd0b36b",
+      "id": "nakhonsithammarat_news_d651946c80b2466d360effe5",
       "province_slug": "nakhonsithammarat",
       "source_id": "nakhonsithammarat_news_rss",
-      "title": "พสกนิกรชาวจังหวัดนครศรีธรรมราชกว่า 20,000 คน ร่วมพิธีถวายดอกไม้จันทน์ภาคประชาชน น้อมสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง | สวพ.FM91 - LINE TODAY",
-      "summary": "พสกนิกรชาวจังหวัดนครศรีธรรมราชกว่า 20,000 คน ร่วมพิธีถวายดอกไม้จันทน์ภาคประชาชน น้อมสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง | สวพ.FM91 LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUc2FtckRma2tIaHlhMXBYOWtHMmRtQUcyOE4wV1Ffc1lTV2xBbERaSURuTTFiMWJZT0RYVXotalVxTXpMTU44Sm1FNkhHQ0pKNFRmZEhn?oc=5",
-      "agency": "LINE TODAY",
-      "published_at": "2026-12-16T08:00:00.000Z",
+      "title": "ผู้ว่าฯนครศรีธรรมราช เยี่ยมครอบครัว “น้องการ์ตูน” เด็กเก่งสู้ชีวิต มอบสิ่งของช่วยเหลือ ติดตามการก่อสร้างบ้านพระราชทาน - banmuang.co.th",
+      "summary": "ผู้ว่าฯนครศรีธรรมราช เยี่ยมครอบครัว “น้องการ์ตูน” เด็กเก่งสู้ชีวิต มอบสิ่งของช่วยเหลือ ติดตามการก่อสร้างบ้านพระราชทาน banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIcVNSUXlPZjFmelViXzZ4Y21CMlJjcWJHY0p3ZkJqeFg3VW5KWnA0ZTdzaVhLT2dSUGhVTk9DbWl4dmNQbU1QRUxZeHlZNG1SQlhtUzVOTno?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-12-29T12:37:00.000Z",
       "tags": [
         "นครศรีธรรมราช",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T14:38:23.792Z"
+      "fetched_at": "2026-12-31T23:54:09.399Z"
+    },
+    {
+      "id": "nakhonsithammarat_news_4b8ef56194ca9079cf322c4d",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_news_rss",
+      "title": "กองทุนสื่อ ผนึกพลังเครือข่าย จ.นครศรีธรรมราช จัดเทศกาลวัฒนธรรมเมืองนคร “มาหานครเฟสติว้าว” - Sanook",
+      "summary": "กองทุนสื่อ ผนึกพลังเครือข่าย จ.นครศรีธรรมราช จัดเทศกาลวัฒนธรรมเมืองนคร “มาหานครเฟสติว้าว” Sanook",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85SXpiakY5bkZxSi1Ld0dYazFDeUJKUE1XMmJJMEZxMTg4U2ZsR0ZCUmJrdHhUV1d0X3NPdmtQaHg2eTlfT3B5QjhzdTQ?oc=5",
+      "agency": "Sanook",
+      "published_at": "2026-12-25T07:17:28.000Z",
+      "tags": [
+        "นครศรีธรรมราช",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:54:09.399Z"
+    },
+    {
+      "id": "nakhonsithammarat_news_41d9c08e063149a728a54ce6",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_news_rss",
+      "title": "ผู้ว่าฯ นครศรีธรรมราช ลงพื้นที่บัญชาการ เหตุไฟไหม้พื้นที่ท่าซัก เร่งควบคุมสถานการณ์ - เตือนประชาชนเลี่ยงเส้นทาง - สวพ.FM91",
+      "summary": "ผู้ว่าฯ นครศรีธรรมราช ลงพื้นที่บัญชาการ เหตุไฟไหม้พื้นที่ท่าซัก เร่งควบคุมสถานการณ์ - เตือนประชาชนเลี่ยงเส้นทาง สวพ.FM91",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wYi1USThubGNwSDVsRmc3TzI1dHBrUUtIODlzSmRPUUpvVnN6dmRrT242cTJIVE9GcGtnN2YtanVSamw1NEdEMVRsV3hvUQ?oc=5",
+      "agency": "สวพ.FM91",
+      "published_at": "2026-12-14T15:35:54.000Z",
+      "tags": [
+        "นครศรีธรรมราช",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:54:09.399Z"
+    },
+    {
+      "id": "nakhonsithammarat_news_23ace7c60851835271064ec2",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_news_rss",
+      "title": "‘ศาลปค.สูงสุด’ยืนไล่ออก‘อดีตหน.แล็บเจาะเลือด’ใช้อุปกรณ์‘รพ.’ทำงานจ้างส่วนตัว-ปลอมเอกสาร - สำนักข่าวอิศรา",
+      "summary": "‘ศาลปค.สูงสุด’ยืนไล่ออก‘อดีตหน.แล็บเจาะเลือด’ใช้อุปกรณ์‘รพ.’ทำงานจ้างส่วนตัว-ปลอมเอกสาร สำนักข่าวอิศรา",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeWg3Nk40eTJlWmpQWnlCdmVkQ0xVOGJXN2NKM3k3ajViTkF5d2hHRUdiSnlaSGJVWnYxcTBDOW1jeFhxbUZGLU5JYUl6YS03STB5cmJZdFB2MVM5S204WGxSQjNLeUVXQWJBUnByWVNjMjZha3VucmRQOThXM3prd0RNczdsQVYwZENBR2pfeWV0dHhzU3owNTJqX2l3R3dMRlJ6bERZejBlcDRoQWZaMjZ2RWZ4Ny1yUkJvcVplZHVaRXRZekUtTnAzeDFVb3JraDB6ODBBdWlYTlFuUFBscTZCX0RaN0E5VS1RYjZYaXZDV0szbWwtRkk3emE1QQ?oc=5",
+      "agency": "สำนักข่าวอิศรา",
+      "published_at": "2026-12-12T08:00:00.000Z",
+      "tags": [
+        "นครศรีธรรมราช",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:54:09.399Z"
+    },
+    {
+      "id": "nakhonsithammarat_news_f0c62c05a89324dc216b1e1d",
+      "province_slug": "nakhonsithammarat",
+      "source_id": "nakhonsithammarat_news_rss",
+      "title": "ครม.โยกย้าย 20 \"บิ๊กมท.\" \"สมชาย\"ผู้ว่านครศรี ฯ ผงาด คุมที่ดิน -\"เซมเบ้ นั่งปภ.-\"ปิยะ\"ผู้ว่าบุรีรัมย์'เป็นอธิบดีสถ. - LINE TODAY",
+      "summary": "ครม.โยกย้าย 20 \"บิ๊กมท.\" \"สมชาย\"ผู้ว่านครศรี ฯ ผงาด คุมที่ดิน -\"เซมเบ้ นั่งปภ.-\"ปิยะ\"ผู้ว่าบุรีรัมย์'เป็นอธิบดีสถ. LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BT1FZWDhGTzNpYW9uaXliVjd4M2ZsWWRnamNTWnZvQ1BkM1VQR3NENnFvZDR6VjctT2RtVTFHSkhIUnd4NXl2SVdaWTl1ZkZ0NFZoQWtB?oc=5",
+      "agency": "LINE TODAY",
+      "published_at": "2026-08-25T07:00:00.000Z",
+      "tags": [
+        "นครศรีธรรมราช",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2026-12-31T23:54:09.399Z"
     }
   ]
 }
