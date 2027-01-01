@@ -1,9 +1,9 @@
 {
   "province": "chachoengsao",
-  "generated_at": "2027-01-01T06:23:10.497Z",
+  "generated_at": "2027-01-01T15:17:07.806Z",
   "stats": {
-    "checked": 475,
-    "inserted": 475,
+    "checked": 450,
+    "inserted": 450,
     "updated": 0,
     "skipped": 0
   },
@@ -34,7 +34,7 @@
     },
     "chachoengsao_nasa_firms": {
       "ok": true,
-      "count": 4
+      "count": 7
     },
     "chachoengsao_civic_geo": {
       "ok": true,
@@ -62,8 +62,9 @@
       "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
     },
     "chachoengsao_news_rss": {
-      "ok": true,
-      "count": 25
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     }
   },
   "datasets_count": 421,
@@ -92,8 +93,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T05:49:04.324Z",
-      "source_modified_at": "2027-01-01T05:49:04.324Z",
+      "source_created_at": "2027-01-01T14:40:08.687Z",
+      "source_modified_at": "2027-01-01T14:40:08.687Z",
       "content_hash": "8ce4dadaf4af624dd7cd114bd86ea8b02bdc4fb713020b276459ebfd176a92c3",
       "search_text": "รายชื่ออำเภอจังหวัดฉะเชิงเทรา Chachoengsao 11 อำเภอ 93 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 2401 อำเภอเมืองฉะเชิงเทรา Mueang Chachoengsao 24000 หน้าเมือง, ท่าไข่, บ้านใหม่, คลองนา, บางตีนเป็ด, บางไผ่, คลองจุกกระเฌอ, บางแก้ว, บางขวัญ, คลองนครเนื่องเขต, วังตะเคียน, โสธร, บางพระ, บางกะไห, หนามแดง, คลองเปรง, คลองอุดมชลจร, คลองหลวงแพ่ง, บางเตย 2402 อำเภอบางคล้า Bang Khla 24110 บางคล้า, บางสวน, บางกระเจ็ด, ปากน้ำ, ท่าทองหลาง, สาวชะโงก, เสม็ดเหนือ, เสม็ดใต้, หัวไทร 2403 อำเภอบางน้ำเปรี้ยว Bang Nam Priao 24150 บางน้ำเปรี้ยว, บางขนาก, สิงโตทอง, หมอนทอง, บึงน้ำรักษ์, ดอนเกาะกา, โยธะกา, ดอนฉิมพลี, ศาลาแดง, โพรงอากาศ 2404 อำเภอบางปะกง Bang Pakong 24130 บางปะกง, ท่าสะอ้าน, บางวัว, บางสมัคร, บางผึ้ง, บางเกลือ, สองคลอง, หนองจอก, พิมพา, ท่าข้าม, หอมศีล, เขาดิน 2405 อำเภอบ้านโพธิ์ Ban Pho 24140 บ้านโพธิ์, เกาะไร่, คลองขุด, คลองบ้านโพธิ์, คลองประเวศ, ดอนทราย, เทพราช, ท่าพลับ, หนองตีนนก, หนองบัว, บางซ่อน, บางกรูด, แหลมประดู่, ลาดขวาง, สนามจันทร์, แสนภูดาษ, สิบเอ็ดศอก 2406 อำเภอพนมสารคาม Phanom Sarakham 24120 เกาะขนุน, บ้านซ่อง, พนมสารคาม, เมืองเก่า, หนองยาว, ท่าถ่าน, หนองแหน, เขาหินซ้อน 2407 อำเภอราชสาส์น Ratchasan 24120 บางคา, เมืองใหม่, ดงน้อย 2408 อำเภอสนามชัยเขต Sanam Chai Khet 24160 คู้ยายหมี, ท่ากระดาน, ทุ่งพระยา, ลาดกระทิง 2409 อำเภอแปลงยาว Plaeng Yao 24190 แปลงยาว, วังเย็น, หัวสำโรง, หนองไม้แก่น 2410 อำเภอท่าตะเกียบ Tha Takiap 24160 ท่าตะเกียบ, คลองตะเกรา 2411 อำเภอคลองเขื่อน Khlong Khuean 24000 ก้อนแก้ว, คลองเขื่อน, บางเล่า, บางโรง, บางตลาด",
       "raw_metadata": {
@@ -101,8 +102,8 @@
         "subdistrict_total": 93,
         "province_code": "24"
       },
-      "fetched_at": "2027-01-01T05:49:04.324Z",
-      "updated_at": "2027-01-01T05:49:04.324Z"
+      "fetched_at": "2027-01-01T14:40:08.687Z",
+      "updated_at": "2027-01-01T14:40:08.687Z"
     },
     {
       "id": "chachoengsao:sao:audited_entities",
@@ -128,16 +129,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://cco.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
-      "source_modified_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_modified_at": "2027-01-01T14:40:17.162Z",
       "content_hash": "2053a8e7dfa20001b7481a75a7de4dca63ca67d48cba7262fa4f63b0e06c8e17",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดฉะเชิงเทรา ฉะเชิงเทรา อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลบางเล่า อ.คลองเขื่อน จ.ฉะเชิงเทรา คลองเขื่อน บางเล่า องค์การบริหารส่วนตำบลบางตลาด อ.คลองเขื่อน จ.ฉะเชิงเทรา คลองเขื่อน บางตลาด องค์การบริหารส่วนตำบลบางโรง อ.คลองเขื่อน จ.ฉะเชิงเทรา คลองเขื่อน บางโรง องค์การบริหารส่วนตำบลก้อนแก้ว อ.คลองเขื่อน จ.ฉะเชิงเทรา คลองเขื่อน ก้อนแก้ว องค์การบริหารส่วนตำบลคลองเขื่อน อ.คลองเขื่อน จ.ฉะเชิงเทรา คลองเขื่อน คลองเขื่อน องค์การบริหารส่วนตำบลคลองตะเกรา อ.ท่าตะเกียบ จ.ฉะเชิงเทรา ท่าตะเกียบ คลองตะเกรา องค์การบริหารส่วนตำบลท่าตะเกียบ อ.ท่าตะเกียบ จ.ฉะเชิงเทรา ท่าตะเกียบ ท่าตะเกียบ องค์การบริหารส่วนตำบลเสม็ดใต้ อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า เสม็ดใต้ องค์การบริหารส่วนตำบลท่าทองหลาง อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า ท่าทองหลาง องค์การบริหารส่วนตำบลบางกระเจ็ด อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า บางกระเจ็ด องค์การบริหารส่วนตำบลสาวชะโงก อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า สาวชะโงก องค์การบริหารส่วนตำบลเสม็ดเหนือ อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า เสม็ดเหนือ องค์การบริหารส่วนตำบลหัวไทร อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า หัวไทร องค์การบริหารส่วนตำบลบางสวน อ.บางคล้า จ.ฉะเชิงเทรา บางคล้า บางสวน องค์การบริหารส่วนตำบลดอนฉิมพลี อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว ดอนฉิมพลี องค์การบริหารส่วนตำบลโพรงอากาศ อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว โพรงอากาศ องค์การบริหารส่วนตำบลศาลาแดง อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว ศาลาแดง องค์การบริหารส่วนตำบลหมอนทอง อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว หมอนทอง องค์การบริหารส่วนตำบลบางน้ำเปรี้ยว อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว บางน้ำเปรี้ยว องค์การบริหารส่วนตำบลบึงน้ำรักษ์ อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว บึงน้ำรักษ์ องค์การบริหารส่วนตำบลโยธะกา อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว โยธะกา องค์การบริหารส่วนตำบลสิงโตทอง อ.บางน้ำเปรี้ยว จ.ฉะเชิงเทรา บางน้ำเปรี้ยว สิงโตทอง องค์การบริหารส่วนตำบลสองคลอง อ.บางปะกง จ.ฉะเชิงเทรา บางปะกง สองคลอง องค์การบริหารส่วนตำบลหอมศีล อ.บางปะกง จ.ฉะเชิงเทรา บางปะกง หอมศีล องค์การบริหารส่วนตำบลหนองจอก อ.บางปะกง จ.ฉะเชิงเทรา บางปะกง หนองจอก องค์การบริหารส่วนตำบลบางเกลือ อ.บางปะกง จ.ฉะเชิงเทรา บางปะกง บางเกลือ องค์การบริหารส่วนตำบลท่าสะอ้าน อ.บางปะกง จ.ฉะเชิงเทรา บางปะกง ท่าสะอ้าน องค์การบริหารส่วนตำบลเขาดิน อ.บางปะกง จ.ฉะเชิงเทรา บางปะกง เขาดิน องค์การบริหารส่วนตำบลหนองบัว อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ หนองบัว องค์การบริหารส่วนตำบลหนองตีนนก อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ หนองตีนนก องค์การบริหารส่วนตำบลแหลมประดู่ อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ แหลมประดู่ องค์การบริหารส่วนตำบลสิบเอ็ดศอก อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ สิบเอ็ดศอก องค์การบริหารส่วนตำบลสนามจันทร์ อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ สนามจันทร์ องค์การบริหารส่วนตำบลบางกรูด อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ บางกรูด องค์การบริหารส่วนตำบลเทพราช อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ เทพราช องค์การบริหารส่วนตำบลดอนทราย อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ ดอนทราย องค์การบริหารส่วนตำบลคลองขุด อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ คลองขุด องค์การบริหารส่วนตำบลเกาะไร่ อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ เกาะไร่ องค์การบริหารส่วนตำบลคลองบ้านโพธิ์ อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ คลองบ้านโพธิ์ องค์การบริหารส่วนตำบลคลองประเวศ อ.บ้านโพธิ์ จ.ฉะเชิงเทรา บ้านโพธิ์ คลองประเวศ องค์การบริหารส่วนตำบลแปลงยาว อ.แปลงยาว จ.ฉะเชิงเทรา แปลงยาว แปลงยาว องค์การบริหารส่วนตำบลหนองไม้แก่น อ.แปลงยาว จ.ฉะเชิงเทรา แปลงยาว หนองไม้แก่น องค์การบริหารส่วนตำบลหัวสำโรง อ.แปลงยาว จ.ฉะเชิงเทรา แปลงยาว หัวสำโรง องค์การบริหารส่วนตำบลเขาหินซ้อน อ.พนมสารคาม จ.ฉะเชิงเทรา พนมสารคาม เขาหินซ้อน องค์การบริหารส่วนตำบลเกาะขนุน อ.พนมสารคาม จ.ฉะเชิงเทรา พนมสารคาม เกาะขนุน องค์การบริหารส่วนตำบลพนมสารคาม อ.พนมสารคาม จ.ฉะเชิงเทรา พนมสารคาม พนมสารคาม องค์การบริหารส่วนตำบลหนองยาว อ.พนมสารคาม จ.ฉะเชิงเทรา พนมสารคาม หนองยาว องค์การบริหารส่วนตำบลหนองแหน อ.พนมสารคาม จ.ฉะเชิงเทรา พนมสารคาม หนองแหน องค์การบริหารส่วนตำบลเมืองเก่า อ.พนมสารคาม จ.ฉะเชิงเทรา พนมสารคาม เมืองเก่า องค์การบริหารส่วนตำบลคลองนครเนื่องเขต อ.เมืองฉะเชิงเทรา จ.ฉะเชิงเทรา เมืองฉะเชิงเทรา คลองนครเนื่องเขต องค์การบริหารส่วนตำบลคลองอุดมชลจร อ.เมืองฉะเชิงเทรา จ.ฉะเชิงเทรา เมืองฉะเชิงเทรา คลองอุดมชลจร องค์การบริหารส่วนตำ",
       "raw_metadata": {
         "entity_count": 112,
         "subdomain": "cco"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao:sao:audit_reports",
@@ -164,7 +165,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://cco.audit.go.th/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2025-11-06T15:09:02Z",
       "content_hash": "ac50f814b39f51c2b24a8396b794fde0b7538b7f38b995bbd23b3665b48427b8",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดฉะเชิงเทรา ฉะเชิงเทรา กิจกรรมตรวจสอบ สตง. ข่าวประชาสัมพันธ์ สตจ.ฉะเชิงเทรา ประจำปีงบประมาณ 2569 สำนักตรวจเงินแผ่นดินจังหวัดฉะเชิงเทรา กิจกรรมตรวจสอบ สตง. สตง.วางศิลาฤกษ์สำนักงานใหม่ฉะเชิงเทรา งบ 82 ล้าน ยกระดับตรวจสอบภาครัฐโปร่งใส สตง. / www.topnews.co.th กิจกรรมตรวจสอบ สตง. สตง.เปิดผลตรวจสอบงบ 1 พันล้าน บูรณาการกลุ่มจังหวัดภาคตะวันออก 1 “ฉะเชิงเทรา ชลบุรี ระยอง” สตง. / ผู้จัดการออนไลน์ กิจกรรมตรวจสอบ สตง. สตง.สอบศูนย์กำจัดขยะ อบจ.ฉะเชิงเทรา 143 ล.- พบเปิดช่องTOR เอกชนรับงาน-สร้างเสร็จถนนทรุด สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. Investigative - เปิดกรุผลสอบสตง.(23) ตรวจการพัฒนาชลประทานฉะเชิงเทรา ผิดระเบียบ-ไม่บรรลุวัตถุประสงค์ สตง. / สำนักข่าวอิศรา",
@@ -172,8 +173,8 @@
         "report_count": 5,
         "region": "rao2"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao:nacc:cases_and_ita",
@@ -200,7 +201,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2026-12-22T08:00:00.000Z",
       "content_hash": "5bef383656685f0f5b4693802393d82ce2970b74b288da6cb05d4bb4f5c87b0c",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดฉะเชิงเทรา ฉะเชิงเทรา ลงพื้นที่ตรวจสอบ/ไต่สวน ‘ป.ป.ช.ฉะเชิงเทรา’ ลุยตรวจ ‘ดินแจกฟรี’ พนมสารคาม ผงะกองวัสดุมรณะ 1,000 ตันชี้เข้าข่ายวัตถุอันตราย เดลินิวส์ ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ฉะเชิงเทราลงพื้นที่ลุยปมกากอุตสาหกรรม “ดินแจกฟรี” ค้างกว่า 2 ปี เร่งจี้หน่วยงานสะสาง topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. ฉะเชิงเทรา\" ผนึก 12 หน่วยงาน ลุยตรวจโกดังเขต Free Zone บางปะกง ซุกแบตลิเธียม-กากอุตสาหกรรมกว่า 1 หมื่นตัน พบเครื่องจักรถูกอายัด ยังเปิดไฟ-มีร่องรอยเดินเครื่อง ชงตั้งคณะทำงานจังหวัดแก้ปัญหาเบ็ดเสร็จ topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช. ฉะเชิงเทรา บุกตรวจโกดังเขต Free Zone พบกองแบตลิเธียม-กากอุตสาหกรรม 10,000 ตัน | สวพ.FM91 LINE TODAY ภารกิจป้องกันการทุจริต \"ป.ป.ช.ฉะเชิงเทรา\" แท็กทีมชุดเฉพาะกิจกระทรวงอุตสาหกรรม บุกตรวจซ้ำโรงงานคัดแยก-บดย่อยสายไฟที่ ต.เขาหินซ้อน อ.พนมสารคาม พบยังบกพร่องเงื่อนไขสิ่งแวดล้อมหลายจุด สั่งเร่งแก้ไขด่วน! topnews.co.th ภารกิจป้องกันการทุจริต 'ศรีสุวรรณ' ร้อง ป.ป.ช. สอบอดีตผู้ว่าฯ ฉะเชิงเทรา ปมใบอนุญาต 'สุสานยิว' แนวหน้า ภารกิจป้องกันการทุจริต “ศรีสุวรรณ” จี้ ป.ป.ช.สอบปม “สุสานยิว” ฉะเชิงเทรา ฝังแล้ว 4 ศพ ตั้งคำถามเหตุใดอดีตผู้ว่าฯ จึงออกใบอนุญาต www.topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน พังอีก ก็ลงตรวจอีก! \"ป.ป.ช. ฉะเชิงเทรา\" ลงพื้นที่ติดตาม บุกจี้ อบจ. สางปมถนนสาย \"บ้านท่าเลียบ - อ่างเตย\" งบ 12.8 ล้านบาท พังซ้ำหลังซ่อมไปเมื่อปีก่อน ภาษีประชาชนต้องไม่ถูกละลายหายไปกับถนนที่ไม่ได้มาตรฐาน! topnews.co.th ภารกิจป้องกันการทุจริต \"ป.ป.ช.\" ฉะเชิงเทรา ขยายผล คดีลักลอบล้างทรายในพื้นที่ป่าสงวนแห่งชาติ พบ \"เครื่องชั่งน้ำหนัก\" ฝังอำพรางไว้ ใต้ผืนทราย topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.ฉะเชิงเทรา จับมือร่วมกับ วิทยาลัยเทคนิคฉะเชิงเทรา เสริมสร้างความโปร่งใสในงานภาครัฐ topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ฉะเชิงเทรา ตรวจสอบสนามกีฬางบประมาณการก่อสร้าง 13 ล้านบาท หลังประชาชนร้องเรียนสนามมีสภาพเสริมโทรม MThai.com ภารกิจป้องกันการทุจริต ฉะเชิงเทรา - ป.ป.ช.ประจำจังหวัดฉะเชิงเทราพร้อมด้วย คณะทำงานโฆษกและการสื่อสารองค์กรของสำนักงานป.ป.ช.ประจำจังหวัดฉะเชิงเทรา จัดการประชุมเพื่อรับทราบคำสั่งคณะกรรมการ ป.ป.ช. thestatestimes ภารกิจป้องกันการทุจริต พร้อมปกป้องลูกน้อง! ผอ.ป.ป.ช.ฉะเชิงเทรา ยันไม่มีเรื่องที่ปรึกษาข่มขู่ 'ผู้ว่าฯ-จนท.' สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ผิดวินัยไม่ร้ายแรง! ป.ป.ช.ฟันอดีตอุตฯ จ.ฉะเชิงเทรา ละเลยให้โรงงานทิ้งขยะ-น้ำเสีย สำนักข่าวอิศรา",
@@ -208,8 +209,8 @@
         "item_count": 14,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao:mots:tourism_monthly",
@@ -235,8 +236,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T05:52:25.139Z",
-      "source_modified_at": "2027-01-01T05:52:25.139Z",
+      "source_created_at": "2027-01-01T14:43:32.179Z",
+      "source_modified_at": "2027-01-01T14:43:32.179Z",
       "content_hash": "981d6ae482746780a5d2d34768baaa282d6dec7e1b5b83297a8c2e3a065947f7",
       "search_text": "สถิติท่องเที่ยว จังหวัดฉะเชิงเทรา Chachoengsao ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 6460227 คน รายได้ 9471.3 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +257,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T05:52:25.139Z",
-      "updated_at": "2027-01-01T05:52:25.139Z"
+      "fetched_at": "2027-01-01T14:43:32.179Z",
+      "updated_at": "2027-01-01T14:43:32.179Z"
     },
     {
       "id": "chachoengsao:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -288,8 +289,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:293da2f7-2e98-4329-98ed-ab8567608107",
@@ -325,8 +326,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:1c657af6-c985-4cf3-99cc-4a3ea8a7468f",
@@ -359,8 +360,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:f9e8adc7-f0aa-4b32-9a9b-9c35accacae5",
@@ -392,8 +393,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:b00adee1-3ff5-41d9-9a39-a6e3fa0aa208",
@@ -426,8 +427,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:ae965711-261c-4a23-a3a8-e9a5b93942cc",
@@ -459,8 +460,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:0d65e3d1-bebd-464c-82ba-d60418b3427c",
@@ -494,8 +495,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:35172d95-c896-4694-8cbf-72ba71e746f3",
@@ -526,8 +527,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:74862782-5fca-4455-bdc7-0f2421a588f8",
@@ -559,8 +560,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:c933bf04-03d0-4bb9-9d3f-86e1dcbe0460",
@@ -594,8 +595,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:2a49a00c-53f6-4eb8-9d4c-418314ec6b37",
@@ -632,8 +633,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:85a9b4e7-ef4b-4097-abf6-e214548b0943",
@@ -666,8 +667,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:842446cf-0354-43fd-a092-98ba73c47d64",
@@ -701,8 +702,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:750fbdca-07b1-4ebf-bd34-c55d78d6549c",
@@ -736,8 +737,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:9c7b49bf-cc30-41e3-af15-fcbc196b85d4",
@@ -771,8 +772,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -806,8 +807,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:ff0d9a29-3517-418a-9dc6-6b431a3117b4",
@@ -840,8 +841,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -876,8 +877,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:87173112-cf7b-4f6f-b36b-4bbf881809ab",
@@ -911,8 +912,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     },
     {
       "id": "chachoengsao:ckan:6a20a439-6072-4586-bfc7-74006e79050f",
@@ -944,8 +945,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:22:32.060Z",
-      "updated_at": "2027-01-01T06:22:32.060Z"
+      "fetched_at": "2027-01-01T15:16:23.751Z",
+      "updated_at": "2027-01-01T15:16:23.751Z"
     }
   ],
   "env_readings": [
@@ -959,13 +960,13 @@
       "district": "ต.วังเย็น อ.แปลงยาว",
       "latitude": 13.5885,
       "longitude": 101.2863333,
-      "primary_value": 49.7,
+      "primary_value": 50.7,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 49.7,
-        "pm10": 70,
-        "aqi": 133,
+        "pm25": 50.7,
+        "pm10": 72,
+        "aqi": 136,
         "o3": null,
         "co": null,
         "no2": null,
@@ -973,8 +974,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.วังเย็น อ.แปลงยาว, ฉะเชิงเทรา"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:air_quality:open_meteo:chachoengsao_center",
@@ -986,46 +987,19 @@
       "district": "อ.เมืองฉะเชิงเทรา",
       "latitude": 13.700005,
       "longitude": 101.100006,
-      "primary_value": 17.9,
+      "primary_value": 14.3,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 17.9,
-        "pm10": 18.3,
-        "us_aqi": 84,
-        "ozone": 141,
-        "no2": 2.1,
+        "pm25": 14.3,
+        "pm10": 14.5,
+        "us_aqi": 87,
+        "ozone": 91,
+        "no2": 10.8,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chachoengsao:water_level:thaiwater:154",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "BPK001",
-      "station_name": "บางปะกง",
-      "district": "อ.บางปะกง",
-      "latitude": 13.54901,
-      "longitude": 101.00111,
-      "primary_value": 0.95,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 0.95,
-        "waterlevel_m": null,
-        "storage_percent": 94.6,
-        "situation_level": 4,
-        "river": "แม่น้ำบางปะกง",
-        "diff_wl_bank": 0.72,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ท่าสะอ้าน",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:water_level:thaiwater:151",
@@ -1037,22 +1011,49 @@
       "district": "อ.บางน้ำเปรี้ยว",
       "latitude": 13.87032,
       "longitude": 101.14574,
-      "primary_value": 0.55,
+      "primary_value": -0.13,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 0.55,
+        "waterlevel_msl": -0.13,
         "waterlevel_m": null,
-        "storage_percent": 92.59,
+        "storage_percent": 87.12,
         "situation_level": 4,
         "river": "แม่น้ำบางปะกง",
-        "diff_wl_bank": 0.92,
+        "diff_wl_bank": 1.6,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางขนาก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chachoengsao:water_level:thaiwater:154",
+      "province_slug": "chachoengsao",
+      "source_id": "chachoengsao_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "BPK001",
+      "station_name": "บางปะกง",
+      "district": "อ.บางปะกง",
+      "latitude": 13.54901,
+      "longitude": 101.00111,
+      "primary_value": -0.34,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": -0.34,
+        "waterlevel_m": null,
+        "storage_percent": 84.95,
+        "situation_level": 4,
+        "river": "แม่น้ำบางปะกง",
+        "diff_wl_bank": 2,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ท่าสะอ้าน",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:water_level:thaiwater:149",
@@ -1070,16 +1071,16 @@
       "metrics": {
         "waterlevel_msl": -0.93,
         "waterlevel_m": null,
-        "storage_percent": 40.82,
+        "storage_percent": 40.99,
         "situation_level": 3,
         "river": "คลองพระองค์เจ้าไชยานุชิต",
-        "diff_wl_bank": 2.17,
+        "diff_wl_bank": 2.16,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บางน้ำเปรี้ยว",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:water_level:thaiwater:156",
@@ -1091,76 +1092,22 @@
       "district": "อ.พนมสารคาม",
       "latitude": 13.72662,
       "longitude": 101.35298,
-      "primary_value": 0.85,
+      "primary_value": 1.05,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.85,
+        "waterlevel_msl": 1.05,
         "waterlevel_m": null,
-        "storage_percent": 35.61,
+        "storage_percent": 38.38,
         "situation_level": 3,
         "river": "คลองท่าลาด",
-        "diff_wl_bank": 4.54,
+        "diff_wl_bank": 4.35,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เกาะขนุน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chachoengsao:water_level:thaiwater:1316660",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKgt60",
-      "station_name": "บางขนาก",
-      "district": "อ.บางน้ำเปรี้ยว",
-      "latitude": 13.874795,
-      "longitude": 101.141647,
-      "primary_value": 0.68,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.68,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.68,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บางขนาก",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chachoengsao:water_level:thaiwater:1316658",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKgt59",
-      "station_name": "ฝายท่าลาด",
-      "district": "อ.พนมสารคาม",
-      "latitude": 13.707719,
-      "longitude": 101.401415,
-      "primary_value": 2.43,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 2.43,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 2.43,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เกาะขนุน",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:water_level:thaiwater:1316657",
@@ -1172,49 +1119,49 @@
       "district": "อ.เมืองฉะเชิงเทรา",
       "latitude": 13.706797,
       "longitude": 101.136945,
-      "primary_value": 1.85,
+      "primary_value": 0.48,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 1.85,
+        "waterlevel_msl": 0.48,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 1.85,
+        "diff_wl_bank": 0.48,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางแก้ว",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
-      "id": "chachoengsao:water_level:thaiwater:1316655",
+      "id": "chachoengsao:water_level:thaiwater:1316658",
       "province_slug": "chachoengsao",
       "source_id": "chachoengsao_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TKgt56",
-      "station_name": "บ้านโพธิ์",
-      "district": "อ.บ้านโพธิ์",
-      "latitude": 13.58335,
-      "longitude": 101.070917,
-      "primary_value": 2.1,
+      "station_id": "TKgt59",
+      "station_name": "ฝายท่าลาด",
+      "district": "อ.พนมสารคาม",
+      "latitude": 13.707719,
+      "longitude": 101.401415,
+      "primary_value": 2.44,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 2.1,
+        "waterlevel_msl": 2.44,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 2.1,
+        "diff_wl_bank": 2.44,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บ้านโพธิ์",
+        "tambon": "เกาะขนุน",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:water_level:thaiwater:1316653",
@@ -1226,22 +1173,76 @@
       "district": "อ.บางปะกง",
       "latitude": 13.474833,
       "longitude": 100.98196,
-      "primary_value": 0.69,
+      "primary_value": -1.08,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.69,
+        "waterlevel_msl": -1.08,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.69,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "diff_wl_bank": 1.08,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าข้าม",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chachoengsao:water_level:thaiwater:1316655",
+      "province_slug": "chachoengsao",
+      "source_id": "chachoengsao_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKgt56",
+      "station_name": "บ้านโพธิ์",
+      "district": "อ.บ้านโพธิ์",
+      "latitude": 13.58335,
+      "longitude": 101.070917,
+      "primary_value": 0.2,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.2,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.2,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บ้านโพธิ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chachoengsao:water_level:thaiwater:1316660",
+      "province_slug": "chachoengsao",
+      "source_id": "chachoengsao_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKgt60",
+      "station_name": "บางขนาก",
+      "district": "อ.บางน้ำเปรี้ยว",
+      "latitude": 13.874795,
+      "longitude": 101.141647,
+      "primary_value": 0.35,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.35,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.35,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บางขนาก",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:3714",
@@ -1262,8 +1263,8 @@
         "tambon": "แปลงยาว",
         "agency": "อต."
       },
-      "observed_at": "2027-01-01T03:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T12:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:528834",
@@ -1284,8 +1285,8 @@
         "tambon": "ศาลาแดง",
         "agency": "สนน กทม."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1080870",
@@ -1302,12 +1303,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "คลองตะเกรา",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1080874",
@@ -1324,12 +1325,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ท่ากระดาน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316653",
@@ -1350,8 +1351,8 @@
         "tambon": "ท่าข้าม",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316655",
@@ -1372,8 +1373,8 @@
         "tambon": "บ้านโพธิ์",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316656",
@@ -1394,8 +1395,8 @@
         "tambon": "บางตีนเป็ด",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316657",
@@ -1416,8 +1417,8 @@
         "tambon": "บางแก้ว",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316658",
@@ -1438,8 +1439,8 @@
         "tambon": "เกาะขนุน",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316659",
@@ -1460,8 +1461,8 @@
         "tambon": "ท่าตะเกียบ",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316660",
@@ -1482,8 +1483,8 @@
         "tambon": "บางขนาก",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316670",
@@ -1504,8 +1505,8 @@
         "tambon": "บางสวน",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:1316671",
@@ -1526,8 +1527,8 @@
         "tambon": "คลองจุกกระเฌอ",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:146",
@@ -1548,8 +1549,8 @@
         "tambon": "บางขวัญ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:rainfall:thaiwater:149",
@@ -1570,8 +1571,8 @@
         "tambon": "บางน้ำเปรี้ยว",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:dam_storage:thaiwater:30",
@@ -1598,7 +1599,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:weather:tmd:48458",
@@ -1624,7 +1625,7 @@
         "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chachoengsao:hotspot:firms_viirs:chachoengsao",
@@ -1636,11 +1637,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดฉะเชิงเทรา",
       "latitude": 13.6904,
       "longitude": 101.078,
-      "primary_value": 4,
+      "primary_value": 7,
       "primary_unit": "จุด/24ชม.",
       "status_label": "เฝ้าระวังเล็กน้อย",
       "metrics": {
-        "hotspot_count_24h": 4,
+        "hotspot_count_24h": 7,
         "high_confidence_count": 0,
         "max_frp_mw": 4.93,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -1659,6 +1660,30 @@
             "confidence": "nominal",
             "acq_date": "2026-12-31",
             "acq_time": "0703"
+          },
+          {
+            "lat": 13.60604,
+            "lon": 101.33296,
+            "frp": 2.71,
+            "confidence": "low",
+            "acq_date": "2027-01-01",
+            "acq_time": "0641"
+          },
+          {
+            "lat": 13.93794,
+            "lon": 101.90553,
+            "frp": 2.66,
+            "confidence": "nominal",
+            "acq_date": "2027-01-01",
+            "acq_time": "0641"
+          },
+          {
+            "lat": 13.86412,
+            "lon": 101.72893,
+            "frp": 2.44,
+            "confidence": "nominal",
+            "acq_date": "2027-01-01",
+            "acq_time": "0641"
           },
           {
             "lat": 13.8196,
@@ -1687,8 +1712,8 @@
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-31T19:34:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T06:41:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     }
   ],
   "news": [
@@ -1707,7 +1732,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_sao_8f6bcb90a71d6c0c66cc66eb",
@@ -1724,7 +1749,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_sao_3b329728bf1daba5e86d4464",
@@ -1741,7 +1766,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_sao_5db6fe388f3eb04db5adc5db",
@@ -1758,7 +1783,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_sao_6534dc539bf7efde8156e30f",
@@ -1775,7 +1800,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_nacc_66474f6b52f84c69556b3f1c",
@@ -1792,7 +1817,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_nacc_dd2af19877eee18b33418db3",
@@ -1809,7 +1834,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_nacc_a3adeff0e69f661f7f7f85b7",
@@ -1826,7 +1851,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_nacc_d12773a3283f8c9410f25680",
@@ -1843,7 +1868,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_nacc_ac45113de03ad460c59b1fa3",
@@ -1860,7 +1885,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chachoengsao_nacc_6999479d60d9974adf6e1972",
@@ -1877,151 +1902,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
-    },
-    {
-      "id": "chachoengsao_news_4832658795d06d78864546bf",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ประชุมคณะกรมการจังหวัด และหัวหน้าส่วนราชการประจำจังหวัดฉะเชิงเทรา ประจำเดือนกันยายน 2569 - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "ประชุมคณะกรมการจังหวัด และหัวหน้าส่วนราชการประจำจังหวัดฉะเชิงเทรา ประจำเดือนกันยายน 2569 สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yU2RzTFFQeVRoVmtqTmxHaXZGcVk4ZndKSXRITGVhcmlkanBtelhMV1ZrNnVWLTBpTEV1VDcyZTVOQjlnQ3Qwb1hqX19yOWR0MmdQUWxNY1EyeVQ2UzdRRk5qZFNkdVVyYW1JdGpHSzNGUUUydzliLUJn?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-09-27T07:00:00.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_1eb37b27615d61e36452763b",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "รองผู้ว่าฯ ฉะเชิงเทรา ลงพื้นที่ตรวจ 4 จุดบริการปีใหม่ 2570 กำชับดูแลประชาชนเดินทางปลอดภัย - www.topnews.co.th",
-      "summary": "รองผู้ว่าฯ ฉะเชิงเทรา ลงพื้นที่ตรวจ 4 จุดบริการปีใหม่ 2570 กำชับดูแลประชาชนเดินทางปลอดภัย www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWTzloMDl3aXUyWkhoRjRYS3NYc3pCS19peERKd3VOWEdvMEd4c25wMERaUzZxalFsX042eWtMWkZzTGhjWDdjOWpQR290bTA?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-29T07:25:32.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_3239ba08bf1faa411d28b2a1",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ใจฟู! ฉะเชิงเทราที่พบกากอุตสาหกรรมเกือบแสนตัน ขรก.ประกาศต่อต้านคอร์รัปชัน ลั่น “ไม่ทำ ไม่ทน และไม่เฉย”! เมื่อวันที่ 9 ธันวาคม 2569 นายมนต์สิทธิ์ ไพศาลธนวัฒน์ ผู้ว่าราชการจังหวัดฉะเชิงเทรา เป็นประธานนำหัวหน้าส่วนราชการเข้าร่วมกิจกรรมวันต่อต้านคอร์รัปชันสากล ณ ศาลากลางจังหวัดฉะเชิงเทรา ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” พร้อมประกาศจุดยืน “ไม่ทำ ไม่ทน และไม่เฉย” ต่อการทุจริต เน้นย้ำความโปร่งใสและหลักนิติธรรม ขณะที่ฉะเชิงเทราเป็นหนึ่งในจังหวัดที่เผชิญปัญหากากอุตสาหกรรมอย่างหนัก โดยจากข้อมูลการตรวจพบในหลายคดีที่ผ่านมา ได้แก่ - อำเภอแปลงยาว พบกากอุตสาหกรรมฝังกลบ 47,399 ตัน - อำเภอพนมสารคาม พบกากของเสียซุกซ่อนใต้ดิน 20,974 ตัน - อำเภอบางปะกง พบกากอุตสาหกรรมและแบตเตอรี่ลิเธียมกว่า 10,000 ตัน - กรณีตรวจพบโกดังพักกากอุตสาหกรรมอีกกว่า 6,000 ตัน เฉพาะ 4 กรณีดังกล่าว มีปริมาณกากอุตสาหกรรมที่ตรวจพบในช่วงเวลาต่างๆ รวมกว่า 84,000 ตัน ยังไม่นับรวมกรณีลักลอบทิ้งกากอุตสาหกรรมในพื้นที่อื่นๆ การประกาศเจตนารมณ์ครั้งนี้จึงเป็นโอกาสสำคัญที่ข้าราชการฉะเชิงเทราจะแสดงให้ประชาชนเห็นถึงความจริงจัง - Facebook",
-      "summary": "ใจฟู! ฉะเชิงเทราที่พบกากอุตสาหกรรมเกือบแสนตัน ขรก.ประกาศต่อต้านคอร์รัปชัน ลั่น “ไม่ทำ ไม่ทน และไม่เฉย”! เมื่อวันที่ 9 ธันวาคม 2569 นายมนต์สิทธิ์ ไพศาลธนวัฒน์ ผู้ว่าราชการจังหวัดฉะเชิงเทรา เป็นประธานนำหัวหน้าส่วนราชการเข้าร่วมกิจกรรมวันต่อต้านคอร์รัปชันสากล ณ ศาลากลางจังหวัดฉะเชิงเทรา ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” พร้อมประกาศจุดยืน “ไม่ทำ ไม่ทน และไม่เฉย” ต่อการทุจริต เน้นย้ำความโปร่งใสและหลักนิติธรรม ขณะที่ฉะเชิงเทราเป็นหนึ่งในจังหวัดที่เผชิญปัญหากากอุตสาหกรรมอย่างหนัก โดยจากข้อมูลการตรวจพบในหลายคดีที่ผ่านมา ได้แก่ - อำเภอแปลงยาว พบกากอุตสาหกรรมฝังกลบ 47,399 ตัน - อำเภอพนมสารค",
-      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxPN2Vrdkx0TkVFN2lLc3RKb3V2MFNzN0VlY2dRZnJINnNDNFN1UV9sNXBKU3F1YURyTlBXZ3ZNTC1ha1AxUGd3a3pLZEhVTk56N1hJLTlKMlYtdzBZd0pMREswMWtQZW9SZFBoS2JSeUFSUGNfWGRkaGlXdWtrWjRNbklRNGpBVzM0c3RSSFQ2RjZ2Qy15UXc3MlhPTDlweXNzRDR5WXAwNmhNbXI4bXFXalJfTzFhLXRYU0lCZGt0SXQ5ckVqYXJsRUpmbmNDbE1WQ2s3U1NIcXR6dnlqNERFeHV4NnpQUmwzdFFIVDJyZlVNRU83ZlAzb3p2d0E4X05mdnNfUzJJRU9RSEhzczlZdFRJbG56a2drU0NuMTd3aXZLbE44ZzlaTXlDcXljUzRTTTZiRDROZVhLS3JfTXpHVDBsYUQzMEJtZkw4MEpTOFNNX29UcHdIcUp1MVlJRUo0UUU0eTNlLUpydHFKV0pUdGpHd0dLOFBLblFDdktmQkVmeWltVlNNVXhjMWVkSHdJUnBZaGdocFUxYXREbWV5RERFRlFSbTYwU1d4STJMZDY1N2xaU2tMc0d0Z0FrWlhvV251SDNRbEw0MUF3UjdMSmFETVBXXy1UR3prWS1wUzAybDQ1Q2ZYbFJPWVRBQUJDMlBXQ3VpSHA4aFcwQm9YQjJGUGhxazVSTVNGQjdqRGxubWtMczUyZkRSY0ZQcHFKQmYwWjdpRDIwTklkNHFBOTBaS1pjLW53emtzbHZCNVJySnFJVFlOS1lGMGNBV01BOG5MamVKd2E3SF9Gc3pHRWtBX2RNdzByaW4zakxKenQwejhTbUcyTF9TRVJxbGFaTk52NHRyTHJ5UnZLSHY4eXNHcGJacHBKbVNLb0JpbVUyR1JDWDF0ME80MDZQUnVKVTJ6OUM3bTQ4S1RYNWdWc2UyZ0hvYk9qcVFlYUdJSlFLRkhiTEVPZFBET1piT2g1T1A5MXZxel9KZ2h1bmJMSFUxVmt3UkVIR2pLeFROazBsaW5EVVJnal9pQWNtWnlVOGk3a21Wc2dvSkkyS3lxU25DV1U3S0hwa2JQZjZfVThLRzNXNExJaE9UNUU1Nm94bEQ5WkxDV3o4Z3hwN0ZFanhfMGtPMFRlaGNjN3hpQXN1d3dvT2l0M0huVWhMbEZFM2xkWE1WYmRiTWdxRmxWNnpCYnRCNWJqUXlTMks5TE1uMHBjSXUtcEVrV1Iycmg3dktmSkhBdnBobThxM2E0MlplQ3JQTmg2d1lrVTJJS08weDlDc05oUTBOWGtaWk9VQXB0NnltcU5LUFVVSEgtTDF2Smw3SU12TUxES01jNHBzZm1MSmJtbDRqNU50RGs?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_f9bc4273cb4d4610c07b3c00",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ฉะเชิงเทรา นำส่วนราชการประกอบพิธีถวายราชสักการะ “สมเด็จพระเจ้าตากสินมหาราช” - เดลินิวส์",
-      "summary": "ฉะเชิงเทรา นำส่วนราชการประกอบพิธีถวายราชสักการะ “สมเด็จพระเจ้าตากสินมหาราช” เดลินิวส์",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSG1WbTNYNEswSVhpZDNnRHZ1bUV3RmpOX29meWlvYV9mV294Ry1KbGtiYm1hRWVPNG5VcUpaN2xJd3hmaEJ5Z1hiVnFodzBnT3Nr?oc=5",
-      "agency": "เดลินิวส์",
-      "published_at": "2026-12-28T08:57:00.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_408299a893c47974bfd1b373",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ผู้ว่าราชการจังหวัดฉะเชิงเทรา ลงพื้นที่เยี่ยมศูนย์พักพิง รพ.วัดสมานรัตนาราม (พุทธโสธร 2) ในช่วงสถานการณ์อุทกภัย - สำนัก สารนิเทศ",
-      "summary": "ผู้ว่าราชการจังหวัดฉะเชิงเทรา ลงพื้นที่เยี่ยมศูนย์พักพิง รพ.วัดสมานรัตนาราม (พุทธโสธร 2) ในช่วงสถานการณ์อุทกภัย สำนัก สารนิเทศ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByclpoeW5rckV6aFYwRU1tWTkwNmlaTEVFdXlqcEpwYkRlQm1BUUNob3pvUm45elVob2dkM0xuVlVuQ2hDdnpQSzFmam1wbFI5N1F1Q3RyLWVOdw?oc=5",
-      "agency": "สำนัก สารนิเทศ",
-      "published_at": "2026-10-03T04:14:47.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_bc2e7c93cd2e89df5c00b124",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ผู้ว่าฯ แปดริ้วสั่งเข้ม! คุมจุดเสี่ยงทั่วจังหวัด ลดอุบัติเหตุปีใหม่ 2570 - www.topnews.co.th",
-      "summary": "ผู้ว่าฯ แปดริ้วสั่งเข้ม! คุมจุดเสี่ยงทั่วจังหวัด ลดอุบัติเหตุปีใหม่ 2570 www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iWDdoOWFhZG96S1RqSjNSYWpiemE0SFpHOGMzMmw0OWhQcTQ1TkxSSDFJeHRKRGF5UlR5ZGZjdy1HV1c0NHB4V2MxVUZrOFk?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-30T04:58:46.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_f95b22eaaa370d51cec96829",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ประชุมคณะกรมการจังหวัด และหัวหน้าส่วนราชการประจำจังหวัดฉะเชิงเทรา ประจำเดือจพฤษภาคม 2569 - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "ประชุมคณะกรมการจังหวัด และหัวหน้าส่วนราชการประจำจังหวัดฉะเชิงเทรา ประจำเดือจพฤษภาคม 2569 สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QVXpwWkFnYkJZVHoxOVdLaVZ5S0xsWDBBMUV2RVZVNFRQOWJHUVlKd3R4YnRud1NWdlRBMV9HOTRYT195VlJqT2dfbWJQaEMyUThSZ1U1TVpJWGJGa3dlQ2J6bHlVQ3p6WFdsMFA2azc4M1FpMk4xQ2x3?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-05-24T07:00:00.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_5d201dd7a9c7ae31f32e0110",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "ผู้ว่าฯ ฉะเชิงเทรา รีบออกตัว! ถูกวิจารณ์ประชุมจัดงานหลวงพ่อโสธร ทั้งที่น้ำท่วมหนัก แจงตนอยู่ในที่ประชุมแค่ 5 นาที 8 ต.ค. 69 กลายเป็นประเด็นร้อนในจังหวัดฉะเชิงเทรา หลังประชาชนวิพากษ์วิจารณ์ภาพการประชุมเตรียมจัดงานนมัสการหลวงพ่อโสธรและงานประจำปีจังหวัด ทั้งที่หลายพื้นที่กำลังเผชิญน้ำท่วมหนัก ประชาชนเดือดร้อนจำนวนมาก ล่าสุด นายมนต์สิทธิ์ ไพศาลธนวัฒน์ ผู้ว่าราชการจังหวัดฉะเชิงเทรา ออกมาชี้แจงผ่านการสัมภาษณ์กับเพจ “ท๊อป เรารักแปดริ้ว” ยืนยันว่าตนอยู่ในห้องประชุมเพียงไม่ถึง 5 นาที ไม่ได้เป็นประธานการประชุม และรีบออกไปปฏิบัติภารกิจติดตามสถานการณ์น้ำท่วมทันที เรื่องนี้เริ่มจากสำนักงานประชาสัมพันธ์จังหวัดฉะเชิงเทราเผยแพร่ภาพการประชุมคณะทำงานฝ่ายขบวนแห่หลวงพ่อโสธรทางบก ครั้งที่ 1/2569 เมื่อวันที่ 5 ตุลาคม เพื่อเตรียมความพร้อมจัดงานนมัสการหลวงพ่อโสธรและงานประจำปีจังหวัดฉะเชิงเทรา ซึ่งมีกำหนดจัดขึ้นระหว่างวันที่ 20–29 พฤศจิกายน 2569 ภาพการประชุมดังกล่าวทำให้ประชาชนจำนวนหนึ่งไม่พอใจ เพราะในช่วงเวลาเดียวกันหลายพื้นที่ของจังหวัดกำลังประสบอุทกภัย โดยเฉพาะอำเภอบางคล้า ซึ่งมีน้ำท่วมบ้านเรือนและพื้นที - Facebook",
-      "summary": "ผู้ว่าฯ ฉะเชิงเทรา รีบออกตัว! ถูกวิจารณ์ประชุมจัดงานหลวงพ่อโสธร ทั้งที่น้ำท่วมหนัก แจงตนอยู่ในที่ประชุมแค่ 5 นาที 8 ต.ค. 69 กลายเป็นประเด็นร้อนในจังหวัดฉะเชิงเทรา หลังประชาชนวิพากษ์วิจารณ์ภาพการประชุมเตรียมจัดงานนมัสการหลวงพ่อโสธรและงานประจำปีจังหวัด ทั้งที่หลายพื้นที่กำลังเผชิญน้ำท่วมหนัก ประชาชนเดือดร้อนจำนวนมาก ล่าสุด นายมนต์สิทธิ์ ไพศาลธนวัฒน์ ผู้ว่าราชการจังหวัดฉะเชิงเทรา ออกมาชี้แจงผ่านการสัมภาษณ์กับเพจ “ท๊อป เรารักแปดริ้ว” ยืนยันว่าตนอยู่ในห้องประชุมเพียงไม่ถึง 5 นาที ไม่ได้เป็นประธานการประชุม และรีบออกไปปฏิบัติภารกิจติดตามสถานการณ์น้ำท่วมทันที เรื่องนี้เริ่มจากสำนักงานประชาสัมพันธ์จังห",
-      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxOQ1JVSEhya0hmN1FzRFJFQWlab0p5SE02bVB2WEVzZUQ5eW9UWTNfUkxnNDl3UFdSNlh0bmQwMlJ0aXVZX0t5T0xqYlAzZ2pwX18wZTk1d053ei1WNHBqQlhwV3A2aHhBRk8tV0VCblpJQXJ1NjJNN3FBX3p5R1pGdFBwQ3VDVW5LckdTT0I4R2hrR3l0UnFuaGQ1a0xkQWg0SmUydVc3dkNhY0JDQktDRDhsNEFwdHhVUHFTUjRsUUlzR29ZVU5ycnZfdlFBVzkyZlpNRGM1elJTTy1lRXJqTTQzVUM5M05UX2c3VGRlMHdpZF93SnBvRDhRTWt1MkVibUJfVmRuenByaFVfUmR1a2QzODlkX2JQVmt3eTJzdFNzNzdJX1FqUU91ZDNQdWQydk5kOHpTckZDTHhJbFpfbWV5VDRKUGdQR1puVEJIUDRhZmRTSkhXYjh6bHYyN1JFWTlmaXpXaHpZLTZONW8yWEJsSTdoSUplMV9UaVB5aE9vUy1XLWQtT29qR2dCeFNGaGhYZXZiaUV4d291d3pONXBOellWTUVxcjFSMW9aRnREZl9TNFc5MVVYOE5XWmJpWjlKWW1yTFZURnJnQkhPUFExY0k3RlI4bzJUemRieklXNEx5OTktNzRQNjlIUG5RbkxkZXp0bDlMbllCdGNIbHNBTjd5eG1xdjlFc1JFMGFmRWFMX2hwZi1mSFFaTkljT3pRQW1Uc0RyS0p4QkZJQl93OWk2S1JqVHJhZUsyOEFkWVVQRmx6MnZ4c202SnV6ZlU5Z0dVM0dqNTEzclI1MWJnT0kzelRKVkZoWm1UckpFdVNwdlotV0JzWlNONXpQT2RFZTZIcHFzVGE0T1JLT1lpeUtpdERJSHZXM1hSb19rTkpObWx2MlN1bDBjMWpsY3RfXzN0aFBsd2pYSDRkZ2Nfc3BCMWpWZGZfLWYySktQLTdlOVdnYmNPY2p1Y3lGbGYyaDJBUHV0MmQ3eTV6YVF5cS1LX3gtaFZlUXRZenM5U3hQOHh0T2UtMDNiekE4aVpDdm12bHdRWlJfLUlYWWVoTTQteThwRGNTVU9xRjNTcy1mUE5GVmdJMDBNMEgxOEZDVXRkV2xWUHhaTVlMQjlCRkdGaTZNMmN2YmxMdGpoQnVIR3o5RXZvaUZBa0lTZnEydzZmRHRualFQeFg4enNTY0hlT0J2TS1kZ2tvT1UwVzRNeGNFdW5sRURrY1V6QkFrSmFfR3hEYUtNeXVRRFduSGxrVHktUU5Da2ZGV1hQbzg2c29fZHRydkYyRVN4TEJTMDVvTVM1Sk5QN0piTVdaSlg5czNpb2tQcjlKU3hyWTNISmJMcjRKeTFyNjQ?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-10-08T07:00:00.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
-    },
-    {
-      "id": "chachoengsao_news_50cdf37a9140177a7ad815cd",
-      "province_slug": "chachoengsao",
-      "source_id": "chachoengsao_news_rss",
-      "title": "รองผู้ว่าฯ ฉะเชิงเทรา นำส่วนราชการถวายราชสักการะ “พระเจ้าตากสินมหาราช” น้อมรำลึกวีรกษัตริย์กู้เอกราชไทย - www.topnews.co.th",
-      "summary": "รองผู้ว่าฯ ฉะเชิงเทรา นำส่วนราชการถวายราชสักการะ “พระเจ้าตากสินมหาราช” น้อมรำลึกวีรกษัตริย์กู้เอกราชไทย www.topnews.co.th",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qaUsyMHNIT3k4U2J1Ukpjc3hRc192WHNPSHg4YngzLW1HUGNrMGhyTkFMYm1zbnVTODBHM09qOVY5UEpGMVJ1eFRlNlI4Y2M?oc=5",
-      "agency": "www.topnews.co.th",
-      "published_at": "2026-12-28T07:38:22.000Z",
-      "tags": [
-        "ฉะเชิงเทรา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:23:08.585Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     }
   ]
 }

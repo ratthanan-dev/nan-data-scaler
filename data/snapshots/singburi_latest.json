@@ -1,6 +1,6 @@
 {
   "province": "singburi",
-  "generated_at": "2027-01-01T06:06:11.139Z",
+  "generated_at": "2027-01-01T14:58:14.131Z",
   "stats": {
     "checked": 421,
     "inserted": 421,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T05:49:04.324Z",
-      "source_modified_at": "2027-01-01T05:49:04.324Z",
+      "source_created_at": "2027-01-01T14:40:08.687Z",
+      "source_modified_at": "2027-01-01T14:40:08.687Z",
       "content_hash": "3221c852d5aba2cbd7ae81c712bfacdfc5ac0aa4dab841d713a250eec4c0d793",
       "search_text": "รายชื่ออำเภอจังหวัดสิงห์บุรี Sing Buri 6 อำเภอ 43 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 1701 อำเภอเมืองสิงห์บุรี Mueang Sing Buri 16000 บางพุทรา, บางมัญ, โพกรวม, ม่วงหมู่, หัวไผ่, ต้นโพธิ์, จักรสีห์, บางกระบือ 1702 อำเภอบางระจัน Bang Rachan 16130 สิงห์, ไม้ดัด, เชิงกลัด, โพชนไก่, แม่ลา, บ้านจ่า, พักทัน, สระแจง 1703 อำเภอค่ายบางระจัน Khai Bang Rachan 16150 โพทะเล, บางระจัน, โพสังโฆ, ท่าข้าม, คอทราย, หนองกระทุ่ม 1704 อำเภอพรหมบุรี Phrom Buri 16120 พระงาม, พรหมบุรี, บางน้ำเชี่ยว, บ้านหม้อ, บ้านแป้ง, หัวป่า, โรงช้าง 1705 อำเภอท่าช้าง Tha Chang 16140 ถอนสมอ, โพประจักษ์, วิหารขาว, พิกุลทอง 1706 อำเภออินทร์บุรี In Buri 16110 อินทร์บุรี, ประศุก, ทับยา, งิ้วราย, ชีน้ำร้าย, ท่างาม, น้ำตาล, ทองเอน, ห้วยชัน, โพธิ์ชัย",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 43,
         "province_code": "17"
       },
-      "fetched_at": "2027-01-01T05:49:04.324Z",
-      "updated_at": "2027-01-01T05:49:04.324Z"
+      "fetched_at": "2027-01-01T14:40:08.687Z",
+      "updated_at": "2027-01-01T14:40:08.687Z"
     },
     {
       "id": "singburi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://sbr.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
-      "source_modified_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_modified_at": "2027-01-01T14:40:17.162Z",
       "content_hash": "63025aed37b04a555e07d569c6c4ef53d5bc32efbc6bbe9e06f5605dcb9d4295",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสิงห์บุรี สิงห์บุรี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลคอทราย อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน คอทราย องค์การบริหารส่วนตำบลค่ายบางระจัน อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน ค่ายบางระจัน องค์การบริหารส่วนตำบลท่าข้าม อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน ท่าข้าม องค์การบริหารส่วนตำบลโพทะเล อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน โพทะเล องค์การบริหารส่วนตำบลโพสังโฆ อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน โพสังโฆ องค์การบริหารส่วนตำบลหนองกระทุ่ม อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน หนองกระทุ่ม องค์การบริหารส่วนตำบลโพประจักษ์ อ.ท่าช้าง จ.สิงห์บุรี ท่าช้าง โพประจักษ์ องค์การบริหารส่วนตำบลวิหารขาว อ.ท่าช้าง จ.สิงห์บุรี ท่าช้าง วิหารขาว องค์การบริหารส่วนตำบลบ้านจ่า อ.บางระจัน จ.สิงห์บุรี บางระจัน บ้านจ่า องค์การบริหารส่วนตำบลพักทัน อ.บางระจัน จ.สิงห์บุรี บางระจัน พักทัน องค์การบริหารส่วนตำบลแม่ลา อ.บางระจัน จ.สิงห์บุรี บางระจัน แม่ลา องค์การบริหารส่วนตำบลไม้ดัด อ.บางระจัน จ.สิงห์บุรี บางระจัน ไม้ดัด องค์การบริหารส่วนตำบลสระแจง อ.บางระจัน จ.สิงห์บุรี บางระจัน สระแจง องค์การบริหารส่วนตำบลบ้านแป้ง อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี บ้านแป้ง องค์การบริหารส่วนตำบลบ้านหม้อ อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี บ้านหม้อ องค์การบริหารส่วนตำบลพระงาม อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี พระงาม องค์การบริหารส่วนตำบลโรงช้าง อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี โรงช้าง องค์การบริหารส่วนตำบลจักรสีห์ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี จักรสีห์ องค์การบริหารส่วนตำบลต้นโพธิ์ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี ต้นโพธิ์ องค์การบริหารส่วนตำบลบางกระบือ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี บางกระบือ องค์การบริหารส่วนตำบลบางมัญ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี บางมัญ องค์การบริหารส่วนตำบลโพกรวม อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี โพกรวม องค์การบริหารส่วนตำบลม่วงหมู่ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี ม่วงหมู่ องค์การบริหารส่วนตำบลหัวไผ่ อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี หัวไผ่ องค์การบริหารส่วนตำบลงิ้วราย อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี งิ้วราย องค์การบริหารส่วนตำบลชีน้ำร้าย อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ชีน้ำร้าย องค์การบริหารส่วนตำบลทองเอน อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ทองเอน องค์การบริหารส่วนตำบลท่างาม อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ท่างาม องค์การบริหารส่วนตำบลน้ำตาล อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี น้ำตาล องค์การบริหารส่วนตำบลประศุก อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ประศุก องค์การบริหารส่วนตำบลโพธิ์ชัย อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี โพธิ์ชัย องค์การบริหารส่วนตำบลห้วยชัน อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี ห้วยชัน องค์การบริหารส่วนตำบลอินทร์บุรี อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี อินทร์บุรี เทศบาลตำบลโพสังโฆ อ.ค่ายบางระจัน จ.สิงห์บุรี ค่ายบางระจัน เทศบาลตำบลโพสังโฆ เทศบาลตำบลถอนสมอ อ.ท่าช้าง จ.สิงห์บุรี ท่าช้าง เทศบาลตำบลถอนสมอ เทศบาลตำบลบางน้ำเชี่ยว อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี เทศบาลตำบลบางน้ำเชี่ยว เทศบาลตำบลพรหมบุรี อ.พรหมบุรี จ.สิงห์บุรี พรหมบุรี เทศบาลตำบลพรหมบุรี เทศบาลตำบลอินทร์บุรี อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี เทศบาลตำบลอินทร์บุรี เทศบาลตำบลทับยา อ.อินทร์บุรี จ.สิงห์บุรี อินทร์บุรี เทศบาลตำบลทับยา เทศบาลเมืองสิงห์บุรี อ.เมืองสิงห์บุรี จ.สิงห์บุรี เมืองสิงห์บุรี เทศบาลเมืองสิงห์บุรี เทศบาลเมืองบางระจัน อ.บางระจัน จ.สิงห์บุรี บางระจัน เทศบาลเมืองบางระจัน องค์การบริหารส่วนจังหวัดสิงห์บุรี อ.- จ.สิงห์บุรี - สิงห์บุรี จังหวัดสิงห์บุรี สิงห์บุรี เมืองสิงห์บุรี เมืองสิงห์บุรี NULL เหล่ากาชาดจังหวัดสิงห์บุรี เมือง NULL",
       "raw_metadata": {
         "entity_count": 44,
         "subdomain": "sbr"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://sbr.audit.go.th/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2026-09-25T08:15:47Z",
       "content_hash": "da1e0f5abf91e8f4be4eba07b043c67b8fb48d4ea48dfef41382732d9ae1d524",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสิงห์บุรี สิงห์บุรี ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์)",
@@ -172,8 +172,8 @@
         "report_count": 2,
         "region": "rao11"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2024-10-05T07:00:00.000Z",
       "content_hash": "3f489dbe3df00c67f8f3021ff9f4188e0cbc942530b3adcf8dab59b7095d2223",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสิงห์บุรี สิงห์บุรี ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. รุด ขนส่งสิงห์บุรี ตรวจสอบใบอนุญาตติดถังก๊าซ CNG รถบัสเครือ ‘ชินบุตร’ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ดูชัดๆ นายกเทศมนตรีพรหมบุรี จ.สิงห์บุรี-เมีย โยกหุ้น 2 บ.12 ล้าน - ไม่แจ้ง ป.ป.ช. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต โผล่อีกบริษัท! นายกเทศมนตรี ต.พรหมบุรี สิงห์บุรี ถือหุ้น 9.8 ล. ไม่แจ้ง ป.ป.ช. สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ศาลฎีกาฯฟันนายกเทศมนตรีพรหมบุรี จ.สิงห์บุรี ซุก ป.ป.ช. เงินฝาก 10 ล. ที่ดิน 3 แปลง สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 4,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T05:52:25.139Z",
-      "source_modified_at": "2027-01-01T05:52:25.139Z",
+      "source_created_at": "2027-01-01T14:43:32.179Z",
+      "source_modified_at": "2027-01-01T14:43:32.179Z",
       "content_hash": "edec60bf62b795cf05ecae35b284ed8e7f6eb4a54e20298992ee93edaa4d4f99",
       "search_text": "สถิติท่องเที่ยว จังหวัดสิงห์บุรี Sing Buri ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 943505 คน รายได้ 1673.44 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T05:52:25.139Z",
-      "updated_at": "2027-01-01T05:52:25.139Z"
+      "fetched_at": "2027-01-01T14:43:32.179Z",
+      "updated_at": "2027-01-01T14:43:32.179Z"
     },
     {
       "id": "singburi:ckan:b684828c-f5cc-4e69-9f14-63be78828aa8",
@@ -289,8 +289,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -321,8 +321,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:ccdc484c-6c04-4bb8-82a3-4f3aaa309487",
@@ -356,8 +356,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:c79bf8a0-85d1-44ff-a0af-fd5a8536b1b4",
@@ -391,8 +391,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:f6af21d3-4ada-441d-8874-86d571eabe0d",
@@ -426,8 +426,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:781e1482-2a62-47b3-b380-7bfb3b58f571",
@@ -461,8 +461,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:ebb1a22a-4c58-4837-968f-69687af1976f",
@@ -499,8 +499,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:214e896b-2965-4555-b1c4-a6a2c135a32e",
@@ -531,8 +531,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:3d216629-e4e1-4b31-95c2-9e2a8007291d",
@@ -565,8 +565,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:743e561e-7f34-4ca8-8d4b-5588e2d03b67",
@@ -599,8 +599,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:a6a3ca5e-a2ea-4cf4-b839-bfd6c0dcdf52",
@@ -632,8 +632,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:908e2340-6209-4c65-a912-d5f1d620e1df",
@@ -666,8 +666,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -701,8 +701,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:c8dc9fd3-09f2-469d-9a4e-1fb4da3e2d96",
@@ -738,8 +738,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:dbd7225c-cdb4-44fd-8995-2ef4ad241e01",
@@ -773,8 +773,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:453f4d7a-9d48-4acd-9999-17c280209cdc",
@@ -809,8 +809,8 @@
           "ปลาช่อนแม่ลา"
         ]
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:6b107145-8bec-4bc9-8adc-3cf795c1f773",
@@ -843,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -879,8 +879,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:131a66f1-1348-4644-a898-aa8b7145102d",
@@ -910,8 +910,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     },
     {
       "id": "singburi:ckan:84c8ed2d-d379-4d5e-aa3a-2163485f3443",
@@ -945,8 +945,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:05:35.833Z",
-      "updated_at": "2027-01-01T06:05:35.833Z"
+      "fetched_at": "2027-01-01T14:57:35.853Z",
+      "updated_at": "2027-01-01T14:57:35.853Z"
     }
   ],
   "env_readings": [
@@ -960,22 +960,22 @@
       "district": "ต.บางมัญ อ.เมือง",
       "latitude": 14.8933874,
       "longitude": 100.4130773,
-      "primary_value": 52.5,
+      "primary_value": 52.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 52.5,
+        "pm25": 52.3,
         "pm10": null,
         "aqi": 140,
-        "o3": 25,
-        "co": 0.5,
-        "no2": 3,
+        "o3": 57,
+        "co": 0.4,
+        "no2": 45,
         "so2": 2,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บางมัญ อ.เมือง, สิงห์บุรี"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:air_quality:open_meteo:singburi_center",
@@ -987,19 +987,19 @@
       "district": "อ.เมืองสิงห์บุรี",
       "latitude": 14.900002,
       "longitude": 100.399994,
-      "primary_value": 11.2,
+      "primary_value": 16.4,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดีมาก",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 11.2,
-        "pm10": 11.4,
-        "us_aqi": 78,
-        "ozone": 162,
-        "no2": 2.7,
+        "pm25": 16.4,
+        "pm10": 16.7,
+        "us_aqi": 98,
+        "ozone": 83,
+        "no2": 18.6,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:water_level:thaiwater:1106457",
@@ -1011,22 +1011,22 @@
       "district": "อ.อินทร์บุรี",
       "latitude": 15.05502,
       "longitude": 100.32081,
-      "primary_value": 10.04,
+      "primary_value": 10.05,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 10.04,
+        "waterlevel_msl": 10.05,
         "waterlevel_m": null,
-        "storage_percent": 81.63,
+        "storage_percent": 81.71,
         "situation_level": 4,
         "river": "คลองบางโฉมศรี",
-        "diff_wl_bank": 2.26,
+        "diff_wl_bank": 2.25,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ชีน้ำร้าย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:water_level:thaiwater:1373273",
@@ -1038,22 +1038,22 @@
       "district": "อ.ค่ายบางระจัน",
       "latitude": 14.815288,
       "longitude": 100.36448,
-      "primary_value": 8.21,
+      "primary_value": 8.22,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 8.21,
+        "waterlevel_msl": 8.22,
         "waterlevel_m": null,
-        "storage_percent": 79.71,
+        "storage_percent": 79.84,
         "situation_level": 4,
         "river": null,
-        "diff_wl_bank": 1.58,
+        "diff_wl_bank": 1.57,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โพสังโฆ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:water_level:thaiwater:2723",
@@ -1080,7 +1080,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:water_level:thaiwater:68",
@@ -1092,49 +1092,22 @@
       "district": "อ.พรหมบุรี",
       "latitude": 14.79091,
       "longitude": 100.45184,
-      "primary_value": 0.75,
+      "primary_value": 1.05,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 0.75,
+        "waterlevel_msl": 1.05,
         "waterlevel_m": null,
-        "storage_percent": 16.89,
+        "storage_percent": 19.35,
         "situation_level": 2,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 10.18,
+        "diff_wl_bank": 9.88,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "พรหมบุรี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "singburi:water_level:thaiwater:71",
-      "province_slug": "singburi",
-      "source_id": "singburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "CPY006",
-      "station_name": "อินทร์บุรี",
-      "district": "อ.อินทร์บุรี",
-      "latitude": 15.00602,
-      "longitude": 100.33088,
-      "primary_value": 3.11,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 3.11,
-        "waterlevel_m": null,
-        "storage_percent": 12.36,
-        "situation_level": 2,
-        "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 11.99,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "อินทร์บุรี",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:water_level:thaiwater:1373272",
@@ -1146,22 +1119,49 @@
       "district": "อ.เมืองสิงห์บุรี",
       "latitude": 14.870205,
       "longitude": 100.408585,
-      "primary_value": 1.47,
+      "primary_value": 1.58,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 1.47,
+        "waterlevel_msl": 1.58,
         "waterlevel_m": null,
-        "storage_percent": 12.1,
+        "storage_percent": 13,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 10.68,
+        "diff_wl_bank": 10.57,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ต้นโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "singburi:water_level:thaiwater:71",
+      "province_slug": "singburi",
+      "source_id": "singburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CPY006",
+      "station_name": "อินทร์บุรี",
+      "district": "อ.อินทร์บุรี",
+      "latitude": 15.00602,
+      "longitude": 100.33088,
+      "primary_value": 3.12,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 3.12,
+        "waterlevel_m": null,
+        "storage_percent": 12.4,
+        "situation_level": 2,
+        "river": "แม่น้ำเจ้าพระยา",
+        "diff_wl_bank": 11.98,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "อินทร์บุรี",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492363",
@@ -1182,8 +1182,8 @@
         "tambon": "เชิงกลัด",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492364",
@@ -1204,8 +1204,8 @@
         "tambon": "เชิงกลัด",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492365",
@@ -1226,8 +1226,8 @@
         "tambon": "พิกุลทอง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:492366",
@@ -1248,8 +1248,8 @@
         "tambon": "พิกุลทอง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1106457",
@@ -1270,8 +1270,8 @@
         "tambon": "ชีน้ำร้าย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1316395",
@@ -1292,8 +1292,8 @@
         "tambon": "ต้นโพธิ์",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1373272",
@@ -1314,8 +1314,8 @@
         "tambon": "ต้นโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:1373273",
@@ -1336,8 +1336,8 @@
         "tambon": "โพสังโฆ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:68",
@@ -1358,8 +1358,8 @@
         "tambon": "พรหมบุรี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:71",
@@ -1380,8 +1380,8 @@
         "tambon": "อินทร์บุรี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:rainfall:thaiwater:72",
@@ -1402,8 +1402,8 @@
         "tambon": "โพธิ์ชัย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "singburi:hotspot:firms_viirs:singburi",
@@ -1443,7 +1443,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-31T19:34:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     }
   ],
   "news": [
@@ -1462,7 +1462,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi_sao_a47eb9e23f1e7c4d388736b8",
@@ -1479,7 +1479,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi_nacc_a5ad936f0e84bea9bd0d2082",
@@ -1496,7 +1496,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi_nacc_09fb429293063e60ad24a2c6",
@@ -1513,7 +1513,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi_nacc_aefd353084c03e3277ef3485",
@@ -1530,7 +1530,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "singburi_nacc_5674a5d22227b7f34f10507d",
@@ -1547,7 +1547,23 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
+    },
+    {
+      "id": "singburi_news_4f0a8ad472051e1da5a98461",
+      "province_slug": "singburi",
+      "source_id": "singburi_news_rss",
+      "title": "สิงห์บุรีจัดกิจกรรม PRESS TOUR เปิดเส้นทางท่องเที่ยว สัมผัสวิถีสายน้ำ สืบตำนานเมืองสิงห์ ก่อนเปิดเทศกาลกินปลาและของดีเมืองสิงห์ ครั้งที่ 32 - NBT CONNEXT",
+      "summary": "สิงห์บุรีจัดกิจกรรม PRESS TOUR เปิดเส้นทางท่องเที่ยว สัมผัสวิถีสายน้ำ สืบตำนานเมืองสิงห์ ก่อนเปิดเทศกาลกินปลาและของดีเมืองสิงห์ ครั้งที่ 32 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNFhUeExETElxZVpYQTBlam1oOTBPZ2RUUDNBYkNtREVOT2VLcVZjRy11QWlqbU1ldHU2WnpwU1N2aUdYbFFhRjgzUWJ6dVFKNnMxWlpFY2VJY1JsODhFS2QwTDhPOThBYloxTFFjZw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2027-01-01T06:54:03.000Z",
+      "tags": [
+        "สิงห์บุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_e7a64acc6c5c902bec14391c",
@@ -1563,23 +1579,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
-    },
-    {
-      "id": "singburi_news_0bdb22c97c5d870f951ff6a4",
-      "province_slug": "singburi",
-      "source_id": "singburi_news_rss",
-      "title": "สิงห์บุรีจัดกิจกรรม PRESS TOUR เปิดเส้นทางท่องเที่ยว สัมผัสวิถีสายน้ำ สืบตำนานเมืองสิงห์ ก่อนเปิดเทศกาลกินปลาและของดีเมืองสิงห์ ครั้งที่ 32 - NBT CONNEXT",
-      "summary": "สิงห์บุรีจัดกิจกรรม PRESS TOUR เปิดเส้นทางท่องเที่ยว สัมผัสวิถีสายน้ำ สืบตำนานเมืองสิงห์ ก่อนเปิดเทศกาลกินปลาและของดีเมืองสิงห์ ครั้งที่ 32 NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sVXZLUkRPOWx6VGkwRmtuTzl1eDdUaGswSzN1eVFnLTM3SkN6aHNrbExNd3o4U25mNFN0RENoblc2M1RvZUd1cU9NWmY0UUVTMWw3QmFBazAzRUNsVWgybVVZeHhhSG5wM1dGbg?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-18T10:20:57.000Z",
-      "tags": [
-        "สิงห์บุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_da2933917e9bfe6cdbeebeed",
@@ -1595,7 +1595,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_49b6a1b38a62b78d5872acd8",
@@ -1611,7 +1611,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_61820d7e9fa6a115b5120b40",
@@ -1627,7 +1627,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_11b0f62bd04474e86226d94a",
@@ -1643,7 +1643,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_b98ec75243c6478011cacaec",
@@ -1659,7 +1659,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_2e9d05e2ddfaf2a38f259df9",
@@ -1675,7 +1675,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_fee4321d530106a6c32f90d4",
@@ -1691,23 +1691,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
-    },
-    {
-      "id": "singburi_news_da9e3eb4ca207c07f6212010",
-      "province_slug": "singburi",
-      "source_id": "singburi_news_rss",
-      "title": "สิงห์บุรี แถลงจับเครือข่ายยาบ้า ยึดของกลาง 8 ล้านเม็ด ซุกอาคารพาณิชย์ รวบผู้ต้องหา 2 ราย เร่งขยายผลล่าเครือข่าย | สวพ.FM91 - LINE TODAY",
-      "summary": "สิงห์บุรี แถลงจับเครือข่ายยาบ้า ยึดของกลาง 8 ล้านเม็ด ซุกอาคารพาณิชย์ รวบผู้ต้องหา 2 ราย เร่งขยายผลล่าเครือข่าย | สวพ.FM91 LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YVhycTdVMERsNnJraFI1cnE3VjFMdWZxLS1FWEVQOVlSSDJicGRfZjlCdHAyUW44RWFNNFd5S0VGOXVMR0FCZjJ6cXc1ZUd4b1hQaVN3?oc=5",
-      "agency": "LINE TODAY",
-      "published_at": "2026-07-08T07:00:00.000Z",
-      "tags": [
-        "สิงห์บุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_7f31e3b9a2540b58e3a6741a",
@@ -1723,7 +1707,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_4af2e1572e277463a3d32d11",
@@ -1739,23 +1723,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
-    },
-    {
-      "id": "singburi_news_8a9c111f5688d901716dfc91",
-      "province_slug": "singburi",
-      "source_id": "singburi_news_rss",
-      "title": "ผู้ว่าฯ สิงห์บุรี เป็นประธานเปิดการประชุมรับฟังความคิดเห็น โครงการสำรวจออกแบบสะพานข้ามแม่น้ำเจ้าพระยา เชื่อมอินทร์บุรี–เมืองสิงห์บุรี - NBT CONNEXT",
-      "summary": "ผู้ว่าฯ สิงห์บุรี เป็นประธานเปิดการประชุมรับฟังความคิดเห็น โครงการสำรวจออกแบบสะพานข้ามแม่น้ำเจ้าพระยา เชื่อมอินทร์บุรี–เมืองสิงห์บุรี NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GdTlUMWE2MzRBNlNNOGtMMG1hUGZtbHVDdmtYUmFPMTNKWkZrNGJubXJ3RjQ1UUFuYTlfUE1aRldqOWtPeVY4R2ZGWnVmeFhySno2QmJ3RmdFbUU4NFdCXzEyX2RmbkdRNi1HQw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-07-01T07:00:00.000Z",
-      "tags": [
-        "สิงห์บุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     },
     {
       "id": "singburi_news_0de147a31fe9dfc7f7c159f3",
@@ -1771,7 +1739,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:09.239Z"
+      "fetched_at": "2027-01-01T14:58:12.181Z"
+    },
+    {
+      "id": "singburi_news_8a9c111f5688d901716dfc91",
+      "province_slug": "singburi",
+      "source_id": "singburi_news_rss",
+      "title": "ผู้ว่าฯ สิงห์บุรี เป็นประธานเปิดการประชุมรับฟังความคิดเห็น โครงการสำรวจออกแบบสะพานข้ามแม่น้ำเจ้าพระยา เชื่อมอินทร์บุรี–เมืองสิงห์บุรี - NBT CONNEXT",
+      "summary": "ผู้ว่าฯ สิงห์บุรี เป็นประธานเปิดการประชุมรับฟังความคิดเห็น โครงการสำรวจออกแบบสะพานข้ามแม่น้ำเจ้าพระยา เชื่อมอินทร์บุรี–เมืองสิงห์บุรี NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GdTlUMWE2MzRBNlNNOGtMMG1hUGZtbHVDdmtYUmFPMTNKWkZrNGJubXJ3RjQ1UUFuYTlfUE1aRldqOWtPeVY4R2ZGWnVmeFhySno2QmJ3RmdFbUU4NFdCXzEyX2RmbkdRNi1HQw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-07-01T07:00:00.000Z",
+      "tags": [
+        "สิงห์บุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:58:12.181Z"
+    },
+    {
+      "id": "singburi_news_6a1ce42b40098f2b750cd5aa",
+      "province_slug": "singburi",
+      "source_id": "singburi_news_rss",
+      "title": "กกต.สิงห์บุรีพบสื่อมวลชนท้องถิ่น - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กกต.สิงห์บุรีพบสื่อมวลชนท้องถิ่น สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02R0JlWElwMU01clh3U2JCa3pyNFVRNWJRaG5vMTIxTHhTV19kY0J2V2xwamtFMVV1X3RDVy1oT1M5WGxQRzZoNDBGVGU5bk15QmZjVzd6cHJyNEMzZ3lnWlNLTkRXbG93bHQzSTAtcw?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-01-22T08:00:00.000Z",
+      "tags": [
+        "สิงห์บุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:58:12.181Z"
     }
   ]
 }

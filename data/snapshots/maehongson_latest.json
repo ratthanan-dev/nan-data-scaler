@@ -1,9 +1,9 @@
 {
   "province": "maehongson",
-  "generated_at": "2027-01-01T05:56:52.187Z",
+  "generated_at": "2027-01-01T14:48:08.647Z",
   "stats": {
-    "checked": 476,
-    "inserted": 476,
+    "checked": 470,
+    "inserted": 470,
     "updated": 0,
     "skipped": 0
   },
@@ -34,7 +34,7 @@
     },
     "maehongson_nasa_firms": {
       "ok": true,
-      "count": 23
+      "count": 28
     },
     "maehongson_civic_geo": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "maehongson_nacc_watch": {
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "maehongson_mots_tourism": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T05:49:04.324Z",
-      "source_modified_at": "2027-01-01T05:49:04.324Z",
+      "source_created_at": "2027-01-01T14:40:08.687Z",
+      "source_modified_at": "2027-01-01T14:40:08.687Z",
       "content_hash": "1ea8a0f7b6694ac597fb2deb0d871b409d41fa35499bc70fa8bd5073e3c1c82a",
       "search_text": "รายชื่ออำเภอจังหวัดแม่ฮ่องสอน Mae Hong Son 7 อำเภอ 45 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 5801 อำเภอเมืองแม่ฮ่องสอน Mueang Mae Hong Son 58000 จองคำ, ห้วยโป่ง, ผาบ่อง, ปางหมู, หมอกจำแป่, ห้วยผา, ห้วยปูลิง 5802 อำเภอขุนยวม Khun Yuam 58140 ขุนยวม, แม่เงา, เมืองปอน, แม่ยวมน้อย, แม่กิ๊, แม่อูคอ 5803 อำเภอปาย Pai 58130 เวียงใต้, เวียงเหนือ, แม่นาเติง, แม่ฮี้, ทุ่งยาว, เมืองแปง, โป่งสา 5804 อำเภอแม่สะเรียง Mae Sariang 58110 บ้านกาศ, แม่สะเรียง, แม่คง, แม่เหาะ, แม่ยวม, เสาหิน, ป่าแป๋ 5805 อำเภอแม่ลาน้อย Mae La Noi 58120 แม่ลาน้อย, แม่ลาหลวง, ท่าผาปุ้ม, แม่โถ, ห้วยห้อม, แม่นาจาง, สันติคีรี, ขุนแม่ลาน้อย 5806 อำเภอสบเมย Sop Moei 58110 สบเมย, แม่คะตวน, กองก๋อย, แม่สวด, ป่าโปง, แม่สามแลบ 5807 อำเภอปางมะผ้า Pang Mapha 58150 สบป่อง, ปางมะผ้า, ถ้ำลอด, นาปู่ป้อม",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 45,
         "province_code": "58"
       },
-      "fetched_at": "2027-01-01T05:49:04.324Z",
-      "updated_at": "2027-01-01T05:49:04.324Z"
+      "fetched_at": "2027-01-01T14:40:08.687Z",
+      "updated_at": "2027-01-01T14:40:08.687Z"
     },
     {
       "id": "maehongson:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://msn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
-      "source_modified_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_modified_at": "2027-01-01T14:40:17.162Z",
       "content_hash": "e42496742f4c45254c5996f7d1075d2d4e0cb7e5fccdb836fd05d8c9eca4ff60",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดแม่ฮ่องสอน แม่ฮ่องสอน อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลแม่ยวมน้อย ขุนยวม แม่ยวมน้อย องค์การบริหารส่วนตำบลแม่อูคอ ขุนยวม แม่อูคอ องค์การบริหารส่วนตำบลขุนยวม ขุนยวม ขุนยวม องค์การบริหารส่วนตำบลเมืองปอน ขุนยวม เมืองปอน องค์การบริหารส่วนตำบลแม่เงา ขุนยวม แม่เงา องค์การบริหารส่วนตำบลแม่กิ๊ ขุนยวม แม่กิ๊ เทศบาลตำบลขุนยวม ขุนยวม ขุนยวม องค์การบริหารส่วนตำบลสบป่อง ปางมะผ้า สบป่อง องค์การบริหารส่วนตำบลถ้ำลอด ปางมะผ้า ถ้ำลอด องค์การบริหารส่วนตำบลนาปู่ป้อม ปางมะผ้า นาปู่ป้อม องค์การบริหารส่วนตำบลปางมะผ้า ปางมะผ้า ปางมะผ้า องค์การบริหารส่วนตำบลโป่งสา ปาย โป่งสา องค์การบริหารส่วนตำบลแม่ฮี้ ปาย แม่ฮี้ องค์การบริหารส่วนตำบลทุ่งยาว ปาย ทุ่งยาว องค์การบริหารส่วนตำบลแม่นาเติง ปาย แม่นาเติง องค์การบริหารส่วนตำบลเวียงใต้ ปาย เวียงใต้ องค์การบริหารส่วนตำบลเมืองแปง ปาย เมืองแปง องค์การบริหารส่วนตำบลเวียงเหนือ ปาย เวียงเหนือ เทศบาลตำบลปาย ปาย เวียงใต้ องค์การบริหารส่วนตำบลผาบ่อง เมืองแม่ฮ่องสอน ผาบ่อง องค์การบริหารส่วนตำบลห้วยผา เมืองแม่ฮ่องสอน ห้วยผา เทศบาลเมืองแม่ฮ่องสอน เมืองแม่ฮ่องสอน จองคำ องค์การบริหารส่วนตำบลหมอกจำแป่ เมืองแม่ฮ่องสอน หมอกจำแป่ องค์การบริหารส่วนตำบลห้วยปูลิง เมืองแม่ฮ่องสอน ห้วยปูลิง องค์การบริหารส่วนตำบลห้วยโป่ง เมืองแม่ฮ่องสอน ห้วยโป่ง องค์การบริหารส่วนตำบลปางหมู เมืองแม่ฮ่องสอน ปางหมู องค์การบริหารส่วนจังหวัดแม่ฮ่องสอน เมืองแม่ฮ่องสอน จองคำ องค์การบริหารส่วนตำบลขุนแม่ลาน้อย แม่ลาน้อย ขุนแม่ลาน้อย องค์การบริหารส่วนตำบลแม่นาจาง แม่ลาน้อย แม่นาจาง องค์การบริหารส่วนตำบลแม่ลาน้อย แม่ลาน้อย แม่ลาน้อย เทศบาลตำบลแม่ลาน้อย แม่ลาน้อย แม่ลาน้อย องค์การบริหารส่วนตำบลท่าผาปุ้ม แม่ลาน้อย ท่าผาปุ้ม องค์การบริหารส่วนตำบลแม่โถ แม่ลาน้อย แม่โถ องค์การบริหารส่วนตำบลแม่ลาหลวง แม่ลาน้อย แม่ลาหลวง องค์การบริหารส่วนตำบลสันติคีรี แม่ลาน้อย สันติคีรี องค์การบริหารส่วนตำบลห้วยห้อม แม่ลาน้อย ห้วยห้อม องค์การบริหารส่วนตำบลแม่เหาะ แม่สะเรียง แม่เหาะ เทศบาลตำบลแม่สะเรียง แม่สะเรียง แม่สะเรียง องค์การบริหารส่วนตำบลแม่คง แม่สะเรียง แม่คง องค์การบริหารส่วนตำบลเสาหิน แม่สะเรียง เสาหิน องค์การบริหารส่วนตำบลบ้านกาศ แม่สะเรียง บ้านกาศ องค์การบริหารส่วนตำบลป่าแป๋ แม่สะเรียง ป่าแป๋ เทศบาลตำบลเมืองยวมใต้ แม่สะเรียง แม่สะเรียง เทศบาลตำบลแม่ยวม แม่สะเรียง แม่ยวม องค์การบริหารส่วนตำบลแม่สวด สบเมย แม่สวด องค์การบริหารส่วนตำบลกองก๋อย สบเมย กองก๋อย องค์การบริหารส่วนตำบลป่าโปง สบเมย ป่าโปง องค์การบริหารส่วนตำบลแม่คะตวน สบเมย แม่คะตวน องค์การบริหารส่วนตำบลแม่สามแลบ สบเมย แม่สามแลบ องค์การบริหารส่วนตำบลสบเมย สบเมย สบเมย จังหวัดแม่ฮ่องสอน เมืองแม่ฮ่องสอน จองคำ เหล่ากาชาดจังหวัดแม่ฮ่องสอน เมืองแม่ฮ่องสอน จองคำ",
       "raw_metadata": {
         "entity_count": 52,
         "subdomain": "msn"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://msn.audit.go.th/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2026-10-27T04:36:22Z",
       "content_hash": "4fca8004a427331678691b030414de039055cf129206a18f3b59602b31539e5d",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดแม่ฮ่องสอน แม่ฮ่องสอน กิจกรรมตรวจสอบ สตง. ร่วมโครงการอบรมพัฒนาศีลธรรม คุณธรรม จริยธรรมข้าราชการ จังหวัดแม่ฮ่องสอน สำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่องสอน กิจกรรมตรวจสอบ สตง. ประชาสัมพันธ์ เพื่อยกเลิกการส่งรายงานงบทดลองประจำเดือนและประจำปี ให้สำนักงานการตรวจเงินแผ่นดิน ตั้งแต่ปีงบประมาณ พ.ศ. ๒๕๗๐ เป็นต้นไป สำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่องสอน กิจกรรมตรวจสอบ สตง. เมื่อวันที่ ๒๗ พฤษภาคม ๒๕๖๙ เวลา ๐๘.๓๐ น. นายจิตติ ตันเสนีย์ ผู้อำนวยการสำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่อน เข้าร่วมการประชุมคณะกรมการจังหวัดแม่ฮ่องสอนและหัวหน้าส่วนราชการประจำจังหวัดแม่ฮ่องสอน ครั้งที่ ๕/๒๕๖๙ เพื่อขับเคลื่อนและติดตามการดำเนินงานตามนโยบายของรัฐ สำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่องสอน ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ สตง. ให้ข้อเสนอแนะเชิงระบบ อปท. นำไปปฏิบัติจริง เพิ่มประสิทธิภาพการจัดเก็บภาษีที่ดินฯ ให้เป็นธรรม เกิดประโยชน์ต่อประชาชน สำนักงานการตรวจเงินแผ่นดิน (สตง.) โดยสำนักตรวจเงินแผ่นดินจังหวัดนนทบุรี ตรวจพบการจัดเก็บภาษีที่ดินและสิ่งปลูกสร้างของ เทศบาลสองแห่งในจังหวั สำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่องสอน ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ ข่าวประชาสัมพันธ์ สตง. วันที่ 5 มีนาคม 2569 สตง.ตรวจสอบระบบเตือนภัยล่วงหน้า (Early Warning System) สำหรับพื้นที่เสี่ยงอุทกภัย-ดินถล่มเสนอแนวทางปรับปรุงเพื่อความปลอดภัยของประชาชนสำนักงานการตรวจเงินแผ่นดิน (สตง.) ได้เปิดเผยผลการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการ สำนักตรวจเงินแผ่นดินจังหวัดแม่ฮ่องสอน กิจกรรมตรวจสอบ สตง. ‘ศรีสุวรรณ’จ่อบุกสตง.อีกรอบ จี้สอบกอ.รมน.กรณีโซลาร์เชลล์แม่ฮ่องสอนทิ้งร้าง สตง. / LINE TODAY",
@@ -172,8 +172,8 @@
         "report_count": 6,
         "region": "rao8"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson:nacc:cases_and_ita",
@@ -200,16 +200,16 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2026-03-19T07:00:00.000Z",
-      "content_hash": "d44db19116fa56c8926380b2833a91583a1c6e9b4398ecd0914f4021d7357719",
-      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดแม่ฮ่องสอน แม่ฮ่องสอน ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. แม่ฮ่องสอน ลุยแม่สะเรียง ถอนหมุดเสี่ยงทุจริตที่ดินป่าไม้ ฟัน 3 จนท.รัฐ topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช. จ.แม่ฮ่องสอน ประชุมชมรม STRONG จิตพอเพียงต้านทุจริตฯ เชียงไหม่นิวส์ ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ท.และ ป.ป.ช.แม่ฮ่องสอน ลงพื้นที่ ร.ร. รปค.21 สอบปม \"ข้าวไข่ต้มน้ำพริกตาแดง\" Thairath.co.th ภารกิจป้องกันการทุจริต ปลด ผอ.ป.ป.ช.แม่ฮ่องสอน ออกจากราชการ ปมเอื้อประโยชน์ผู้ถูกกล่าวหา ข่าวสด ภารกิจป้องกันการทุจริต ปลดอดีต ผอ.ป.ป.ช. แม่ฮ่องสอน ออกจากราชการ ปมเอื้อประโยชน์ผู้ถูกกล่าวหา thestandard.co ภารกิจป้องกันการทุจริต ป.ป.ช. แม่ฮ่องสอน เผยระบบโซลาร์เซลล์สูบน้ำ 12 จุด ส่วนใหญ่ใช้งานไม่ได้แต่แรก tcijthai ภารกิจป้องกันการทุจริต ป.ป.ช.สรุป โซลาร์เซลล์แก้ภัยแล้งแม่ฮ่องสอน ล้มเหลว ผลาญงบฯ 45 ล้าน Thairath.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.แม่ฮ่องสอน พบอีกโซล่าเซลล์ล่องหน-ใช้ไม่ได้จริง 12 จุด ใช้ได้ 2 จุด แต่ไม่เต็มประสิทธิภาพ CH3Plus.com",
+      "content_hash": "b52b5784ca191f262fca439afaff4ec3e8396138fac5f0b1bb210541b576c69f",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดแม่ฮ่องสอน แม่ฮ่องสอน ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. แม่ฮ่องสอน ลุยแม่สะเรียง ถอนหมุดเสี่ยงทุจริตที่ดินป่าไม้ ฟัน 3 จนท.รัฐ topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช. จ.แม่ฮ่องสอน ประชุมชมรม STRONG จิตพอเพียงต้านทุจริตฯ เชียงไหม่นิวส์ ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ท.และ ป.ป.ช.แม่ฮ่องสอน ลงพื้นที่ ร.ร. รปค.21 สอบปม \"ข้าวไข่ต้มน้ำพริกตาแดง\" Thairath.co.th ภารกิจป้องกันการทุจริต ปลด ผอ.ป.ป.ช.แม่ฮ่องสอน ออกจากราชการ ปมเอื้อประโยชน์ผู้ถูกกล่าวหา ข่าวสด ภารกิจป้องกันการทุจริต ปลดอดีต ผอ.ป.ป.ช. แม่ฮ่องสอน ออกจากราชการ ปมเอื้อประโยชน์ผู้ถูกกล่าวหา thestandard.co ภารกิจป้องกันการทุจริต ป.ป.ช.สรุป โซลาร์เซลล์แก้ภัยแล้งแม่ฮ่องสอน ล้มเหลว ผลาญงบฯ 45 ล้าน Thairath.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.แม่ฮ่องสอน พบอีกโซล่าเซลล์ล่องหน-ใช้ไม่ได้จริง 12 จุด ใช้ได้ 2 จุด แต่ไม่เต็มประสิทธิภาพ CH3Plus.com",
       "raw_metadata": {
-        "item_count": 8,
+        "item_count": 7,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T05:52:25.139Z",
-      "source_modified_at": "2027-01-01T05:52:25.139Z",
+      "source_created_at": "2027-01-01T14:43:32.179Z",
+      "source_modified_at": "2027-01-01T14:43:32.179Z",
       "content_hash": "4aa6fa138cafc59cbd88b9f0402382fe953f4c341deecdaeefe7144347ab71b9",
       "search_text": "สถิติท่องเที่ยว จังหวัดแม่ฮ่องสอน Mae Hong Son ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1348584 คน รายได้ 6954.58 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T05:52:25.139Z",
-      "updated_at": "2027-01-01T05:52:25.139Z"
+      "fetched_at": "2027-01-01T14:43:32.179Z",
+      "updated_at": "2027-01-01T14:43:32.179Z"
     },
     {
       "id": "maehongson:ckan:25b0ff33-4247-4ea4-8616-ccfad35d0055",
@@ -293,8 +293,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:ccee6eb5-c3e1-4621-b582-a2d645a33d3b",
@@ -327,8 +327,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:c39291a0-6c06-44a1-8444-cd6914e1ec60",
@@ -360,8 +360,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:347a172f-1359-41b3-9887-acd01e823552",
@@ -394,8 +394,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:68bf6216-c6ba-448b-8a75-5da33971a187",
@@ -429,8 +429,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:905f4221-30fa-4c70-a3f3-1da436444fa6",
@@ -464,8 +464,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:f76c4231-bdc8-426b-a765-71ebdc2c1ea5",
@@ -499,8 +499,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:1360e802-af02-42de-944a-11ac81c9319b",
@@ -531,8 +531,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:06609b79-094b-4cb7-8343-b1853780c85e",
@@ -566,8 +566,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:e28e6320-f5ea-4fcd-882b-6ded42c532d1",
@@ -600,8 +600,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:49105570-268b-4272-81f9-e4dd2a6a3dee",
@@ -638,8 +638,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:3a6be5ae-c768-4c92-bae6-7013d1743fcf",
@@ -671,8 +671,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -706,8 +706,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -738,8 +738,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:8785fd19-204d-42ff-b42d-87852c19e7db",
@@ -773,8 +773,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:4d0f9106-f69a-4725-8a61-d9d5a886848b",
@@ -807,8 +807,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -843,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:2769c5c8-ab50-47fe-9957-b370638b325c",
@@ -878,8 +878,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:95ac99aa-608a-486e-931c-9eef2d3873d7",
@@ -913,8 +913,8 @@
           "ประเด็นพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     },
     {
       "id": "maehongson:ckan:e29b4680-5ca1-4577-992b-d81cc0e7f1ed",
@@ -948,8 +948,8 @@
           "ข้าว ข้าวโพดเลี้ยงสัตว์ ไก่เนื้อ ไก่ไข่"
         ]
       },
-      "fetched_at": "2027-01-01T05:56:15.696Z",
-      "updated_at": "2027-01-01T05:56:15.696Z"
+      "fetched_at": "2027-01-01T14:47:32.347Z",
+      "updated_at": "2027-01-01T14:47:32.347Z"
     }
   ],
   "env_readings": [
@@ -963,13 +963,13 @@
       "district": "ต.เวียงใต้ อ.ปาย",
       "latitude": 19.369637,
       "longitude": 98.43596,
-      "primary_value": 30.5,
+      "primary_value": 33.7,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 30.5,
-        "pm10": 40,
-        "aqi": 72,
+        "pm25": 33.7,
+        "pm10": 43,
+        "aqi": 85,
         "o3": null,
         "co": null,
         "no2": null,
@@ -977,8 +977,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.เวียงใต้ อ.ปาย, แม่ฮ่องสอน"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:air_quality:air4thai:o29",
@@ -990,13 +990,13 @@
       "district": "ต.แม่สะเรียง อ.แม่สะเรียง",
       "latitude": 18.158912,
       "longitude": 97.93271,
-      "primary_value": 25.2,
+      "primary_value": 23.8,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 25.2,
+        "pm25": 23.8,
         "pm10": null,
-        "aqi": 51,
+        "aqi": 47,
         "o3": null,
         "co": null,
         "no2": null,
@@ -1004,8 +1004,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.แม่สะเรียง อ.แม่สะเรียง, แม่ฮ่องสอน"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:air_quality:air4thai:58t",
@@ -1017,13 +1017,13 @@
       "district": "ต.จองคำ อ.เมือง",
       "latitude": 19.30455,
       "longitude": 97.97165,
-      "primary_value": 21.4,
+      "primary_value": 21.9,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 21.4,
-        "pm10": 26,
-        "aqi": 41,
+        "pm25": 21.9,
+        "pm10": 27,
+        "aqi": 42,
         "o3": null,
         "co": null,
         "no2": null,
@@ -1031,8 +1031,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.จองคำ อ.เมือง, แม่ฮ่องสอน"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:air_quality:open_meteo:maehongson_center",
@@ -1044,19 +1044,19 @@
       "district": "อ.เมืองแม่ฮ่องสอน",
       "latitude": 19.300003,
       "longitude": 98,
-      "primary_value": 10.5,
+      "primary_value": 14.2,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 10.5,
-        "pm10": 10.5,
-        "us_aqi": 59,
-        "ozone": 122,
-        "no2": 0.4,
+        "pm25": 14.2,
+        "pm10": 14.3,
+        "us_aqi": 61,
+        "ozone": 64,
+        "no2": 12.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:11567355",
@@ -1068,22 +1068,22 @@
       "district": "อ.แม่สะเรียง",
       "latitude": 18.1003,
       "longitude": 97.8014,
-      "primary_value": 334.24,
+      "primary_value": 334.26,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 334.24,
+        "waterlevel_msl": 334.26,
         "waterlevel_m": null,
-        "storage_percent": 14.55,
+        "storage_percent": 15.53,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 1.74,
+        "diff_wl_bank": 1.72,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่คง",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:560",
@@ -1095,22 +1095,22 @@
       "district": "อ.เมืองแม่ฮ่องสอน",
       "latitude": 19.36703,
       "longitude": 97.96665,
-      "primary_value": 200.42,
+      "primary_value": 200.43,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 200.42,
+        "waterlevel_msl": 200.43,
         "waterlevel_m": null,
-        "storage_percent": 10.55,
+        "storage_percent": 10.67,
         "situation_level": 2,
         "river": "แม่น้ำปาย",
-        "diff_wl_bank": 5.56,
+        "diff_wl_bank": 5.55,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปางหมู",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:8269791",
@@ -1128,7 +1128,7 @@
       "metrics": {
         "waterlevel_msl": 140.34,
         "waterlevel_m": null,
-        "storage_percent": 10.44,
+        "storage_percent": 10.17,
         "situation_level": 2,
         "river": null,
         "diff_wl_bank": 2.32,
@@ -1136,8 +1136,8 @@
         "tambon": "แม่สวด",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:8269790",
@@ -1149,22 +1149,22 @@
       "district": "อ.สบเมย",
       "latitude": 17.93032,
       "longitude": 97.95737,
-      "primary_value": 158.64,
+      "primary_value": 158.65,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 158.64,
+        "waterlevel_msl": 158.65,
         "waterlevel_m": null,
-        "storage_percent": 62.29,
+        "storage_percent": 62.65,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 1.55,
+        "diff_wl_bank": 1.53,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แม่สวด",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:1317230",
@@ -1176,22 +1176,49 @@
       "district": "อ.แม่ลาน้อย",
       "latitude": 18.339649,
       "longitude": 97.918308,
-      "primary_value": 249.06,
+      "primary_value": 249.04,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 249.06,
+        "waterlevel_msl": 249.04,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 249.06,
+        "diff_wl_bank": 249.04,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "แม่ลาน้อย",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "maehongson:water_level:thaiwater:1317231",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.10",
+      "station_name": "บ้านพะมอลอ",
+      "district": "อ.แม่สะเรียง",
+      "latitude": 18.178425,
+      "longitude": 97.924056,
+      "primary_value": 204.56,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 204.56,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 204.56,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บ้านกาศ",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:1317234",
@@ -1203,49 +1230,76 @@
       "district": "อ.ปาย",
       "latitude": 19.221192,
       "longitude": 98.422328,
-      "primary_value": 444.91,
+      "primary_value": 444.9,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 444.91,
+        "waterlevel_msl": 444.9,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 444.91,
+        "diff_wl_bank": 444.9,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "เมืองแปง",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
-      "id": "maehongson:water_level:thaiwater:3294",
+      "id": "maehongson:water_level:thaiwater:1317235",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "Sw.5A",
-      "station_name": "บ้านท่าโป่งแดง",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.274008,
-      "longitude": 97.944801,
-      "primary_value": 175.87,
+      "station_id": "TSW.14",
+      "station_name": "ห้วยน้ำของ",
+      "district": "อ.ปางมะผ้า",
+      "latitude": 19.535209,
+      "longitude": 98.113684,
+      "primary_value": 334.83,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 175.87,
+        "waterlevel_msl": 334.83,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
-        "river": "แม่น้ำปาย",
-        "diff_wl_bank": 3.89,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ผาบ่อง",
+        "river": null,
+        "diff_wl_bank": 334.83,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "นาปู่ป้อม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "maehongson:water_level:thaiwater:1317236",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSW.15",
+      "station_name": "ปางหมู",
+      "district": "อ.เมืองแม่ฮ่องสอน",
+      "latitude": 19.333435,
+      "longitude": 97.950063,
+      "primary_value": 193.16,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 193.16,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 193.16,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ปางหมู",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:water_level:thaiwater:1317232",
@@ -1271,89 +1325,35 @@
         "tambon": "แม่คะตวน",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
-      "id": "maehongson:water_level:thaiwater:1317235",
+      "id": "maehongson:water_level:thaiwater:3294",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TSW.14",
-      "station_name": "ห้วยน้ำของ",
-      "district": "อ.ปางมะผ้า",
-      "latitude": 19.535209,
-      "longitude": 98.113684,
-      "primary_value": 334.84,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 334.84,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 334.84,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "นาปู่ป้อม",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "maehongson:water_level:thaiwater:1317236",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSW.15",
-      "station_name": "ปางหมู",
+      "station_id": "Sw.5A",
+      "station_name": "บ้านท่าโป่งแดง",
       "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.333435,
-      "longitude": 97.950063,
-      "primary_value": 193.14,
+      "latitude": 19.274008,
+      "longitude": 97.944801,
+      "primary_value": 175.87,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 193.14,
+        "waterlevel_msl": 175.87,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 193.14,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ปางหมู",
+        "river": "แม่น้ำปาย",
+        "diff_wl_bank": 3.89,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ผาบ่อง",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "maehongson:water_level:thaiwater:1317231",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSW.10",
-      "station_name": "บ้านพะมอลอ",
-      "district": "อ.แม่สะเรียง",
-      "latitude": 18.178425,
-      "longitude": 97.924056,
-      "primary_value": 204.53,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 204.53,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 204.53,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บ้านกาศ",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1637",
@@ -1365,39 +1365,39 @@
       "district": "อ.แม่ลาน้อย",
       "latitude": 18.407426,
       "longitude": 98.079866,
-      "primary_value": 1.5,
+      "primary_value": 2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 1.5,
-        "rain_1h": 0,
+        "rain_24h": 2,
+        "rain_1h": null,
         "tambon": "ห้วยห้อม",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
-      "id": "maehongson:rainfall:thaiwater:1123665",
+      "id": "maehongson:rainfall:thaiwater:1123984",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "STN1827",
-      "station_name": "บ้านห้วยเสือเฒ่า",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.260113,
-      "longitude": 97.905817,
+      "station_id": "STN2147",
+      "station_name": "บ้านท่าสองแคว",
+      "district": "อ.แม่ลาน้อย",
+      "latitude": 18.339602,
+      "longitude": 97.918252,
       "primary_value": 0.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": 0,
-        "tambon": "ผาบ่อง",
+        "rain_1h": null,
+        "tambon": "แม่ลาน้อย",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1123983",
@@ -1414,34 +1414,34 @@
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
         "rain_24h": 0.5,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยโป่ง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
-      "id": "maehongson:rainfall:thaiwater:1101198",
+      "id": "maehongson:rainfall:thaiwater:1618",
       "province_slug": "maehongson",
       "source_id": "maehongson_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "FA03",
-      "station_name": "วัดพระธาตุจอมมอญบ้านพะมะลอ",
+      "station_id": "STN0528",
+      "station_name": "บ้านแม่ต๊อบเหนือ",
       "district": "อ.แม่สะเรียง",
-      "latitude": 18.18664,
-      "longitude": 97.92074,
-      "primary_value": 0.2,
+      "latitude": 18.268933,
+      "longitude": 97.893112,
+      "primary_value": 0.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.2,
+        "rain_24h": 0.5,
         "rain_1h": null,
         "tambon": "บ้านกาศ",
-        "agency": "ปภ."
+        "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:50:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:642743",
@@ -1462,8 +1462,30 @@
         "tambon": "นาปู่ป้อม",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "maehongson:rainfall:thaiwater:1101198",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "FA03",
+      "station_name": "วัดพระธาตุจอมมอญบ้านพะมะลอ",
+      "district": "อ.แม่สะเรียง",
+      "latitude": 18.18664,
+      "longitude": 97.92074,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": null,
+        "tambon": "บ้านกาศ",
+        "agency": "ปภ."
+      },
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:560",
@@ -1484,8 +1506,8 @@
         "tambon": "ปางหมู",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:561",
@@ -1506,8 +1528,8 @@
         "tambon": "ขุนยวม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:562",
@@ -1528,8 +1550,8 @@
         "tambon": "เวียงใต้",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:563",
@@ -1550,8 +1572,8 @@
         "tambon": "เวียงเหนือ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:567",
@@ -1572,8 +1594,8 @@
         "tambon": "ปางมะผ้า",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1587",
@@ -1590,12 +1612,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยโป่ง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1588",
@@ -1612,12 +1634,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยปูลิง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1590",
@@ -1634,12 +1656,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ห้วยโป่ง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:rainfall:thaiwater:1591",
@@ -1656,34 +1678,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": 0,
+        "rain_1h": null,
         "tambon": "ผาบ่อง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "maehongson:rainfall:thaiwater:1592",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0635",
-      "station_name": "บ้านชานเมือง",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.312773,
-      "longitude": 97.985103,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ปางหมู",
-        "agency": "ทน."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:weather:tmd:48300",
@@ -1709,7 +1709,7 @@
         "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:weather:tmd:48325",
@@ -1735,7 +1735,7 @@
         "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "maehongson:hotspot:firms_viirs:maehongson",
@@ -1747,11 +1747,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดแม่ฮ่องสอน",
       "latitude": 19.302,
       "longitude": 97.9654,
-      "primary_value": 23,
+      "primary_value": 28,
       "primary_unit": "จุด/24ชม.",
       "status_label": "ปานกลาง",
       "metrics": {
-        "hotspot_count_24h": 23,
+        "hotspot_count_24h": 28,
         "high_confidence_count": 0,
         "max_frp_mw": 17.56,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -1812,6 +1812,14 @@
             "acq_time": "0703"
           },
           {
+            "lat": 19.68244,
+            "lon": 98.20557,
+            "frp": 6.63,
+            "confidence": "nominal",
+            "acq_date": "2027-01-01",
+            "acq_time": "0644"
+          },
+          {
             "lat": 18.30214,
             "lon": 98.34297,
             "frp": 6.37,
@@ -1834,188 +1842,12 @@
             "confidence": "low",
             "acq_date": "2026-12-31",
             "acq_time": "0703"
-          },
-          {
-            "lat": 17.9474,
-            "lon": 98.3085,
-            "frp": 4.83,
-            "confidence": "nominal",
-            "acq_date": "2026-12-31",
-            "acq_time": "0703"
           }
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2026-12-31T19:34:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "maehongson:earthquake:tmd:1797857246_1.8",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "earthquake",
-      "station_id": "1797857246_1.8",
-      "station_name": "ต.แม่นาเติง อ.ปาย จ.แม่ฮ่องสอน",
-      "district": "อ.ปาย",
-      "latitude": 19.477,
-      "longitude": 98.373,
-      "primary_value": 1.8,
-      "primary_unit": "M",
-      "status_label": "เบามาก",
-      "metrics": {
-        "magnitude": 1.8,
-        "depth_km": 1,
-        "origin_th": "ต.แม่นาเติง อ.ปาย จ.แม่ฮ่องสอน",
-        "origin_en": "Tambon Mae Na Toeng, Amphoe Pai, MaeHongSon",
-        "datetime_th": "21 ธ.ค. 2569 19:47",
-        "datetime_utc": "2026-12-21 12:47:26",
-        "link": "https://earthquake.tmd.go.th/",
-        "in_thailand": true,
-        "scope": "thailand",
-        "provider": "กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-21T12:47:26.000Z",
-      "fetched_at": "2027-01-01T05:48:51.467Z"
-    },
-    {
-      "id": "maehongson:earthquake:tmd:1797691963_2.1",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "earthquake",
-      "station_id": "1797691963_2.1",
-      "station_name": "ต.แม่สามแลบ อ.สบเมย จ.แม่ฮ่องสอน",
-      "district": "อ.สบเมย",
-      "latitude": 17.863,
-      "longitude": 97.773,
-      "primary_value": 2.1,
-      "primary_unit": "M",
-      "status_label": "เบา",
-      "metrics": {
-        "magnitude": 2.1,
-        "depth_km": 1,
-        "origin_th": "ต.แม่สามแลบ อ.สบเมย จ.แม่ฮ่องสอน",
-        "origin_en": "Tambon Mae Sam Laep, Amphoe SopMoei, MaeHongSon",
-        "datetime_th": "19 ธ.ค. 2569 21:52",
-        "datetime_utc": "2026-12-19 14:52:43",
-        "link": "https://earthquake.tmd.go.th/",
-        "in_thailand": true,
-        "scope": "thailand",
-        "provider": "กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-19T14:52:43.000Z",
-      "fetched_at": "2027-01-01T05:48:51.467Z"
-    },
-    {
-      "id": "maehongson:earthquake:tmd:1797417824_1.9",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "earthquake",
-      "station_id": "1797417824_1.9",
-      "station_name": "ต.หมอกจำแป่ อ.เมืองแม่ฮ่องสอน จ.แม่ฮ่องสอน (Tambon Mok Champae, Amphoe MueangMaeHongSon,",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.432,
-      "longitude": 97.92,
-      "primary_value": 1.9,
-      "primary_unit": "M",
-      "status_label": "เบามาก",
-      "metrics": {
-        "magnitude": 1.9,
-        "depth_km": 10,
-        "origin_th": "ต.หมอกจำแป่ อ.เมืองแม่ฮ่องสอน จ.แม่ฮ่องสอน (Tambon Mok Champae, Amphoe MueangMaeHongSon,",
-        "origin_en": "",
-        "datetime_th": "16 ธ.ค. 2569 17:43",
-        "datetime_utc": "2026-12-16 10:43:44",
-        "link": "https://earthquake.tmd.go.th/",
-        "in_thailand": true,
-        "scope": "thailand",
-        "provider": "กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-16T10:43:44.000Z",
-      "fetched_at": "2027-01-01T05:48:51.467Z"
-    },
-    {
-      "id": "maehongson:earthquake:tmd:1797857246_1.8",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "earthquake",
-      "station_id": "1797857246_1.8",
-      "station_name": "ต.แม่นาเติง อ.ปาย จ.แม่ฮ่องสอน",
-      "district": "อ.ปาย",
-      "latitude": 19.477,
-      "longitude": 98.373,
-      "primary_value": 1.8,
-      "primary_unit": "M",
-      "status_label": "เบามาก",
-      "metrics": {
-        "magnitude": 1.8,
-        "depth_km": 1,
-        "origin_th": "ต.แม่นาเติง อ.ปาย จ.แม่ฮ่องสอน",
-        "origin_en": "Tambon Mae Na Toeng, Amphoe Pai, MaeHongSon",
-        "datetime_th": "21 ธ.ค. 2569 19:47",
-        "datetime_utc": "2026-12-21 12:47:26",
-        "link": "https://earthquake.tmd.go.th/",
-        "in_thailand": true,
-        "scope": "thailand",
-        "provider": "กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-21T12:47:26.000Z",
-      "fetched_at": "2027-01-01T05:49:04.804Z"
-    },
-    {
-      "id": "maehongson:earthquake:tmd:1797691963_2.1",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "earthquake",
-      "station_id": "1797691963_2.1",
-      "station_name": "ต.แม่สามแลบ อ.สบเมย จ.แม่ฮ่องสอน",
-      "district": "อ.สบเมย",
-      "latitude": 17.863,
-      "longitude": 97.773,
-      "primary_value": 2.1,
-      "primary_unit": "M",
-      "status_label": "เบา",
-      "metrics": {
-        "magnitude": 2.1,
-        "depth_km": 1,
-        "origin_th": "ต.แม่สามแลบ อ.สบเมย จ.แม่ฮ่องสอน",
-        "origin_en": "Tambon Mae Sam Laep, Amphoe SopMoei, MaeHongSon",
-        "datetime_th": "19 ธ.ค. 2569 21:52",
-        "datetime_utc": "2026-12-19 14:52:43",
-        "link": "https://earthquake.tmd.go.th/",
-        "in_thailand": true,
-        "scope": "thailand",
-        "provider": "กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-19T14:52:43.000Z",
-      "fetched_at": "2027-01-01T05:49:04.804Z"
-    },
-    {
-      "id": "maehongson:earthquake:tmd:1797417824_1.9",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_tmd_weather",
-      "metric_type": "earthquake",
-      "station_id": "1797417824_1.9",
-      "station_name": "ต.หมอกจำแป่ อ.เมืองแม่ฮ่องสอน จ.แม่ฮ่องสอน (Tambon Mok Champae, Amphoe MueangMaeHongSon,",
-      "district": "อ.เมืองแม่ฮ่องสอน",
-      "latitude": 19.432,
-      "longitude": 97.92,
-      "primary_value": 1.9,
-      "primary_unit": "M",
-      "status_label": "เบามาก",
-      "metrics": {
-        "magnitude": 1.9,
-        "depth_km": 10,
-        "origin_th": "ต.หมอกจำแป่ อ.เมืองแม่ฮ่องสอน จ.แม่ฮ่องสอน (Tambon Mok Champae, Amphoe MueangMaeHongSon,",
-        "origin_en": "",
-        "datetime_th": "16 ธ.ค. 2569 17:43",
-        "datetime_utc": "2026-12-16 10:43:44",
-        "link": "https://earthquake.tmd.go.th/",
-        "in_thailand": true,
-        "scope": "thailand",
-        "provider": "กองเฝ้าระวังแผ่นดินไหว กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2026-12-16T10:43:44.000Z",
-      "fetched_at": "2027-01-01T05:49:04.804Z"
+      "observed_at": "2027-01-01T06:44:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     }
   ],
   "news": [
@@ -2034,7 +1866,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_sao_c72af5c4c3536e92959a3eda",
@@ -2051,7 +1883,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_sao_8f1fafecb0c8fa2c1f92f046",
@@ -2068,7 +1900,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_sao_2a7e7360acc3317ad647d3a9",
@@ -2085,7 +1917,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_sao_87ab36dcc1fe69ceede27dec",
@@ -2102,7 +1934,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_sao_dcb2cb82ad087c47691aba10",
@@ -2119,7 +1951,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_nacc_fdbea25962858fcfb4e21521",
@@ -2136,7 +1968,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_nacc_aae8cf0ab12bf8fba23d8297",
@@ -2153,7 +1985,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_nacc_a3fb249d2e45b15af9d4d447",
@@ -2170,7 +2002,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_nacc_db39f7188953af8cfe48f155",
@@ -2187,7 +2019,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_nacc_2a925426e2f67c4a471116c3",
@@ -2204,24 +2036,24 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
-      "id": "maehongson_nacc_539b4fb05683536d7f80b79c",
+      "id": "maehongson_nacc_0762c58d3349091a6c3d739a",
       "province_slug": "maehongson",
       "source_id": "maehongson_nacc_watch",
-      "title": "[ป.ป.ช.] ป.ป.ช. แม่ฮ่องสอน เผยระบบโซลาร์เซลล์สูบน้ำ 12 จุด ส่วนใหญ่ใช้งานไม่ได้แต่แรก",
-      "summary": "ภารกิจป้องกันการทุจริต — ป.ป.ช. แม่ฮ่องสอน เผยระบบโซลาร์เซลล์สูบน้ำ 12 จุด ส่วนใหญ่ใช้งานไม่ได้แต่แรก (แหล่งข่าว: tcijthai)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVWFk1TDBGcVdLZkM2dVhEbVNOakJEX3V5LXJITmRDY09xT1BYQzZzUmFqbExrTEZVZkhXSnZjT3l3ZWdkdXl4cFRyWGotX2drUVZjOEIzbEpETFpiTkU1Zw?oc=5",
-      "agency": "ป.ป.ช. / tcijthai",
-      "published_at": "2021-02-18T08:00:00.000Z",
+      "title": "[ป.ป.ช.] ป.ป.ช.สรุป โซลาร์เซลล์แก้ภัยแล้งแม่ฮ่องสอน ล้มเหลว ผลาญงบฯ 45 ล้าน",
+      "summary": "ภารกิจป้องกันการทุจริต — ป.ป.ช.สรุป โซลาร์เซลล์แก้ภัยแล้งแม่ฮ่องสอน ล้มเหลว ผลาญงบฯ 45 ล้าน (แหล่งข่าว: Thairath.co.th)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YbDA1WFlQMzQ5Z281NDI0c1pnUGtlMFhUX1lpak1VVzBKV1RpSXN5VDdueC12WHNNdy0xLUo0SUZ1N0NqQ1hXYUlUR0hZS1dQdW05UGNrR1pud1JKN2tEMQ?oc=5",
+      "agency": "ป.ป.ช. / Thairath.co.th",
+      "published_at": "2021-02-17T08:00:00.000Z",
       "tags": [
         "แม่ฮ่องสอน",
         "ป.ป.ช.",
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "maehongson_news_77df2822b09c00c352f34744",
@@ -2237,23 +2069,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
-    },
-    {
-      "id": "maehongson_news_b2b97a8d19c7442b9c1ac962",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_news_rss",
-      "title": "รองผู้ว่าราชการจังหวัดแม่ฮ่องสอน นำทุกภาคส่วนร่วมกันประกาศเจตนารมณ์ในวันต่อต้านคอร์รัปชั่นสากล (ประเทศไทย) จังหวัดแม่ฮ่องสอน - สำนักงานประชาสัมพันธ์ที่ 3",
-      "summary": "รองผู้ว่าราชการจังหวัดแม่ฮ่องสอน นำทุกภาคส่วนร่วมกันประกาศเจตนารมณ์ในวันต่อต้านคอร์รัปชั่นสากล (ประเทศไทย) จังหวัดแม่ฮ่องสอน สำนักงานประชาสัมพันธ์ที่ 3",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYZDZEWE1VNldXRFJfWGlwTklSYllqUXN0ZFg4Z05QejB3akR0b09QbnZVal9wbFJjOXFmaXh4eXJsUDVkVEd2eDJwRUszRUs2Zmc3b3d4ek8wSEVaZzBfTDJxMDNqUktxcEN2QW9OVjBjei1mY25fbW94OA?oc=5",
-      "agency": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "tags": [
-        "แม่ฮ่องสอน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
+      "fetched_at": "2027-01-01T14:48:06.712Z"
     },
     {
       "id": "maehongson_news_a0cdd88e87bdc0e492670d46",
@@ -2269,7 +2085,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
+      "fetched_at": "2027-01-01T14:48:06.712Z"
     },
     {
       "id": "maehongson_news_0c0781b60b54427f6435221d",
@@ -2285,39 +2101,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
-    },
-    {
-      "id": "maehongson_news_800c56345cde22a9434d515a",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_news_rss",
-      "title": "แม่ฮ่องสอนดันกิจกรรมรับท่องเที่ยวส่งท้ายปี ยืนเที่ยวท่ามกลางธรรมชาติที่ท้าทายด้วยจุดชมวิวทะเลหมอก 360 องศา - ทอล์คนิวส์ ออนไลน์",
-      "summary": "แม่ฮ่องสอนดันกิจกรรมรับท่องเที่ยวส่งท้ายปี ยืนเที่ยวท่ามกลางธรรมชาติที่ท้าทายด้วยจุดชมวิวทะเลหมอก 360 องศา ทอล์คนิวส์ ออนไลน์",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rNVlnTE1TQzBaYlF5bmNCaEcyb3R4bldCd2k1X2NrWDZPVHJxYXlhT2pFb2lVQ1ZJR2tvZVp2eFJORHN6UVJlLVkwRUh6R1RJQ3lGUA?oc=5",
-      "agency": "ทอล์คนิวส์ ออนไลน์",
-      "published_at": "2026-12-27T05:45:21.000Z",
-      "tags": [
-        "แม่ฮ่องสอน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
-    },
-    {
-      "id": "maehongson_news_1bd3152f0b7545e0a8c0ebc0",
-      "province_slug": "maehongson",
-      "source_id": "maehongson_news_rss",
-      "title": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย - แนวหน้า",
-      "summary": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย แนวหน้า",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbVlpdU5OVXQ4TGpaY2dtYmZzVWVlU24yNUt4V0tHdW13Y3YtX3d2aXJXcjVfRTBqYk9ua3d0SHJpTE01YUZxeHZfUjBNWnhBNUQ5MzNDekh2QQ?oc=5",
-      "agency": "แนวหน้า",
-      "published_at": "2026-12-27T23:02:51.000Z",
-      "tags": [
-        "แม่ฮ่องสอน",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
+      "fetched_at": "2027-01-01T14:48:06.712Z"
     },
     {
       "id": "maehongson_news_542dd31d52aa6291841162f0",
@@ -2333,7 +2117,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
+      "fetched_at": "2027-01-01T14:48:06.712Z"
+    },
+    {
+      "id": "maehongson_news_800c56345cde22a9434d515a",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_news_rss",
+      "title": "แม่ฮ่องสอนดันกิจกรรมรับท่องเที่ยวส่งท้ายปี ยืนเที่ยวท่ามกลางธรรมชาติที่ท้าทายด้วยจุดชมวิวทะเลหมอก 360 องศา - ทอล์คนิวส์ ออนไลน์",
+      "summary": "แม่ฮ่องสอนดันกิจกรรมรับท่องเที่ยวส่งท้ายปี ยืนเที่ยวท่ามกลางธรรมชาติที่ท้าทายด้วยจุดชมวิวทะเลหมอก 360 องศา ทอล์คนิวส์ ออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rNVlnTE1TQzBaYlF5bmNCaEcyb3R4bldCd2k1X2NrWDZPVHJxYXlhT2pFb2lVQ1ZJR2tvZVp2eFJORHN6UVJlLVkwRUh6R1RJQ3lGUA?oc=5",
+      "agency": "ทอล์คนิวส์ ออนไลน์",
+      "published_at": "2026-12-27T05:45:21.000Z",
+      "tags": [
+        "แม่ฮ่องสอน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:48:06.712Z"
+    },
+    {
+      "id": "maehongson_news_1bd3152f0b7545e0a8c0ebc0",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_news_rss",
+      "title": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย - แนวหน้า",
+      "summary": "ผวจ.แม่ฮ่องสอนนำสำรวจ ดอยเมี่ยง–ดอยธง ดันจุดชมวิวทะเลหมอก 360 องศาอำเภอปาย แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbVlpdU5OVXQ4TGpaY2dtYmZzVWVlU24yNUt4V0tHdW13Y3YtX3d2aXJXcjVfRTBqYk9ua3d0SHJpTE01YUZxeHZfUjBNWnhBNUQ5MzNDekh2QQ?oc=5",
+      "agency": "แนวหน้า",
+      "published_at": "2026-12-27T23:02:51.000Z",
+      "tags": [
+        "แม่ฮ่องสอน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:48:06.712Z"
     },
     {
       "id": "maehongson_news_6d4daeedfdb93f41141b2a1d",
@@ -2349,7 +2165,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T05:56:50.202Z"
+      "fetched_at": "2027-01-01T14:48:06.712Z"
+    },
+    {
+      "id": "maehongson_news_dedefb98a12ce8f189d320a2",
+      "province_slug": "maehongson",
+      "source_id": "maehongson_news_rss",
+      "title": "ผู้ว่าฯ แม่ฮ่องสอนแจงแม่น้ำสาละวินปนเปื้อนสารหนู ย้ำบ้านรักไทย-ปาย น้ำประปาสะอาด - Thai PBS",
+      "summary": "ผู้ว่าฯ แม่ฮ่องสอนแจงแม่น้ำสาละวินปนเปื้อนสารหนู ย้ำบ้านรักไทย-ปาย น้ำประปาสะอาด Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41b256SnljWGdiellBWnFKQUZoWUZnV21aa3p5allweFlVVVFOR2FIZndCbVplMTJwMF9VcHJkakFQMnpUWnJtR3laQ2RTVUZ3LTdHS2tKRjQ?oc=5",
+      "agency": "Thai PBS",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "tags": [
+        "แม่ฮ่องสอน",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:48:06.712Z"
     }
   ]
 }

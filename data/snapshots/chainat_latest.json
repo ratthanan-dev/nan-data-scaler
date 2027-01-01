@@ -1,6 +1,6 @@
 {
   "province": "chainat",
-  "generated_at": "2027-01-01T06:06:47.158Z",
+  "generated_at": "2027-01-01T14:58:51.798Z",
   "stats": {
     "checked": 387,
     "inserted": 387,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T05:49:04.324Z",
-      "source_modified_at": "2027-01-01T05:49:04.324Z",
+      "source_created_at": "2027-01-01T14:40:08.687Z",
+      "source_modified_at": "2027-01-01T14:40:08.687Z",
       "content_hash": "a7fb30e3f287f911fa2eda18fae2e71c9c53aa9e1bd9711b8f7cfab5e1367081",
       "search_text": "รายชื่ออำเภอจังหวัดชัยนาท Chai Nat 8 อำเภอ 53 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 1801 อำเภอเมืองชัยนาท Mueang Chai Nat 17000 ในเมือง, บ้านกล้วย, ท่าชัย, ชัยนาท, เขาท่าพระ, หาดท่าเสา, ธรรมามูล, เสือโฮก, นางลือ 1802 อำเภอมโนรมย์ Manorom 17110 คุ้งสำเภา, วัดโคก, ศิลาดาน, ท่าฉนวน, หางน้ำสาคร, ไร่พัฒนา, อู่ตะเภา 1803 อำเภอวัดสิงห์ Wat Sing 17120 วัดสิงห์, มะขามเฒ่า, หนองน้อย, หนองบัว, หนองขุ่น, บ่อแร่, วังหมัน 1804 อำเภอสรรพยา Sapphaya 17150 สรรพยา, ตลุก, เขาแก้ว, โพนางดำตก, โพนางดำออก, บางหลวง, หาดอาษา 1805 อำเภอสรรคบุรี Sankhaburi 17140 แพรกศรีราชา, เที่ยงแท้, ห้วยกรด, โพงาม, บางขุด, ดงคอน, ดอนกำ, ห้วยกรดพัฒนา 1806 อำเภอหันคา Hankha 17130 หันคา, บ้านเชี่ยน, ไพรนกยูง, หนองแซง, ห้วยงู, วังไก่เถื่อน, เด่นใหญ่, สามง่ามท่าโบสถ์ 1807 อำเภอหนองมะโมง Nong Mamong 17120 หนองมะโมง, วังตะเคียน, สะพานหิน, กุดจอก 1808 อำเภอเนินขาม Noen Kham 17130 เนินขาม, กะบกเตี้ย, สุขเดือนห้า",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 53,
         "province_code": "18"
       },
-      "fetched_at": "2027-01-01T05:49:04.324Z",
-      "updated_at": "2027-01-01T05:49:04.324Z"
+      "fetched_at": "2027-01-01T14:40:08.687Z",
+      "updated_at": "2027-01-01T14:40:08.687Z"
     },
     {
       "id": "chainat:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://cnt.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
-      "source_modified_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_modified_at": "2027-01-01T14:40:17.162Z",
       "content_hash": "3afe9cc4072762c311dd339467fb24688936ff1637b4f558c492bab93bffa571",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดชัยนาท ชัยนาท อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลสุขเดือนห้า อ.เนินขาม จ.ชัยนาท เนินขาม สุขเดือนห้า องค์การบริหารส่วนตำบลกะบกเตี้ย อ.เนินขาม จ.ชัยนาท เนินขาม กะบกเตี้ย องค์การบริหารส่วนตำบลวัดโคก อ.มโนรมย์ จ.ชัยนาท มโนรมย์ วัดโคก องค์การบริหารส่วนตำบลท่าฉนวน อ.มโนรมย์ จ.ชัยนาท มโนรมย์ ท่าฉนวน องค์การบริหารส่วนตำบลไร่พัฒนา อ.มโนรมย์ จ.ชัยนาท มโนรมย์ ไร่พัฒนา องค์การบริหารส่วนตำบลอู่ตะเภา อ.มโนรมย์ จ.ชัยนาท มโนรมย์ อู่ตะเภา องค์การบริหารส่วนตำบลเขาท่าพระ อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท เขาท่าพระ องค์การบริหารส่วนตำบลท่าชัย อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท ท่าชัย องค์การบริหารส่วนตำบลมะขามเฒ่า อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ มะขามเฒ่า องค์การบริหารส่วนตำบลวังหมัน อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ วังหมัน องค์การบริหารส่วนตำบลบ่อแร่ อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ บ่อแร่ องค์การบริหารส่วนตำบลหนองบัว อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ หนองบัว องค์การบริหารส่วนตำบลเที่ยงแท้ อ.สรรคบุรี จ.ชัยนาท สรรคบุรี เที่ยงแท้ องค์การบริหารส่วนตำบลเขาแก้ว อ.สรรพยา จ.ชัยนาท สรรพยา เขาแก้ว องค์การบริหารส่วนตำบลกุดจอก อ.หนองมะโมง จ.ชัยนาท หนองมะโมง กุดจอก องค์การบริหารส่วนตำบลสะพานหิน อ.หนองมะโมง จ.ชัยนาท หนองมะโมง สะพานหิน องค์การบริหารส่วนตำบลเด่นใหญ่ อ.หันคา จ.ชัยนาท หันคา เด่นใหญ่ องค์การบริหารส่วนตำบลไพรนกยูง อ.หันคา จ.ชัยนาท หันคา ไพรนกยูง องค์การบริหารส่วนตำบลหันคา อ.หันคา จ.ชัยนาท หันคา หันคา องค์การบริหารส่วนตำบลวังไก่เถื่อน อ.หันคา จ.ชัยนาท หันคา วังไก่เถื่อน เทศบาลตำบลเนินขาม อ.เนินขาม จ.ชัยนาท เนินขาม เนินขาม เทศบาลตำบลเสือโฮก อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท เสือโฮก เทศบาลตำบลบ้านกล้วย อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท บ้านกล้วย เทศบาลตำบลนางลือ อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท นางลือ เทศบาลตำบลชัยนาท อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท ชัยนาท เทศบาลตำบลหาดท่าเสา อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท หาดท่าเสา เทศบาลตำบลธรรมามูล อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท ธรรมามูล เทศบาลตำบลคุ้งสำเภา อ.มโนรมย์ จ.ชัยนาท มโนรมย์ คุ้งสำเภา เทศบาลตำบลหางน้ำสาคร อ.มโนรมย์ จ.ชัยนาท มโนรมย์ หางน้ำสาคร เทศบาลตำบลศิลาดาน อ.มโนรมย์ จ.ชัยนาท มโนรมย์ ศิลาดาน เทศบาลตำบลมโนรมย์ อ.มโนรมย์ จ.ชัยนาท มโนรมย์ คุ้งสำเภา เทศบาลตำบลวัดสิงห์ อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ วัดสิงห์ เทศบาลตำบลหนองขุ่น อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ หนองขุ่น เทศบาลตำบลหนองน้อย อ.วัดสิงห์ จ.ชัยนาท วัดสิงห์ หนองน้อย เทศบาลตำบลแพรกศรีราชา อ.สรรคบุรี จ.ชัยนาท สรรคบุรี แพรกศรีราชา เทศบาลตำบลสรรคบุรี อ.สรรคบุรี จ.ชัยนาท สรรคบุรี สรรคบุรี เทศบาลตำบลดงคอน อ.สรรคบุรี จ.ชัยนาท สรรคบุรี ดงคอน เทศบาลตำบลบางขุด อ.สรรคบุรี จ.ชัยนาท สรรคบุรี บางขุด เทศบาลตำบลห้วยกรด อ.สรรคบุรี จ.ชัยนาท สรรคบุรี ห้วยกรด เทศบาลตำบลโพงาม อ.สรรคบุรี จ.ชัยนาท สรรคบุรี โพงาม เทศบาลตำบลดอนกำ อ.สรรคบุรี จ.ชัยนาท สรรคบุรี ดอนกำ เทศบาลตำบลห้วยกรดพัฒนา อ.สรรคบุรี จ.ชัยนาท สรรคบุรี ห้วยกรดพัฒนา เทศบาลตำบลโพธิ์พิทักษ์ อ.สรรพยา จ.ชัยนาท สรรพยา โพธิ์พิทักษ์ เทศบาลตำบลสรรพยา อ.สรรพยา จ.ชัยนาท สรรพยา สรรพยา เทศบาลตำบลบางหลวง อ.สรรพยา จ.ชัยนาท สรรพยา บางหลวง เทศบาลตำบลหาดอาษา อ.สรรพยา จ.ชัยนาท สรรพยา หาดอาษา เทศบาลตำบลตลุก อ.สรรพยา จ.ชัยนาท สรรพยา ตลุก เทศบาลตำบลโพนางดำออก อ.สรรพยา จ.ชัยนาท สรรพยา โพนางดำออก เทศบาลตำบลเจ้าพระยา อ.สรรพยา จ.ชัยนาท สรรพยา เจ้าพระยา เทศบาลตำบลโพนางดำตก อ.สรรพยา จ.ชัยนาท สรรพยา โพนางดำตก เทศบาลตำบลวังตะเคียน อ.หนองมะโมง จ.ชัยนาท หนองมะโมง วังตะเคียน เทศบาลตำบลหนองมะโมง อ.หนองมะโมง จ.ชัยนาท หนองมะโมง หนองมะโมง เทศบาลตำบลหนองแซง อ.หันคา จ.ชัยนาท หันคา หนองแซง เทศบาลตำบลสามง่ามท่าโบสถ์ อ.หันคา จ.ชัยนาท หันคา สามง่ามท่าโบสถ์ เทศบาลตำบลหันคา อ.หันคา จ.ชัยนาท หันคา หันคา เทศบาลตำบลห้วยงู อ.หันคา จ.ชัยนาท หันคา ห้วยงู เทศบาลตำบลบ้านเชี่ยน อ.หันคา จ.ชัยนาท หันคา บ้านเชี่ยน เทศบาลตำบลสามง่ามพัฒนา อ.หันคา จ.ชัยนาท หันคา สามง่ามพัฒนา เทศบาลเมืองชัยนาท อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท ในเมือง องค์การบริหารส่วนจังหวัดชัยนาท อ.เมืองชัยนาท จ.ชัยนาท เมืองชัยนาท เขาท่าพระ",
       "raw_metadata": {
         "entity_count": 62,
         "subdomain": "cnt"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://cnt.audit.go.th/",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2026-09-25T08:15:47Z",
       "content_hash": "1863930c319f574677d2013b35dedb5779f31d845464f5da69c7f35817352fb6",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดชัยนาท ชัยนาท ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. สตจ.ชัยนาท เข้าร่วมประชุมเพื่อแสดงความเห็นถึงความเสี่ยงในการดำเนินโครงการเขื่อนป้องกันตลิ่งริมแม่น้ำน้อย หมู่ที่ 8 ต.บางขุด อ.สรรคบุรี จ.ชัยนาท ความยาวไม่น้อยกว่า 850 เมตร สำนักตรวจเงินแผ่นดินจังหวัดชัยนาท กิจกรรมตรวจสอบ สตง. สตจ.ชัยนาท เข้าร่วมประชุมเพื่อแสดงความเห็นถึงความเสี่ยงในการดำเนินโครงการก่อสร้างทางหลวงหมายเลข 32 สายโพนางดำออก – ท่าฉนวน ตอน บ.บางตาเณร – บ.ท่าทราย ระหว่าง กม.120+000 – กม.125+500 ระยะทางยาวประมาณ 4.500 กิโลเมตร สำนักตรวจเงินแผ่นดินจังหวัดชัยนาท ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. อบจ.ชัยนาทจ้างทำป้าย‘รูปนก’18 ล้าน - สตง.ตั้งประเด็นสอบ ‘สูงเกินจริง... สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. \"ชัยนาท\"ต้นแบบ \"บุรีรัมย์\"! สตง.เชือด \"อบจ.\" ใช้งบขนคนเชียร์ทีมกีฬา \"นักการเมือง\" สตง. / สำนักข่าวอิศรา",
@@ -172,8 +172,8 @@
         "report_count": 6,
         "region": "rao11"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_created_at": "2027-01-01T14:40:17.162Z",
       "source_modified_at": "2026-07-21T07:00:00.000Z",
       "content_hash": "8bb56517408d10a70248396673d828978d868e2b0575bd5e3b4b64207755c40a",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดชัยนาท ชัยนาท ภารกิจป้องกันการทุจริต ในประเทศ - ธงชัย ลุย ป.ป.ช. ชัยนาท ปลดล็อกถนนเข้าพื้นที่ทำกินชาวบ้าน แนวหน้า ภารกิจป้องกันการทุจริต ปปช.จังหวัดชัยนาทเยี่ยมชมการบริหารจัดการน้ำด้วยหลักการธนาคารน้ำใต้ดินของเทศบาลตำบลหนองมะโมง พร้อมขับเคลื่อนป้องปรามเฝ้าระวังปัญหาการทุจริต NBT CONNEXT ภารกิจป้องกันการทุจริต ‘ป.ป.ช.ชัยนาท’ จ่อขอข้อมูล ปกครองท้องถิ่นไปดูงานญี่ปุ่น ชี้ผู้อบรมบางรายยังต้องออกเงินเอง เดลินิวส์ ชี้มูลความผิด/ดำเนินคดี เจาะสำนวนแรก! ป.ป.ช.ชี้มูล 'อนุสรณ์ นาคาศัย' เอื้อทีมบอลชัยนาทใช้สนามกีฬาจว.-'อนุชา'รอด? สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี โดน 3 สำนวน! ป.ป.ช.ชี้มูล 'อนุสรณ์' นายก อบจ.ชัยนาท คดีอนุมัติงบสนับสนุนสมาคมกีฬา สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ฟันเลขาฯนายก อบจ.ชัยนาท ยื่นบัญชีเท็จ ซุกที่ดิน เงินฝาก ส่งศาลฎีกาฯพิพากษา สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 6,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T05:49:16.438Z",
-      "updated_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z",
+      "updated_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T05:52:25.139Z",
-      "source_modified_at": "2027-01-01T05:52:25.139Z",
+      "source_created_at": "2027-01-01T14:43:32.179Z",
+      "source_modified_at": "2027-01-01T14:43:32.179Z",
       "content_hash": "160f231de470b3cd8ba5b568edb713cbad8480d746811ce42609016cdddaf8a3",
       "search_text": "สถิติท่องเที่ยว จังหวัดชัยนาท Chai Nat ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1229154 คน รายได้ 2074.66 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T05:52:25.139Z",
-      "updated_at": "2027-01-01T05:52:25.139Z"
+      "fetched_at": "2027-01-01T14:43:32.179Z",
+      "updated_at": "2027-01-01T14:43:32.179Z"
     },
     {
       "id": "chainat:ckan:5a376f4e-c322-45fb-ba64-1fa6c019ff43",
@@ -290,8 +290,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:431560cb-2790-4d7b-bdb5-e0da129d1e0e",
@@ -323,8 +323,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:9c34be38-c0aa-45fd-8490-f0ea103cdbd3",
@@ -357,8 +357,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -392,8 +392,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:ad25923d-9597-4cb8-be98-9c31fb166c84",
@@ -426,8 +426,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -462,8 +462,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
@@ -496,8 +496,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
@@ -530,8 +530,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:5b3ab1a4-dc21-4d99-b476-709923203e0d",
@@ -564,8 +564,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
@@ -598,8 +598,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:47e24430-fd63-4979-8ffe-784562595266",
@@ -630,8 +630,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:3cb2f64e-4ed1-4639-bb89-ab9471d6a1f2",
@@ -662,8 +662,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:10b3e8d7-96b3-41a1-9965-34d47442e395",
@@ -696,8 +696,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:d9ca1901-86e0-45cd-a3ee-74c80edeed8a",
@@ -733,8 +733,8 @@
           "การพัฒนาการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์"
         ]
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:08ac450d-6836-4bb6-968d-14f3b7506172",
@@ -770,8 +770,8 @@
           "การพัฒนาการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์"
         ]
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:9a429d3c-3290-417f-b87c-aab8fb225e9a",
@@ -806,8 +806,8 @@
           "การพัฒนาการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์"
         ]
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:79cba70c-d29f-411c-9b27-f4168ae73cf7",
@@ -843,8 +843,8 @@
           "การพัฒนาการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์"
         ]
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:6af3dfcf-aaa7-4258-9e72-4d4d2c860a5c",
@@ -880,8 +880,8 @@
           "การพัฒนาการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์"
         ]
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:0dc11925-4049-4ce5-b001-f4eec9dfd2a1",
@@ -913,8 +913,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     },
     {
       "id": "chainat:ckan:3bd424db-b5c0-4249-a5cd-19bee9576d41",
@@ -949,8 +949,8 @@
           "การพัฒนาการท่องเที่ยววิถีชีวิตชุมชนเชิงสร้างสรรค์"
         ]
       },
-      "fetched_at": "2027-01-01T06:06:11.141Z",
-      "updated_at": "2027-01-01T06:06:11.141Z"
+      "fetched_at": "2027-01-01T14:58:14.132Z",
+      "updated_at": "2027-01-01T14:58:14.132Z"
     }
   ],
   "env_readings": [
@@ -964,22 +964,22 @@
       "district": "ต.บ้านกล้วย อ.เมือง",
       "latitude": 15.173475,
       "longitude": 100.132105,
-      "primary_value": 54.7,
+      "primary_value": 55.1,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 54.7,
+        "pm25": 55.1,
         "pm10": null,
-        "aqi": 146,
-        "o3": 25,
-        "co": 0.6,
-        "no2": 29,
-        "so2": 4,
+        "aqi": 147,
+        "o3": 42,
+        "co": 0.5,
+        "no2": 20,
+        "so2": 2,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บ้านกล้วย อ.เมือง, ชัยนาท"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:air_quality:open_meteo:chainat_center",
@@ -991,19 +991,19 @@
       "district": "อ.เมืองชัยนาท",
       "latitude": 15.200005,
       "longitude": 100.100006,
-      "primary_value": 10.1,
+      "primary_value": 15.4,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดีมาก",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 10.1,
-        "pm10": 10.2,
-        "us_aqi": 72,
-        "ozone": 156,
-        "no2": 1.7,
+        "pm25": 15.4,
+        "pm10": 15.7,
+        "us_aqi": 93,
+        "ozone": 99,
+        "no2": 9.8,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:water_level:thaiwater:80",
@@ -1015,22 +1015,22 @@
       "district": "อ.เมืองชัยนาท",
       "latitude": 15.25029,
       "longitude": 100.08347,
-      "primary_value": 16.03,
+      "primary_value": 16.12,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 16.03,
+        "waterlevel_msl": 16.12,
         "waterlevel_m": null,
-        "storage_percent": 89.53,
+        "storage_percent": 90.14,
         "situation_level": 4,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 1.51,
+        "diff_wl_bank": 1.42,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ธรรมามูล",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:water_level:thaiwater:2744",
@@ -1056,8 +1056,8 @@
         "tambon": "บางหลวง",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T08:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:water_level:thaiwater:89",
@@ -1069,22 +1069,22 @@
       "district": "อ.สรรพยา",
       "latitude": 15.10907,
       "longitude": 100.26785,
-      "primary_value": 4.27,
+      "primary_value": 4.25,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 4.27,
+        "waterlevel_msl": 4.25,
         "waterlevel_m": null,
-        "storage_percent": 10.28,
+        "storage_percent": 10.08,
         "situation_level": 2,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 11,
+        "diff_wl_bank": 11.03,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โพนางดำออก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:water_level:thaiwater:79",
@@ -1096,22 +1096,22 @@
       "district": "อ.เมืองชัยนาท",
       "latitude": 15.225,
       "longitude": 100.07824,
-      "primary_value": 15.2,
+      "primary_value": 15.28,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 15.2,
+        "waterlevel_msl": 15.28,
         "waterlevel_m": null,
-        "storage_percent": 55.09,
+        "storage_percent": 55.91,
         "situation_level": 3,
         "river": "แม่น้ำท่าจีน",
-        "diff_wl_bank": 4.21,
+        "diff_wl_bank": 4.14,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หาดท่าเสา",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:water_level:thaiwater:83",
@@ -1123,130 +1123,22 @@
       "district": "อ.มโนรมย์",
       "latitude": 15.3277,
       "longitude": 100.10913,
-      "primary_value": 15.04,
+      "primary_value": 15.13,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 15.04,
+        "waterlevel_msl": 15.13,
         "waterlevel_m": null,
-        "storage_percent": 46.28,
+        "storage_percent": 47.31,
         "situation_level": 3,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 4.56,
+        "diff_wl_bank": 4.48,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วัดโคก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:30:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chainat:water_level:thaiwater:1316723",
-      "province_slug": "chainat",
-      "source_id": "chainat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TTC02",
-      "station_name": "ปตร.ท่าโบสถ์",
-      "district": "อ.หันคา",
-      "latitude": 15.05395,
-      "longitude": 100.01206,
-      "primary_value": 13.59,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 13.59,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 13.59,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "สามง่ามท่าโบสถ์",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chainat:water_level:thaiwater:1316386",
-      "province_slug": "chainat",
-      "source_id": "chainat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "T.MakhamthaoRegulator",
-      "station_name": "T.ปตร.มะขามเฒ่า",
-      "district": "อ.วัดสิงห์",
-      "latitude": 15.222455,
-      "longitude": 100.062221,
-      "primary_value": 15.58,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 15.58,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 15.58,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "มะขามเฒ่า",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chainat:water_level:thaiwater:1316722",
-      "province_slug": "chainat",
-      "source_id": "chainat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TTC01",
-      "station_name": "ปตร.พลเทพ",
-      "district": "อ.เมืองชัยนาท",
-      "latitude": 15.215885,
-      "longitude": 100.073047,
-      "primary_value": 14.48,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 14.48,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 14.48,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "หาดท่าเสา",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chainat:water_level:thaiwater:1316391",
-      "province_slug": "chainat",
-      "source_id": "chainat_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "T.BorommathatRegulator",
-      "station_name": "T.ปตร.บรมธาตุ",
-      "district": "อ.เมืองชัยนาท",
-      "latitude": 15.15713,
-      "longitude": 100.152981,
-      "primary_value": 15.64,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 15.64,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 15.64,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ชัยนาท",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:20:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:water_level:thaiwater:1316387",
@@ -1258,22 +1150,152 @@
       "district": "อ.เมืองชัยนาท",
       "latitude": 15.214294,
       "longitude": 100.073325,
-      "primary_value": 15.59,
+      "primary_value": 15.68,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 15.59,
+        "waterlevel_msl": 15.68,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 15.59,
+        "diff_wl_bank": 15.68,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "หาดท่าเสา",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chainat:water_level:thaiwater:1316386",
+      "province_slug": "chainat",
+      "source_id": "chainat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "T.MakhamthaoRegulator",
+      "station_name": "T.ปตร.มะขามเฒ่า",
+      "district": "อ.วัดสิงห์",
+      "latitude": 15.222455,
+      "longitude": 100.062221,
+      "primary_value": 15.65,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 15.65,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 15.65,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "มะขามเฒ่า",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chainat:water_level:thaiwater:1316391",
+      "province_slug": "chainat",
+      "source_id": "chainat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "T.BorommathatRegulator",
+      "station_name": "T.ปตร.บรมธาตุ",
+      "district": "อ.เมืองชัยนาท",
+      "latitude": 15.15713,
+      "longitude": 100.152981,
+      "primary_value": 15.72,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 15.72,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 15.72,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ชัยนาท",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chainat:water_level:thaiwater:1316722",
+      "province_slug": "chainat",
+      "source_id": "chainat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTC01",
+      "station_name": "ปตร.พลเทพ",
+      "district": "อ.เมืองชัยนาท",
+      "latitude": 15.215885,
+      "longitude": 100.073047,
+      "primary_value": 14.52,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 14.52,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 14.52,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "หาดท่าเสา",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chainat:water_level:thaiwater:1316723",
+      "province_slug": "chainat",
+      "source_id": "chainat_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTC02",
+      "station_name": "ปตร.ท่าโบสถ์",
+      "district": "อ.หันคา",
+      "latitude": 15.05395,
+      "longitude": 100.01206,
+      "primary_value": 0,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0,
+        "diff_wl_bank_text": "เท่าระดับตลิ่ง",
+        "tambon": "สามง่ามท่าโบสถ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chainat:rainfall:thaiwater:1100896",
+      "province_slug": "chainat",
+      "source_id": "chainat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TA89",
+      "station_name": "วัดวังสาคร ม.6",
+      "district": "อ.สรรพยา",
+      "latitude": 15.10956,
+      "longitude": 100.27146,
+      "primary_value": 0.3,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.3,
+        "rain_1h": null,
+        "tambon": "โพนางดำออก",
+        "agency": "ปภ."
+      },
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:3679",
@@ -1294,8 +1316,8 @@
         "tambon": "บางหลวง",
         "agency": "อต."
       },
-      "observed_at": "2027-01-01T03:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T12:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:492342",
@@ -1316,8 +1338,8 @@
         "tambon": "ชัยนาท",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:492343",
@@ -1338,8 +1360,8 @@
         "tambon": "ชัยนาท",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:492345",
@@ -1360,8 +1382,8 @@
         "tambon": "มะขามเฒ่า",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:492355",
@@ -1382,8 +1404,8 @@
         "tambon": "บ้านกล้วย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:492356",
@@ -1404,8 +1426,8 @@
         "tambon": "บ้านกล้วย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:492358",
@@ -1426,30 +1448,30 @@
         "tambon": "สามง่ามท่าโบสถ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T14:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
-      "id": "chainat:rainfall:thaiwater:1100896",
+      "id": "chainat:rainfall:thaiwater:1100895",
       "province_slug": "chainat",
       "source_id": "chainat_thaiwater_rain",
       "metric_type": "rainfall",
-      "station_id": "TA89",
-      "station_name": "วัดวังสาคร ม.6",
+      "station_id": "TA85",
+      "station_name": "โรงเรียนวัดศรีมงคล หมู่ 2",
       "district": "อ.สรรพยา",
-      "latitude": 15.10956,
-      "longitude": 100.27146,
+      "latitude": 15.16741,
+      "longitude": 100.23777,
       "primary_value": 0,
       "primary_unit": "มม./24ชม.",
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
         "rain_1h": null,
-        "tambon": "โพนางดำออก",
+        "tambon": "หาดอาษา",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T04:50:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:1100897",
@@ -1470,8 +1492,30 @@
         "tambon": "โพนางดำออก",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T04:50:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
+    },
+    {
+      "id": "chainat:rainfall:thaiwater:1100899",
+      "province_slug": "chainat",
+      "source_id": "chainat_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TA94",
+      "station_name": "ศาลาเอนกประสงค์ หมู่ 1",
+      "district": "อ.หนองมะโมง",
+      "latitude": 15.29858,
+      "longitude": 99.85879,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "วังตะเคียน",
+        "agency": "ปภ."
+      },
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:1100900",
@@ -1492,8 +1536,8 @@
         "tambon": "วังตะเคียน",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T04:50:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:1100902",
@@ -1514,8 +1558,8 @@
         "tambon": "สุขเดือนห้า",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T04:50:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:1119550",
@@ -1536,8 +1580,8 @@
         "tambon": "สุขเดือนห้า",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T04:50:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:50:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:rainfall:thaiwater:1316386",
@@ -1558,52 +1602,8 @@
         "tambon": "มะขามเฒ่า",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chainat:rainfall:thaiwater:1316387",
-      "province_slug": "chainat",
-      "source_id": "chainat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "T.PholarhepRegulator",
-      "station_name": "T.ปตร.พลเทพ",
-      "district": "อ.เมืองชัยนาท",
-      "latitude": 15.214294,
-      "longitude": 100.073325,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "หาดท่าเสา",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
-    },
-    {
-      "id": "chainat:rainfall:thaiwater:1316390",
-      "province_slug": "chainat",
-      "source_id": "chainat_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "T.ManoromRegulator",
-      "station_name": "T.ปตร.มโนรมย์",
-      "district": "อ.มโนรมย์",
-      "latitude": 15.329102,
-      "longitude": 100.10484,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "วัดโคก",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T04:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "observed_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:weather:tmd:48402",
@@ -1629,7 +1629,7 @@
         "provider": "กรมอุตุนิยมวิทยา (TMD)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     },
     {
       "id": "chainat:hotspot:firms_viirs:chainat",
@@ -1669,7 +1669,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-31T19:34:00.000Z",
-      "fetched_at": "2027-01-01T05:48:51.456Z"
+      "fetched_at": "2027-01-01T14:40:01.091Z"
     }
   ],
   "news": [
@@ -1688,7 +1688,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_sao_47ec7e8bce29f229ae0467d0",
@@ -1705,7 +1705,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_sao_8be6a848f1552e7cc9113a91",
@@ -1722,7 +1722,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_sao_45a5991c92ea26b32b98b29a",
@@ -1739,7 +1739,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_sao_d274b26fd7cad079c3d1ac43",
@@ -1756,7 +1756,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_sao_b99b8553f8ab7f1436e1c9a1",
@@ -1773,7 +1773,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_nacc_d127b95a6eceeebd81dac95e",
@@ -1790,7 +1790,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_nacc_88e9cc5b8f905277f20ed38b",
@@ -1807,7 +1807,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_nacc_57662ae8ac65e3819682fa94",
@@ -1824,7 +1824,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_nacc_88b6135e65d10cac4c905f30",
@@ -1841,7 +1841,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_nacc_e434dc8e2d4868e1f1b70245",
@@ -1858,7 +1858,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
     },
     {
       "id": "chainat_nacc_1ee021e9a2a120c159aa4ac6",
@@ -1875,7 +1875,23 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T05:49:16.438Z"
+      "fetched_at": "2027-01-01T14:40:17.162Z"
+    },
+    {
+      "id": "chainat_news_c1279f24849ae58b77768553",
+      "province_slug": "chainat",
+      "source_id": "chainat_news_rss",
+      "title": "จังหวัดชัยนาท จัดพิธีทำบุญตักบาตร เนื่องในโอกาสวันขึ้นปีใหม่ พุทธศักราช 2570 ผู้ว่าราชการจังหวัดนำส่วนราชการและประชาชนร่วมสืบสานประเพณีอันดีงาม เพื่อความเป็นสิริมงคลแก่ชีวิตและครอบครัว - NBT CONNEXT",
+      "summary": "จังหวัดชัยนาท จัดพิธีทำบุญตักบาตร เนื่องในโอกาสวันขึ้นปีใหม่ พุทธศักราช 2570 ผู้ว่าราชการจังหวัดนำส่วนราชการและประชาชนร่วมสืบสานประเพณีอันดีงาม เพื่อความเป็นสิริมงคลแก่ชีวิตและครอบครัว NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3MEtRNnVJOFltTy14aUl3ems2THNtOHhHdXhVSE9CWDBtRUNLVDRjb2k2TzRlSDRRbGg1blo0S3p0TF8zTDBLY2U0c3VtM0pGSG5RTEM1RGpFVGk1MzNfREdfcS1LeEJaWGtrLQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2027-01-01T12:35:30.000Z",
+      "tags": [
+        "ชัยนาท",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
       "id": "chainat_news_ced5e0d53923641e841005b3",
@@ -1891,15 +1907,15 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
-      "id": "chainat_news_ea27e7d71e9d35b2340f926a",
+      "id": "chainat_news_6848bfee0617073d943d6239",
       "province_slug": "chainat",
       "source_id": "chainat_news_rss",
       "title": "งานจราจร สภ.หางน้ำสาคร จ.ชัยนาท ประชาสัมพันธ์ ปิดแยกหางน้ำสาคร - สวพ.FM91",
       "summary": "งานจราจร สภ.หางน้ำสาคร จ.ชัยนาท ประชาสัมพันธ์ ปิดแยกหางน้ำสาคร สวพ.FM91",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rdHRFRFJzckpwcS0zNW1YM2Vtb0tTa0pubktXN1l3NzQ1YTBfZ1VueWJSbG1DZWxpcGVpXzR2RmhCZHV5bU9TbzV0QXhuRXp3SlBB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94MjZDMTV6OXItUWJxcVlkbEtLZzBabXh3Nm9NOFRUZUxMRjlJT0VLUVZQeDc2X2dIRVdIYzI0eTVBNjRRM3h6cy1TS3E4UQ?oc=5",
       "agency": "สวพ.FM91",
       "published_at": "2026-12-30T04:33:44.000Z",
       "tags": [
@@ -1907,7 +1923,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
       "id": "chainat_news_2006d083c5d06e4ab0a45d28",
@@ -1923,39 +1939,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
-      "id": "chainat_news_341fe12e7545dc2e58254ccc",
+      "id": "chainat_news_2a9a03f73c70ef351390641d",
       "province_slug": "chainat",
       "source_id": "chainat_news_rss",
-      "title": "จังหวัดชัยนาท ร่วมเปิดงานประจำปีเจ้าพ่อกวนอูคุ้งสำเภา ประจำปี 2569 สืบสานประเพณีวัฒนธรรมไทยเชื้อสายจีน ส่งเสริมการท่องเที่ยวและกระตุ้นเศรษฐกิจชุมชน - NBT CONNEXT",
-      "summary": "จังหวัดชัยนาท ร่วมเปิดงานประจำปีเจ้าพ่อกวนอูคุ้งสำเภา ประจำปี 2569 สืบสานประเพณีวัฒนธรรมไทยเชื้อสายจีน ส่งเสริมการท่องเที่ยวและกระตุ้นเศรษฐกิจชุมชน NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2dEhNa1NLbndtUFZ6LXJab3dkRmlGc0taeVhBcGhqa3h5WWJ2RXpQRW5PZERmOFo1VjFFUWQyNWZMQjVNYkdjX2NUbU5vaE5aMTlfYTRWYUVBbnJGSmJJclJJV2hibmt1WEJqYw?oc=5",
+      "title": "จังหวัดชัยนาท จัดกิจกรรมสวดมนต์ข้ามปี ส่งท้ายปีเก่า ต้อนรับปีใหม่ 2570 เพื่อความเป็นสิริมงคล เสริมสร้างขวัญกำลังใจแก่ประชาชน - NBT CONNEXT",
+      "summary": "จังหวัดชัยนาท จัดกิจกรรมสวดมนต์ข้ามปี ส่งท้ายปีเก่า ต้อนรับปีใหม่ 2570 เพื่อความเป็นสิริมงคล เสริมสร้างขวัญกำลังใจแก่ประชาชน NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ScUtjRGtGcGlzb2tOSkVZc2puMFBpU0R4cWhZNVU0RXV5UmdUSnE2NEdMZWpqckNHZ1FoWUpDb2FMRTF4UkprcGFqWmhaUmRUVmkwZ2szVUV3LTY3YkFmZzdoRWpVQ05nOXc3bw?oc=5",
       "agency": "NBT CONNEXT",
-      "published_at": "2026-12-29T06:15:19.000Z",
+      "published_at": "2027-01-01T11:25:23.000Z",
       "tags": [
         "ชัยนาท",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
-    },
-    {
-      "id": "chainat_news_f6a27d160ae7997ec2608a7f",
-      "province_slug": "chainat",
-      "source_id": "chainat_news_rss",
-      "title": "INFO: ทรัพย์สิน 19.8 ล. 'ภูมิวัชร์ อุดมทรัพย์' ผู้ว่าราชการจังหวัดชัยนาท - สำนักข่าวอิศรา",
-      "summary": "INFO: ทรัพย์สิน 19.8 ล. 'ภูมิวัชร์ อุดมทรัพย์' ผู้ว่าราชการจังหวัดชัยนาท สำนักข่าวอิศรา",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81eFA4b2J2RXlFVkZSZTRCOFVmb0hsZERwRzRVcjdQVXg4RkZqNTZuaE5mcWtEN09iWU5MVkM3Q3lHOEhUSkVkRXVETC10ZUFYX2YtT2ZPZlFCU29JblF6SWh5SWNnZ00zTVFyYjQzZ212VnlpdF9NWQ?oc=5",
-      "agency": "สำนักข่าวอิศรา",
-      "published_at": "2026-12-12T08:00:00.000Z",
-      "tags": [
-        "ชัยนาท",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
       "id": "chainat_news_bbefeb3de1e717bf472996fb",
@@ -1971,39 +1971,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
-      "id": "chainat_news_1d66d2affc889eeb65285acf",
+      "id": "chainat_news_f6a27d160ae7997ec2608a7f",
       "province_slug": "chainat",
       "source_id": "chainat_news_rss",
-      "title": "หน่วยงานรัฐใจบาง! ปชส.ชัยนาท ขอโทษปมโพสต์ตัดพ้อข่าวยายลุยน้ำซื้อน้ำปลา อย่างว่า...กรมอุตุฯ ก็ทำมาแล้ว 6 ต.ค. 69 กลายเป็นอีกหนึ่งดราม่าของ “เพจหน่วยงานรัฐ” หลังเพจ **ประชาสัมพันธ์จังหวัดชัยนาท PR-Chainat** ออกมาโพสต์ข้อความเชิงตัดพ้อการนำเสนอข่าว คุณยายสมพงษ์ อายุ 78 ปี ชาว อ.สรรพยา จ.ชัยนาท ที่ต้องเดินลุยน้ำท่วมออกมาซื้อน้ำปลาไปทำกับข้าว โดยเพจตั้งคำถามว่า ทุกหน่วยงานในชัยนาทระดมกำลังช่วยเหลือประชาชนเต็มที่ แต่เหตุใดสื่อจึงนำเสนอเรื่อง “ป้าเดินมาเอาน้ำปลา” พร้อมถามว่าเป็นการสร้างดราม่า เรียกกระแส หรือเรื่องของจรรยาบรรณหรือไม่ ข่าวต้นเรื่องระบุว่า คุณยายสมพงษ์ต้องเดินลุยน้ำออกมาซื้อน้ำปลา เพราะต้องการนำไปทำอาหาร และบอกว่าใช้เกลือแทนน้ำปลาแล้วไม่อร่อย รวมทั้งบอกถึงความเหนื่อยจากการเดินฝ่าน้ำออกมา จนเรื่องราวถูกนำเสนอในฐานะภาพชีวิตของผู้ประสบภัยน้ำท่วม ไม่ได้มีเนื้อหาว่าหน่วยงานในจังหวัดไม่ให้ความช่วยเหลือแต่อย่างใด โพสต์ของ ปชส.ชัยนาท กลายเป็นกระแสร้อนทันที โดย “หนุ่ม กรรชัย” เข้าไปแสดงความคิดเห็นตอบโต้ ตั้งคำถามว่าการเสนอข่าวคุณยายเดินไปซื้อน้ำปลาเกี่ยวข้องกับความเสียหายของหน่วยงานอย - Facebook",
-      "summary": "หน่วยงานรัฐใจบาง! ปชส.ชัยนาท ขอโทษปมโพสต์ตัดพ้อข่าวยายลุยน้ำซื้อน้ำปลา อย่างว่า...กรมอุตุฯ ก็ทำมาแล้ว 6 ต.ค. 69 กลายเป็นอีกหนึ่งดราม่าของ “เพจหน่วยงานรัฐ” หลังเพจ **ประชาสัมพันธ์จังหวัดชัยนาท PR-Chainat** ออกมาโพสต์ข้อความเชิงตัดพ้อการนำเสนอข่าว คุณยายสมพงษ์ อายุ 78 ปี ชาว อ.สรรพยา จ.ชัยนาท ที่ต้องเดินลุยน้ำท่วมออกมาซื้อน้ำปลาไปทำกับข้าว โดยเพจตั้งคำถามว่า ทุกหน่วยงานในชัยนาทระดมกำลังช่วยเหลือประชาชนเต็มที่ แต่เหตุใดสื่อจึงนำเสนอเรื่อง “ป้าเดินมาเอาน้ำปลา” พร้อมถามว่าเป็นการสร้างดราม่า เรียกกระแส หรือเรื่องของจรรยาบรรณหรือไม่ ข่าวต้นเรื่องระบุว่า คุณยายสมพงษ์ต้องเดินลุยน้ำออกมาซื้อน้ำปลา เพราะ",
-      "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxPcHZJZDZUZnhjZkdZNVJkcVA5cWF3bzYyb2Z1NlNiWFpYZk4yMGIteUZaeGJZNHp6Tk4zeWU3eUxKQjlKYWtiZUhRNFBoRGZleEowbTcwc0MxSWdnMjRnUEh3LTZYTUpTTUpndHpfX2R6NVBmcnAxanVxXzRHV1hybmJYQnpKSTU2V2Y1bGN2U3UyTDZKRkJSTkNNdl84RVNNZ1dHMnhZSFRsR1FxRzlMR3c3dFh6SVlXN1BxNDNjZXdGTnUxR3BvR2tsZXhFT0V2OGdJaU9UYmlQdEhvRnJ3di1yYmxjSmF4M2xEYV9xOWNxTHpRcS01aWRuc0VoUk1lUkRoLVN3bXdGMlh6cDVXZlltRk9JRzd6OVhDOVh1eGxzS0dyRzRmYjh1QzRzY1lITjBKMEowYy1NZEpJM1ltOFFNRW4tblA2NzY1eDE2cHBJLWdSazZZVjlWa1lvc3lOczR0dzIxWWFrYWt1SkN1VXh0aGwxVF92cndOOU5aa2ZXM1pHY3FZejZMQlBJaHVDc013Ui1JZm01WGp6ZmoxSkItUEZZc21VcEpkbGgxVzZoTWNDaXBTMm0tZnc1UWdsdnZjUk1MaFJWTWp1UkZldVRKWnQ4U28xZDNGNmdWbm5BdkRYNGF6R01tRmJzMXF1cTdGaW1KZzJmQkxscXA0QnpWM1pVbFNYZGJWS3dYS01NYXlLQlVwdDdGbEJIY24yZFdtVHFWc3NKX3Q0UzNWekpWVXd5ZVhEd0ZBUFB5Sm1HeTRpc2hYRkNmSWZVY0htcHFuOTNvQmZtcDNPSlp2azZEeGFka0NaN0ZOTHdJSlljQVV3emVseEI2ZFZDWHEtX2s0SmZuZ1BEOE43TkdicnVxd3F5WHVYY0p0azNud01Ud0FneklCemZFQW9VTUhYTmQ3eEJxRV84TDdxblJST1pVNG8xNXZQbUhvM202TVVoSmpacWJxUTZKcTBUdXFOdURkaW9kbUk2Y1I4N1Q0X01uT1drbjJlTmMxRjFrWlZhUDRKQ2l4ZDBTcmZ5MDNOcnFFckV2SzNwQWRBN1lsWXBIV1dhYk9GeFozcGs3OTU5SGVJOFBjamVKVXFEWDFzVTBiblZLaWIwT2pYRjFvb1laaUVWci1xN3BEUzZEdER6MGQ4bzAwWjQycHdzNFBNWlpaaU1BWXFNWG9DSk1IUllFck1hbl96eUFtMDRnaEc2cXI0Y20zY0UwOWh2SnFINkRtS2x5VXp0N25Cd0pFRGV3OTNtSDJral9HUm01MnY5Q1NYY3FycUl0MXZCTE9JZUxBTWp2UGlQOHE2czQtMVhTbndYaGtwWGNvcU1mVGJZWkdBY1llSnk4SlVDcEdfcUxzVVMtWFl2Zw?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-10-06T07:00:00.000Z",
+      "title": "INFO: ทรัพย์สิน 19.8 ล. 'ภูมิวัชร์ อุดมทรัพย์' ผู้ว่าราชการจังหวัดชัยนาท - สำนักข่าวอิศรา",
+      "summary": "INFO: ทรัพย์สิน 19.8 ล. 'ภูมิวัชร์ อุดมทรัพย์' ผู้ว่าราชการจังหวัดชัยนาท สำนักข่าวอิศรา",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81eFA4b2J2RXlFVkZSZTRCOFVmb0hsZERwRzRVcjdQVXg4RkZqNTZuaE5mcWtEN09iWU5MVkM3Q3lHOEhUSkVkRXVETC10ZUFYX2YtT2ZPZlFCU29JblF6SWh5SWNnZ00zTVFyYjQzZ212VnlpdF9NWQ?oc=5",
+      "agency": "สำนักข่าวอิศรา",
+      "published_at": "2026-12-12T08:00:00.000Z",
       "tags": [
         "ชัยนาท",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     },
     {
-      "id": "chainat_news_5d58e892f7c9957f17b9fd4d",
+      "id": "chainat_news_ed25e79fdbf5cfa1183bc1c6",
       "province_slug": "chainat",
       "source_id": "chainat_news_rss",
-      "title": "งานแถลงข่าวงานเขื่อนเจ้าพระยารำลึก 70 ปี - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "งานแถลงข่าวงานเขื่อนเจ้าพระยารำลึก 70 ปี สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wczlQV3FVS202U09XSWsxQzdsSlItT3BOdFIxQTEzWW45UFhCQ3k1YlM0eUV5c0VzNWpOTFgzb0g5VE1JV3Z6THhtZ3lYN3RDemk1SkV4dkltaWh5WHM0bFNfcDNMbWtSSTZfMQ?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-12-07T08:00:00.000Z",
+      "title": "จังหวัดชัยนาท จัดพิธีทำบุญตักบาตร เนื่องในโอกาสวันขึ้นปีใหม่ พุทธศักราช 2570 ผู้ว่าราชการจังหวัดนำส่วนราชการและประชาชนร่วมสืบสานประเพณีอันดีงาม เพื่อความเป็นสิริมงคลแก่ชีวิตและครอบครัว - กรมประชาสัมพันธ์",
+      "summary": "จังหวัดชัยนาท จัดพิธีทำบุญตักบาตร เนื่องในโอกาสวันขึ้นปีใหม่ พุทธศักราช 2570 ผู้ว่าราชการจังหวัดนำส่วนราชการและประชาชนร่วมสืบสานประเพณีอันดีงาม เพื่อความเป็นสิริมงคลแก่ชีวิตและครอบครัว กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaZFlFQ3pIVklwTTl4Si1wRTNveXowcURCbllZRFhyUndMQ0RBUnQ5Q1VSMnhmZ3hRZDdVbGozaXB3NVlSS21tXzlpR2ZqS3JQNmFqc0l6emxoS3gyQzh0YUc5dzBGeklEdmJBVERvY2ZTMnVSZFE?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-31T08:00:00.000Z",
       "tags": [
         "ชัยนาท",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T06:06:45.227Z"
+      "fetched_at": "2027-01-01T14:58:49.877Z"
     }
   ]
 }
