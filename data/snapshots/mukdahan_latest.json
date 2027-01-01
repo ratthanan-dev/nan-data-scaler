@@ -1,9 +1,9 @@
 {
   "province": "mukdahan",
-  "generated_at": "2026-12-31T23:50:26.295Z",
+  "generated_at": "2027-01-01T06:20:51.419Z",
   "stats": {
-    "checked": 276,
-    "inserted": 276,
+    "checked": 277,
+    "inserted": 277,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "mukdahan_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "mukdahan_nasa_firms": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "mukdahan_civic_geo": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T23:15:10.482Z",
-      "source_modified_at": "2026-12-31T23:15:10.482Z",
+      "source_created_at": "2027-01-01T05:49:04.324Z",
+      "source_modified_at": "2027-01-01T05:49:04.324Z",
       "content_hash": "200486b2f5f1e6fa19fe40992e102c0835e1d61aa95954c74521a4cdbf3f6531",
       "search_text": "รายชื่ออำเภอจังหวัดมุกดาหาร Mukdahan 7 อำเภอ 53 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 4901 อำเภอเมืองมุกดาหาร Mueang Mukdahan 49000 มุกดาหาร, ศรีบุญเรือง, บ้านโคก, บางทรายใหญ่, โพนทราย, ผึ่งแดด, นาโสก, นาสีนวน, คำป่าหลาย, คำอาฮวน, ดงเย็น, ดงมอน, กุดแข้ 4902 อำเภอนิคมคำสร้อย Nikhom Kham Soi 49130 นิคมคำสร้อย, นากอก, หนองแวง, กกแดง, นาอุดม, โชคชัย, ร่มเกล้า 4903 อำเภอดอนตาล Don Tan 49120 ดอนตาล, โพธิ์ไทร, ป่าไร่, เหล่าหมี, บ้านบาก, นาสะเม็ง, บ้านแก้ง 4904 อำเภอดงหลวง Dong Luang 49140 ดงหลวง, หนองบัว, กกตูม, หนองแคน, ชะโนดน้อย, พังแดง 4905 อำเภอคำชะอี Khamcha-I 49110 บ้านซ่ง, คำชะอี, หนองเอี่ยน, บ้านค้อ, บ้านเหล่า, โพนงาม, เหล่าสร้างถ่อ, คำบก, น้ำเที่ยง 4906 อำเภอหว้านใหญ่ Wan Yai 49150 หว้านใหญ่, ป่งขาม, บางทรายน้อย, ชะโนด, ดงหมู 4907 อำเภอหนองสูง Nong Sung 49160 หนองสูง, โนนยาง, ภูวง, บ้านเป้า, หนองสูงใต้, หนองสูงเหนือ",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 53,
         "province_code": "49"
       },
-      "fetched_at": "2026-12-31T23:15:10.482Z",
-      "updated_at": "2026-12-31T23:15:10.482Z"
+      "fetched_at": "2027-01-01T05:49:04.324Z",
+      "updated_at": "2027-01-01T05:49:04.324Z"
     },
     {
       "id": "mukdahan:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://mdh.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
-      "source_modified_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_modified_at": "2027-01-01T05:49:16.438Z",
       "content_hash": "d1669936daca578c3ee69b8b37e4f9f9be2de5647d73e3927323affc489e0502",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดมุกดาหาร มุกดาหาร อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลคำชะอี อ.คำชะอี จ.มุกดาหาร คำชะอี คำชะอี องค์การบริหารส่วนตำบลคำบก อ.คำชะอี จ.มุกดาหาร คำชะอี คำบก องค์การบริหารส่วนตำบลน้ำเที่ยง อ.คำชะอี จ.มุกดาหาร คำชะอี น้ำเที่ยง องค์การบริหารส่วนตำบลบ้านค้อ อ.คำชะอี จ.มุกดาหาร คำชะอี บ้านค้อ องค์การบริหารส่วนตำบลบ้านซ่ง อ.คำชะอี จ.มุกดาหาร คำชะอี บ้านซ่ง องค์การบริหารส่วนตำบลบ้านเหล่า อ.คำชะอี จ.มุกดาหาร คำชะอี บ้านเหล่า องค์การบริหารส่วนตำบลโพนงาม อ.คำชะอี จ.มุกดาหาร คำชะอี โพนงาม องค์การบริหารส่วนตำบลหนองเอี่ยน อ.คำชะอี จ.มุกดาหาร คำชะอี หนองเอี่ยน องค์การบริหารส่วนตำบลเหล่าสร้างถ่อ อ.คำชะอี จ.มุกดาหาร คำชะอี เหล่าสร้างถ่อ องค์การบริหารส่วนตำบลชะโนดน้อย อ.ดงหลวง จ.มุกดาหาร ดงหลวง ชะโนดน้อย องค์การบริหารส่วนตำบลพังแดง อ.ดงหลวง จ.มุกดาหาร ดงหลวง พังแดง องค์การบริหารส่วนตำบลหนองบัว อ.ดงหลวง จ.มุกดาหาร ดงหลวง หนองบัว องค์การบริหารส่วนตำบลนาละเม็ง อ.ดอนตาล จ.มุกดาหาร ดอนตาล นาสะเม็ง องค์การบริหารส่วนตำบลบ้านบาก อ.ดอนตาล จ.มุกดาหาร ดอนตาล บ้านบาก องค์การบริหารส่วนตำบลป่าไร่ อ.ดอนตาล จ.มุกดาหาร ดอนตาล ป่าไร่ องค์การบริหารส่วนตำบลโพธิ์ไทร อ.ดอนตาล จ.มุกดาหาร ดอนตาล โพธิ์ไทร องค์การบริหารส่วนตำบลเหล่าหมี อ.ดอนตาล จ.มุกดาหาร ดอนตาล เหล่าหมี องค์การบริหารส่วนตำบลกกแดง อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย กกแดง องค์การบริหารส่วนตำบลโชคชัย อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย โชคชัย องค์การบริหารส่วนตำบลนากอก อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย นากอก องค์การบริหารส่วนตำบลนาอุดม อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย นาอุดม องค์การบริหารส่วนตำบลนิคมคำสร้อย อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย นิคมคำสร้อย องค์การบริหารส่วนตำบลหนองแวง อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย หนองแวง องค์การบริหารส่วนตำบลกุดแข้ อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร กุดแข้ องค์การบริหารส่วนตำบลบ้านโคก อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร บ้านโคก องค์การบริหารส่วนตำบลโนนยาง อ.หนองสูง จ.มุกดาหาร หนองสูง โนนยาง องค์การบริหารส่วนตำบลหนองสูงใต้ อ.หนองสูง จ.มุกดาหาร หนองสูง หนองสูงใต้ องค์การบริหารส่วนตำบลบางทรายน้อย อ.หว้านใหญ่ จ.มุกดาหาร หว้านใหญ่ บางทรายน้อย องค์การบริหารส่วนตำบลป่งขามดงหมู อ.หว้านใหญ่ จ.มุกดาหาร หว้านใหญ่ ป่งขามดงหมู เทศบาลตำบลคำอาฮวน อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร คำอาฮวน เทศบาลตำบลดงเย็น อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร ดงเย็น เทศบาลตำบลโพนทราย อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร โพนทราย เทศบาลตำบลคำป่าหลาย อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร คำป่าหลาย เทศบาลตำบลนาโสก อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร นาโสก เทศบาลตำบลดงมอน อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร ดงมอน เทศบาลตำบลผึ่งแดด อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร ผึ่งแดด เทศบาลตำบลบางทรายใหญ่ อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร บางทรายใหญ่ เทศบาลตำบลมุก อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร มุกดาหาร เทศบาลตำบลหว้านใหญ่ อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร หว้านใหญ๋ เทศบาลตำบลนาสีนวน อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร นาสีนวน เทศบาลตำบลคำชะอี อ.คำชะอี จ.มุกดาหาร คำชะอี คำชะอี เทศบาลตำบลดอนตาล อ.ดอนตาล จ.มุกดาหาร ดอนตาล ดอนตาล เทศบาลตำบลบ้านแก้ง อ.ดอนตาล จ.มุกดาหาร ดอนตาล บ้านแก้ง เทศบาลตำบลดอนตาลผาสุก อ.ดอนตาล จ.มุกดาหาร ดอนตาล ดอนตาล เทศบาลตำบลหนองแคน อ.ดงหลวง จ.มุกดาหาร ดงหลวง หนองแคน เทศบาลตำบลดงหลวง อ.ดงหลวง จ.มุกดาหาร ดงหลวง ดงหลวง เทศบาลตำบลกกตูม อ.ดงหลวง จ.มุกดาหาร ดงหลวง กกตูม เทศบาลตำบลนิคมคำสร้อย อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย นิคมคำสร้อย เทศบาลตำบลร่มเกล้า อ.นิคมคำสร้อย จ.มุกดาหาร นิคมคำสร้อย ร่มเกล้า เทศบาลตำบลชะโนด อ.หว้านใหญ่ จ.มุกดาหาร หว้านใหญ่ ชะโนด เทศบาลตำบลหนองสูงเหนือ อ.หนองสูง จ.มุกดาหาร หนองสูง หนองสูงเหนือ เทศบาลตำบลบ้านเป้า อ.หนองสูง จ.มุกดาหาร หนองสูง บ้านเป้า เทศบาลตำบลภูวง อ.หนองสูง จ.มุกดาหาร หนองสูง ภูวง เทศบาลเมืองมุกดาหาร อ.เมืองมุกดาหาร จ.มุกดาหาร เมืองมุกดาหาร มุกดาหาร องค์การบริหารส่วนจังหวัดมุกดาหาร อ.เมืองมุกดาหาร จ.มุกดาหาร - มุกดาหาร สภากาชาดไทย มุกดาหาร เขตปทุมวัน เมือง NULL จังหวัดมุกดาหาร มุกดาหาร เมืองมุกดาหาร เมืองมุกดาหาร NULL",
       "raw_metadata": {
         "entity_count": 57,
         "subdomain": "mdh"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://mdh.audit.go.th/",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
       "source_modified_at": "2026-09-29T02:31:01Z",
       "content_hash": "e5407b0d85f4e76380e2946b230887af7852f48a578f516860fdde49d1ed895d",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดมุกดาหาร มุกดาหาร ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การประชุมปิดการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนิน งานการบริหารจัดการอาคารสาธารณะขององค์การบริหารส่วนจังหวัดมุกดาหาร สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 5 (อุบลราชธานี) ตรวจสอบการปฏิบัติตามกฎหมาย ขอเชิญร่วม “คลินิกบูรณาการความรู้เพื่อเสริมสร้างวินัยการเงินการคลัง สตง.มุกดาหาร” สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร ตรวจสอบการปฏิบัติตามกฎหมาย พิธีเปิด “คลีนิกบูรณาการความรู้เพื่อเสริมสร้างวินัยการเงินการคลังของรัฐ สตง.มุกดาหาร” สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร กิจกรรมตรวจสอบ สตง. สตจ.มุกดาหาร ให้คำปรึกษาและหารือ แก่คณะเจ้าหน้าที่ อปท. สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร ตรวจสอบรายงานการเงิน การประชุมปิดตรวจ การตรวจสอบรายงานการเงิน ประจำปีงบประมาณ พ.ศ. 2568 ของเทศบาลเมืองมุกดาหาร สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ “สตง.” แนะเชิงระบบ “อปท.” เพิ่มประสิทธิภาพการจัดเก็บภาษีที่ดินฯ สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร ตรวจสอบรายงานการเงิน การประชุมปิดตรวจ การตรวจสอบรายงานการเงิน ประจำปีงบประมาณ พ.ศ. 2568 ขององค์การบริหารส่วนจังหวัดมุกดาหาร สำนักตรวจเงินแผ่นดินจังหวัดมุกดาหาร กิจกรรมตรวจสอบ สตง. สั่งชดใช้ 41ล.! สตง.ชี้มูลสนง.เกษตรมุกดาหาร ฮั้วสหกรณ์ฯ ทำเอกสารเท็จซื้อพันธุ์มะขาม-ยางปี55 สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. ชี้พฤติการณ์หาเสียง! สตง.สั่งเทศบาลมุกดาหารคืนเงิน10 ปี17.6 ล. แจกขวัญถุงผู้สูงอายุ สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. Investigative - เปิดกรุผลสอบสตง.(41) กองทุนพัฒนาสตรีมุกดาหาร ถูกสวมสิทธิไม่จ่ายหนี้ตามสัญญา สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. นักปั่นมุกดาหารร้องป.ป.ช.-สตง. เส้นทางปั่นจยย.เพิ่งเสร็จแต่ใช้ปั่นไม่ได้ สตง. / ผู้จัดการออนไลน์",
@@ -172,8 +172,8 @@
         "report_count": 11,
         "region": "rao5"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan:nacc:cases_and_ita",
@@ -200,16 +200,16 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
       "source_modified_at": "2026-12-28T12:28:30.000Z",
-      "content_hash": "d4d35746a2d0c4463fc120f88962c7956c9e4c52e12c60dd5f478f2f5a6f1acc",
-      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดมุกดาหาร มุกดาหาร ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ชี้มูลอดีตผู้ว่าฯ มุกดาหาร และพวก จัดซื้อสารเคมีแพง ไร้สำรวจภัยจริง ทำรัฐเสียหาย 125 ล้านบาท www.ch7.com ชี้มูลความผิด/ดำเนินคดี งานเข้าแล้ว! ป.ป.ช. ฟันอดีตผู้ว่าฯ มุกดาหาร ปมทุจริตเงินหลวง เปิดพฤติการณ์ฉาว สยามนิวส์ ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ชี้มูล \"อดีตผู้ว่าฯ มุกดาหาร\" กับพวก ทุจริตเงินทดรองภัยพิบัติ 125.8 ล้าน เนชั่นทีวี สถานีข่าว 24 ชั่วโมง ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. มุกดาหาร\" นำทีมเฝ้าระวังฯ ลงตรวจพื้นที่จริง “นาคาวิถี” ถนนเลียบโขง งบฯ 614 ล้าน เพื่อปิดความเสี่ยงตั้งแต่ระหว่างการบริหารสัญญา topnews.co.th ชี้มูลความผิด/ดำเนินคดี ถึงคิวมุกดาหาร! เปิดมติ ป.ป.ช.ชี้มูล อดีตผู้ว่าฯ-พวก คดีทุจริตซื้อยาปราบศัตรูพืช 224 ล. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.เชือด 2 อดีตผู้ว่าฯ มุกดาหาร-อุบลราชธานี คดีทุจริตจัดซื้อยาฆ่าแมลง thansettakij ภารกิจป้องกันการทุจริต ปปช. สอบ อบจ.มุกดาหาร สร้างถนนในเขตป่าสงวน พร้อมแจ้งความเอาผิดแล้ว Thaipost.net ลงพื้นที่ตรวจสอบ/ไต่สวน รายงาน-สกู๊ป - 23 ราย ตำแหน่งไหนบ้าง? โดนป.ป.ช.ไต่สวนคดีจัดซื้อสารกำจัดศัตรูพืช จ.มุกดาหาร สำนักข่าวอิศรา",
+      "content_hash": "48a2f01f94a07aa8f1f56bb9b7f7db351f2e5e2ba382e31ffeded024945fef3b",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดมุกดาหาร มุกดาหาร ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ชี้มูลอดีตผู้ว่าฯ มุกดาหาร และพวก จัดซื้อสารเคมีแพง ไร้สำรวจภัยจริง ทำรัฐเสียหาย 125 ล้านบาท www.ch7.com ชี้มูลความผิด/ดำเนินคดี งานเข้าแล้ว! ป.ป.ช. ฟันอดีตผู้ว่าฯ มุกดาหาร ปมทุจริตเงินหลวง เปิดพฤติการณ์ฉาว สยามนิวส์ ชี้มูลความผิด/ดำเนินคดี ป.ป.ช. ฟัน อดีตผู้ว่าฯ มุกดาหาร ทุจริตงบซื้อยากำจัดศัตรูพืช 125.8 ล้าน ข่าวสด ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. มุกดาหาร\" นำทีมเฝ้าระวังฯ ลงตรวจพื้นที่จริง “นาคาวิถี” ถนนเลียบโขง งบฯ 614 ล้าน เพื่อปิดความเสี่ยงตั้งแต่ระหว่างการบริหารสัญญา topnews.co.th ชี้มูลความผิด/ดำเนินคดี ถึงคิวมุกดาหาร! เปิดมติ ป.ป.ช.ชี้มูล อดีตผู้ว่าฯ-พวก คดีทุจริตซื้อยาปราบศัตรูพืช 224 ล. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.เชือด 2 อดีตผู้ว่าฯ มุกดาหาร-อุบลราชธานี คดีทุจริตจัดซื้อยาฆ่าแมลง thansettakij ภารกิจป้องกันการทุจริต ปปช. สอบ อบจ.มุกดาหาร สร้างถนนในเขตป่าสงวน พร้อมแจ้งความเอาผิดแล้ว Thaipost.net ลงพื้นที่ตรวจสอบ/ไต่สวน รายงาน-สกู๊ป - 23 ราย ตำแหน่งไหนบ้าง? โดนป.ป.ช.ไต่สวนคดีจัดซื้อสารกำจัดศัตรูพืช จ.มุกดาหาร สำนักข่าวอิศรา",
       "raw_metadata": {
         "item_count": 8,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T23:19:25.354Z",
-      "source_modified_at": "2026-12-31T23:19:25.354Z",
+      "source_created_at": "2027-01-01T05:52:25.139Z",
+      "source_modified_at": "2027-01-01T05:52:25.139Z",
       "content_hash": "110a338566002cdd1bc076072d4fbd915350b83b013833fc18c308b0a6c29990",
       "search_text": "สถิติท่องเที่ยว จังหวัดมุกดาหาร Mukdahan ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1914481 คน รายได้ 3792.1 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T23:19:25.354Z",
-      "updated_at": "2026-12-31T23:19:25.354Z"
+      "fetched_at": "2027-01-01T05:52:25.139Z",
+      "updated_at": "2027-01-01T05:52:25.139Z"
     },
     {
       "id": "mukdahan:ckan:d613c3b4-d57f-46c1-9c10-5fd7110a7a93",
@@ -293,8 +293,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -328,8 +328,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:717e5d8e-0762-480f-9596-a293b2b87170",
@@ -364,8 +364,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:ab0c1621-0740-4d3b-9d77-abea3e0a3114",
@@ -399,8 +399,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:c10bc3de-27e7-4c44-8f01-0a46be570f74",
@@ -432,8 +432,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:3a0850d8-7166-474f-9738-e3b0194f726b",
@@ -467,8 +467,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:53d8c70d-e01e-41ec-baa6-235806e4342c",
@@ -508,8 +508,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:624944d3-317b-467d-89c0-60970b9055f6",
@@ -543,8 +543,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:081099e6-7023-4965-a907-f1ed754ecec2",
@@ -578,8 +578,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:834065f9-dd1f-469f-ad70-3d6eaaae25fe",
@@ -613,8 +613,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:1e3a547a-5107-43cf-a1b6-4524d92cbbe4",
@@ -646,8 +646,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:0174173f-b959-4a3d-b550-2a39fc51ad5d",
@@ -680,8 +680,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:5ef1d87d-11b0-4873-abc3-84f0928772d9",
@@ -714,8 +714,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -746,8 +746,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:456b01cc-7005-4af3-9877-f43b19939dc4",
@@ -784,8 +784,8 @@
           "แผนพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:117b2de4-bb5a-48a1-a168-7e96c3c383fa",
@@ -823,8 +823,8 @@
           "แผนพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:a16789ae-a5fd-44de-af67-59c9970279da",
@@ -858,8 +858,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -894,8 +894,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:2397da4d-cc8f-4a26-acc7-521bc4fe019a",
@@ -928,8 +928,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     },
     {
       "id": "mukdahan:ckan:3c11e3c9-fd75-494f-940a-ea053c62d529",
@@ -965,8 +965,8 @@
           "แผนพัฒนาจังหวัด"
         ]
       },
-      "fetched_at": "2026-12-31T23:49:51.473Z",
-      "updated_at": "2026-12-31T23:49:51.473Z"
+      "fetched_at": "2027-01-01T06:20:18.301Z",
+      "updated_at": "2027-01-01T06:20:18.301Z"
     }
   ],
   "env_readings": [
@@ -980,13 +980,13 @@
       "district": "ต.มุกดาหาร อ.เมือง",
       "latitude": 16.54257,
       "longitude": 104.7192,
-      "primary_value": 44.3,
+      "primary_value": 39.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 44.3,
-        "pm10": 71,
-        "aqi": 119,
+        "pm25": 39.3,
+        "pm10": 66,
+        "aqi": 106,
         "o3": null,
         "co": null,
         "no2": null,
@@ -994,8 +994,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.มุกดาหาร อ.เมือง, มุกดาหาร"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:air_quality:open_meteo:mukdahan_center",
@@ -1007,19 +1007,19 @@
       "district": "อ.เมืองมุกดาหาร",
       "latitude": 16.5,
       "longitude": 104.70001,
-      "primary_value": 7.4,
+      "primary_value": 7.2,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 7.4,
-        "pm10": 8.2,
-        "us_aqi": 60,
-        "ozone": 84,
-        "no2": 2,
+        "pm25": 7.2,
+        "pm10": 7.5,
+        "us_aqi": 55,
+        "ozone": 109,
+        "no2": 0.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:water_level:thaiwater:2910",
@@ -1031,22 +1031,22 @@
       "district": "อ.เมืองมุกดาหาร",
       "latitude": 16.82538,
       "longitude": 101.35753,
-      "primary_value": 128.1,
+      "primary_value": 126.93,
       "primary_unit": "ม.รทก.",
       "status_label": "ล้นตลิ่ง",
       "metrics": {
-        "waterlevel_msl": 128.1,
+        "waterlevel_msl": 126.93,
         "waterlevel_m": null,
-        "storage_percent": 118.58,
+        "storage_percent": 120.94,
         "situation_level": 5,
         "river": "แม่น้ำโขง",
-        "diff_wl_bank": 9.2,
+        "diff_wl_bank": 10.37,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ศรีบุญเรือง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:water_level:thaiwater:740537",
@@ -1058,286 +1058,22 @@
       "district": "อ.เมืองมุกดาหาร",
       "latitude": 16.546862,
       "longitude": 104.730385,
-      "primary_value": 126.09,
+      "primary_value": 126.08,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 126.09,
+        "waterlevel_msl": 126.08,
         "waterlevel_m": null,
-        "storage_percent": 5.81,
+        "storage_percent": 5.72,
         "situation_level": 1,
         "river": "ห้วยมุก",
-        "diff_wl_bank": 10.67,
+        "diff_wl_bank": 10.68,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "มุกดาหาร",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1168",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0772",
-      "station_name": "บ้านโนนสว่าง",
-      "district": "อ.คำชะอี",
-      "latitude": 16.572523,
-      "longitude": 104.326139,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "คำชะอี",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:3671",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "48383",
-      "station_name": "มุกดาหาร",
-      "district": "อ.เมืองมุกดาหาร",
-      "latitude": 16.54139,
-      "longitude": 104.72889,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": null,
-        "tambon": "มุกดาหาร",
-        "agency": "อต."
-      },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:740537",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "AIT008",
-      "station_name": "สะพานห้วยมุก",
-      "district": "อ.เมืองมุกดาหาร",
-      "latitude": 16.546862,
-      "longitude": 104.730385,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "มุกดาหาร",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:855490",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU100",
-      "station_name": "อุทยานแห่งชาติภูผาเทิบ",
-      "district": "อ.เมืองมุกดาหาร",
-      "latitude": 16.433405,
-      "longitude": 104.80253,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "นาสีนวน",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1109572",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "ONE083",
-      "station_name": "โรงเรียนบำรุงพงศ์อุปถัมป์",
-      "district": "อ.นิคมคำสร้อย",
-      "latitude": 16.341194,
-      "longitude": 104.52085,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "โชคชัย",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1109575",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "ONE086",
-      "station_name": "โรงเรียนบ้านโสก",
-      "district": "อ.ดงหลวง",
-      "latitude": 16.798079,
-      "longitude": 104.516464,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ดงหลวง",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1123799",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1961",
-      "station_name": "บ้านกกกอก",
-      "district": "อ.ดงหลวง",
-      "latitude": 16.869939,
-      "longitude": 104.213428,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "กกตูม",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1123800",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1962",
-      "station_name": "บ้านป่าไม้พัฒนา",
-      "district": "อ.ดงหลวง",
-      "latitude": 16.821098,
-      "longitude": 104.118973,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "กกตูม",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1123801",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1963",
-      "station_name": "บ้านแมด",
-      "district": "อ.คำชะอี",
-      "latitude": 16.640448,
-      "longitude": 104.376085,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "บ้านเหล่า",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:1123802",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN1964",
-      "station_name": "บ้านแก้งช้างเนียม",
-      "district": "อ.คำชะอี",
-      "latitude": 16.569722,
-      "longitude": 104.277896,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "คำชะอี",
-        "agency": "ทน."
-      },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:8269872",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU210",
-      "station_name": "ที่ทำการอุทยานแห่งชาติภูสระดอกบัว",
-      "district": "อ.ดอนตาล",
-      "latitude": 16.23258,
-      "longitude": 104.78207,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "ป่าไร่",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "mukdahan:rainfall:thaiwater:8269881",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "MOU215",
-      "station_name": "ที่ทำการวนอุทยานดงบังอี่",
-      "district": "อ.นิคมคำสร้อย",
-      "latitude": 16.34674,
-      "longitude": 104.58482,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": 0,
-        "tambon": "นากอก",
-        "agency": "พพภ"
-      },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:rainfall:thaiwater:406",
@@ -1358,8 +1094,8 @@
         "tambon": "คำอาฮวน",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:rainfall:thaiwater:407",
@@ -1380,8 +1116,8 @@
         "tambon": "ดอนตาล",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:rainfall:thaiwater:408",
@@ -1402,8 +1138,298 @@
         "tambon": "น้ำเที่ยง",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1168",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0772",
+      "station_name": "บ้านโนนสว่าง",
+      "district": "อ.คำชะอี",
+      "latitude": 16.572523,
+      "longitude": 104.326139,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "คำชะอี",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:3671",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "48383",
+      "station_name": "มุกดาหาร",
+      "district": "อ.เมืองมุกดาหาร",
+      "latitude": 16.54139,
+      "longitude": 104.72889,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": null,
+        "tambon": "มุกดาหาร",
+        "agency": "อต."
+      },
+      "observed_at": "2027-01-01T03:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:740537",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "AIT008",
+      "station_name": "สะพานห้วยมุก",
+      "district": "อ.เมืองมุกดาหาร",
+      "latitude": 16.546862,
+      "longitude": 104.730385,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "มุกดาหาร",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:855490",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU100",
+      "station_name": "อุทยานแห่งชาติภูผาเทิบ",
+      "district": "อ.เมืองมุกดาหาร",
+      "latitude": 16.433405,
+      "longitude": 104.80253,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นาสีนวน",
+        "agency": "พพภ"
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1109572",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "ONE083",
+      "station_name": "โรงเรียนบำรุงพงศ์อุปถัมป์",
+      "district": "อ.นิคมคำสร้อย",
+      "latitude": 16.341194,
+      "longitude": 104.52085,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "โชคชัย",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1109575",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "ONE086",
+      "station_name": "โรงเรียนบ้านโสก",
+      "district": "อ.ดงหลวง",
+      "latitude": 16.798079,
+      "longitude": 104.516464,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ดงหลวง",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1123799",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1961",
+      "station_name": "บ้านกกกอก",
+      "district": "อ.ดงหลวง",
+      "latitude": 16.869939,
+      "longitude": 104.213428,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "กกตูม",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1123800",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1962",
+      "station_name": "บ้านป่าไม้พัฒนา",
+      "district": "อ.ดงหลวง",
+      "latitude": 16.821098,
+      "longitude": 104.118973,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "กกตูม",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1123801",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1963",
+      "station_name": "บ้านแมด",
+      "district": "อ.คำชะอี",
+      "latitude": 16.640448,
+      "longitude": 104.376085,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านเหล่า",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:1123802",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN1964",
+      "station_name": "บ้านแก้งช้างเนียม",
+      "district": "อ.คำชะอี",
+      "latitude": 16.569722,
+      "longitude": 104.277896,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "คำชะอี",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:8269872",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU210",
+      "station_name": "ที่ทำการอุทยานแห่งชาติภูสระดอกบัว",
+      "district": "อ.ดอนตาล",
+      "latitude": 16.23258,
+      "longitude": 104.78207,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ป่าไร่",
+        "agency": "พพภ"
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:rainfall:thaiwater:8269881",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "MOU215",
+      "station_name": "ที่ทำการวนอุทยานดงบังอี่",
+      "district": "อ.นิคมคำสร้อย",
+      "latitude": 16.34674,
+      "longitude": 104.58482,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นากอก",
+        "agency": "พพภ"
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "mukdahan:weather:tmd:48383",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48383",
+      "station_name": "สถานีอุตุนิยมวิทยา มุกดาหาร",
+      "district": "สถานีมุกดาหาร",
+      "latitude": 16.54139,
+      "longitude": 104.72889,
+      "primary_value": 18,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 18,
+        "max_temp_c": 32.4,
+        "min_temp_c": 18,
+        "relative_humidity_pct": 90,
+        "pressure_hpa": 1015.65,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-01T00:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "mukdahan:hotspot:firms_viirs:mukdahan",
@@ -1415,11 +1441,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดมุกดาหาร",
       "latitude": 16.5425,
       "longitude": 104.7209,
-      "primary_value": 4,
+      "primary_value": 3,
       "primary_unit": "จุด/24ชม.",
       "status_label": "เฝ้าระวังเล็กน้อย",
       "metrics": {
-        "hotspot_count_24h": 4,
+        "hotspot_count_24h": 3,
         "high_confidence_count": 0,
         "max_frp_mw": 2.01,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -1454,20 +1480,12 @@
             "confidence": "nominal",
             "acq_date": "2026-12-31",
             "acq_time": "1751"
-          },
-          {
-            "lat": 16.74354,
-            "lon": 104.25117,
-            "frp": 0.18,
-            "confidence": "nominal",
-            "acq_date": "2026-12-30",
-            "acq_time": "1813"
           }
         ],
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-31T17:51:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     }
   ],
   "news": [
@@ -1486,7 +1504,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_sao_9e26664e848f402e998a1477",
@@ -1503,7 +1521,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_sao_6fe0f552a2a2b984607dda15",
@@ -1520,7 +1538,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_sao_b632b2de591abebf89770b35",
@@ -1537,7 +1555,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_sao_39712ee984235830997d77ed",
@@ -1554,7 +1572,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_sao_0db3c2d3e973d5e033928a9f",
@@ -1571,7 +1589,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_nacc_d3335079f831a9fc92555f86",
@@ -1588,7 +1606,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_nacc_f28f19b5c97d793d750f291c",
@@ -1605,24 +1623,24 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
-      "id": "mukdahan_nacc_c5dbdc5a2082f91b55a72781",
+      "id": "mukdahan_nacc_029cb0ee673b82c5a0f6a020",
       "province_slug": "mukdahan",
       "source_id": "mukdahan_nacc_watch",
-      "title": "[ป.ป.ช.] ป.ป.ช. ชี้มูล \"อดีตผู้ว่าฯ มุกดาหาร\" กับพวก ทุจริตเงินทดรองภัยพิบัติ 125.8 ล้าน",
-      "summary": "ชี้มูลความผิด/ดำเนินคดี — ป.ป.ช. ชี้มูล \"อดีตผู้ว่าฯ มุกดาหาร\" กับพวก ทุจริตเงินทดรองภัยพิบัติ 125.8 ล้าน (แหล่งข่าว: เนชั่นทีวี สถานีข่าว 24 ชั่วโมง)",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WYWxFWGdoM29MeFFnVmNVekRXX2d6bUR3ZTNGN0tYT2pLQjNuaU0xRHhESWMzenptUmk5MWowVnk3bWZVbUtHdDhfdUlYTG9GWEhsdVM3NXNpcTNRV2pGYl9B?oc=5",
-      "agency": "ป.ป.ช. / เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-      "published_at": "2026-12-28T06:26:00.000Z",
+      "title": "[ป.ป.ช.] ป.ป.ช. ฟัน อดีตผู้ว่าฯ มุกดาหาร ทุจริตงบซื้อยากำจัดศัตรูพืช 125.8 ล้าน",
+      "summary": "ชี้มูลความผิด/ดำเนินคดี — ป.ป.ช. ฟัน อดีตผู้ว่าฯ มุกดาหาร ทุจริตงบซื้อยากำจัดศัตรูพืช 125.8 ล้าน (แหล่งข่าว: ข่าวสด)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNzc2Z3RGT1RfeGhGN2dXQ3dVOXlPVEt2NVRCYVg0eE94MWUtOW16N0RKWnNJbXM0dkNGaE5PUFlhc0d1elUza3RLTEI5YjAwRWtTaW45RmV0MnNf?oc=5",
+      "agency": "ป.ป.ช. / ข่าวสด",
+      "published_at": "2026-12-28T06:03:00.000Z",
       "tags": [
         "มุกดาหาร",
         "ป.ป.ช.",
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_nacc_a62d54f2ca84f649a4615ad3",
@@ -1639,7 +1657,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_nacc_3a83fd37724fee23b1cd88d3",
@@ -1656,7 +1674,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_nacc_a206932a553b4fbf6d6ec656",
@@ -1673,7 +1691,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "mukdahan_news_15dcb4069da2c3f1fce925cd",
@@ -1689,23 +1707,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
-    },
-    {
-      "id": "mukdahan_news_74b269ec0454dd89cc6810b7",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_news_rss",
-      "title": "นายกเหล่ากาชาดจังหวัดมุกดาหาร ประชุมคณะกรรมการเหล่ากาชาดจังหวัดมุกดาหาร เตรียมความพร้อมจัดงานกาชาดและงานของดีจังหวัดมุกดาหาร ประจำปี 2570 - กรมประชาสัมพันธ์",
-      "summary": "นายกเหล่ากาชาดจังหวัดมุกดาหาร ประชุมคณะกรรมการเหล่ากาชาดจังหวัดมุกดาหาร เตรียมความพร้อมจัดงานกาชาดและงานของดีจังหวัดมุกดาหาร ประจำปี 2570 กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnYWxOSmxyVW1raEVLZDdjM2c4UzNtTVFMLVV6dlBwVVRGQklwalN4UUxUTDNyYUVHdktFajFGaExXTElkYXU1VzVndVF0MXBJNGNDNlM2dFFsN2V6VzZGOHFZS0VuQ3FnMXdZZ2hScFhzYTlwenc?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-31T07:54:08.000Z",
-      "tags": [
-        "มุกดาหาร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
+      "fetched_at": "2027-01-01T06:20:49.506Z"
     },
     {
       "id": "mukdahan_news_fc103ddffc036f7085df70f4",
@@ -1721,7 +1723,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
+      "fetched_at": "2027-01-01T06:20:49.506Z"
     },
     {
       "id": "mukdahan_news_c5dccf3adcfa1bc62a0cd5ee",
@@ -1737,7 +1739,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
+      "fetched_at": "2027-01-01T06:20:49.506Z"
+    },
+    {
+      "id": "mukdahan_news_74b269ec0454dd89cc6810b7",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_news_rss",
+      "title": "นายกเหล่ากาชาดจังหวัดมุกดาหาร ประชุมคณะกรรมการเหล่ากาชาดจังหวัดมุกดาหาร เตรียมความพร้อมจัดงานกาชาดและงานของดีจังหวัดมุกดาหาร ประจำปี 2570 - กรมประชาสัมพันธ์",
+      "summary": "นายกเหล่ากาชาดจังหวัดมุกดาหาร ประชุมคณะกรรมการเหล่ากาชาดจังหวัดมุกดาหาร เตรียมความพร้อมจัดงานกาชาดและงานของดีจังหวัดมุกดาหาร ประจำปี 2570 กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnYWxOSmxyVW1raEVLZDdjM2c4UzNtTVFMLVV6dlBwVVRGQklwalN4UUxUTDNyYUVHdktFajFGaExXTElkYXU1VzVndVF0MXBJNGNDNlM2dFFsN2V6VzZGOHFZS0VuQ3FnMXdZZ2hScFhzYTlwenc?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-31T07:54:08.000Z",
+      "tags": [
+        "มุกดาหาร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T06:20:49.506Z"
     },
     {
       "id": "mukdahan_news_c738ef3c8a0c19b57fc78857",
@@ -1753,7 +1771,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
+      "fetched_at": "2027-01-01T06:20:49.506Z"
     },
     {
       "id": "mukdahan_news_acc4e1e4c47b087eaa33713f",
@@ -1769,23 +1787,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
-    },
-    {
-      "id": "mukdahan_news_9252b4ea489f6917ff93610f",
-      "province_slug": "mukdahan",
-      "source_id": "mukdahan_news_rss",
-      "title": "ฟันอดีตผู้ว่าฯมุกดาหาร-พวก โกงงบซื้อยากำจัดศัตรูพืช 125 ล้าน - bangkokbiznews",
-      "summary": "ฟันอดีตผู้ว่าฯมุกดาหาร-พวก โกงงบซื้อยากำจัดศัตรูพืช 125 ล้าน bangkokbiznews",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wSGFEckc4WUpaM1BSY2xSYWVoNlFDdi1SNk1MUlZyZjJWSWNITDZSbDQ3MnU3c0MwdFZwVVBUMW1BZEJUMmlHaDhoaEVJYnM0M3R4VllUS2hVOFE?oc=5",
-      "agency": "bangkokbiznews",
-      "published_at": "2026-12-28T03:54:00.000Z",
-      "tags": [
-        "มุกดาหาร",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
+      "fetched_at": "2027-01-01T06:20:49.506Z"
     },
     {
       "id": "mukdahan_news_742cb129ee7b886a3b1a3388",
@@ -1801,7 +1803,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:50:24.328Z"
+      "fetched_at": "2027-01-01T06:20:49.506Z"
+    },
+    {
+      "id": "mukdahan_news_9252b4ea489f6917ff93610f",
+      "province_slug": "mukdahan",
+      "source_id": "mukdahan_news_rss",
+      "title": "ฟันอดีตผู้ว่าฯมุกดาหาร-พวก โกงงบซื้อยากำจัดศัตรูพืช 125 ล้าน - bangkokbiznews",
+      "summary": "ฟันอดีตผู้ว่าฯมุกดาหาร-พวก โกงงบซื้อยากำจัดศัตรูพืช 125 ล้าน bangkokbiznews",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wSGFEckc4WUpaM1BSY2xSYWVoNlFDdi1SNk1MUlZyZjJWSWNITDZSbDQ3MnU3c0MwdFZwVVBUMW1BZEJUMmlHaDhoaEVJYnM0M3R4VllUS2hVOFE?oc=5",
+      "agency": "bangkokbiznews",
+      "published_at": "2026-12-28T03:54:00.000Z",
+      "tags": [
+        "มุกดาหาร",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T06:20:49.506Z"
     }
   ]
 }

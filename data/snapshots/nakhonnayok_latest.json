@@ -1,9 +1,9 @@
 {
   "province": "nakhonnayok",
-  "generated_at": "2026-12-31T23:36:05.512Z",
+  "generated_at": "2027-01-01T06:08:04.374Z",
   "stats": {
-    "checked": 328,
-    "inserted": 328,
+    "checked": 329,
+    "inserted": 329,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "nakhonnayok_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "nakhonnayok_nasa_firms": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "nakhonnayok_nacc_watch": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "nakhonnayok_mots_tourism": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T23:15:10.482Z",
-      "source_modified_at": "2026-12-31T23:15:10.482Z",
+      "source_created_at": "2027-01-01T05:49:04.324Z",
+      "source_modified_at": "2027-01-01T05:49:04.324Z",
       "content_hash": "46dd6921852199d0ccfb859989a3ae2a77cd47f8a2e99b72f00730068ddf74ba",
       "search_text": "รายชื่ออำเภอจังหวัดนครนายก Nakhon Nayok 4 อำเภอ 41 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 2601 อำเภอเมืองนครนายก Mueang Nakhon Nayok 26000 นครนายก, ท่าช้าง, บ้านใหญ่, วังกระโจม, ท่าทราย, ดอนยอ, ศรีจุฬา, ดงละคร, ศรีนาวา, สาริกา, หินตั้ง, เขาพระ, พรหมณี 2602 อำเภอปากพลี Pak Phli 26130 เกาะหวาย, เกาะโพธิ์, ปากพลี, โคกกรวด, ท่าเรือ, หนองแสง, นาหินลาด 2603 อำเภอบ้านนา Ban Na 26110 บ้านนา, บ้านพร้าว, บ้านพริก, อาษา, ทองหลาง, บางอ้อ, พิกุลออก, ป่าขะ, เขาเพิ่ม, ศรีกะอาง 2604 อำเภอองครักษ์ Ongkharak 26120 พระอาจารย์, บึงศาล, ศีรษะกระบือ, โพธิ์แทน, บางสมบูรณ์, ทรายมูล, บางปลากด, บางลูกเสือ, องครักษ์, ชุมพล, คลองใหญ่",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 41,
         "province_code": "26"
       },
-      "fetched_at": "2026-12-31T23:15:10.482Z",
-      "updated_at": "2026-12-31T23:15:10.482Z"
+      "fetched_at": "2027-01-01T05:49:04.324Z",
+      "updated_at": "2027-01-01T05:49:04.324Z"
     },
     {
       "id": "nakhonnayok:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://nyk.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
-      "source_modified_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_modified_at": "2027-01-01T05:49:16.438Z",
       "content_hash": "b49c1ea4db711bd6ae0d2528d52c2ded1b30f6d161935a6dcbd28082813a0b45",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดนครนายก นครนายก อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลเขาเพิ่ม อ.บ้านนา จ.นครนายก บ้านนา เขาเพิ่ม องค์การบริหารส่วนตำบลทองหลาง อ.บ้านนา จ.นครนายก บ้านนา ทองหลาง องค์การบริหารส่วนตำบลบางอ้อ อ.บ้านนา จ.นครนายก บ้านนา บางอ้อ องค์การบริหารส่วนตำบลบ้านนา อ.บ้านนา จ.นครนายก บ้านนา บ้านนา องค์การบริหารส่วนตำบลบ้านพร้าว อ.บ้านนา จ.นครนายก บ้านนา บ้านพร้าว องค์การบริหารส่วนตำบลบ้านพริก อ.บ้านนา จ.นครนายก บ้านนา บ้านพริก องค์การบริหารส่วนตำบลป่าขะ อ.บ้านนา จ.นครนายก บ้านนา ป่าขะ องค์การบริหารส่วนตำบลศรีกะอาง อ.บ้านนา จ.นครนายก บ้านนา ศรีกะอาง องค์การบริหารส่วนตำบลอาษา อ.บ้านนา จ.นครนายก บ้านนา อาษา องค์การบริหารส่วนตำบลเกาะโพธิ์ อ.ปากพลี จ.นครนายก ปากพลี เกาะโพธิ์ องค์การบริหารส่วนตำบลเกาะหวาย อ.ปากพลี จ.นครนายก ปากพลี เกาะหวาย องค์การบริหารส่วนตำบลโคกกรวด อ.ปากพลี จ.นครนายก ปากพลี โคกกรวด องค์การบริหารส่วนตำบลท่าเรือ อ.ปากพลี จ.นครนายก ปากพลี ท่าเรือ องค์การบริหารส่วนตำบลนาหินลาด อ.ปากพลี จ.นครนายก ปากพลี นาหินลาด องค์การบริหารส่วนตำบลปากพลี อ.ปากพลี จ.นครนายก ปากพลี ปากพลี องค์การบริหารส่วนตำบลหนองแสง อ.ปากพลี จ.นครนายก ปากพลี หนองแสง องค์การบริหารส่วนตำบลเขาพระ อ.เมืองนครนายก จ.นครนายก เมืองนครนายก เขาพระ องค์การบริหารส่วนตำบลดงละคร อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ดงละคร องค์การบริหารส่วนตำบลดอนยอ อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ดอนยอ องค์การบริหารส่วนตำบลท่าช้าง อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ท่าช้าง องค์การบริหารส่วนตำบลท่าทราย อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ท่าทราย องค์การบริหารส่วนตำบลบ้านใหญ่ อ.เมืองนครนายก จ.นครนายก เมืองนครนายก บ้านใหญ่ องค์การบริหารส่วนตำบลพรหมณี อ.เมืองนครนายก จ.นครนายก เมืองนครนายก พรหมณี องค์การบริหารส่วนตำบลวังกระโจม อ.เมืองนครนายก จ.นครนายก เมืองนครนายก วังกระโจม องค์การบริหารส่วนตำบลศรีจุฬา อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ศรีจุฬา องค์การบริหารส่วนตำบลศรีนาวา อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ศรีนาวา องค์การบริหารส่วนตำบลสาริกา อ.เมืองนครนายก จ.นครนายก เมืองนครนายก สาริกา องค์การบริหารส่วนตำบลหินตั้ง อ.เมืองนครนายก จ.นครนายก เมืองนครนายก หินตั้ง องค์การบริหารส่วนตำบลคลองใหญ่ อ.องครักษ์ จ.นครนายก องครักษ์ คลองใหญ่ องค์การบริหารส่วนตำบลชุมพล อ.องครักษ์ จ.นครนายก องครักษ์ ชุมพล องค์การบริหารส่วนตำบลทรายมูล อ.องครักษ์ จ.นครนายก องครักษ์ ทรายมูล องค์การบริหารส่วนตำบลบางปลากด อ.องครักษ์ จ.นครนายก องครักษ์ บางปลากด องค์การบริหารส่วนตำบลบางลูกเสือ อ.องครักษ์ จ.นครนายก องครักษ์ บางลูกเสือ องค์การบริหารส่วนตำบลบางสมบูรณ์ อ.องครักษ์ จ.นครนายก องครักษ์ บางสมบูรณ์ องค์การบริหารส่วนตำบลบึงศาล อ.องครักษ์ จ.นครนายก องครักษ์ บึงศาล องค์การบริหารส่วนตำบลพระอาจารย์ อ.องครักษ์ จ.นครนายก องครักษ์ พระอาจารย์ องค์การบริหารส่วนตำบลโพธิ์แทน อ.องครักษ์ จ.นครนายก องครักษ์ โพธิ์แทน องค์การบริหารส่วนตำบลศีรษะกระบือ อ.องครักษ์ จ.นครนายก องครักษ์ ศีรษะกระบือ องค์การบริหารส่วนตำบลองครักษ์ อ.องครักษ์ จ.นครนายก องครักษ์ องครักษ์ เทศบาลตำบลท่าช้าง อ.เมืองนครนายก จ.นครนายก เมืองนครนายก ท่าช้าง เทศบาลตำบลบ้านนา อ.บ้านนา จ.นครนายก บ้านนา บ้านนา เทศบาลตำบลพิกุลออก อ.บ้านนา จ.นครนายก บ้านนา พิกุลออก เทศบาลตำบลเกาะหวาย อ.ปากพลี จ.นครนายก ปากพลี เกาะหวาย เทศบาลตำบลองครักษ์ อ.องครักษ์ จ.นครนายก องครักษ์ องครักษ์ เทศบาลเมืองนครนายก อ.เมืองนครนายก จ.นครนายก เมืองนครนายก เมืองนครนายก องค์การบริหารส่วนจังหวัดนครนายก อ.เมืองนครนายก จ.นครนายก เมืองนครนายก เมืองนครนายก เหล่ากาชาดจังหวัดนครนายก อ.เมืองนครนายก จ.นครนายก เมืองนครนายก เมืองนครนายก งบจังหวัดนครนายก อ.เมืองนครนายก จ.นครนายก เมืองนครนายก เมืองนครนายก",
       "raw_metadata": {
         "entity_count": 48,
         "subdomain": "nyk"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://nyk.audit.go.th/",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
       "source_modified_at": "2026-12-11T09:01:29Z",
       "content_hash": "cddb2f6354e7c3982484da52fbc0029619a74cc4bf928177ef19a0a438aa48d0",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดนครนายก นครนายก กิจกรรมตรวจสอบ สตง. รองผู้ตรวจเงินแผ่นดิน (สตภ.1) นำคณะลงพื้นที่คลองขนมจีน เพื่อสำรวจข้อมูลในโครงการ “Blue Value” ยกระดับการประเมินคุณค่าและบริหารจัดการทรัพยากรน้ำ สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) ตรวจสอบการปฏิบัติตามกฎหมาย ข้าราชการ สตภ.1 ตัวแทนสำนักงานการตรวจเงินแผ่นดิน เข้าร่วมประชุมระจำปีคณะอนุกรรมการด้านการตรวจสอบการปฏิบัติตามกฎหมาย ขององค์การสถาบันการตรวจสอบสูงสุดระหว่างประเทศ ครั้งที่ 23 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. รองผู้ตรวจเงินแผ่นดิน (สตภ.1) เป็นผู้แทน เข้าร่วมการประชุมระหว่างประเทศ “Closing the Loop: Towards Green Follow-Up Audit” ครั้งที่ 1 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 ร่วมประชุมเสวนา “จากความเสี่ยงด้านสภาพภูมิอากาศสู่ความเสี่ยงทางการคลัง” ในกิจกรรมคู่ขนานการประชุม IMF–ธนาคารโลก ปี 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. ผอ.สตง.นครนายก วอนเห็นใจสร้างตึกใหม่ล่าช้า เพราะถูกทิ้งงาน 2 รอบ สตง. / LINE TODAY กิจกรรมตรวจสอบ สตง. สตง. แจงตึกกำลังก่อสร้างใหม่ที่นครนายก ใช้บริษัทคนไทย ไม่ใช่ของบริษัทจีน สตง. / thairath.co.th",
@@ -172,8 +172,8 @@
         "report_count": 6,
         "region": "rao1"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok:nacc:cases_and_ita",
@@ -200,16 +200,16 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
       "source_modified_at": "2025-09-02T07:00:00.000Z",
-      "content_hash": "c18f886a2ef804d59b395581c5abf16d444d0926ab1567ac4b853601441eb9de",
-      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดนครนายก นครนายก ภารกิจป้องกันการทุจริต ป.ป.ช.รวบคาหอพักที่นครนายก อดีตผู้จัดการสาขาธนาคารรัฐ แอบถอนเงินลูกค้า เสียหาย 48 ล. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต สำนักงาน ป.ป.ช. ติดตามความคืบหน้าความเสี่ยงกรณีการลุกล้ำลำน้ำบริเวณแก่งเทียม จังหวัดนครนายก ภายใต้โครงการปักหมุดพื้นที่เสี่ยงต่อการทุจริต NBT CONNEXT ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ลุยตรวจสอบประเด็นการรุกล้ำแก่งเทียม จ.นครนายก เดลินิวส์ ภารกิจป้องกันการทุจริต ร้อง 'ป.ป.ช.' สอบนายก อบจ.นครนายก ส่อทุจริตต่อหน้าที่ Thaipost.net ภารกิจป้องกันการทุจริต ร้อง ป.ป.ช. สอบผอ. รร.นครนายกวิทยาคมจัดจ้างครูต่างชาติ thansettakij",
+      "content_hash": "08905786afa0401e16ade407bd5d22c46e231c5faaeb0c474180c2f994a4b25e",
+      "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดนครนายก นครนายก ภารกิจป้องกันการทุจริต ป.ป.ช.รวบคาหอพักที่นครนายก อดีตผู้จัดการสาขาธนาคารรัฐ แอบถอนเงินลูกค้า เสียหาย 48 ล. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต สำนักงาน ป.ป.ช. ติดตามความคืบหน้าความเสี่ยงกรณีการลุกล้ำลำน้ำบริเวณแก่งเทียม จังหวัดนครนายก ภายใต้โครงการปักหมุดพื้นที่เสี่ยงต่อการทุจริต NBT CONNEXT ภารกิจป้องกันการทุจริต ร้อง 'ป.ป.ช.' สอบนายก อบจ.นครนายก ส่อทุจริตต่อหน้าที่ Thaipost.net ภารกิจป้องกันการทุจริต ร้อง ป.ป.ช. สอบผอ. รร.นครนายกวิทยาคมจัดจ้างครูต่างชาติ thansettakij",
       "raw_metadata": {
-        "item_count": 5,
+        "item_count": 4,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T23:19:25.354Z",
-      "source_modified_at": "2026-12-31T23:19:25.354Z",
+      "source_created_at": "2027-01-01T05:52:25.139Z",
+      "source_modified_at": "2027-01-01T05:52:25.139Z",
       "content_hash": "59c7559d84dcb7b1529a4fbf0224c9e70971090851553c82c9044b741486925b",
       "search_text": "สถิติท่องเที่ยว จังหวัดนครนายก Nakhon Nayok ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 3053513 คน รายได้ 7671.62 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T23:19:25.354Z",
-      "updated_at": "2026-12-31T23:19:25.354Z"
+      "fetched_at": "2027-01-01T05:52:25.139Z",
+      "updated_at": "2027-01-01T05:52:25.139Z"
     },
     {
       "id": "nakhonnayok:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -288,8 +288,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:78dfaf94-74f3-4cf4-bfa9-f47a14aee866",
@@ -322,8 +322,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:38f9af11-8977-4c08-91e3-7fb667387660",
@@ -355,8 +355,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:e299f9c2-cea3-4da9-9326-e69b3b1761f1",
@@ -390,8 +390,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:95056e86-b69c-4d4d-a856-8e71cfbc2ec2",
@@ -422,8 +422,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:4cac504c-700c-4153-abc0-5f89acc5732b",
@@ -454,8 +454,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:67b37c29-0685-4761-a1dd-a3a7cf55ebaf",
@@ -488,8 +488,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -523,8 +523,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:f89c3261-cae5-4f8a-acb7-b2949a83e4a1",
@@ -557,8 +557,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:2c789b88-d31c-4378-aabe-ddaec7abe1f2",
@@ -588,8 +588,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:3dcbf017-9ef7-4420-9ba3-86d0ea14bb0e",
@@ -619,8 +619,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:4fc35743-c768-4eef-abdc-50127decf1b9",
@@ -654,8 +654,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:881ee641-b310-4c06-9648-8718e477011c",
@@ -688,8 +688,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:59f008a1-0dfb-458e-8134-025c28862c4e",
@@ -723,8 +723,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:68fb3120-6e29-4e0a-a04e-e01a6f82c40e",
@@ -758,8 +758,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:a8cf3dfe-9799-4443-a0a3-019d270de67c",
@@ -793,8 +793,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:239ed0b7-3116-42f1-9279-8ce0ee184abe",
@@ -828,8 +828,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:434ec3c8-5f02-429c-ac15-2ef48b6fc815",
@@ -864,8 +864,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:f1f053ec-cfcb-4cde-8864-4fd4cc8363ea",
@@ -899,8 +899,8 @@
           "ขยะ"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     },
     {
       "id": "nakhonnayok:ckan:f1ba293a-46b5-4a6d-9841-0bd53670c77c",
@@ -934,8 +934,8 @@
           "แผนพัฒนาจังหวัดนครนายก"
         ]
       },
-      "fetched_at": "2026-12-31T23:35:30.986Z",
-      "updated_at": "2026-12-31T23:35:30.986Z"
+      "fetched_at": "2027-01-01T06:07:30.871Z",
+      "updated_at": "2027-01-01T06:07:30.871Z"
     }
   ],
   "env_readings": [
@@ -949,22 +949,22 @@
       "district": "ต.บ้านใหญ่ อ.เมือง",
       "latitude": 14.20422,
       "longitude": 101.21509,
-      "primary_value": 36,
+      "primary_value": 36.1,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 36,
+        "pm25": 36.1,
         "pm10": null,
         "aqi": 94,
         "o3": 38,
-        "co": 0.3,
-        "no2": 13,
+        "co": 0.5,
+        "no2": 9,
         "so2": 1,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บ้านใหญ่ อ.เมือง, นครนายก"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:air_quality:open_meteo:nakhonnayok_center",
@@ -976,19 +976,19 @@
       "district": "อ.เมืองนครนายก",
       "latitude": 14.200005,
       "longitude": 101.20001,
-      "primary_value": 13.8,
+      "primary_value": 11.9,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 13.8,
-        "pm10": 13.9,
-        "us_aqi": 68,
-        "ozone": 13,
-        "no2": 18.5,
+        "pm25": 11.9,
+        "pm10": 12.1,
+        "us_aqi": 63,
+        "ozone": 148,
+        "no2": 2.4,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:505003",
@@ -1015,34 +1015,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T12:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "nakhonnayok:water_level:thaiwater:2687",
-      "province_slug": "nakhonnayok",
-      "source_id": "nakhonnayok_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "Ny.1B",
-      "station_name": "บ้านเขานางบวช",
-      "district": "อ.เมืองนครนายก",
-      "latitude": 14.24582,
-      "longitude": 101.27425,
-      "primary_value": 4.11,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 4.11,
-        "waterlevel_m": null,
-        "storage_percent": 27.69,
-        "situation_level": 2,
-        "river": "แม่น้ำนครนายก",
-        "diff_wl_bank": 4.7,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ศรีนาวา",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:175",
@@ -1069,7 +1042,7 @@
         "agency": "สสน."
       },
       "observed_at": "2026-12-31T18:50:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:1396860",
@@ -1081,22 +1054,22 @@
       "district": "อ.เมืองนครนายก",
       "latitude": 14.321305,
       "longitude": 101.30604,
-      "primary_value": 26.6,
+      "primary_value": 26.59,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 26.6,
+        "waterlevel_msl": 26.59,
         "waterlevel_m": null,
-        "storage_percent": 16.09,
+        "storage_percent": 15.8,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 2.89,
+        "diff_wl_bank": 2.9,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สาริกา",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:189",
@@ -1108,22 +1081,22 @@
       "district": "อ.องครักษ์",
       "latitude": 14.113633,
       "longitude": 101.01952,
-      "primary_value": 0.49,
+      "primary_value": 0.29,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.49,
+        "waterlevel_msl": 0.29,
         "waterlevel_m": null,
-        "storage_percent": 63.7,
+        "storage_percent": 60.23,
         "situation_level": 3,
         "river": "แม่น้ำนครนายก",
-        "diff_wl_bank": 2.09,
+        "diff_wl_bank": 2.29,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "องครักษ์",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:2689",
@@ -1149,35 +1122,35 @@
         "tambon": "ป่าขะ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
-      "id": "nakhonnayok:water_level:thaiwater:1316666",
+      "id": "nakhonnayok:water_level:thaiwater:2687",
       "province_slug": "nakhonnayok",
       "source_id": "nakhonnayok_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TNy11",
-      "station_name": "เขื่อนนายก",
+      "station_id": "Ny.1B",
+      "station_name": "บ้านเขานางบวช",
       "district": "อ.เมืองนครนายก",
-      "latitude": 14.18205,
-      "longitude": 101.162164,
-      "primary_value": 3.81,
+      "latitude": 14.24582,
+      "longitude": 101.27425,
+      "primary_value": 4.29,
       "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
+      "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 3.81,
+        "waterlevel_msl": 4.29,
         "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 3.81,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ท่าช้าง",
+        "storage_percent": 30.46,
+        "situation_level": 3,
+        "river": "แม่น้ำนครนายก",
+        "diff_wl_bank": 4.52,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ศรีนาวา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:1316665",
@@ -1189,22 +1162,49 @@
       "district": "อ.องครักษ์",
       "latitude": 14.212921,
       "longitude": 100.942453,
-      "primary_value": 1.17,
+      "primary_value": 1.18,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 1.17,
+        "waterlevel_msl": 1.18,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 1.17,
+        "diff_wl_bank": 1.18,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "โพธิ์แทน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "nakhonnayok:water_level:thaiwater:1316666",
+      "province_slug": "nakhonnayok",
+      "source_id": "nakhonnayok_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TNy11",
+      "station_name": "เขื่อนนายก",
+      "district": "อ.เมืองนครนายก",
+      "latitude": 14.18205,
+      "longitude": 101.162164,
+      "primary_value": 3.86,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 3.86,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 3.86,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่าช้าง",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:water_level:thaiwater:1316664",
@@ -1216,22 +1216,22 @@
       "district": "อ.องครักษ์",
       "latitude": 13.970389,
       "longitude": 101.138699,
-      "primary_value": 0.28,
+      "primary_value": 0.32,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 0.28,
+        "waterlevel_msl": 0.32,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 0.28,
+        "diff_wl_bank": 0.32,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บางสมบูรณ์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1055",
@@ -1252,8 +1252,8 @@
         "tambon": "หินตั้ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:455218",
@@ -1274,8 +1274,8 @@
         "tambon": "หินตั้ง",
         "agency": "อต."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T03:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:455701",
@@ -1296,8 +1296,8 @@
         "tambon": "สาริกา",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:855504",
@@ -1318,8 +1318,8 @@
         "tambon": "หินตั้ง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1080869",
@@ -1340,8 +1340,8 @@
         "tambon": "เขาเพิ่ม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1080873",
@@ -1362,8 +1362,8 @@
         "tambon": "นาหินลาด",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1080882",
@@ -1384,8 +1384,8 @@
         "tambon": "เขาพระ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1081079",
@@ -1406,30 +1406,8 @@
         "tambon": "สาริกา",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "nakhonnayok:rainfall:thaiwater:1100927",
-      "province_slug": "nakhonnayok",
-      "source_id": "nakhonnayok_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TB81",
-      "station_name": "ประปาหมู่บ้าน หมู่ 8",
-      "district": "อ.บ้านนา",
-      "latitude": 14.32514,
-      "longitude": 101.07687,
-      "primary_value": 0,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0,
-        "rain_1h": null,
-        "tambon": "ป่าขะ",
-        "agency": "ปภ."
-      },
-      "observed_at": "2026-12-31T16:50:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1316664",
@@ -1450,8 +1428,8 @@
         "tambon": "บางสมบูรณ์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1316665",
@@ -1472,8 +1450,8 @@
         "tambon": "โพธิ์แทน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1316666",
@@ -1494,8 +1472,8 @@
         "tambon": "ท่าช้าง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1316667",
@@ -1516,8 +1494,8 @@
         "tambon": "ศรีนาวา",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1396860",
@@ -1538,8 +1516,8 @@
         "tambon": "สาริกา",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:rainfall:thaiwater:1396872",
@@ -1560,8 +1538,30 @@
         "tambon": "นาหินลาด",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T02:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "nakhonnayok:rainfall:thaiwater:173",
+      "province_slug": "nakhonnayok",
+      "source_id": "nakhonnayok_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "BSCL",
+      "station_name": "อบต.ศรีจุฬา",
+      "district": "อ.เมืองนครนายก",
+      "latitude": 14.07064,
+      "longitude": 101.13746,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "ศรีจุฬา",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:dam_storage:thaiwater:32",
@@ -1573,22 +1573,48 @@
       "district": "อ.เมืองนครนายก",
       "latitude": 14.314722,
       "longitude": 101.321389,
-      "primary_value": 87.06,
+      "primary_value": 86.64,
       "primary_unit": "% ความจุ",
       "status_label": "น้ำมาก",
       "metrics": {
-        "dam_storage_mcm": 195.01,
-        "dam_storage_percent": 87.06,
+        "dam_storage_mcm": 194.07,
+        "dam_storage_percent": 86.64,
         "dam_inflow": 0.92,
         "dam_released": 1.8,
-        "dam_uses_water": 190.49,
+        "dam_uses_water": 189.55,
         "basin": "ลุ่มน้ำบางปะกง",
-        "dam_date": "2026-12-31",
+        "dam_date": "2027-01-01",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T00:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "nakhonnayok:weather:tmd:48417",
+      "province_slug": "nakhonnayok",
+      "source_id": "nakhonnayok_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48417",
+      "station_name": "สถานีอุตุนิยมวิทยา นครนายก",
+      "district": "สถานีนครนายก",
+      "latitude": 14.21667,
+      "longitude": 101.38333,
+      "primary_value": 17.7,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 17.7,
+        "max_temp_c": 27.2,
+        "min_temp_c": 16.3,
+        "relative_humidity_pct": 77,
+        "pressure_hpa": 1013.46,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 2,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-01T00:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "nakhonnayok:hotspot:firms_viirs:nakhonnayok",
@@ -1660,7 +1686,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-31T19:34:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     }
   ],
   "news": [
@@ -1679,7 +1705,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_sao_dc59fe60c2dfa00c2c2631d3",
@@ -1696,7 +1722,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_sao_c0caa850fdcf1d3798bf22b3",
@@ -1713,7 +1739,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_sao_df9e29a388efe25c57f74999",
@@ -1730,7 +1756,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_sao_f93765e5e26767277cf5ae09",
@@ -1747,7 +1773,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_sao_4c5c47a5ecb7a9e747a7da65",
@@ -1764,7 +1790,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_nacc_ac21ec64ba48b6473f0735f4",
@@ -1781,7 +1807,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_nacc_ff91fb41633a54a40048e9dd",
@@ -1798,24 +1824,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
-    },
-    {
-      "id": "nakhonnayok_nacc_213ae4cd4b01f7f444a11db5",
-      "province_slug": "nakhonnayok",
-      "source_id": "nakhonnayok_nacc_watch",
-      "title": "[ป.ป.ช.] ป.ป.ช.ลุยตรวจสอบประเด็นการรุกล้ำแก่งเทียม จ.นครนายก",
-      "summary": "ลงพื้นที่ตรวจสอบ/ไต่สวน — ป.ป.ช.ลุยตรวจสอบประเด็นการรุกล้ำแก่งเทียม จ.นครนายก (แหล่งข่าว: เดลินิวส์)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdjFPZV9qaGh3cVRKcWNWYVgwV0FGdHdVX193dDlJVFBBOW0zVkpJbHBDdWNSLWhaZFVLaUdLOWFmSy1PbjhGajBXZVQwOHpqbTcw?oc=5",
-      "agency": "ป.ป.ช. / เดลินิวส์",
-      "published_at": "2025-05-30T07:00:00.000Z",
-      "tags": [
-        "นครนายก",
-        "ป.ป.ช.",
-        "ต้านทุจริต",
-        "ลงพื้นที่ตรวจสอบ/ไต่สวน"
-      ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_nacc_c566574c9ad71ebf9a018535",
@@ -1832,7 +1841,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_nacc_350b2e1be61363463f92f243",
@@ -1849,7 +1858,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "nakhonnayok_news_6905572cef49e299134bbb7e",
@@ -1865,7 +1874,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     },
     {
       "id": "nakhonnayok_news_5a7ac3e560ae7395c39d2c04",
@@ -1881,7 +1890,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     },
     {
       "id": "nakhonnayok_news_17a71e0016f5ed6b3b98b8c6",
@@ -1897,39 +1906,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
-    },
-    {
-      "id": "nakhonnayok_news_db3527de476499b5c90828a5",
-      "province_slug": "nakhonnayok",
-      "source_id": "nakhonnayok_news_rss",
-      "title": "จังหวัดนครนายก ชวนเที่ยวงาน “สะพัดทั้งเมือง สะพรั่งทั้งคลอง 15” กระตุ้นเศรษฐกิจตลาดไม้ดอกไม้ประดับคลอง 15 - NBT CONNEXT",
-      "summary": "จังหวัดนครนายก ชวนเที่ยวงาน “สะพัดทั้งเมือง สะพรั่งทั้งคลอง 15” กระตุ้นเศรษฐกิจตลาดไม้ดอกไม้ประดับคลอง 15 NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pQlhCc2NoOXBSZUpmY1ZUNkc2M2NReVFybHg1cGV1YXpSNVc5bGZlZmZ2VlhHbUwxN3RPRG41c2EwMU9EZXJ3V3JqV3pZYlI4ekd3V2xzUmF5UGs4UW94bW9yN1l3enpPWnNBRnQzbw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-29T04:51:40.000Z",
-      "tags": [
-        "นครนายก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
-    },
-    {
-      "id": "nakhonnayok_news_a706e0eb01abf4743d870194",
-      "province_slug": "nakhonnayok",
-      "source_id": "nakhonnayok_news_rss",
-      "title": "รองปลัด มท. นำคณะ ลงพื้นที่ จ.นครนายก ติดตามการแก้ไขปัญหาขยะอิเล็กทรอนิกส์และกากอุตสาหกรรม ย้ำ ปกครอง-อปท. ผสานผู้นำชุมชน ภาคประชาชน บูรณาการข้อมูลการข่าว ร่วมเฝ้าระวังการลักลอบทิ้งในพื้นที่อย่างเข้มงวด - Thaigov",
-      "summary": "รองปลัด มท. นำคณะ ลงพื้นที่ จ.นครนายก ติดตามการแก้ไขปัญหาขยะอิเล็กทรอนิกส์และกากอุตสาหกรรม ย้ำ ปกครอง-อปท. ผสานผู้นำชุมชน ภาคประชาชน บูรณาการข้อมูลการข่าว ร่วมเฝ้าระวังการลักลอบทิ้งในพื้นที่อย่างเข้มงวด Thaigov",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybHd0UmdodVRBbXVKRzhVN3EzWXpOTGVqblM3S3Q3dnl2MTVTOElrVmg5a09JLWZHT3BtblFrWGRCLWI1TXB6SUtxSkduaENyN3c?oc=5",
-      "agency": "Thaigov",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "tags": [
-        "นครนายก",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     },
     {
       "id": "nakhonnayok_news_dbd2b6e5e0dc4b183b0fd7c1",
@@ -1945,7 +1922,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
+    },
+    {
+      "id": "nakhonnayok_news_a706e0eb01abf4743d870194",
+      "province_slug": "nakhonnayok",
+      "source_id": "nakhonnayok_news_rss",
+      "title": "รองปลัด มท. นำคณะ ลงพื้นที่ จ.นครนายก ติดตามการแก้ไขปัญหาขยะอิเล็กทรอนิกส์และกากอุตสาหกรรม ย้ำ ปกครอง-อปท. ผสานผู้นำชุมชน ภาคประชาชน บูรณาการข้อมูลการข่าว ร่วมเฝ้าระวังการลักลอบทิ้งในพื้นที่อย่างเข้มงวด - Thaigov",
+      "summary": "รองปลัด มท. นำคณะ ลงพื้นที่ จ.นครนายก ติดตามการแก้ไขปัญหาขยะอิเล็กทรอนิกส์และกากอุตสาหกรรม ย้ำ ปกครอง-อปท. ผสานผู้นำชุมชน ภาคประชาชน บูรณาการข้อมูลการข่าว ร่วมเฝ้าระวังการลักลอบทิ้งในพื้นที่อย่างเข้มงวด Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybHd0UmdodVRBbXVKRzhVN3EzWXpOTGVqblM3S3Q3dnl2MTVTOElrVmg5a09JLWZHT3BtblFrWGRCLWI1TXB6SUtxSkduaENyN3c?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "tags": [
+        "นครนายก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T06:08:02.460Z"
+    },
+    {
+      "id": "nakhonnayok_news_db3527de476499b5c90828a5",
+      "province_slug": "nakhonnayok",
+      "source_id": "nakhonnayok_news_rss",
+      "title": "จังหวัดนครนายก ชวนเที่ยวงาน “สะพัดทั้งเมือง สะพรั่งทั้งคลอง 15” กระตุ้นเศรษฐกิจตลาดไม้ดอกไม้ประดับคลอง 15 - NBT CONNEXT",
+      "summary": "จังหวัดนครนายก ชวนเที่ยวงาน “สะพัดทั้งเมือง สะพรั่งทั้งคลอง 15” กระตุ้นเศรษฐกิจตลาดไม้ดอกไม้ประดับคลอง 15 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pQlhCc2NoOXBSZUpmY1ZUNkc2M2NReVFybHg1cGV1YXpSNVc5bGZlZmZ2VlhHbUwxN3RPRG41c2EwMU9EZXJ3V3JqV3pZYlI4ekd3V2xzUmF5UGs4UW94bW9yN1l3enpPWnNBRnQzbw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-29T04:51:40.000Z",
+      "tags": [
+        "นครนายก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     },
     {
       "id": "nakhonnayok_news_1c24319b6ebe3714dcaee76f",
@@ -1961,7 +1970,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     },
     {
       "id": "nakhonnayok_news_779a7943d3002cc70c599c0a",
@@ -1977,23 +1986,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     },
     {
-      "id": "nakhonnayok_news_5259ed2d932fb08c7b07dc9c",
+      "id": "nakhonnayok_news_0edd2d4721d02cbfee7e7b2b",
       "province_slug": "nakhonnayok",
       "source_id": "nakhonnayok_news_rss",
-      "title": "ชัชชาติ ผนึก ผู้ว่าฯนครนายก ลดเผาภาคเกษตร แก้ PM2.5 ตั้งแต่ต้นทาง ย้ำ ‘ไม่โทษเกษตรกร’ - Matichon Online",
-      "summary": "ชัชชาติ ผนึก ผู้ว่าฯนครนายก ลดเผาภาคเกษตร แก้ PM2.5 ตั้งแต่ต้นทาง ย้ำ ‘ไม่โทษเกษตรกร’ Matichon Online",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uUU1BbC02MkwzY1ZoQWtaVlNwUGtiOXRlN2JueUxvcG5tX25pR3BENGlzcF9vTDRzdzN5SHM2b2ZwWU8teXNEdHlXUW9hSGEzRWhsa0ZvUlU?oc=5",
-      "agency": "Matichon Online",
-      "published_at": "2026-11-29T08:00:00.000Z",
+      "title": "นครนายก ส่งหนังสือด่วนที่สุดถึงกรมชล วอนงดระบายน้ำเข้าคลอง 14-15-16 บรรเทาน้ำท่วมองครักษ์ - มติชนออนไลน์",
+      "summary": "นครนายก ส่งหนังสือด่วนที่สุดถึงกรมชล วอนงดระบายน้ำเข้าคลอง 14-15-16 บรรเทาน้ำท่วมองครักษ์ มติชนออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DX0VjR3BlT1BZNlFaNDVtWW1BX01rUWJhSlFsX0hUZlEwNkFBazRWbThYVXE1ekJDS29ZWjlzQjJQa3hTanJEdVkwcV9rNXJDRXNBeEEtNmF4UQ?oc=5",
+      "agency": "มติชนออนไลน์",
+      "published_at": "2026-10-05T07:00:00.000Z",
       "tags": [
         "นครนายก",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:36:03.561Z"
+      "fetched_at": "2027-01-01T06:08:02.460Z"
+    },
+    {
+      "id": "nakhonnayok_news_1fa4f3ab65bf48e20377a7cd",
+      "province_slug": "nakhonnayok",
+      "source_id": "nakhonnayok_news_rss",
+      "title": "แรงงานนครนายก ประชุมคณะอนุกรรมการหนึ่งตำบล หนึ่งผลิตภัณฑ์ จังหวัดนครนายก ขับเคลื่อนผลิตภัณฑ์ชุมชน สร้างโอกาสทางการตลาด - กระทรวงแรงงาน",
+      "summary": "แรงงานนครนายก ประชุมคณะอนุกรรมการหนึ่งตำบล หนึ่งผลิตภัณฑ์ จังหวัดนครนายก ขับเคลื่อนผลิตภัณฑ์ชุมชน สร้างโอกาสทางการตลาด กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMikwtBVV95cUxQSWJHWVlMTmpZS1hGVnNWYXpwR2tHaGkwd1BMamk1S3hzN3A1TXQ3bURjN0tuNW5xaG1JZGdtVW9hOGZ6SGFQb2R2c0NWanpaRkkya3JlNmxlRWRVZTV1QXd0QkR1dEVaN2dPaWJ6MUtmS1YtY2VWVk9TVE5yQnBWNktUTm1LSmZGTXJ6U1F6OXJpRGNMUVA1WUdxQ29hWkxMN2xaa21pX2FjSDdoOEY5ZXN3U0F0OHRSMkhnZGdHaktid1pGS2JaZXFIUDEwZ25mcWw4d3lXLUxWTmRvMHNVaXNYZFNwQVJ0UHdyS2VTb21iRDAzUGIyd09rejZxTWxMMktRZ2Z0d2ZGNUctVHI4ZVhaNjl1ZHdlQklBeVdtZEF0Mk5odUpBY0lsZ3NJX0gzT1QzRzZSOXdybU1TeWpkTGpZQWtfUzlOUHRCd3Bza2drSUktelhmM2QxeVk3cjN0eC1xMnZSZWlKd2o2MnNpUjhGc0FucG96QTREQW5rcjFMVXB2dmZNLVhUZXRaUTZ2MWRwTzRUblBia1VsZjIzUzZpZDU0cEZyUXVScUFhQlBEeFdFSmhaOWVFejBwZDZ6b1RNUTZEYVJBOWttdVBncmNaUm5uTEUzeXljRUpGenhlaUtqTVY4eEV5V0gzemJPa1VzenVSbGVkSUlRUmladW9IaE1GTWE4S0pETENwaWlfU2ZjVVNvYi1wendtc0VrNXhsME9Ca0VjTm9GRnRBQ193VDRzZS1Mb2VXRE9ic21DWm9jdjVTLXNqY3c5aThfRm10eXd6RkF5YU1HWlQ1bkROc3hiVERJeWlNN2hLUGxETWtIRGRCOTFVd1htTlF0NzJXcU42akphdFpmZzJPMzIyNXpJYlItaGJoWkE0OVdpYmMzXzM5cWI5ckJBdktEd21hY0lVeEUyREQwS09tVkdiTllmc3F3WF9IampaT2hqLW8tQlA0SnhQQVdGMjkwWDZPTXREeVNMTm90Y0ljM2Z0bElGa3FyczhrMkdjLVN5WGFUZ01JcHZNSE9qbExkYVlNdHI1Z3I2b2VSZlVTS3RPdDJHRlJjTjFvVUtITWozbjc4OTc2OVNtN0pWYjhYQUdHblhDV0wtaXJ5Vjk2dEFaZk56Q1VrZ0FWN0pTa2lTeWhKUFR1cVk4QU1udUk1emJId05SOHNJTWZqYjJVTHpoYm1QcjFqUk1pdWd1TDM0V0Q5ZVgwOU9oODRnNGZ4QU9MOWJQZ25BM3N3bjI1VlVXUlJMTENXNWh1U0Y3aFVYUDZTN0JPWlF2Rk5Hb3NURnQ4WkU4OG9DOWZpMFNsSm9rVHltLTBMU21JZDAwdF9IYzBoWVZ4X2w5cXZ1dDIwM0xNRzNSbHRlNl9xN2pJQjlISGpraXoxam1yUjROYkc2QlpMOEV1d2l3WVBnR3N1dzdRM0Q1OVFQNUhZSGJTZV9pNkhyM2R1WE5QU1VKazZzTW85ZTFza3F5VnlUNEFrdzBraVpxaExrVDJwTDgyZ1NaQzNMSFRxMmhsY0lmV0ZWWDI1WTRuaXotb3YtNUlCZ2RmYlVfWUVRTE01TDd5eFNTNFJZSVd1RXZiR2oxTVdpem5LMUstMjE1bV9qY2xxNHVhOExVTFMxc1M0RkpFaFZ2SjM2dFo4XzVHZDdFNGZsZWpIUWJUMHpIUTIyMm9rM0FncXdXMXA5LTJSb2NnTnFDdVNHblVjaXV1V21DMjJteHh1elFTcTdBc3BXME9neExESVJ6aHN0YnA2YTlEUlNtWUhiMHBCekdfN3lpaHVGeWo0X0Y5SUplNE9LOEtCdHp1WXhLYjBncEE2TUpDdVZ3T0Y1cUVDNV9GbUJHQUdVTWl1UEFYM2thZjA4ejJCdW9JakNxMmNSc3ZtVXR5d3B3bw?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-11-19T10:52:31.000Z",
+      "tags": [
+        "นครนายก",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T06:08:02.460Z"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "province": "chanthaburi",
-  "generated_at": "2026-12-31T23:51:53.977Z",
+  "generated_at": "2027-01-01T06:22:08.427Z",
   "stats": {
-    "checked": 418,
-    "inserted": 418,
+    "checked": 419,
+    "inserted": 419,
     "updated": 0,
     "skipped": 0
   },
@@ -18,7 +18,7 @@
     },
     "chanthaburi_thaiwater_level": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "chanthaburi_thaiwater_rain": {
       "ok": true,
@@ -30,11 +30,11 @@
     },
     "chanthaburi_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "chanthaburi_nasa_firms": {
       "ok": true,
-      "count": 5
+      "count": 3
     },
     "chanthaburi_civic_geo": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2026-12-31T23:15:10.482Z",
-      "source_modified_at": "2026-12-31T23:15:10.482Z",
+      "source_created_at": "2027-01-01T05:49:04.324Z",
+      "source_modified_at": "2027-01-01T05:49:04.324Z",
       "content_hash": "4eb44b211739841d9f236b0f1c8a2a8c6c4ee54923cc9a83507e834352f7b97e",
       "search_text": "รายชื่ออำเภอจังหวัดจันทบุรี Chanthaburi 10 อำเภอ 76 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 2201 อำเภอเมืองจันทบุรี Mueang Chanthaburi 22000 ตลาด, วัดใหม่, คลองนารายณ์, เกาะขวาง, คมบาง, ท่าช้าง, จันทนิมิต, บางกะจะ, แสลง, หนองบัว, พลับพลา 2202 อำเภอขลุง Khlung 22110 ขลุง, บ่อ, เกวียนหัก, ตะปอน, บางชัน, วันยาว, ซึ้ง, มาบไพ, วังสรรพรส, ตรอกนอง, ตกพรม, บ่อเวฬุ 2203 อำเภอท่าใหม่ Tha Mai 22120 ท่าใหม่, ยายร้า, สีพยา, บ่อพุ, พลอยแหวน, เขาวัว, เขาบายศรี, สองพี่น้อง, ทุ่งเบญจา, รำพัน, โขมง, ตะกาดเง้า, คลองขุด, เขาแก้ว 2204 อำเภอโป่งน้ำร้อน Pong Nam Ron 22140 ทับไทร, โป่งน้ำร้อน, หนองตาคง, เทพนิมิต, คลองใหญ่ 2205 อำเภอมะขาม Makham 22150 มะขาม, ท่าหลวง, ปัถวี, วังแซ้ม, ฉมัน, อ่างคีรี 2206 อำเภอแหลมสิงห์ Laem Sing 22130 ปากน้ำแหลมสิงห์, เกาะเปริด, หนองชิ่ม, พลิ้ว, คลองน้ำเค็ม, บางสระเก้า, บางกะไชย 2207 อำเภอสอยดาว Soi Dao 22180 ปะตง, ทุ่งขนาน, ทับช้าง, ทรายขาว, สะตอน 2208 อำเภอแก่งหางแมว Kaeng Hang Maeo 22160 แก่งหางแมว, ขุนซ่อง, สามพี่น้อง, พวา, เขาวงกต 2209 อำเภอนายายอาม Na Yai Am 22160 นายายอาม, วังโตนด, กระแจะ, สนามไชย, ช้างข้าม, วังใหม่ 2210 อำเภอเขาคิชฌกูฏ Khao Khitchakut 22210 ชากไทย, พลวง, ตะเคียนทอง, คลองพลู, จันทเขลม",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 76,
         "province_code": "22"
       },
-      "fetched_at": "2026-12-31T23:15:10.482Z",
-      "updated_at": "2026-12-31T23:15:10.482Z"
+      "fetched_at": "2027-01-01T05:49:04.324Z",
+      "updated_at": "2027-01-01T05:49:04.324Z"
     },
     {
       "id": "chanthaburi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://cti.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
-      "source_modified_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_modified_at": "2027-01-01T05:49:16.438Z",
       "content_hash": "157399a66311a906b2f16bae43f88cd7f90c145e4281e4b1af62f12b25d31f2e",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดจันทบุรี จันทบุรี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลแก่งหางแมว อ.แก่งหางแมว จ.จันทบุรี แก่งหางแมว แก่งหางแมว องค์การบริหารส่วนตำบลขุนซ่อง อ.แก่งหางแมว จ.จันทบุรี แก่งหางแมว ขุนซ่อง องค์การบริหารส่วนตำบลเขาวงกต อ.แก่งหางแมว จ.จันทบุรี แก่งหางแมว เขาวงกต องค์การบริหารส่วนตำบลสามพี่น้อง อ.แก่งหางแมว จ.จันทบุรี แก่งหางแมว สามพี่น้อง องค์การบริหารส่วนตำบลตรอกนอง อ.ขลุง จ.จันทบุรี ขลุง ตรอกนอง องค์การบริหารส่วนตำบลตะปอน อ.ขลุง จ.จันทบุรี ขลุง ตะปอน องค์การบริหารส่วนตำบลบางชัน อ.ขลุง จ.จันทบุรี ขลุง บางชัน องค์การบริหารส่วนตำบลมาบไพ อ.ขลุง จ.จันทบุรี ขลุง มาบไพ องค์การบริหารส่วนตำบลวังสรรพรส อ.ขลุง จ.จันทบุรี ขลุง วังสรรพรส องค์การบริหารส่วนตำบลเขาแก้ว อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ เขาแก้ว องค์การบริหารส่วนตำบลโขมง อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ โขมง องค์การบริหารส่วนตำบลคลองขุด อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ คลองขุด องค์การบริหารส่วนตำบลตะกาดเง้า อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ ตะกาดเง้า องค์การบริหารส่วนตำบลทุ่งเบญจา อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ ทุ่งเบญจา องค์การบริหารส่วนตำบลรำพัน อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ รำพัน องค์การบริหารส่วนตำบลสีพยา-บ่อพุ อ.ท่าใหม่ จ.จันทบุรี ท่าใหม่ สีพยา-บ่อพุ องค์การบริหารส่วนตำบลกระแจะ อ.นายายอาม จ.จันทบุรี นายายอาม กระแจะ องค์การบริหารส่วนตำบลนายายอาม อ.นายายอาม จ.จันทบุรี นายายอาม นายายอาม องค์การบริหารส่วนตำบลวังโตนด อ.นายายอาม จ.จันทบุรี นายายอาม วังโตนด องค์การบริหารส่วนตำบลวังใหม่ อ.นายายอาม จ.จันทบุรี นายายอาม วังใหม่ องค์การบริหารส่วนตำบลเทพนิมิต อ.โป่งน้ำร้อน จ.จันทบุรี โป่งน้ำร้อน เทพนิมิต องค์การบริหารส่วนตำบลโป่งน้ำร้อน อ.โป่งน้ำร้อน จ.จันทบุรี โป่งน้ำร้อน โป่งน้ำร้อน องค์การบริหารส่วนตำบลคมบาง อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี คมบาง องค์การบริหารส่วนตำบลคลองนารายณ์ อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี คลองนารายณ์ องค์การบริหารส่วนตำบลท่าช้าง อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี ท่าช้าง องค์การบริหารส่วนตำบลหนองบัว อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี หนองบัว องค์การบริหารส่วนตำบลทรายขาว อ.สอยดาว จ.จันทบุรี สอยดาว ทรายขาว องค์การบริหารส่วนตำบลทุ่งขนาน อ.สอยดาว จ.จันทบุรี สอยดาว ทุ่งขนาน องค์การบริหารส่วนตำบลปะตง อ.สอยดาว จ.จันทบุรี สอยดาว ปะตง องค์การบริหารส่วนตำบลสะตอน อ.สอยดาว จ.จันทบุรี สอยดาว สะตอน องค์การบริหารส่วนตำบลเกาะเปริด อ.แหลมสิงห์ จ.จันทบุรี แหลมสิงห์ เกาะเปริด องค์การบริหารส่วนตำบลบางกะไชย อ.แหลมสิงห์ จ.จันทบุรี แหลมสิงห์ บางกะไชย องค์การบริหารส่วนตำบลบางสระเก้า อ.แหลมสิงห์ จ.จันทบุรี แหลมสิงห์ บางสระเก้า องค์การบริหารส่วนตำบลหนองชิ่ม อ.แหลมสิงห์ จ.จันทบุรี แหลมสิงห์ หนองชิ่ม เทศบาลตำบลตะเคียนทอง อ.เขาคิชฌฏูฏ จ.จันทบุรี เขาคิชฌฏูฏ ตะเคียนทอง เทศบาลตำบลชากไทย อ.เขาคิชฌฏูฏ จ.จันทบุรี เขาคิชฌฏูฏ ชากไทย เทศบาลตำบลพลวง อ.เขาคิชฌฏูฏ จ.จันทบุรี เขาคิชฌฏูฏ พลวง เทศบาลตำบลจันทเขลม อ.เขาคิชฌฏูฏ จ.จันทบุรี เขาคิชฌฏูฏ จันทเขลม เทศบาลตำบลคลองพลู อ.เขาคิชฌฏูฏ จ.จันทบุรี เขาคิชฌฏูฏ คลองพลู เทศบาลตำบลเกาะขวาง อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี เกาะขวาง เทศบาลตำบลบางกะจะ อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี บางกะจะ เทศบาลตำบลแสลง อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี แสลง เทศบาลตำบลพลับพลานารายณ์ อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี พลับพลานารายณ์ เทศบาลตำบลหนองบัว อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี หนองบัว เทศบาลตำบลพลับพลา อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี พลับพลา เทศบาลตำบลค่ายเนินวง อ.เมืองจันทบุรี จ.จันทบุรี เมืองจันทบุรี ค่ายเนินวง เทศบาลตำบลพวา อ.แก่งหางแมว จ.จันทบุรี แก่งหางแมว พวา เทศบาลตำบลปากน้ำแหลมสิงห์ อ.แหลมสิงห์ จ.จันทบุรี แหลมสิงห์ ปากน้ำแหลมสิงห์ เทศบาลตำบลพลิ้ว อ.แหลมสิงห์ จ.จันทบุรี แหลมสิงห์ พลิ้ว เทศบาลตำบลโป่งน้ำร้อน อ.โป่งน้ำร้อน จ.จันทบุรี โป่งน้ำร้อน โป่งน้ำร้อน เทศบาลตำบลหนองตาคง อ.โป่งน้ำร้อน จ.จันทบุรี โป่งน้ำร้อน หนองตาคง เทศบาลตำบลคลองใหญ่ อ.โป่งน้ำร้อน จ.จันทบุรี โป่งน้ำร้อน คลองใหญ่ เทศบาลตำบลทับไทร อ.โป่งน้ำร้อน จ.จันทบุรี โป่งน้ำร้อน ทับไทร เทศบาลตำบลบ่อเวฬุ อ.ขลุง จ.จันทบุรี ขลุง บ่อเวฬุ เทศบาลตำบลเกวียนหัก อ.ขลุง จ.จันทบุรี ขลุง เกวียนหัก เทศบาลตำบลตกพรม อ.ขลุง จ.จันทบุรี ขลุง ตกพรม เทศบาลตำบลบ่อ อ.ขลุง จ.จันทบุรี ขลุง บ่อ เทศบาลตำบลวันยาว อ.ขลุง จ.จันทบุรี ขลุง วันยาว เทศบาลตำบลซึ้ง อ.ขลุง จ.จันทบุรี ขลุง ซึ้ง เทศบาลตำบลนายายอาม อ.นายายอา",
       "raw_metadata": {
         "entity_count": 85,
         "subdomain": "cti"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://cti.audit.go.th/",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
       "source_modified_at": "2026-07-03T02:50:59Z",
       "content_hash": "bafe1bfd39be93a92fa21a9106f109ff9b3305ef20d3a93687253561abb5c99a",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดจันทบุรี จันทบุรี ตรวจสอบรายงานการเงิน รายงานสรุปผลการตรวจสอบการเงิน สําหรับปีสิ้นสุดวันที่ ๓๐ กันยายน ๒๕๖๘ (Financial Audit) ขององค์กรปกครองส่วนท้องถิ่นจังหวัดจันทบุรี สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี กิจกรรมตรวจสอบ สตง. สตง. ป.ป.ช. และ ป.ป.ท. บูรณาการการทำงานร่วมกันลงพื้นที่ติดตาม เฝ้าระวัง และสังเกตการณ์การดำเนินงานโครงการของรัฐ สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี ตรวจสอบการปฏิบัติตามกฎหมาย การตรวจสอบการเช่าใช้อุปกรณ์การเรียนการสอนสำหรับครูและนักเรียน ภายใต้โครงการส่งเสริมการเรียนรู้ขั้นพื้นฐานทุกที่ทุกเวลา ของสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาจันทบุรี ตราดสังกัดสำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน (สพฐ.)สำหรับปีงบประมาณ พ.ศ. ๒๕๖๘-๒๕๖๙ สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี ตรวจสอบการปฏิบัติตามกฎหมาย การตรวจสอบโครงการจ้างก่อสร้างถนนคอนกรีตเสริมเหล็ก สายบึงชำวังปลา หมู่ที่ ๗ บ้านเนินดินแดง องค์การบริหารส่วนตำบลทุ่งเบญจา สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี ตรวจสอบรายงานการเงิน การประชุมสรุปผลการตรวจสอบรายงานการเงิน ของมหาวิทยาลัยราชภัฏรำไพพรรณี สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี ตรวจสอบรายงานการเงิน เปิดตรวจรายงานการเงินองค์การบริหารส่วนจังหวัดจันทบุรี สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี ตรวจสอบรายงานการเงิน รายงานสรุปผลการตรวจสอบการเงิน สําหรับปีสิ้นสุดวันที่ ๓๐ กันยายน ๒๕๖๗ (Financial Audit) ของหน่วยรับตรวจจังหวัดจันทบุรี สำนักตรวจเงินแผ่นดินจังหวัดจันทบุรี",
@@ -172,8 +172,8 @@
         "report_count": 7,
         "region": "rao2"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi:nacc:cases_and_ita",
@@ -200,16 +200,16 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2026-12-31T23:15:33.117Z",
-      "source_modified_at": "2026-12-11T08:00:00.000Z",
+      "source_created_at": "2027-01-01T05:49:16.438Z",
+      "source_modified_at": "2026-12-04T03:03:42.000Z",
       "content_hash": "8d3ffea79d814a321f4394bf181be9eaf0a396490a873c2188caace215d2ab6a",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดจันทบุรี จันทบุรี ภารกิจป้องกันการทุจริต ป.ป.ช. ภาค 2 ผนึกกำลังจังหวัดตราดและจันทบุรี สร้างความร่วมมือป้องกันการทุจริตรถบรรทุกผิดกฎหมาย | CH7ON - Watch Dramas, Series, Movies, Sports & Entertainment | Replay TV Shows & Live Football Streaming | CH7ON ch7.com ภารกิจป้องกันการทุจริต ป.ป.ช.จันทบุรี ผนึก 5 หน่วยงาน เฝ้าระวังโครงการรัฐงบใหญ่ สกัดความเสี่ยงทุจริต topnews.co.th ชี้มูลความผิด/ดำเนินคดี การเมือง - ป.ป.ช.ชี้มูลความผิด พ.ต.ท.ฐนภัทร อดีต สส.จันทบุรี ปมถือครองที่ดินเขาสอยดาว แนวหน้า ภารกิจป้องกันการทุจริต ป.ป.ช.จันทบุรี จัดอบรมโครงการพัฒนาศักยภาพสมาชิกชมรมสตรองจิตพอเพียงต้านทุจริต เดลินิวส์ ชี้มูลความผิด/ดำเนินคดี พ้นข้อกล่าวหา! ป.ป.ช.ตีตกคดี นายก อบจ.จันทบุรี-พวก ทุจริตซื้อวัสดุก่อสร้างถนนคอนกรีต สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช. แจงแล้ว ปม คณะครูจันทบุรี ถูกกล่าวหาใช้เงินนักเรียน ไปเที่ยวเวียดนาม tnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.จันทบุรี ลงสอบคณะครูใช้งบโรงเรียน เที่ยวเวียดนาม แต่ห้ามนักข่าวเข้า nationtv.tv",
       "raw_metadata": {
         "item_count": 7,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2026-12-31T23:15:33.117Z",
-      "updated_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z",
+      "updated_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2026-12-31T23:19:25.354Z",
-      "source_modified_at": "2026-12-31T23:19:25.354Z",
+      "source_created_at": "2027-01-01T05:52:25.139Z",
+      "source_modified_at": "2027-01-01T05:52:25.139Z",
       "content_hash": "3b3b1e3c8517f9c22daf7e4f377c07354ed447c879a39c99c44e446fc77b440e",
       "search_text": "สถิติท่องเที่ยว จังหวัดจันทบุรี Chanthaburi ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 3801276 คน รายได้ 17278.01 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2026-12-31T23:19:25.354Z",
-      "updated_at": "2026-12-31T23:19:25.354Z"
+      "fetched_at": "2027-01-01T05:52:25.139Z",
+      "updated_at": "2027-01-01T05:52:25.139Z"
     },
     {
       "id": "chanthaburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -288,8 +288,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:d4049cb6-440d-4c2e-8870-f4775026d97e",
@@ -324,8 +324,8 @@
           "การจัดการขยะมูลฝอย"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:fa658767-e0f7-4f4f-b3c0-9e3dfa395c03",
@@ -359,8 +359,8 @@
           "การจัดการขยะมูลฝอย"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:84fcf39e-9623-43b9-92bd-b9fcc1ce68d7",
@@ -395,8 +395,8 @@
           "การจัดการขยะมูลฝอย"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -430,8 +430,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:99d5149e-3639-4305-9ec2-72f3c5634ee0",
@@ -464,8 +464,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:b7f22aaf-5743-4aec-b14c-17cffcc6c31c",
@@ -497,8 +497,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:bd08ceac-39bc-420e-83cb-446eca0ebd9e",
@@ -531,8 +531,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:62cc1148-a423-46d1-9931-01222b7dd9e6",
@@ -566,8 +566,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:afa970c9-815c-4c21-8071-6e21823f9749",
@@ -600,8 +600,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:30e22833-663e-4a15-8715-84c2811cc0c8",
@@ -634,8 +634,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:ffd0c44a-405f-4b41-8eff-cfb86c1f10f6",
@@ -668,8 +668,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:046025c0-d0c6-4215-a9d3-fc2511b6e7bb",
@@ -702,8 +702,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:276b4ce9-c5dd-45d0-b26f-c07d12382592",
@@ -736,8 +736,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:f9363cda-7803-4ced-8ab7-3587e8657908",
@@ -770,8 +770,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:013638ef-a354-4e9f-a7ea-4b41a1712175",
@@ -804,8 +804,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:9f7998c7-7d30-4cc7-bba3-74c4338eaa07",
@@ -838,8 +838,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:4013bc50-92a5-4fe2-9e74-df24c3e9fad2",
@@ -872,8 +872,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:78fa044a-a169-4c43-968e-91625c83d992",
@@ -906,8 +906,8 @@
           "การแก้ไขปัญหายาเสพติด"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     },
     {
       "id": "chanthaburi:ckan:be7a0b37-2a81-4d07-9478-723ab1c77cca",
@@ -944,8 +944,8 @@
           "การท่องเที่ยวเชิงเกษตร"
         ]
       },
-      "fetched_at": "2026-12-31T23:51:30.569Z",
-      "updated_at": "2026-12-31T23:51:30.569Z"
+      "fetched_at": "2027-01-01T06:21:46.758Z",
+      "updated_at": "2027-01-01T06:21:46.758Z"
     }
   ],
   "env_readings": [
@@ -974,7 +974,7 @@
         "area": "ต.วัดใหม่ อ.เมือง, จันทบุรี"
       },
       "observed_at": "2026-12-28T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:air_quality:open_meteo:chanthaburi_center",
@@ -986,19 +986,19 @@
       "district": "อ.เมืองจันทบุรี",
       "latitude": 12.599998,
       "longitude": 102.100006,
-      "primary_value": 19.4,
+      "primary_value": 18,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดี",
       "metrics": {
-        "pm25": 19.4,
-        "pm10": 20.5,
-        "us_aqi": 66,
-        "ozone": 15,
-        "no2": 19.2,
+        "pm25": 18,
+        "pm10": 18.6,
+        "us_aqi": 67,
+        "ozone": 119,
+        "no2": 0.2,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:131",
@@ -1010,49 +1010,22 @@
       "district": "อ.นายายอาม",
       "latitude": 12.722433,
       "longitude": 101.95606,
-      "primary_value": 3.33,
+      "primary_value": 3.3,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 3.33,
+        "waterlevel_msl": 3.3,
         "waterlevel_m": null,
-        "storage_percent": 85.92,
+        "storage_percent": 85.47,
         "situation_level": 4,
         "river": "คลองวังโตนด",
-        "diff_wl_bank": 0.95,
+        "diff_wl_bank": 0.98,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังใหม่",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "chanthaburi:water_level:thaiwater:1079932",
-      "province_slug": "chanthaburi",
-      "source_id": "chanthaburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "Z.64",
-      "station_name": "บ้านท่าหลวง",
-      "district": "อ.มะขาม",
-      "latitude": 12.6572,
-      "longitude": 102.15439,
-      "primary_value": 4.31,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 4.31,
-        "waterlevel_m": null,
-        "storage_percent": 71.06,
-        "situation_level": 4,
-        "river": "คลองบ้านปากคลองใหญ่",
-        "diff_wl_bank": 2.9,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "มะขาม",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-29T12:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:2672",
@@ -1064,22 +1037,22 @@
       "district": "อ.แก่งหางแมว",
       "latitude": 13.07735,
       "longitude": 101.94553,
-      "primary_value": 34.32,
+      "primary_value": 34.31,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 34.32,
+        "waterlevel_msl": 34.31,
         "waterlevel_m": null,
-        "storage_percent": 20.9,
+        "storage_percent": 20.73,
         "situation_level": 2,
         "river": "คลองโตนด",
-        "diff_wl_bank": 4.77,
+        "diff_wl_bank": 4.78,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ขุนซ่อง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:2665",
@@ -1091,22 +1064,22 @@
       "district": "อ.มะขาม",
       "latitude": 12.79196,
       "longitude": 102.25467,
-      "primary_value": 21.76,
+      "primary_value": 21.74,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 21.76,
+        "waterlevel_msl": 21.74,
         "waterlevel_m": null,
-        "storage_percent": 12.83,
+        "storage_percent": 12.58,
         "situation_level": 2,
         "river": "คลองทับนคร",
-        "diff_wl_bank": 6.93,
+        "diff_wl_bank": 6.95,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปัถวี",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:2663",
@@ -1118,22 +1091,22 @@
       "district": "อ.มะขาม",
       "latitude": 12.74451,
       "longitude": 102.20642,
-      "primary_value": 6.22,
+      "primary_value": 6.26,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 6.22,
+        "waterlevel_msl": 6.26,
         "waterlevel_m": null,
-        "storage_percent": 11.76,
+        "storage_percent": 12.25,
         "situation_level": 2,
         "river": "คลองฉมัน",
-        "diff_wl_bank": 7.13,
+        "diff_wl_bank": 7.09,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ฉมัน",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:2662",
@@ -1145,22 +1118,22 @@
       "district": "อ.เมืองจันทบุรี",
       "latitude": 12.61359,
       "longitude": 102.11411,
-      "primary_value": 0.5,
+      "primary_value": 0.2,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.5,
+        "waterlevel_msl": 0.2,
         "waterlevel_m": null,
-        "storage_percent": 67.59,
+        "storage_percent": 64.28,
         "situation_level": 3,
         "river": "คลองจันทบุรี",
-        "diff_wl_bank": 2.94,
+        "diff_wl_bank": 3.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "จันทนิมิต",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:120",
@@ -1172,22 +1145,22 @@
       "district": "อ.เมืองจันทบุรี",
       "latitude": 12.613584,
       "longitude": 102.11407,
-      "primary_value": 0.57,
+      "primary_value": 0.64,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 0.57,
+        "waterlevel_msl": 0.64,
         "waterlevel_m": null,
-        "storage_percent": 62.06,
+        "storage_percent": 63.05,
         "situation_level": 3,
         "river": "คลองจันทบุรี",
-        "diff_wl_bank": 2.68,
+        "diff_wl_bank": 2.61,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "จันทนิมิต",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T22:50:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:2664",
@@ -1199,22 +1172,22 @@
       "district": "อ.มะขาม",
       "latitude": 12.76323,
       "longitude": 102.13804,
-      "primary_value": 8.46,
+      "primary_value": 8.45,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 8.46,
+        "waterlevel_msl": 8.45,
         "waterlevel_m": null,
-        "storage_percent": 44.22,
+        "storage_percent": 44.08,
         "situation_level": 3,
         "river": "คลองจันทบุรี",
-        "diff_wl_bank": 3.86,
+        "diff_wl_bank": 3.87,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังแซ้ม",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2026-12-31T23:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:1121265",
@@ -1226,22 +1199,22 @@
       "district": "อ.เขาคิชฌกูฏ",
       "latitude": 13.003336,
       "longitude": 102.04864,
-      "primary_value": 54.16,
+      "primary_value": 54.13,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 54.16,
+        "waterlevel_msl": 54.13,
         "waterlevel_m": null,
-        "storage_percent": 42.62,
+        "storage_percent": 42.03,
         "situation_level": 3,
         "river": "คลองจันทบุรี",
-        "diff_wl_bank": 2.91,
+        "diff_wl_bank": 2.94,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "จันทเขลม",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:128",
@@ -1253,22 +1226,22 @@
       "district": "อ.แก่งหางแมว",
       "latitude": 12.986792,
       "longitude": 101.89965,
-      "primary_value": 23.87,
+      "primary_value": 23.86,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 23.87,
+        "waterlevel_msl": 23.86,
         "waterlevel_m": null,
-        "storage_percent": 41.27,
+        "storage_percent": 41.09,
         "situation_level": 3,
         "river": "คลองโตนด",
-        "diff_wl_bank": 3.23,
+        "diff_wl_bank": 3.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "แก่งหางแมว",
         "agency": "สสน."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:50:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:1121266",
@@ -1280,49 +1253,49 @@
       "district": "อ.แก่งหางแมว",
       "latitude": 13.119586,
       "longitude": 101.954346,
-      "primary_value": 43.67,
+      "primary_value": 43.65,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 43.67,
+        "waterlevel_msl": 43.65,
         "waterlevel_m": null,
-        "storage_percent": 31.4,
+        "storage_percent": 31.07,
         "situation_level": 3,
         "river": "คลองโตนด",
-        "diff_wl_bank": 4.12,
+        "diff_wl_bank": 4.14,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ขุนซ่อง",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:30:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
-      "id": "chanthaburi:water_level:thaiwater:1317217",
+      "id": "chanthaburi:water_level:thaiwater:1316629",
       "province_slug": "chanthaburi",
       "source_id": "chanthaburi_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TTL.07",
-      "station_name": "บ้านวังกระแพร่",
-      "district": "อ.โป่งน้ำร้อน",
-      "latitude": 12.971751,
-      "longitude": 102.285409,
-      "primary_value": 190.31,
+      "station_id": "ST_02",
+      "station_name": "ฝายบ้านน้ำขุ่น",
+      "district": "อ.เขาคิชฌกูฏ",
+      "latitude": 12.905955,
+      "longitude": 102.039688,
+      "primary_value": 24.91,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 190.31,
+        "waterlevel_msl": 24.91,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 190.31,
+        "diff_wl_bank": 24.91,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ทับไทร",
+        "tambon": "คลองพลู",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:1317218",
@@ -1334,22 +1307,49 @@
       "district": "อ.โป่งน้ำร้อน",
       "latitude": 12.896003,
       "longitude": 102.271006,
-      "primary_value": 220.89,
+      "primary_value": 220.87,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 220.89,
+        "waterlevel_msl": 220.87,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 220.89,
+        "diff_wl_bank": 220.87,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ทับไทร",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "chanthaburi:water_level:thaiwater:1317217",
+      "province_slug": "chanthaburi",
+      "source_id": "chanthaburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TTL.07",
+      "station_name": "บ้านวังกระแพร่",
+      "district": "อ.โป่งน้ำร้อน",
+      "latitude": 12.971751,
+      "longitude": 102.285409,
+      "primary_value": 190.3,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 190.3,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 190.3,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ทับไทร",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:water_level:thaiwater:1317216",
@@ -1375,35 +1375,8 @@
         "tambon": "ทับไทร",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
-    },
-    {
-      "id": "chanthaburi:water_level:thaiwater:1316629",
-      "province_slug": "chanthaburi",
-      "source_id": "chanthaburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "ST_02",
-      "station_name": "ฝายบ้านน้ำขุ่น",
-      "district": "อ.เขาคิชฌกูฏ",
-      "latitude": 12.905955,
-      "longitude": 102.039688,
-      "primary_value": 24.9,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 24.9,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 24.9,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "คลองพลู",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T22:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1121276",
@@ -1415,17 +1388,17 @@
       "district": "อ.ท่าใหม่",
       "latitude": 12.571805,
       "longitude": 101.8964,
-      "primary_value": 1.6,
+      "primary_value": 0.6,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 1.6,
+        "rain_24h": 0.6,
         "rain_1h": 0,
         "tambon": "รำพัน",
         "agency": "พพภ"
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T05:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1035",
@@ -1446,8 +1419,8 @@
         "tambon": "ซึ้ง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1036",
@@ -1468,8 +1441,8 @@
         "tambon": "มาบไพ",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1037",
@@ -1490,8 +1463,8 @@
         "tambon": "วังสรรพรส",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1038",
@@ -1512,8 +1485,8 @@
         "tambon": "เขาบายศรี",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1040",
@@ -1534,8 +1507,8 @@
         "tambon": "ทับไทร",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1041",
@@ -1556,8 +1529,8 @@
         "tambon": "ฉมัน",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1042",
@@ -1578,8 +1551,8 @@
         "tambon": "ทรายขาว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1043",
@@ -1600,8 +1573,8 @@
         "tambon": "ทรายขาว",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1044",
@@ -1622,8 +1595,8 @@
         "tambon": "ขุนซ่อง",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1045",
@@ -1644,8 +1617,8 @@
         "tambon": "ชากไทย",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1046",
@@ -1666,8 +1639,8 @@
         "tambon": "คลองพลู",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:1047",
@@ -1688,8 +1661,8 @@
         "tambon": "จันทเขลม",
         "agency": "ทน."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T04:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:3727",
@@ -1710,8 +1683,8 @@
         "tambon": "วัดใหม่",
         "agency": "อต."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T03:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:rainfall:thaiwater:3728",
@@ -1732,8 +1705,60 @@
         "tambon": "ตะปอน",
         "agency": "อต."
       },
-      "observed_at": "2026-12-31T21:00:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "observed_at": "2027-01-01T03:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "chanthaburi:weather:tmd:48480",
+      "province_slug": "chanthaburi",
+      "source_id": "chanthaburi_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48480",
+      "station_name": "สถานีอุตุนิยมวิทยา จันทบุรี",
+      "district": "สถานีจันทบุรี",
+      "latitude": 12.61667,
+      "longitude": 102.11333,
+      "primary_value": 22,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 22,
+        "max_temp_c": 35.7,
+        "min_temp_c": 20.5,
+        "relative_humidity_pct": 85,
+        "pressure_hpa": 1012,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-01T00:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
+    },
+    {
+      "id": "chanthaburi:weather:tmd:48481",
+      "province_slug": "chanthaburi",
+      "source_id": "chanthaburi_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48481",
+      "station_name": "สถานีอุตุนิยมวิทยา พลิ้ว สกษ.",
+      "district": "สถานีพลิ้ว สกษ.",
+      "latitude": 12.50861,
+      "longitude": 102.17305,
+      "primary_value": 20,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 20,
+        "max_temp_c": 36,
+        "min_temp_c": 19,
+        "relative_humidity_pct": 96,
+        "pressure_hpa": 1012.16,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-01T00:00:00.000Z",
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     },
     {
       "id": "chanthaburi:hotspot:firms_viirs:chanthaburi",
@@ -1745,13 +1770,13 @@
       "district": "ครอบคลุมพื้นที่จังหวัดจันทบุรี",
       "latitude": 12.6113,
       "longitude": 102.1039,
-      "primary_value": 5,
+      "primary_value": 3,
       "primary_unit": "จุด/24ชม.",
       "status_label": "เฝ้าระวังเล็กน้อย",
       "metrics": {
-        "hotspot_count_24h": 5,
+        "hotspot_count_24h": 3,
         "high_confidence_count": 0,
-        "max_frp_mw": 4.73,
+        "max_frp_mw": 3.48,
         "satellite": "NOAA-20 VIIRS (375m)",
         "matching_method": "province_bbox",
         "bbox": [
@@ -1761,14 +1786,6 @@
           102.56
         ],
         "sample_hotspots": [
-          {
-            "lat": 13.3035,
-            "lon": 102.40577,
-            "frp": 4.73,
-            "confidence": "nominal",
-            "acq_date": "2026-12-30",
-            "acq_time": "0540"
-          },
           {
             "lat": 13.0645,
             "lon": 102.03677,
@@ -1792,20 +1809,12 @@
             "confidence": "nominal",
             "acq_date": "2026-12-31",
             "acq_time": "0703"
-          },
-          {
-            "lat": 13.31124,
-            "lon": 102.31226,
-            "frp": 0.62,
-            "confidence": "nominal",
-            "acq_date": "2026-12-30",
-            "acq_time": "1813"
           }
         ],
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-31T07:03:00.000Z",
-      "fetched_at": "2026-12-31T23:14:58.359Z"
+      "fetched_at": "2027-01-01T05:48:51.456Z"
     }
   ],
   "news": [
@@ -1824,7 +1833,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_sao_a86a78828708c00141133736",
@@ -1841,7 +1850,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_sao_60ec40bcda5d966e74fb27d0",
@@ -1858,7 +1867,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_sao_3be549e5e0a757fbd7e57753",
@@ -1875,7 +1884,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_sao_2f6be294ad497ea7af7d4642",
@@ -1892,7 +1901,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_sao_9d072e1a1a35645095ca22c6",
@@ -1909,7 +1918,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_nacc_a772ef75834217b5853cbca9",
@@ -1919,14 +1928,14 @@
       "summary": "ภารกิจป้องกันการทุจริต — ป.ป.ช. ภาค 2 ผนึกกำลังจังหวัดตราดและจันทบุรี สร้างความร่วมมือป้องกันการทุจริตรถบรรทุกผิดกฎหมาย | CH7ON - Watch Dramas, Series, Movies, Sports & Entertainment | Replay TV Shows & Live Football Streaming | CH7ON (แหล่งข่าว: ch7.com)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UOVRDNnRDZDRmS2pvTTVpMmlsT1RSMDdIRXlXU3R2SHYzUkZzclZNZTBJRUU2VGlVcHV5dEJ1Z1kyRS1qN1FHekNtaHVVVEk?oc=5",
       "agency": "ป.ป.ช. / ch7.com",
-      "published_at": "2026-12-11T08:00:00.000Z",
+      "published_at": "2026-12-04T03:03:42.000Z",
       "tags": [
         "จันทบุรี",
         "ป.ป.ช.",
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_nacc_fe5cc2f4497831e77419e32c",
@@ -1943,7 +1952,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_nacc_3d2de6405f3024bb6d180e37",
@@ -1960,7 +1969,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_nacc_c0205403a78386ef4af95e8a",
@@ -1977,7 +1986,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_nacc_95c24d0e30bc061effb9784c",
@@ -1994,7 +2003,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_nacc_584f58206598faaf61630e2f",
@@ -2011,7 +2020,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2026-12-31T23:15:33.117Z"
+      "fetched_at": "2027-01-01T05:49:16.438Z"
     },
     {
       "id": "chanthaburi_news_2498192f228bc1f723d36b0d",
@@ -2027,7 +2036,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     },
     {
       "id": "chanthaburi_news_fc9a54f698ebd2eb73b6d0d9",
@@ -2043,39 +2052,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     },
     {
-      "id": "chanthaburi_news_62bdc6676c7a644b01eebec3",
+      "id": "chanthaburi_news_c1c880a273ea0c0624f84927",
       "province_slug": "chanthaburi",
       "source_id": "chanthaburi_news_rss",
-      "title": "(ศธจ.จันทบุรี) ประชุมเชิงปฏิบัติการจัดทำแผนปฏิบัติราชการ ระยะ 5 ปี (พ.ศ. 2571 - 2575) และแผนปฏิบัติราชการประจำปีงบประมาณ พ.ศ. 2571 (ฉบับจัดทำคำของบประมาณรายจ่ายประจำปี) ของสำนักงานปลัดกระทรวงศึกษาธิการ - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "(ศธจ.จันทบุรี) ประชุมเชิงปฏิบัติการจัดทำแผนปฏิบัติราชการ ระยะ 5 ปี (พ.ศ. 2571 - 2575) และแผนปฏิบัติราชการประจำปีงบประมาณ พ.ศ. 2571 (ฉบับจัดทำคำของบประมาณรายจ่ายประจำปี) ของสำนักงานปลัดกระทรวงศึกษาธิการ สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT2NXVmpmVEQ2RzJtaW5SYmtNSzU4UXdiZ2ZjWVpWVnlKODlRY2VvR2RMbS1TY1RQWFhkd2xFNzNEWTM2RUx0WXV5LXNwWTUya2hiN2E4YUNvOFcyRksxY0N0NkthdDNONjJfMWUwcEFoSWtzc3Zzd2JVYzJHRHI4VDJIeEVLTnBOWXpETHBvUWNTUHFwdTk5cWFyZElSeVZEd19YQjM2TmgzZEQ2N3VKTm9YVnVsVW0zRFFIdHk4aUpoTjhPXzdYTmJyakJaX0Q5Z2NTNFlXLUxwUXI4aHVsWEJ1NGtNSEZQZmN4WmUzZnhzTEN5ZHVSa0lFSlJKcUtBOWMtRjhLaHl0dHBULWV3QkdsbFNjOXZVOWx5MlBYWXdvaG9UbnJSZWlVNDRtOUE0b2RDeGxsRU9STlpSYWc?oc=5",
+      "title": "(ศธจ.จันทบุรี) กิจกรรมเดิน วิ่ง ปั่น ป้องกันอัมพาต ครั้งที่ 12 เฉลิมพระเกียรติ จังหวัดจันทบุรี - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "(ศธจ.จันทบุรี) กิจกรรมเดิน วิ่ง ปั่น ป้องกันอัมพาต ครั้งที่ 12 เฉลิมพระเกียรติ จังหวัดจันทบุรี สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNVzlNbVBReFNZeko5VTA3LTR4aVFHaTAxZlpfdkhPZmRnNndIY1Q1c2QzNkR2OGtLM2JBWXZiNkJEOGgwRmgzeTcyemlITmxkYURUWm56NmhiWnYzT3NmSmU0dTF3V3BBUnhhNTVlZkg4Zi1oM21YRVV4eTEzcEZqd2NXUWY4MjVXNktiQkdsY0RFcm5fdDFKQXdGbWZHbEV1SldFSEZ0aWh0YmtreWN6ZzJCUmxHQTFDMHBobllDcWxPRnlIVWpNa2luVUF2d0tpRkR0Y1R3cm1ZdkpmeTNKWHQ2dnIyQVZNUHVfS0ExZzlvQ2UzdGd3UllhX1RrVHlVdkpHaVM1ZXp0bWFPcjhsNmxFMF84d29nb2MtNjdxa0h3Q3lkeVltQzRlSUYxaVJtVkw0S2FIaUMxUQ?oc=5",
       "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-12-04T08:00:00.000Z",
+      "published_at": "2026-11-01T07:00:00.000Z",
       "tags": [
         "จันทบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     },
     {
-      "id": "chanthaburi_news_62eb79efb42912141a1dd3bb",
+      "id": "chanthaburi_news_f97f061c70fd5759cf804d02",
       "province_slug": "chanthaburi",
       "source_id": "chanthaburi_news_rss",
-      "title": "POLITICS: ครม.ไฟเขียว โยกย้ายข้าราชการระดับสูงกระทรวงมหาดไทย 23 ราย ตั้งผู้ว่าฯ 18 จังหวัด ขยับรองผู้ว่าฯ–รองอธิบดี ขึ้นนั่งผู้ว่าฯ วันนี้ (10 พ.ย. 69) ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งตามที่กระทรวงมหาดไทยเสนอ ดังนี้ 1. ให้นายปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 2. ให้นายวรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 3. ให้นายปราชญา อุ่นเพชรวรากร พ้นจากตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร 4. ให้นายสันติ รังษีจุ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดอุตรดิตถ์ และแต่งตั้งให้ดำรงตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน 5. ให - Facebook",
-      "summary": "POLITICS: ครม.ไฟเขียว โยกย้ายข้าราชการระดับสูงกระทรวงมหาดไทย 23 ราย ตั้งผู้ว่าฯ 18 จังหวัด ขยับรองผู้ว่าฯ–รองอธิบดี ขึ้นนั่งผู้ว่าฯ วันนี้ (10 พ.ย. 69) ผู้สื่อข่าวรายงานว่า คณะรัฐมนตรี (ครม.) มีมติแต่งตั้งตามที่กระทรวงมหาดไทยเสนอ ดังนี้ 1. ให้นายปิยพงศ์ ชูวงศ์ พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดลำพูน และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำนักงานปลัดกระทรวง 2. ให้นายวรญาณ บุญณราช พ้นจากตำแหน่งผู้ว่าราชการจังหวัด (นักปกครอง ระดับสูง) จังหวัดมุกดาหาร และแต่งตั้งให้ดำรงตำแหน่งผู้ตรวจราชการกระทรวง (ผู้ตรวจราชการกระทรวง ระดับสูง) สำน",
-      "url": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOZXVMbkYxX09WRmRVNUpFcWdsbHAtaENwRUpRS3MxOVN0QWo4dEQ4ZjFzMmdtbWdHTFFYZVViZGYxNl93TmhnbkJxM3RiQ0tzU25hRVBnbkxDUEU2b2IyZ2ZqdUdQS19UdlgzdHE4SE1HbXVrS25mTXoxUVZvSWxzVTdDR205Z3ZZMDg5WUZNdlE0Rkg2T3hlanlWTG0wa0l6ZTBhZ3M3QmFxVmVObEJxZ1Y0YV9fUEhWOEl0aHoyaE5wMzJTUS1pekdCYW5XcmF3ZjBZTHlzdUgtaERqTmVMLW5YRUtoTGc0dEl2RUZ3cFNwNUU2eXdOR18zYUJpVV9UVkxBTjJYdDc5dG54Q3RlSTJpOWJDTVc1dFpYRlMteE5RQTFELWN3RUx6bXR1c2p2M3RVZjdxaDF1SGhoWVYxUF9zTmMtY3VJcGpoeE5BNjUxYlZCSUNqZEdyMFJjcjZXY2tFbUJpT293R21mVk91bzdyVFJzc1pMcF9YaU03RjhqQXA2OG15NkU3SWNyQ3NhaHJycnpWVERjYndYeFJfaWxmWmMtYmtjZno4TVhwa3lkV2dZQ0ZOS0tvREdLVWFUeE5uS05sOVFqcHNBYTJLNVJkUEZOM09SYTNsTlhVT3NlRVlwSUhnUWRuZU9CWG1VX1BlazhrN01ZZUJoZExSaW1paUNoVExQVXZCZmRfZk9GQVh1dGRUam9KakU1RGJEMzlOVzVJcmc0STZLbjlqcXVfM1lKbG1GY1ZCaDRhZ2N6VlFlc0RwWmhxVDkzMmxvRW9QdEFMWmRIaWMybHlyLXdCZ0tLT3EzbDBJbk1Yd1BjeWRQdmxYVTNJdVVxZWZYbFE4WE16dHg1cm5JZFJvNDhybWN5YnJGeGNtWE8tRjlYcjF2OTdwUnYzY3BYa291UThybmtVUzFiYjJOYUhvbFlMbi00WEg5bkljd3JiTWMzcXA0U3BnTlVSR0UxNTRyZXBVOHJjVzhuaURvcHczMnRzQVVyMGFCVVhWa2NlQVZSM2FFOFU0Z0ZaWTBXVXpIM29yaG9oUDVuX00zUjA5cDVmVVdGUE5BMlFnR19zNnBNbXFZakVwVW9GaVkxV2wydHNkeklac25COGxtS3R4UXlqbGhLY1VaT1hpdGZZZEp6Y0RSY3FyU0F2SjVuY29VNnc?oc=5",
+      "title": "UPDATE: 'ยศชนัน' นำทีม อว. ลุยจันทบุรี ดันนวัตกรรมขั้นสูงพลิกโฉมทุเรียนไทยสู่เวทีโลก ชูยกระดับตรวจคุณภาพแม่นยำ-เศรษฐกิจหมุนเวียน วันนี้ (21 พ.ค. 69) นายยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) พร้อมด้วยคณะผู้บริหารกระทรวง ลงพื้นที่จังหวัดจันทบุรีเพื่อตรวจเยี่ยมการประยุกต์ใช้วิทยาศาสตร์ เทคโนโลยี และนวัตกรรม ในการยกระดับอุตสาหกรรมผลไม้เพื่อการส่งออก การบริหารจัดการห่วงโซ่อุปทาน และกระบวนการแปรรูปทุเรียน โดยมีนายธวัชชัย นามสมุทร รองผู้ว่าราชการจังหวัดจันทบุรี พร้อมด้วยหน่วยงานที่เกี่ยวข้องและคณะผู้บริหารในพื้นที่ ให้การต้อนรับ ณ บริษัท เอมไทยฟรุ๊ต จำกัด และห้องเย็นเกาฟง อำเภอท่าใหม่ จังหวัดจันทบุรี นายยศชนัน เปิดเผยว่า ทุเรียนเป็นสินค้าเกษตรมูลค่าสูงที่มีโอกาสพัฒนาอย่างต่อเนื่อง การลงพื้นที่ติดตามวงจรทุเรียนตั้งแต่ต้นน้ำถึงปลายน้ำทำให้เห็นว่าวิทยาศาสตร์และนวัตกรรมสามารถนำมาใช้ในพื้นที่ของเกษตรกรได้จริง เป้าหมายสำคัญของกระทรวง อว. คือการสนับสนุนให้ประเทศไทยมีเทคโนโลยีเป็นของตนเอง โดยใช้ความหลากหลายและเอกลักษณ์ของผลไม้ไทยเ - Facebook",
+      "summary": "UPDATE: 'ยศชนัน' นำทีม อว. ลุยจันทบุรี ดันนวัตกรรมขั้นสูงพลิกโฉมทุเรียนไทยสู่เวทีโลก ชูยกระดับตรวจคุณภาพแม่นยำ-เศรษฐกิจหมุนเวียน วันนี้ (21 พ.ค. 69) นายยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) พร้อมด้วยคณะผู้บริหารกระทรวง ลงพื้นที่จังหวัดจันทบุรีเพื่อตรวจเยี่ยมการประยุกต์ใช้วิทยาศาสตร์ เทคโนโลยี และนวัตกรรม ในการยกระดับอุตสาหกรรมผลไม้เพื่อการส่งออก การบริหารจัดการห่วงโซ่อุปทาน และกระบวนการแปรรูปทุเรียน โดยมีนายธวัชชัย นามสมุทร รองผู้ว่าราชการจังหวัดจันทบุรี พร้อมด้วยหน่วยงานที่เกี่ยวข้องและคณะผู้บริหารในพื้นที่ ให้การต้อนรับ ณ บ",
+      "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxPOVZrODlTY1Vhc09RYmdVdl85LVFWRzVxX3BycFZYMUdYdmROWk82X184Nm1RbGYzVnF1UTJId1BGZjBsc1JkRnBnWXoxQUhVbDFmazJ5enBXVG83cVd4Y2Zrby1MSE1DZ25fZjMwRHpseEhPOVZpWFNyTUpxWkQ5QjlFUjhXcXRqcDA4eEpFYllORGNDR29MNmhFeTNDWW84WTZXWjczVnNnY0dZSWk0WGg5SVM2UnlnNVplY0o4UWl3Rnk3ZFp5RUk0dGdCQUhsVWo3LUF0SklwOW14cTRqd21GQnE0d2hrUEd2a3loTk1FSXBKa05STUdBQkg1Mnl6bE5TRDh1N2QwRTBFMktINzFkZ2ZFTnFqN2NqQmhpM3B2QzVXVkJUTlROLUx4aGlOX0hhSlFnQ1dHQzduNTdva2hvakRLZUtCZWlOVHZUUXN1dE91Q0dhUzg4UmpxSEE1Zy1uVUNfNzZqUkd4d1Z5aUVKZ08yd3A1aW5veDhJSzh6djRCNlhtSnRuaV9CMUtpWU9taC1qdFZKcm9qdVg3VGxidlFnRktjdWJ6US1TZzAwdEt1RkdTOFo4cEpWOE5BRGZHY3VQaElKbzNDa0V3ODhLYXFPTHA3Zmozc0dJSnRCSzlrZEZhNjZlM2dIb19wUlQxVy11bXgwYWVGTVFzZ2tTaXNqWnRaZDhFaHgtOUpXN25YVTJxbHpPa3E4OC1TWGZmV0FjZkFKbmZNQ2RMbHZQbk4wRnlWWkRwQTJDaWVrNG5jXzlIRkwzcFRQZlhxQ2N5LVd1YmFicXN1WFNkQ2JHTHRib0drRG5aUjRBVGhYTUVZRWxrTkVHdmpJZGRFZkFFYUNaVFctWUpDc1JweGplUENmMThMcEZnUmRmckJ4MnJPakRqMnlfS0pIaXpzQWlvSUx5anhScVFjaDUwRWdLNzgweUh1UnhsemdpMmRHNUFVS1VwT3RJS3NQSmpOVWdwa2lLb1NraVFQdjZMR0ZPOFhlUllSVUJYa3dvMHVOMWRrdmFnVnFMQmlKTEpoWVFaZFY4S2p0SEtnazNPc0JBR0JXTmdDYWoxN2RqbDNtOHJyNnI2OUlYaU1jTXdOdUF5d1RhUnNnMklMa3NTZHMxc1lONTFrUXFaVHhaSGN0XzFWNHQ0b21ET0VOQTRtaEFKV01TZ0VNYnJ5ZFB1QmdnUWtXR19fQl92T2owSEdHR3I5Tlh0NGg4ZVZvNERlN3d4YjFaa0lfUFktamdsYjBkZlUwU1lQQjRSRA?oc=5",
       "agency": "Facebook",
-      "published_at": "2026-11-09T08:00:00.000Z",
+      "published_at": "2026-05-21T07:00:00.000Z",
       "tags": [
         "จันทบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     },
     {
       "id": "chanthaburi_news_4a972a4d87ec9df3297a1242",
@@ -2091,7 +2100,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
+    },
+    {
+      "id": "chanthaburi_news_a932f1301844e3dc78528c1e",
+      "province_slug": "chanthaburi",
+      "source_id": "chanthaburi_news_rss",
+      "title": "“พิพัฒน์” ลงจันทบุรี รับฟังปัญหาร่วม สส.จันทบุรี–ตราด เร่งพัฒนาโครงข่ายคมนาคมตะวันออก ดันแก้คอขวดสุขุมวิท-สะพานข้ามแม่น้ำจันทบุรี หนุนท่องเที่ยว–การค้า–เศรษฐกิจชุมชน - Thaigov",
+      "summary": "“พิพัฒน์” ลงจันทบุรี รับฟังปัญหาร่วม สส.จันทบุรี–ตราด เร่งพัฒนาโครงข่ายคมนาคมตะวันออก ดันแก้คอขวดสุขุมวิท-สะพานข้ามแม่น้ำจันทบุรี หนุนท่องเที่ยว–การค้า–เศรษฐกิจชุมชน Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsNlhQVGoySUFSbG5SN3Q4cER2UUZmaS1YdEt1Y3kyZ1dNVkMxTU92WFhQdGFhOU5XTks5TTJZT3pXOEx0VE9fWFVxOS1BUQ?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-08-10T07:00:00.000Z",
+      "tags": [
+        "จันทบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     },
     {
       "id": "chanthaburi_news_ac8e4155f0b96971a04f934f",
@@ -2107,23 +2132,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
-    },
-    {
-      "id": "chanthaburi_news_85824f74e586b385e566170f",
-      "province_slug": "chanthaburi",
-      "source_id": "chanthaburi_news_rss",
-      "title": "กิจกรรมวันรวมพลังเด็กดี V-Star จังหวัดจันทบุรี ครั้งที่ 19 ณ ศูนย์ปฏิบัติธรรมจันทบุรี : ข่าวประชาสัมพันธ์ - DMC.tv",
-      "summary": "กิจกรรมวันรวมพลังเด็กดี V-Star จังหวัดจันทบุรี ครั้งที่ 19 ณ ศูนย์ปฏิบัติธรรมจันทบุรี : ข่าวประชาสัมพันธ์ DMC.tv",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xM244eDRJekppbTNZVUxrQWFNbGczRkZzQmZNelpVbGo5dWJyYmlDWDJ0S0JmdW9WWUp4OElGWU9Ob1hOb1NJ?oc=5",
-      "agency": "DMC.tv",
-      "published_at": "2026-11-30T02:37:10.000Z",
-      "tags": [
-        "จันทบุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     },
     {
       "id": "chanthaburi_news_7765ca9f7d0002cb9c3df8dd",
@@ -2139,7 +2148,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2026-12-31T23:51:52.049Z"
+      "fetched_at": "2027-01-01T06:22:06.406Z"
     }
   ]
 }
