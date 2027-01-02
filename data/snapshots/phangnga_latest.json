@@ -1,9 +1,9 @@
 {
   "province": "phangnga",
-  "generated_at": "2027-01-01T15:19:18.672Z",
+  "generated_at": "2027-01-02T00:01:31.225Z",
   "stats": {
-    "checked": 313,
-    "inserted": 313,
+    "checked": 286,
+    "inserted": 286,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "phangnga_tmd_weather": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "phangnga_nasa_firms": {
       "ok": true,
@@ -54,7 +54,7 @@
     },
     "phangnga_gdcatalog": {
       "ok": true,
-      "count": 255
+      "count": 254
     },
     "phangnga_data_go_th": {
       "ok": true,
@@ -62,11 +62,12 @@
       "note": "skipped_requires_DATA_GO_TH_API_KEY_for_direct_api"
     },
     "phangnga_news_rss": {
-      "ok": true,
-      "count": 25
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     }
   },
-  "datasets_count": 260,
+  "datasets_count": 259,
   "datasets_preview": [
     {
       "id": "phangnga:ref:dopa_districts_82",
@@ -92,8 +93,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T14:40:08.687Z",
-      "source_modified_at": "2027-01-01T14:40:08.687Z",
+      "source_created_at": "2027-01-01T23:21:53.553Z",
+      "source_modified_at": "2027-01-01T23:21:53.553Z",
       "content_hash": "d414282e2268d80a39ab05d94020fc8f732b2118fed9f021e0fdcfebd8b0958f",
       "search_text": "รายชื่ออำเภอจังหวัดพังงา Phang Nga 8 อำเภอ 48 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 8201 อำเภอเมืองพังงา Mueang Phang-Nga 82000 ท้ายช้าง, นบปริง, ถ้ำน้ำผุด, บางเตย, ตากแดด, สองแพรก, ทุ่งคาโงก, เกาะปันหยี, ป่ากอ 8202 อำเภอเกาะยาว Ko Yao 82160 เกาะยาวน้อย, เกาะยาวใหญ่, พรุใน 8203 อำเภอกะปง Kapong 82170 กะปง, ท่านา, เหมาะ, เหล, รมณีย์ 8204 อำเภอตะกั่วทุ่ง Takua Thung 82130 ถ้ำ, กระโสม, กะไหล, ท่าอยู่, หล่อยูง, โคกกลอย, คลองเคียน 8205 อำเภอตะกั่วป่า Takua Pa 82110 ตะกั่วป่า, บางนายสี, บางไทร, บางม่วง, ตำตัว, โคกเคียน, คึกคัก, เกาะคอเขา 8206 อำเภอคุระบุรี Khura Buri 82150 คุระ, บางวัน, เกาะพระทอง, แม่นางขาว 8207 อำเภอทับปุด Thap Put 82180 ทับปุด, มะรุ่ย, บ่อแสน, ถ้ำทองหลาง, โคกเจริญ, บางเหรียง 8208 อำเภอท้ายเหมือง Thai Mueang 82120 ท้ายเหมือง, นาเตย, บางทอง, ทุ่งมะพร้าว, ลำภี, ลำแก่น",
       "raw_metadata": {
@@ -101,8 +102,8 @@
         "subdistrict_total": 48,
         "province_code": "82"
       },
-      "fetched_at": "2027-01-01T14:40:08.687Z",
-      "updated_at": "2027-01-01T14:40:08.687Z"
+      "fetched_at": "2027-01-01T23:21:53.553Z",
+      "updated_at": "2027-01-01T23:21:53.553Z"
     },
     {
       "id": "phangnga:sao:audited_entities",
@@ -128,16 +129,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://pna.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
-      "source_modified_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_modified_at": "2027-01-01T23:22:01.854Z",
       "content_hash": "b49f4037f92a91edcdecf395e3f018453aae37b03b545ed0ebd69a8c40a840d3",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดพังงา พังงา อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลท่านา อ.กะปง จ.พังงา กะปง ท่านา องค์การบริหารส่วนตำบลรมณีย์ อ.กะปง จ.พังงา กะปง รมณีย์ องค์การบริหารส่วนตำบลเหมาะ อ.กะปง จ.พังงา กะปง เหมาะ องค์การบริหารส่วนตำบลเหล อ.กะปง จ.พังงา กะปง เหล องค์การบริหารส่วนตำบลเกาะยาวน้อย อ.เกาะยาว จ.พังงา เกาะยาว เกาะยาวน้อย องค์การบริหารส่วนตำบลเกาะพระทอง อ.คุระบุรี จ.พังงา คุระบุรี เกาะพระทอง องค์การบริหารส่วนตำบลคุระ อ.คุระบุรี จ.พังงา คุระบุรี คุระ องค์การบริหารส่วนตำบลบางวัน อ.คุระบุรี จ.พังงา คุระบุรี บางวัน องค์การบริหารส่วนตำบลแม่นางขาว อ.คุระบุรี จ.พังงา คุระบุรี แม่นางขาว องค์การบริหารส่วนตำบลกระโสม อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง กระโสม องค์การบริหารส่วนตำบลกะไหล อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง กะไหล องค์การบริหารส่วนตำบลคลองเคียน อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง คลองเคียน องค์การบริหารส่วนตำบลโคกกลอย อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง โคกกลอย องค์การบริหารส่วนตำบลถ้ำ อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง ถ้ำ องค์การบริหารส่วนตำบลท่าอยู่ อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง ท่าอยู่ องค์การบริหารส่วนตำบลหล่อยูง อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง หล่อยูง องค์การบริหารส่วนตำบลเกาะคอเขา อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า เกาะคอเขา องค์การบริหารส่วนตำบลโคกเคียน อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า โคกเคียน องค์การบริหารส่วนตำบลบางไทร อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า บางไทร องค์การบริหารส่วนตำบลบางม่วง อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า บางม่วง องค์การบริหารส่วนตำบลโคกเจริญ อ.ทับปุด จ.พังงา ทับปุด โคกเจริญ องค์การบริหารส่วนตำบลทับปุด อ.ทับปุด จ.พังงา ทับปุด ทับปุด องค์การบริหารส่วนตำบลบ่อแสน อ.ทับปุด จ.พังงา ทับปุด บ่อแสน องค์การบริหารส่วนตำบลบางเหรียง อ.ทับปุด จ.พังงา ทับปุด บางเหรียง องค์การบริหารส่วนตำบลมะรุ่ย อ.ทับปุด จ.พังงา ทับปุด มะรุ่ย องค์การบริหารส่วนตำบลท้ายเหมือง อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง ท้ายเหมือง องค์การบริหารส่วนตำบลทุ่งมะพร้าว อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง ทุ่งมะพร้าว องค์การบริหารส่วนตำบลนาเตย อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง นาเตย องค์การบริหารส่วนตำบลบางทอง อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง บางทอง องค์การบริหารส่วนตำบลลำภี อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง ลำภี องค์การบริหารส่วนตำบลเกาะปันหยี อ.เมืองพังงา จ.พังงา เมืองพังงา เกาะปันหยี องค์การบริหารส่วนตำบลตากแดด อ.เมืองพังงา จ.พังงา เมืองพังงา ตากแดด องค์การบริหารส่วนตำบลถ้ำน้ำผุด อ.เมืองพังงา จ.พังงา เมืองพังงา ถ้ำน้ำผุด องค์การบริหารส่วนตำบลทุ่งคาโงก อ.เมืองพังงา จ.พังงา เมืองพังงา ทุ่งคาโงก องค์การบริหารส่วนตำบลนบปริง อ.เมืองพังงา จ.พังงา เมืองพังงา นบปริง องค์การบริหารส่วนตำบลป่ากอ อ.เมืองพังงา จ.พังงา เมืองพังงา ป่ากอ เทศบาลตำบลเกาะยาว อ.เกาะยาว จ.พังงา เกาะยาว เทศบาลตำบลเกาะยาว เทศบาลตำบลพรุใน อ.เกาะยาว จ.พังงา เกาะยาว เทศบาลตำบลพรุใน เทศบาลตำบลท่านา อ.กะปง จ.พังงา กะปง เทศบาลตำบลท่านา เทศบาลตำบลบางเตย อ.เมืองพังงา จ.พังงา เมืองพังงา เทศบาลตำบลบางเตย เทศบาลตำบลคุระบุรี อ.คุระบุรี จ.พังงา คุระบุรี เทศบาลตำบลคุระบุรี เทศบาลตำบลกระโสม อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง เทศบาลตำบลกระโสม เทศบาลตำบลโคกกลอย อ.ตะกั่วทุ่ง จ.พังงา ตะกั่วทุ่ง เทศบาลตำบลโคกกลอย เทศบาลตำบลบางนายสี อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า เทศบาลตำบลบางนายสี เทศบาลตำบลคึกคัก อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า เทศบาลตำบลคึกคัก เทศบาลตำบลทับปุด อ.ทับปุด จ.พังงา ทับปุด เทศบาลตำบลทับปุด เทศบาลตำบลท้ายเหมือง อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง เทศบาลตำบลท้ายเหมือง เทศบาลตำบลลำแก่น อ.ท้ายเหมือง จ.พังงา ท้ายเหมือง เทศบาลตำบลลำแก่น เทศบาลตำบลเกาะยาวใหญ่ อ.เกาะยาว จ.พังงา เกาะยาว เทศบาลตำบลเกาะยาวใหญ่ เทศบาลเมืองตะกั่วป่า อ.ตะกั่วป่า จ.พังงา ตะกั่วป่า เทศบาลเมืองตะกั่วป่า เทศบาลเมืองพังงา อ.เมืองพังงา จ.พังงา เมืองพังงา เทศบาลเมืองพังงา องค์การบริหารส่วนจังหวัดพังงา อ.เมืองพังงา จ.พังงา เมืองพังงา พังงา เหล่ากาชาดจังหวัดพังงา อ.เมืองพังงา จ.พังงา เมืองพังงา ท้ายช้าง จังหวัดพังงา เมืองพังงา เมืองพังงา NULL",
       "raw_metadata": {
         "entity_count": 54,
         "subdomain": "pna"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga:sao:audit_reports",
@@ -164,7 +165,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://pna.audit.go.th/",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
       "source_modified_at": "2026-06-20T04:57:53Z",
       "content_hash": "7b5ec28a434b367f9f09a0daf8ea5c6a877fc3e9678603a60736d2e6059ea281",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดพังงา พังงา กิจกรรมตรวจสอบ สตง. เมื่อวันที่ 19 มิถุนายน 2569 เวลา 15.30 น. สำนักตรวจเงินแผ่นดินจังหวัดพังงา โดย นายขจร ช่วยท่าพยา ผู้อำนวยการกลุ่มตรวจสอบที่ 2 รักษาราชการแทน ผู้อำนวยการสำนักตรวจเงินแผ่นดินจังหวัด พังงา พร้อมด้วยข้าราชการในสังกัด ร่วมกับสำนักงานคณะกรรมการการเลือกตั้ง (กกต.) ส สำนักตรวจเงินแผ่นดินจังหวัดพังงา กิจกรรมตรวจสอบ สตง. แนวทางการใช้จ่ายและกันเงินสะสมขององค์กรปกครองส่วนท้องถิ่น(อปท.) ตามระเบียบกระทรวงมหาดไทยว่าด้วยการรับเงิน พ.ศ 2566 สำนักตรวจเงินแผ่นดินจังหวัดพังงา กิจกรรมตรวจสอบ สตง. No Gift Policy 2569สตง. งดรับ และ งดให้ ของขวัญหรือประโยชน์อื่นใดจากการปฏิบัติหน้าที่ในทุกโอกาส เพื่อเสริมสร้างคุณธรรมและความโปร่งใสในการปฏิบัติหน้าที่ของสำนักงานการตรวจเงินแผ่นดิน สำนักตรวจเงินแผ่นดินจังหวัดพังงา กิจกรรมตรวจสอบ สตง. สำนักตรวจเงินแผ่นดินจังหวัดพังงา สำนักงานคณะกรรมการเลือกตั้งประจำจังหวัดพังงา และสำนักงาน ป.ป.ช.ประจำจังหวัดพังงา ร่วมกันเป็นเจ้าภาพสวดพระพุทธมนต์ อุทิศถวายพระราชกุศล สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักตรวจเงินแผ่นดินจังหวัดพังงา กิจกรรมตรวจสอบ สตง. Investigative - เปิดกรุผลสอบสตง.(44) ชลประทานพังงา ก่อสร้างแหล่งน้ำชนบท ล่าช้า-ไม่เป็นไปตามเป้าหมาย สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. มท.สั่งฟันวินัยหาคนชดใช้ 192 ล. กรณีสตง.สอบ อบจ.พังงา ปรับลดเงินสัมปทานรังนกเกินจริง สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. จบไหม?งบ10ล้าน“เทศบาลเมืองพังงา” สตง.ท้วงใช้เงินสะสม สร้างรูปเหมือนหลวงพ่อทวด สตง. / ผู้จัดการออนไลน์",
@@ -172,8 +173,8 @@
         "report_count": 7,
         "region": "rao13"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga:nacc:cases_and_ita",
@@ -200,7 +201,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
       "source_modified_at": "2026-02-02T08:00:00.000Z",
       "content_hash": "6692f01f0b4183395837f16e9841e0f08c9203e23a8a5dbedba3d610b37e5855",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดพังงา พังงา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลอดีตเจ้าพนักงานที่ดินพังงา ออกโฉนดทับที่ป่าไม้ถาวร สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ‘ป.ป.ช.พังงา’ลงดูทำนบดินบางเตย 48 ล้าน เช็คใช้งานได้-ไม่ได้ แนวหน้า ภารกิจป้องกันการทุจริต ป.ป.ช -ปปป. เริ่มตรวจทุจริต 13 โครงการ งบฯ บาน 167 ล้านที่พังงา Thairath.co.th",
@@ -208,8 +209,8 @@
         "item_count": 3,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga:mots:tourism_monthly",
@@ -235,8 +236,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T14:43:32.179Z",
-      "source_modified_at": "2027-01-01T14:43:32.179Z",
+      "source_created_at": "2027-01-01T23:25:25.696Z",
+      "source_modified_at": "2027-01-01T23:25:25.696Z",
       "content_hash": "88b30de0148d00ddf23106445a8dca0225b5de1e09d8aaaea2e932f0ced2902d",
       "search_text": "สถิติท่องเที่ยว จังหวัดพังงา Phang Nga ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 4355456 คน รายได้ 58981.79 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +257,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T14:43:32.179Z",
-      "updated_at": "2027-01-01T14:43:32.179Z"
+      "fetched_at": "2027-01-01T23:25:25.696Z",
+      "updated_at": "2027-01-01T23:25:25.696Z"
     },
     {
       "id": "phangnga:ckan:6efe2e57-abf5-49b0-ac73-62176e9789a4",
@@ -288,8 +289,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:d1e38f40-1c1a-4aad-9077-004a979b5ee5",
@@ -320,8 +321,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:6668874e-63a6-49e8-81fc-c8ef25f90b6a",
@@ -352,8 +353,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:405f2f5d-ad5f-404e-a903-133446224e6a",
@@ -385,8 +386,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:2b724eef-e4b5-468b-95ac-875b195e9670",
@@ -418,8 +419,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:26289c1a-7c2b-4998-8f3f-741dec2d3061",
@@ -450,8 +451,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:6f42d948-098d-4798-97e0-5c1769ac684c",
@@ -484,8 +485,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:e774bcea-c6be-4c52-b733-447992f266eb",
@@ -517,8 +518,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:d10b9002-557e-43c8-955f-800e93ea5840",
@@ -549,8 +550,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:21e3e91d-d9b4-4bda-8368-9abf5df17c51",
@@ -581,8 +582,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:11079c0d-aa20-43d9-9331-793410a71885",
@@ -612,8 +613,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:ede9d515-9c8b-433a-803f-a4567d3de421",
@@ -644,8 +645,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:a89d0a1f-84d0-46e3-a283-24fa0f3d644d",
@@ -676,8 +677,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:5a74e23b-79d1-4570-a037-a4c4a691cdf3",
@@ -707,8 +708,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:2eb6141c-d149-4e37-9cea-a55ef20e4294",
@@ -744,8 +745,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:1e46e60c-7594-4ce7-911c-0fc5fa193820",
@@ -775,8 +776,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:216b44af-0bca-4b16-9d54-344569e51e90",
@@ -808,8 +809,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:18734c4f-53bc-4f03-9535-4b0b9720b4bf",
@@ -840,8 +841,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:669f41ad-ced2-45a5-849b-a212d5367068",
@@ -871,8 +872,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     },
     {
       "id": "phangnga:ckan:6e49d13d-21b9-4027-9fe1-8dc8a67b0a33",
@@ -903,8 +904,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:18:51.298Z",
-      "updated_at": "2027-01-01T15:18:51.298Z"
+      "fetched_at": "2027-01-02T00:01:00.509Z",
+      "updated_at": "2027-01-02T00:01:00.509Z"
     }
   ],
   "env_readings": [
@@ -918,19 +919,19 @@
       "district": "อ.เมืองพังงา",
       "latitude": 8.5,
       "longitude": 98.5,
-      "primary_value": 6.7,
+      "primary_value": 7.9,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 6.7,
-        "pm10": 7.7,
-        "us_aqi": 50,
-        "ozone": 28,
-        "no2": 11.4,
+        "pm25": 7.9,
+        "pm10": 9.4,
+        "us_aqi": 45,
+        "ozone": 39,
+        "no2": 6.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:2645",
@@ -957,7 +958,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:804",
@@ -969,22 +970,22 @@
       "district": "อ.ตะกั่วป่า",
       "latitude": 8.829399,
       "longitude": 98.36931,
-      "primary_value": -0.87,
+      "primary_value": -0.8,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": -0.87,
+        "waterlevel_msl": -0.8,
         "waterlevel_m": null,
-        "storage_percent": 26.28,
+        "storage_percent": 27.43,
         "situation_level": 2,
         "river": "คลองตะกั่วป่า",
-        "diff_wl_bank": 4.49,
+        "diff_wl_bank": 4.42,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "โคกเคียน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:1095882",
@@ -1011,7 +1012,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:802",
@@ -1038,7 +1039,7 @@
         "agency": "สสน."
       },
       "observed_at": "2026-12-27T05:40:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:2647",
@@ -1065,7 +1066,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:726686",
@@ -1092,7 +1093,34 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "phangnga:water_level:thaiwater:1316980",
+      "province_slug": "phangnga",
+      "source_id": "phangnga_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TP4 (TX.331)",
+      "station_name": "บ้านสะพานเสือ",
+      "district": "อ.กะปง",
+      "latitude": 8.748697,
+      "longitude": 98.389237,
+      "primary_value": 12.59,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 12.59,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 12.59,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เหมาะ",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:1316977",
@@ -1104,22 +1132,49 @@
       "district": "อ.ตะกั่วป่า",
       "latitude": 8.868464,
       "longitude": 98.348746,
-      "primary_value": 1.17,
+      "primary_value": 0.93,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 1.17,
+        "waterlevel_msl": 0.93,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 1.17,
+        "diff_wl_bank": 0.93,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ตะกั่วป่า",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "phangnga:water_level:thaiwater:1316985",
+      "province_slug": "phangnga",
+      "source_id": "phangnga_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TP9 (TX.332)",
+      "station_name": "บ้านเหล",
+      "district": "อ.กะปง",
+      "latitude": 8.771167,
+      "longitude": 98.438414,
+      "primary_value": 11.27,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 11.27,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 11.27,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เหล",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:water_level:thaiwater:2565",
@@ -1146,83 +1201,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "phangnga:water_level:thaiwater:1316985",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TP9 (TX.332)",
-      "station_name": "บ้านเหล",
-      "district": "อ.กะปง",
-      "latitude": 8.771167,
-      "longitude": 98.438414,
-      "primary_value": 11.27,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 11.27,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 11.27,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เหล",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "phangnga:water_level:thaiwater:1316980",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TP4 (TX.331)",
-      "station_name": "บ้านสะพานเสือ",
-      "district": "อ.กะปง",
-      "latitude": 8.748697,
-      "longitude": 98.389237,
-      "primary_value": 12.58,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 12.58,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 12.58,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เหมาะ",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "phangnga:rainfall:thaiwater:1896",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "STN0173",
-      "station_name": "บ้านแหลมหิน",
-      "district": "อ.ตะกั่วทุ่ง",
-      "latitude": 8.18838,
-      "longitude": 98.343469,
-      "primary_value": 1,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 1,
-        "rain_1h": null,
-        "tambon": "หล่อยูง",
-        "agency": "ทน."
-      },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:804",
@@ -1243,8 +1222,8 @@
         "tambon": "โคกเคียน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:807",
@@ -1265,8 +1244,8 @@
         "tambon": "ลำแก่น",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1884",
@@ -1283,12 +1262,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "นบปริง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1885",
@@ -1305,12 +1284,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "นบปริง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1886",
@@ -1327,12 +1306,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "ตากแดด",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1888",
@@ -1349,12 +1328,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "เกาะยาวใหญ่",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1890",
@@ -1371,12 +1350,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "กะปง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1891",
@@ -1393,12 +1372,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "เหล",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1892",
@@ -1415,12 +1394,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "เหมาะ",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1893",
@@ -1437,12 +1416,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "รมณีย์",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1894",
@@ -1459,12 +1438,34 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "กะไหล",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "phangnga:rainfall:thaiwater:1896",
+      "province_slug": "phangnga",
+      "source_id": "phangnga_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0173",
+      "station_name": "บ้านแหลมหิน",
+      "district": "อ.ตะกั่วทุ่ง",
+      "latitude": 8.18838,
+      "longitude": 98.343469,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "หล่อยูง",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1897",
@@ -1481,12 +1482,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "คลองเคียน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1899",
@@ -1503,12 +1504,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "โคกเคียน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:rainfall:thaiwater:1902",
@@ -1525,38 +1526,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "คุระ",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "phangnga:weather:tmd:48561",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48561",
-      "station_name": "สถานีอุตุนิยมวิทยา ตะกั่วป่า",
-      "district": "สถานีตะกั่วป่า",
-      "latitude": 8.68417,
-      "longitude": 98.25222,
-      "primary_value": 25,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
-      "metrics": {
-        "temperature_c": 25,
-        "max_temp_c": 33.1,
-        "min_temp_c": 24,
-        "relative_humidity_pct": 92,
-        "pressure_hpa": 1010.4,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "phangnga:hotspot:firms_viirs:phangnga",
@@ -1586,8 +1561,8 @@
         "sample_hotspots": [],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2027-01-01T14:40:01.091Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:21:46.866Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     }
   ],
   "news": [
@@ -1606,7 +1581,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_sao_d56c14f86f9eca9b236eb882",
@@ -1623,7 +1598,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_sao_d269c59b8f45573ad93a3381",
@@ -1640,7 +1615,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_sao_889efc58f8ca9529e7136382",
@@ -1657,7 +1632,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_sao_f3fec726adf6ac44595f415a",
@@ -1674,7 +1649,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_sao_29bb2e7ed763826fb94af302",
@@ -1691,7 +1666,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_nacc_1e0d6454458d064dc869443b",
@@ -1708,7 +1683,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_nacc_84ad04806c0b2602b41ca705",
@@ -1725,7 +1700,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "phangnga_nacc_1721540447b4738a2a4e6ad9",
@@ -1742,183 +1717,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
-    },
-    {
-      "id": "phangnga_news_2f106c77cd14aaa65aa32efc",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "จังหวัดพังงา จัดงานสืบสานประเพณีดั้งเดิมลอยเรือสะเดาะเคราะห์ ส่งท้ายปีเก่าต้อนรับปีใหม่ 2570 บริเวณชายหาดบางสัก ตำบลบางม่วง อำเภอตะกั่วป่า จังหวัดพังงา - กรมประชาสัมพันธ์",
-      "summary": "จังหวัดพังงา จัดงานสืบสานประเพณีดั้งเดิมลอยเรือสะเดาะเคราะห์ ส่งท้ายปีเก่าต้อนรับปีใหม่ 2570 บริเวณชายหาดบางสัก ตำบลบางม่วง อำเภอตะกั่วป่า จังหวัดพังงา กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xYmU4d2xPeWNrY3BHc1M3V0N6cllzdW1CVUFVQlBlb3dWeTBfeE4wNDZZeWRaQnZtdEJxUFZiM2gtdzc2eWJwS1BpaWJQZkw2TFZudC03MElpMk9RU2xfOXJNQ1JuQlIyQktpcy13WlZqRmo0alE?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-31T11:02:30.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_8c6330dfd1952f1eddf79230",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "พังงาคุมเข้ม 7 วันหยุดปีใหม่ ลดอุบัติเหตุ-ลดความสูญเสีย - แนวหน้า",
-      "summary": "พังงาคุมเข้ม 7 วันหยุดปีใหม่ ลดอุบัติเหตุ-ลดความสูญเสีย แนวหน้า",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpQ1czQWswZ1ZfX3QyZnRDMVM5TWpZV01nYUxIUVE2MlBYYkxic0VJd0NMVjVOYUhZS2lSX2p0NmFRXzhiVmNESzN3Wm1GaHlUU2RWbkRiZ1BfUQ?oc=5",
-      "agency": "แนวหน้า",
-      "published_at": "2026-12-30T23:05:24.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_3391432870cd2e9f37bf1ab2",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "ผู้บริหาร อบจ.พังงาพร้อมใจสวมชุดไทย ฉลอง “ชุดไทย” ขึ้นทะเบียนมรดกโลกสุดภาคภูมิใจ - 77 ข่าวเด็ด",
-      "summary": "ผู้บริหาร อบจ.พังงาพร้อมใจสวมชุดไทย ฉลอง “ชุดไทย” ขึ้นทะเบียนมรดกโลกสุดภาคภูมิใจ 77 ข่าวเด็ด",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GSmJoRFJJOFZJMVNnTXlBX0RpOWFESVd4UF9Kd2dCUno0XzU4aE5zSnJkbEVaSXdVUW1BVjdhUDdhaVRBbFk3SkxrdU5KZDNQTjNMSGhmbjEyTTNCV2xGZFJTWjV5Mno4QkJGcFVwbw?oc=5",
-      "agency": "77 ข่าวเด็ด",
-      "published_at": "2026-12-28T09:40:46.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_981d73ecec64f31e11db92bc",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "นายแพทย์สาธารณสุขจังหวัดพังงา เข้าร่วมการประกวดอำเภอ ชมรม TO BE NUMBER ONE รอบคัดเลือกระดับจังหวัด - สำนัก สารนิเทศ",
-      "summary": "นายแพทย์สาธารณสุขจังหวัดพังงา เข้าร่วมการประกวดอำเภอ ชมรม TO BE NUMBER ONE รอบคัดเลือกระดับจังหวัด สำนัก สารนิเทศ",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQeVhPcE1nMUQ4cG1wLW94a2twbG1Da3p0dTdGbXhlQ0JKRVByZ0hlLXJKUmJxY1hrd25Dd1d2Sm5SOS1vRkRjcklPNzN5bDRtTlBjX1hBRGo0czVvbmVubFVVWG9PUTNKaDd5aXFOYnhCbTRvYUh1UTAyS1FvX05nWjNac2s2bnBvcDdDZG14cXlIZGJfT1djc2dEMlY3SmkyOGp2SEZpZHpVZmFuY0RaTGtqZXlHaGwtemJSOUc1a3VMeUdOU1Y3bTNPWUlHa2VNdHhWSkwxOXFNWktwN2FHYjhOYm9zRTR3UkhVRnQxa0xxNURWdmRFaEd6NzNYTGZ5NUJWRnVaTG9LMGFOUHdEdGRnQWViUWxGR1YtWVlMdVZXZ2dlTXN2Z1VldlBvMmUtVGdHSW5BTTNGTFd4NFBOY0VLRjcwZmVCbEliN3JDUnl4SWxIalIwTGxkdWVXWjJadnhjYkd3emJ3eWpiQWo0WWVTaU5HeUhpRWw0YTc5eEJtSUk4YXdSOUxVX1dZSkVVcldZMFVWUkZoelgyaFlITW1QXzJsakxFRVI5TzFYZGdxVWc?oc=5",
-      "agency": "สำนัก สารนิเทศ",
-      "published_at": "2026-12-27T01:29:43.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_88a13683ce9444ee0ae7a82b",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "พังงาปล่อยแถวคุมเข้ม 7 วันอันตรายรับปีใหม่ 2570 ตั้งด่านทุกอำเภอ–เปิดสายด่วนดูแลนักท่องเที่ยว - แนวหน้า",
-      "summary": "พังงาปล่อยแถวคุมเข้ม 7 วันอันตรายรับปีใหม่ 2570 ตั้งด่านทุกอำเภอ–เปิดสายด่วนดูแลนักท่องเที่ยว แนวหน้า",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdEp0a1NFTXNXRFE4MVZDVm9ET0RadldjLTRNQUlxM29zUGNZSGNrTXFwYWM5MHNfMm8zelY5RS1wYjQyM2I2djVJMFlBN3pDcnhzRWd5V2tYQQ?oc=5",
-      "agency": "แนวหน้า",
-      "published_at": "2026-12-29T07:13:36.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_a9934444365caa56613f675c",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "\"วรศิษฎ์\" ลงพื้นที่ติดตามความพร้อมรับมืออุทกภัย \"จังหวัดพังงา\" ชื่นชมความพร้อมแผนเผชิญเหตุและการบูรณาการทุกภาคส่วน พร้อมกำชับทุกโครงการแก้ปัญหาอุทกภัยต้องสอดคล้องความต้องการของประชาชน - Thaigov",
-      "summary": "\"วรศิษฎ์\" ลงพื้นที่ติดตามความพร้อมรับมืออุทกภัย \"จังหวัดพังงา\" ชื่นชมความพร้อมแผนเผชิญเหตุและการบูรณาการทุกภาคส่วน พร้อมกำชับทุกโครงการแก้ปัญหาอุทกภัยต้องสอดคล้องความต้องการของประชาชน Thaigov",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zZjlXV1pMYlpEdVpzcG9xaXQzVnlld3k5XzRlTzJ0THhUb29KVHNOcEZ6Q3M2UXF5UHpfNVBPUVFnSFhNcjVuRll3WWMzRDlzZHc?oc=5",
-      "agency": "Thaigov",
-      "published_at": "2026-10-12T07:00:00.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_6333ee0e2d14b77ac0cadda8",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "ปชส. จังหวัดภูเก็ต. . นายโชตินรินทร์ เกิดสม ผู้ว่าราชการจังหวัดภูเก็ต นายไพรัตน์ เพชรยวน ผู้ว่าราชการจังหวัดพังงา นำผู้บริหารระดับสูง นายกเหล่ากาชาดจังหวัด ข้าราชการศาล ทหาร ตำรวจในจังหวัดภูเก็ตและจังหวัดพังงา บริษัทวิทยุการบินแห่งประเทศไทย (ศูนย์ควบคุมการบินภูเก็ต) และหน่วยงานสังกัดกรมประชาสัมพันธ์จังหวัดภูเก็ต ถวายพระพรชัยมงคลเนื่องในโอกาสวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว 28 กรกฎาคม 2569 - Facebook",
-      "summary": "ปชส. จังหวัดภูเก็ต. . นายโชตินรินทร์ เกิดสม ผู้ว่าราชการจังหวัดภูเก็ต นายไพรัตน์ เพชรยวน ผู้ว่าราชการจังหวัดพังงา นำผู้บริหารระดับสูง นายกเหล่ากาชาดจังหวัด ข้าราชการศาล ทหาร ตำรวจในจังหวัดภูเก็ตและจังหวัดพังงา บริษัทวิทยุการบินแห่งประเทศไทย (ศูนย์ควบคุมการบินภูเก็ต) และหน่วยงานสังกัดกรมประชาสัมพันธ์จังหวัดภูเก็ต ถวายพระพรชัยมงคลเนื่องในโอกาสวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว 28 กรกฎาคม 2569 Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi-wdBVV95cUxPMUd5cVZOUkVOdUJVUHEzOVZ3REdzWnJQbFNhdTFaN3VpXzZ6aGZBNE5ldG93YzRraTI1QnpXU3VmQTV3MlRSOHkwQzJfYUI2ejlWUFBGWlF6ZldjSmFRMkwtVkhXMGxqalVHNnUwQWFXZExLX2FxS0pHRVJGSzlyZVYtWFE3TFlKc0tXYzVTYVRtbl9GcWdsODRUTEJfRF9JXzdGOXhibC1WaF8wYTJrUFBWc0JUeG1NcktvLVhfZHE1VDVNX0o1LVFDY3AyZ2QteEdXOVRHRTR3R1NwOFlKd2VrTEtYZ05VaTNVVjF0YTBmZzR1cDBFRkl4enlXQ0NLMUFMR2h1UDlwbVV1R1EwN0hOUTVSajc3MmlOUkdoZFlhVjY1MDN5VWh1MnFwRThSdHhpTGF0cThoczRYNVJ6Wkg3dDJnTExBSF9nUENLQ1c2LXNxQUFCR2RWWHd4MlBFWjRhRlpLZHZHSjZySklsQVdTd05JZzJncThDSXR4SzZva1pva3U2ZEJiTlh6cnpiRTRCLW1pdGVac1gzbDNYZ1BIV3JGVnRFYURPdldNcS1oRzFnQVZOVlJpS25ZQl8wWFczRVdtTFU3U0c0aEVYMm1HY05TZlI4OHJSeVNrNWdValZFcm1EYVFGVWNsbFhJaEpQc3hmWk1CdTVvV1VFck93OWZZcXpWRnNyUU4yMkUtSDhjVlNsS2doMGZJZTdfMUVaU1AxMFhCTVVFeDNSR2Fnb3dDRGFqTDFlWU82Q3J1M3U0Zjk3dnA0TG8tUkd6NmdMSjl0cGdFZ2tnQldNX2hzYWFIbnBxaHFYVk54THlDaVl1NTRQdlE2ZWhjbzdUNXhXcUt1WFMwVmhCZWZlWWRCejBLT212ZDJ5UjJTcnEzSmlhU0RpM00tNnhCMjh2c3NONFlaRXNVaUZ0dXVEdVk1bVk4UzBMVHZZUTNpUzRfSlpuVVplaTBlZE1fUndoc0dhREtudlpOaFZoU3FtQmVtWWJNX0ZVeW5WOWFVRTNEY1dyZVFQc2MzaG9WQUhyQUVHYU1mWWVtbU15aG5WVzFoNVdNbUVSVnFJM05KN0xieDhmM05fTHRlTjF5cWpSMk9aMXg4cjB6aTNIanM0U3hvUVRTbGQzMElwangzZFM2anhkclY1RUo5NWJVWnBkd1hhNjM0cHByUG1FamktOU9WYU96VTRUVF9GNGdRcHlnRXdUenZrckd5QWZVUzRKZ2tjNnA0YXJ5UEcydm1iRk5mdklEdEM1Z0ltYV9fd3NybXpjYVkwVXV0RzEwVEVpbGF0Vmw1YlFmbUNYS095RTlGOWc4YUJzMWNrWGZlakl3OThsTG9UdHZYZw?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-07-27T07:00:00.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_44728076fc6d76313b6faead",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "ผู้ตรวจราชการฯ แรงงาน ลงพื้นที่พังงา เยี่ยมศูนย์บริการออกใบอนุญาตทำงานของคนต่างด้าว ติดตามการบริหารจัดการแรงงานต่างด้าว - กระทรวงแรงงาน",
-      "summary": "ผู้ตรวจราชการฯ แรงงาน ลงพื้นที่พังงา เยี่ยมศูนย์บริการออกใบอนุญาตทำงานของคนต่างด้าว ติดตามการบริหารจัดการแรงงานต่างด้าว กระทรวงแรงงาน",
-      "url": "https://news.google.com/rss/articles/CBMiqgtBVV95cUxQQmhVVHEtTmR1NEFXNkVCLXBDcnJIU2xUV2VtNEdaU1NadGR6MXJOUEc1MldFZU1KZmVzajBuVTFzVUxDWkU0OV8zQV85aldmQXE3QV9pX0pEN3dQNGY1LTZkTjhqMFA5X0daMFozSEFRVVdFdjdLTWlMMmFHeEEwM0YxZUROZlNqWTJIeHNrd3h0Wk9oNGpQNG5YZEhmWXBsWTY5ZFdvYm43UWtfVHByV2tPVV91VUx1ZjJWT0VXT0VhVlJMWnM3dnJIeUlzdGVNZVNqUUZZMFJ1cTBrdXRncGlVMG9lYmF1MnlrT3BhWFhBSHZoTUhaWEttaXAxSnNIejJXbXpMbUlHSWRJMlUybi01VTFucVdHSVV0bFlrYlBhZXhvdU91WGktbUZHQTgySjE4RzNMNnp6WVI5NThzME9JRU1HR0R5bFc5UDNsWGN6cmFha0prMzM1TkwyRHJOcEJIOUJqeDNvNjRwc3RnZ3JEOU03YUNoQWFHVEQyS01Wa0djeS1RZmIzNUlpeDZDS3Nwd3ZZSURDSllaODI0eUJHM05sQmZuSHMtZHJLSmhGcU5iMm41SjhmYlVsa0JHTFNmWEY3M2VkaTVpU2ZXdlFDNTR6TDQybm42VjAwX291R21mZnBrS2JpVGRhTmM1NS1RNjVDemNGRk9INUFtMTFmZW9iY0ZRcThhY25oSS1aVkJUOVF4cVNpajg2UkpZcmVwcktOWVFwUk5VeDh6cnBEVXQ3S1JtRS1zZ3BkU0t4NXl3NC1qTFF4ZFNWLWlQMkU2VnFrdGFuYWhJbWg1RnJqV3FJLWRLUWxfd0ZnMURJbVh3ZlkxX3MxSzdMemlEeWFYNjRDMmhHdndGeU9aM3F3UWRSZ3Nqc1poRFdnMjZpWE4wMDYtaTB4b1BCM2ROMTdJV1pCR3Q3VzA4bzJGWEFidFdjcFRGSFlGeG9SN09wVjVaamx2eWx2UmkwS3BDamNTQy1KT2U4a3FTclpaRWxZd1R2eUs0dk9lck9MSzFrREpmWll3OW1TY3NPWkZvMUpTV3Vkb3gybV92M1ZLM29DU3BoNEUzZ2lEYnc3ZGREcHp2ZUwwNkxkTzl4aDVndVdLNTZ5MlV4RlJlY3JVeHBFQUh3TXIxRGlUT3pjS1J4R0xHcnhPU0RCZ1dWdnlXdm5uWlZscFdoMnl4YnBkVUtzYzVKZUZRNEw1by16WTdOejU0R3V1Q2ZhT0NYbGV2YUppanl3Z0J1WWQxNjRTaTJaU0NFdEd4ZFE3QUMxREVYN1YxcjRkMDJpUHlsS2RNZURjNXlidnBRVFlxZEh2RnZWNWJmRkZHelh0azR1amhaaU9SVmJ3UEFPbThfOGZTTlNiSWFXbTVJNnFmN2pJQzRSc1YySTQzOWdtbUZ6aFJPd2NaWmhvU3NsUFB0dkg4aW9tOGdMdmpva1FZeTIzc1pob2pFVG91Q2Q5bW1CUERZajYyazM1VkxybzdHcFNaTXQ2ckdONjZRbEtlRmRvTDZoai1pWmZpR0ZULU90dm16ZUxnRDUtTTd2Rm9yV1U0Q19tdXFsWnBBeWxINDFzVVRXWVlLTHZIXzY3cU5Kalg4OXFHME8zR0VXeVp1bzNoZms3cWJwX0U1Y012d0xsZGtUWERiOUxrZzhDSWU5cDRJaXFsbnVRREJrRmRjUXl5dVVxa3FNUlVRY3FwMS0wSXhMSnB1NENCZjB4S3dlMnlDNlhzdVozRVR4TThvOXVacVdESGI3bEoxTmdnaHlQLWxhZzlteUFqSEdDY2VhRkVYT0FxaHhmNTk3Q0lQdFBsVWJTVFZ4TmZiYkhIUHBfMXRwUHdQWEJHR3pxUm9LTHNZT1lEeEZVMlllVU9FYTVGZmtfVXEwbFUzNk9VcGM1TGpHNjZwb2w2d2xwdDd2N2piMkFtTmx1c3N3?oc=5",
-      "agency": "กระทรวงแรงงาน",
-      "published_at": "2026-08-06T08:31:08.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_238b7c352f966730db83711a",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "นายก อบจ.พังงา ร่วมมหกรรมกีฬาสตรี 3,000 คน สานสัมพันธ์ 8 อำเภอ พลังสตรีแกร่ง - 77 ข่าวเด็ด",
-      "summary": "นายก อบจ.พังงา ร่วมมหกรรมกีฬาสตรี 3,000 คน สานสัมพันธ์ 8 อำเภอ พลังสตรีแกร่ง 77 ข่าวเด็ด",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OSW5EMmpZZ1Q2cDFXXzdQS1ZuTzRpcTVXNHZRdmloLThodW1KOEdUQWJGWHkyVUhBZVYwamdva05HNjJ1amtlcUZEeHN0dTFGckpPbzczajhqeUdZdF9sOFVBcUFhNzdUMk1HbTBB?oc=5",
-      "agency": "77 ข่าวเด็ด",
-      "published_at": "2026-12-28T07:42:37.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_d6ccdb4df5dd8c14ad98fd59",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "รองผู้ว่าฯ พังงา นำเจ้าหน้าที่เข้าตรวจค้นเรือนจำจังหวัดพังงากรณีพิเศษ - กรมประชาสัมพันธ์",
-      "summary": "รองผู้ว่าฯ พังงา นำเจ้าหน้าที่เข้าตรวจค้นเรือนจำจังหวัดพังงากรณีพิเศษ กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQRHkzSWNSLXpXYnpBanNKTkphbzJZbzdJSUMxSDViWHhxcV9EdGRhelFWRU1EbXdRWGhNOHctV0dmSjlaaGdVSFBacm15MlNSQ1hBcHFwR3NoQUt4UXA2a3J3NGZrLU1wVmM1OGIwSlM4LUV3c1E?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-12-29T10:46:59.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
-    },
-    {
-      "id": "phangnga_news_99dcf09d4ad77bdf5839df23",
-      "province_slug": "phangnga",
-      "source_id": "phangnga_news_rss",
-      "title": "วันจันทร์ที่ 12 ตุลาคม 2569 นายวรศิษฎ์ เลียงประสิทธิ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย (มท.4) ลงพื้นที่ปฏิบัติราชการ ณ จ.ภูเก็ต และ จ.พังงา 📌จุดสำคัญในการลงพื้นที่ ✅จ.ภูเก็ต 🔸เวลา 08.00 น. ร่วมประชุมกองบัญชาการป้องกันและบรรเทาสาธารณภัยแห่งชาติ (บกปภ.ช.) เพื่อติดตามสถานการณ์และการให้ความช่วยเหลือผู้ประสบอุทกภัยผ่านระบบวีดิทัศน์ทางไกล (VCS) ณ ศาลากลาง จ.ภูเก็ต 🔸เวลา 10.00 น. ประชุมเตรียมความพร้อมรับสถานการณ์อุทกภัยกับส่วนราชการในจังหวัดภูเก็ต ณ ศาลากลาง จ.ภูเก็ต 🔸เวลา 10.30 น.ลงพื้นที่ตรวจติดตามการเตรียมความพร้อมรับมือกับสถานการณ์อุทกภัยในพื้นที่ จ.ภูเก็ต -จุดที่ 1 จุดติดตั้งเครื่องสูบน้ำ ถ.ตะกั่วป่า ต.ตลาดใหญ่ อ.เมืองภูเก็ต จังหวัดภูเก็ต -จุดที่ 2 จุดประตูระบายน้ำ ใกล้วิทยาลัยสารพัดช่างภูเก็ต ถ.รัตนโกสินทร์ 200 ปี ✅จ.พังงา 🔸เวลา 14.00 น. ประชุมเตรียมความพร้อมรับสถานการณ์อุทกภัยกับส่วนราชการใน จ. พังงา ณ ศาลากลาง จ.พังงา 🔸เวลา 14.30 น. ลงพื้นที่ตรวจติดตามการเตรียมความพร้อมรับมือกับสถานการณ์อุทกภัยในพื้นที่จังหวัดพังงา - จุดที่ 1 การติดตั้งเครื่องสูบน้ำเตรียมความพร้อมในเขตเทศบาลเมือง - Facebook",
-      "summary": "วันจันทร์ที่ 12 ตุลาคม 2569 นายวรศิษฎ์ เลียงประสิทธิ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย (มท.4) ลงพื้นที่ปฏิบัติราชการ ณ จ.ภูเก็ต และ จ.พังงา 📌จุดสำคัญในการลงพื้นที่ ✅จ.ภูเก็ต 🔸เวลา 08.00 น. ร่วมประชุมกองบัญชาการป้องกันและบรรเทาสาธารณภัยแห่งชาติ (บกปภ.ช.) เพื่อติดตามสถานการณ์และการให้ความช่วยเหลือผู้ประสบอุทกภัยผ่านระบบวีดิทัศน์ทางไกล (VCS) ณ ศาลากลาง จ.ภูเก็ต 🔸เวลา 10.00 น. ประชุมเตรียมความพร้อมรับสถานการณ์อุทกภัยกับส่วนราชการในจังหวัดภูเก็ต ณ ศาลากลาง จ.ภูเก็ต 🔸เวลา 10.30 น.ลงพื้นที่ตรวจติดตามการเตรียมความพร้อมรับมือกับสถานการณ์อุทกภัยในพื้นที่ จ.ภูเก็ต -จุดที่ 1 จุดติดตั้งเครื่องสูบน้ำ ถ.",
-      "url": "https://news.google.com/rss/articles/CBMirwdBVV95cUxPdy1ENy1KbmdjS2FQalBNWGdnajJqQVdjampTTEk0NjVvUHFpWWRYN3NCNTF2RlFRNE1tZk5IVVB3Tlp6dUpDbWpfTTdKbWpNQ3d0OV91NDhKUW9HdWljQzQ3S196RzhoZmJvQmxpRllRUWNlb25sbWVlTXdWNGVjRjFRU0hqZHBJLW5OenhyWXp5Rm9NWHRoUGFkTl9yeHgwZ2xFdnlPRGRMNHZXVXAyZEQ5U2VNYk9nU2dwM0NXM0QwOTd1Zk9ORElWeUFFLWlhNDlyUU5RdzBreXo5VFNJUXQ5QTMtOW9Vb09NYzZ4elV4WWlQYVY4LUhVLVl3TWZ3QjNPN3N3OUN2djJnSW5qOUEyclFGcWhzNUFpTVNLR2Z6UVlOWE1ocGZtZDRpTExfaWdDLXJ5eTdjNnhnVlI5blB4RXlWckFPaGE5Ulppall4QmN2YnZ2aXF1Q0VPdWw1NmpTSVNmNWFHczY2VENQZmhhMjZIc2I5V3VpVHBXT2lKQ2p4eEJweVhiaVVJbjlxMDdsTjdfYVprV1dMT3BqMUJDY3RfOXNSdXhyS3dlOEphejJGWHVPX2xSWThkdTUtQ1RjaE13MUtuMGw2SEQtQWtOY2k3MU1OUmNwb20wQ0k2aEE3U0REVElkcDV3eGFoMUhkTVVRdE5KOEdWa0ZhWUhELWozUVJMNk14M0dLQ1Vmam5XX2tVRWxxVVpEQlAzcGxXd08yNGxpRjlkZWswX2pSX3JzdU82YmhXWUVWTlJEb01LSExFZkhQY0FYSWpTZHBBVWFwRE9wbm56VU1WbWF1QzhIeHdfWjFIckxTRkYza09xUWFvZWJoUDNVWlZMTzQtTkNqZTRPUVZxMDlWQUxMaS1qT1FsWEd3dWVTZFAzSWdGM3BxcmdiZHJER2dJRGswbnlieUY4ekhTbXBORDU3Q2pwbmh5QlNhOENGd0RaTG9pVGhiNXpmNG02NzlzcUtGUTBQUW8wYV9DZ1hyZU90dmR6R3RIWl9DSU9jQmM2a0ZkdW9SMUxET2xsVDNtWnhhR3hDTHZtbHlkdnFSQ2dObWZZZllvbzMxZEFVeEdDc0ZSZ1F0UmFEREwwdkNHT0dzT3FjUzBLTHdBNm1DdDdqYjdYdGtuZGs2aTdBQ0lHa0Z5bXZFTEZjdjdiekpwRXUzTm1uOU9jMEVEZGRSNUw3TXNmR082OG9KYVBoNVVEY2o0ejIyUjdwY0JTZEJMcDlveGI2TlQxQld4V0pB?oc=5",
-      "agency": "Facebook",
-      "published_at": "2026-10-11T07:00:00.000Z",
-      "tags": [
-        "พังงา",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T15:19:16.669Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     }
   ]
 }

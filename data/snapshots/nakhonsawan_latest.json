@@ -1,9 +1,9 @@
 {
   "province": "nakhonsawan",
-  "generated_at": "2027-01-01T14:51:44.423Z",
+  "generated_at": "2027-01-01T23:33:42.323Z",
   "stats": {
-    "checked": 617,
-    "inserted": 617,
+    "checked": 615,
+    "inserted": 615,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "nakhonsawan_tmd_weather": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "nakhonsawan_nasa_firms": {
       "ok": true,
-      "count": 37
+      "count": 42
     },
     "nakhonsawan_civic_geo": {
       "ok": true,
@@ -42,7 +42,7 @@
     },
     "nakhonsawan_sao_audit": {
       "ok": true,
-      "count": 150
+      "count": 149
     },
     "nakhonsawan_nacc_watch": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T14:40:08.687Z",
-      "source_modified_at": "2027-01-01T14:40:08.687Z",
+      "source_created_at": "2027-01-01T23:21:53.553Z",
+      "source_modified_at": "2027-01-01T23:21:53.553Z",
       "content_hash": "95ca587f9fe2760954f7c7104874873fa3d851eee7660ba03f865f307b1887f6",
       "search_text": "รายชื่ออำเภอจังหวัดนครสวรรค์ Nakhon Sawan 15 อำเภอ 130 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 6001 อำเภอเมืองนครสวรรค์ Mueang Nakhon Sawan 60000 ปากน้ำโพ, กลางแดด, เกรียงไกร, แควใหญ่, ตะเคียนเลื่อน, นครสวรรค์ตก, นครสวรรค์ออก, บางพระหลวง, บางม่วง, บ้านมะเกลือ, บ้านแก่ง, พระนอน, วัดไทรย์, หนองกรด, หนองกระโดน, หนองปลิง, บึงเสนาท 6002 อำเภอโกรกพระ Krok Phra 60170 โกรกพระ, ยางตาล, บางมะฝ่อ, บางประมุง, นากลาง, ศาลาแดง, เนินกว้าว, เนินศาลา, หาดสูง 6003 อำเภอชุมแสง Chum Saeng 60120 ชุมแสง, ทับกฤช, พิกุล, เกยไชย, ท่าไม้, บางเคียน, หนองกระเจา, พันลาน, โคกหม้อ, ไผ่สิงห์, ฆะมัง, ทับกฤชใต้ 6004 อำเภอหนองบัว Nong Bua 60110 หนองบัว, หนองกลับ, ธารทหาร, ห้วยร่วม, ห้วยถั่วใต้, ห้วยถั่วเหนือ, ห้วยใหญ่, ทุ่งทอง, วังบ่อ 6005 อำเภอบรรพตพิสัย Banphot Phisai 60180 ท่างิ้ว, บางตาหงาย, หูกวาง, อ่างทอง, บ้านแดน, บางแก้ว, ตาขีด, ตาสัง, ด่านช้าง, หนองกรด, หนองตางู, บึงปลาทู, เจริญผล 6006 อำเภอเก้าเลี้ยว Kao Liao 60230 มหาโพธิ, เก้าเลี้ยว, หนองเต่า, เขาดิน, หัวดง 6007 อำเภอตาคลี Takhli 60140 ตาคลี, ช่องแค, จันเสน, ห้วยหอม, หัวหวาย, หนองโพ, หนองหม้อ, สร้อยทอง, ลาดทิพรส, พรหมนิมิต 6008 อำเภอท่าตะโก Tha Tako 60160 ท่าตะโก, พนมรอก, หัวถนน, สายลำโพง, วังมหากร, ดอนคา, ทำนบ, วังใหญ่, พนมเศษ, หนองหลวง 6009 อำเภอไพศาลี Phaisali 60220 โคกเดื่อ, สำโรงชัย, วังน้ำลัด, ตะคร้อ, โพธิ์ประสาท, วังข่อย, นาขอม, ไพศาลี 6010 อำเภอพยุหะคีรี Phayuha Khiri 60130 พยุหะ, เนินมะกอก, นิคมเขาบ่อแก้ว, ม่วงหัก, ยางขาว, ย่านมัทรี, เขาทอง, ท่าน้ำอ้อย, น้ำทรง, เขากะลา, สระทะเล 6011 อำเภอลาดยาว Lat Yao 60150 ลาดยาว, ห้วยน้ำหอม, วังม้า, วังเมือง, สร้อยละคร, มาบแก, หนองยาว, หนองนมวัว, บ้านไร่, เนินขี้เหล็ก, ศาลเจ้าไก่ต่อ, สระแก้ว 6012 อำเภอตากฟ้า Tak Fa 60190 ตากฟ้า, ลำพยนต์, สุขสำราญ, หนองพิกุล, พุนกยูง, อุดมธัญญา, เขาชายธง 6013 อำเภอแม่วงก์ Mae Wong 60150 แม่วงก์, แม่เล่ย์, วังซ่าน, เขาชนกัน 6014 อำเภอแม่เปิน Mae Poen 60150 แม่เปิน 6015 อำเภอชุมตาบง Chum Ta Bong 60150 ชุมตาบง, ปางสวรรค์",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 130,
         "province_code": "60"
       },
-      "fetched_at": "2027-01-01T14:40:08.687Z",
-      "updated_at": "2027-01-01T14:40:08.687Z"
+      "fetched_at": "2027-01-01T23:21:53.553Z",
+      "updated_at": "2027-01-01T23:21:53.553Z"
     },
     {
       "id": "nakhonsawan:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://nsn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
-      "source_modified_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_modified_at": "2027-01-01T23:22:01.854Z",
       "content_hash": "bb0388e1e7ea458b5f46497cd2c05e10129792169c552878c054b2f6b7199454",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดนครสวรรค์ นครสวรรค์ อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลเขาดิน อ.เก้าเลี้ยว จ.นครสวรรค์ เก้าเลี้ยว เขาดิน องค์การบริหารส่วนตำบลมหาโพธิ อ.เก้าเลี้ยว จ.นครสวรรค์ เก้าเลี้ยว มหาโพธิ องค์การบริหารส่วนตำบลหนองเต่า อ.เก้าเลี้ยว จ.นครสวรรค์ เก้าเลี้ยว หนองเต่า องค์การบริหารส่วนตำบลหัวดง อ.เก้าเลี้ยว จ.นครสวรรค์ เก้าเลี้ยว หัวดง องค์การบริหารส่วนตำบลโกรกพระ อ.โกรกพระ จ.นครสวรรค์ โกรกพระ โกรกพระ องค์การบริหารส่วนตำบลนากลาง อ.โกรกพระ จ.นครสวรรค์ โกรกพระ นากลาง องค์การบริหารส่วนตำบลเนินกว้าว อ.โกรกพระ จ.นครสวรรค์ โกรกพระ เนินกว้าว องค์การบริหารส่วนตำบลเนินศาลา อ.โกรกพระ จ.นครสวรรค์ โกรกพระ เนินศาลา องค์การบริหารส่วนตำบลยางตาล อ.โกรกพระ จ.นครสวรรค์ โกรกพระ ยางตาล องค์การบริหารส่วนตำบลศาลาแดง อ.โกรกพระ จ.นครสวรรค์ โกรกพระ ศาลาแดง องค์การบริหารส่วนตำบลชุมตาบง อ.ชุมตาบง จ.นครสวรรค์ ชุมตาบง ชุมตาบง องค์การบริหารส่วนตำบลปางสวรรค์ อ.ชุมตาบง จ.นครสวรรค์ ชุมตาบง ปางสวรรค์ องค์การบริหารส่วนตำบลเกยไชย อ.ชุมแสง จ.นครสวรรค์ ชุมแสง เกยไชย องค์การบริหารส่วนตำบลโคกหม้อ อ.ชุมแสง จ.นครสวรรค์ ชุมแสง โคกหม้อ องค์การบริหารส่วนตำบลฆะมัง อ.ชุมแสง จ.นครสวรรค์ ชุมแสง ฆะมัง องค์การบริหารส่วนตำบลทับกฤช อ.ชุมแสง จ.นครสวรรค์ ชุมแสง ทับกฤช องค์การบริหารส่วนตำบลทับกฤชใต้ อ.ชุมแสง จ.นครสวรรค์ ชุมแสง ทับกฤชใต้ องค์การบริหารส่วนตำบลท่าไม้ อ.ชุมแสง จ.นครสวรรค์ ชุมแสง ท่าไม้ องค์การบริหารส่วนตำบลบางเคียน อ.ชุมแสง จ.นครสวรรค์ ชุมแสง บางเคียน องค์การบริหารส่วนตำบลไผ่สิงห์ อ.ชุมแสง จ.นครสวรรค์ ชุมแสง ไผ่สิงห์ องค์การบริหารส่วนตำบลพันลาน อ.ชุมแสง จ.นครสวรรค์ ชุมแสง พันลาน องค์การบริหารส่วนตำบลพิกุล อ.ชุมแสง จ.นครสวรรค์ ชุมแสง พิกุล องค์การบริหารส่วนตำบลหนองกระเจา อ.ชุมแสง จ.นครสวรรค์ ชุมแสง หนองกระเจา องค์การบริหารส่วนตำบลเขาชายธง อ.ตากฟ้า จ.นครสวรรค์ ตากฟ้า เขาชายธง องค์การบริหารส่วนตำบลตากฟ้า อ.ตากฟ้า จ.นครสวรรค์ ตากฟ้า ตากฟ้า องค์การบริหารส่วนตำบลพุนกยูง อ.ตากฟ้า จ.นครสวรรค์ ตากฟ้า พุนกยูง องค์การบริหารส่วนตำบลลำพยนต์ อ.ตากฟ้า จ.นครสวรรค์ ตากฟ้า ลำพยนต์ องค์การบริหารส่วนตำบลสุขสำราญ อ.ตากฟ้า จ.นครสวรรค์ ตากฟ้า สุขสำราญ องค์การบริหารส่วนตำบลหนองพิกุล อ.ตากฟ้า จ.นครสวรรค์ ตากฟ้า หนองพิกุล องค์การบริหารส่วนตำบลจันเสน อ.ตาคลี จ.นครสวรรค์ ตาคลี จันเสน องค์การบริหารส่วนตำบลช่องแค อ.ตาคลี จ.นครสวรรค์ ตาคลี ช่องแค องค์การบริหารส่วนตำบลตาคลี อ.ตาคลี จ.นครสวรรค์ ตาคลี ตาคลี องค์การบริหารส่วนตำบลพรหมนิมิต อ.ตาคลี จ.นครสวรรค์ ตาคลี พรหมนิมิต องค์การบริหารส่วนตำบลลาดทิพรส อ.ตาคลี จ.นครสวรรค์ ตาคลี ลาดทิพรส องค์การบริหารส่วนตำบลสร้อยทอง อ.ตาคลี จ.นครสวรรค์ ตาคลี สร้อยทอง องค์การบริหารส่วนตำบลหนองโพ อ.ตาคลี จ.นครสวรรค์ ตาคลี หนองโพ องค์การบริหารส่วนตำบลหนองหม้อ อ.ตาคลี จ.นครสวรรค์ ตาคลี หนองหม้อ องค์การบริหารส่วนตำบลห้วยหอม อ.ตาคลี จ.นครสวรรค์ ตาคลี ห้วยหอม องค์การบริหารส่วนตำบลหัวหวาย อ.ตาคลี จ.นครสวรรค์ ตาคลี หัวหวาย องค์การบริหารส่วนตำบลดอนคา อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก ดอนคา องค์การบริหารส่วนตำบลท่าตะโก อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก ท่าตะโก องค์การบริหารส่วนตำบลทำนบ อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก ทำนบ องค์การบริหารส่วนตำบลพนมรอก อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก พนมรอก องค์การบริหารส่วนตำบลพนมเศษ อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก พนมเศษ องค์การบริหารส่วนตำบลวังมหากร อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก วังมหากร องค์การบริหารส่วนตำบลวังใหญ่ อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก วังใหญ่ องค์การบริหารส่วนตำบลสายลำโพง อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก สายลำโพง องค์การบริหารส่วนตำบลหนองหลวง อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก หนองหลวง องค์การบริหารส่วนตำบลหัวถนน อ.ท่าตะโก จ.นครสวรรค์ ท่าตะโก หัวถนน องค์การบริหารส่วนตำบลเจริญผล อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย เจริญผล องค์การบริหารส่วนตำบลด่านช้าง อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย ด่านช้าง องค์การบริหารส่วนตำบลตาขีด อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย ตาขีด องค์การบริหารส่วนตำบลตาสัง อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย ตาสัง องค์การบริหารส่วนตำบลท่างิ้ว อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย ท่างิ้ว องค์การบริหารส่วนตำบลบางแก้ว อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย บางแก้ว องค์การบริหารส่วนตำบลบางตาหงาย อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย บางตาหงาย องค์การบริหารส่วนตำบลบึงปลาทู อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย บึงปลาทู องค์การบริหารส่วนตำบลหนองกรด อ.บรรพตพิสัย จ.นครสวรรค์ บรรพตพิสัย หนองกรด องค",
       "raw_metadata": {
         "entity_count": 145,
         "subdomain": "nsn"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan:sao:audit_reports",
@@ -164,16 +164,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://nsn.audit.go.th/",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
       "source_modified_at": "2026-12-08T06:30:41Z",
-      "content_hash": "b21a107d53bdbd54f7658d36804e9468bd408daf8154abd3d6b094a40e044860",
-      "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดนครสวรรค์ นครสวรรค์ ตรวจสอบการปฏิบัติตามกฎหมาย ตรวจสอบการบริหารสัญญาจ้างก่อสร้างและการเร่งรัดงานก่อสร้าง โครงการก่อสร้างสะพานคนเดินข้ามแม่น้ำปิงเชื่อมต่อการเข้าถึงอาคารสัญลักษณ์ต้นแม่น้ำเจ้าพระยา “พาสาน” ของเทศบาลนครนครสวรรค์ สำนักตรวจเงินแผ่นดินจังหวัดนครสวรรค์ ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. ประชุมคณะกรรมการธรรมาภิบาลจังหวัดนครสวรรค์ ครั้งที่ 1/2569 ติดตามโครงการในแผนการสอดส่องของ ก.ธ.จ.นครสวรรค์ สำนักตรวจเงินแผ่นดินจังหวัดนครสวรรค์ ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. แห่สร้างเพียบหลายร้อยล.! สตง.ขยายผลสอบสร้างหลังคาคลุมลานกิจกรรมทั่วปท.-ประเดิมนครสวรรค์ สตง. / สำนักข่าวอิศรา",
+      "content_hash": "1073f452cdbdb20c105a0c91bc1334637a1302ab1fde8a96cf81147e2a797797",
+      "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดนครสวรรค์ นครสวรรค์ ตรวจสอบการปฏิบัติตามกฎหมาย ตรวจสอบการบริหารสัญญาจ้างก่อสร้างและการเร่งรัดงานก่อสร้าง โครงการก่อสร้างสะพานคนเดินข้ามแม่น้ำปิงเชื่อมต่อการเข้าถึงอาคารสัญลักษณ์ต้นแม่น้ำเจ้าพระยา “พาสาน” ของเทศบาลนครนครสวรรค์ สำนักตรวจเงินแผ่นดินจังหวัดนครสวรรค์ ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. ประชุมคณะกรรมการธรรมาภิบาลจังหวัดนครสวรรค์ ครั้งที่ 1/2569 ติดตามโครงการในแผนการสอดส่องของ ก.ธ.จ.นครสวรรค์ สำนักตรวจเงินแผ่นดินจังหวัดนครสวรรค์ ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์)",
       "raw_metadata": {
-        "report_count": 5,
+        "report_count": 4,
         "region": "rao11"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
       "source_modified_at": "2026-11-11T08:00:00.000Z",
       "content_hash": "344ae5dddae852b0920dc58d98c995cb25c9e33de81319568b7fe08ec15a00b1",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดนครสวรรค์ นครสวรรค์ ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. นครสวรรค์\" ลุยตรวจถนน 9.8 ล้าน เพิ่งเสร็จ 3 เดือนพังยับ! แต่ที่พังกว่าคือ อบต. เอา \"คนหลวง-รถหลวง-เงินหมู่บ้าน\" ซ่อมแทนผู้รับเหมาทั้งที่ยังอยู่ในระยะประกัน!? topnews.co.th ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ฟัน อดีตนายกอบต.นครสวรรค์ เรียกรับสินบนหลักล้าน แลกลงนามสัญญาโครงการใหญ่ Matichon Online ภารกิจป้องกันการทุจริต ในประเทศ - ปปช.ภ.6สนธิกำลัง จับอดีตผช.การเงิน อุตฯจ.นครสวรรค์ ทุจริตเงิน8.2ล้านบ. แนวหน้า ภารกิจป้องกันการทุจริต ป.ป.ช.รวบคาปั๊ม อดีต ผช.การเงิน อุตฯนครสวรรค์ ทุจริตค่าภาคหลวง ทำราชการเสียหาย 8.2 ล. สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช.นครสวรรค์ แถลงข่าว ให้ข้อมูลต่อสื่อมวลชนในพื้นที่จังหวัดนครสวรรค์ NBT CONNEXT ชี้มูลความผิด/ดำเนินคดี ไม่มีมูล! ป.ป.ช.ตีตกคดี จนท.เทศบาลฯไพศาลี นครสวรรค์ ซื้อที่ดินสร้างโรงฆ่าสัตว์แพง สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ฟัน 2 นายกอบต.นครสวรรค์ คดีทุจริต-ส่งผู้ว่าฯถอดถอนตำแหน่งแล้ว สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต เปิดหนังสือ ป.ป.ช.-ป.ป.ท.โยนลูกสอบ ‘คณบดี-รองฯ’ มรภ.นครสวรรค์ ลอกงานวิจัย สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 8,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T14:43:32.179Z",
-      "source_modified_at": "2027-01-01T14:43:32.179Z",
+      "source_created_at": "2027-01-01T23:25:25.696Z",
+      "source_modified_at": "2027-01-01T23:25:25.696Z",
       "content_hash": "c20e1c7f6d4ea37daa333fc2c555aaf031ec73f4cbadefe9e1e9988d0684f433",
       "search_text": "สถิติท่องเที่ยว จังหวัดนครสวรรค์ Nakhon Sawan ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 2475040 คน รายได้ 6747.6 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T14:43:32.179Z",
-      "updated_at": "2027-01-01T14:43:32.179Z"
+      "fetched_at": "2027-01-01T23:25:25.696Z",
+      "updated_at": "2027-01-01T23:25:25.696Z"
     },
     {
       "id": "nakhonsawan:ckan:f9e2c26c-5f5e-4b41-8cc1-38c0d5290502",
@@ -287,8 +287,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:a2fc8429-e389-46c0-a472-b6ce017309df",
@@ -318,8 +318,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:26dcc0c1-b87e-485c-b974-2c39952aca1c",
@@ -358,8 +358,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:0cb156c1-1ed6-4ead-8073-d9d50bd32032",
@@ -391,8 +391,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:3cd5e955-324f-4a9d-bc19-33cc771db4c3",
@@ -425,8 +425,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:6a250f34-df75-4c9b-ade0-d1854d884fcb",
@@ -456,8 +456,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:4e267989-acf0-4ff3-acef-0ff34382e6c4",
@@ -488,8 +488,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:fe833ef5-5865-4d19-9cac-7029953112ca",
@@ -520,8 +520,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:e4c63bea-4bbf-4aba-81cc-e8f3de47cebd",
@@ -553,8 +553,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:e6812f51-82aa-4f2e-bd96-910471324630",
@@ -586,8 +586,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:4eac8e3c-d332-43ec-8266-5699b73ed5b5",
@@ -619,8 +619,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:a949d376-450b-4018-bb26-554a0492c319",
@@ -651,8 +651,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:da077c44-1084-4479-ab55-b68d5c6cb63a",
@@ -684,8 +684,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:a91b1b70-fa70-4915-9fec-bdd8a677b2eb",
@@ -717,8 +717,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:1ad60b95-7308-43f4-b292-a834693b48ca",
@@ -754,8 +754,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:15d4aa1c-e42b-4200-8ba1-9d17ad86ddfd",
@@ -785,8 +785,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:21265b05-579c-42d7-bb11-5e72f4751af0",
@@ -824,8 +824,8 @@
           "สาขาการคลัง"
         ]
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:4c86cb6d-821c-4297-8e57-488ce68b0149",
@@ -863,8 +863,8 @@
           "สาขาการคลัง"
         ]
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:3cf248d6-5daa-4e91-bff6-e859daae7ddb",
@@ -895,8 +895,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     },
     {
       "id": "nakhonsawan:ckan:6c5de77f-0f9c-4fcf-b767-ce91361e6ede",
@@ -928,8 +928,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T14:51:15.556Z",
-      "updated_at": "2027-01-01T14:51:15.556Z"
+      "fetched_at": "2027-01-01T23:33:16.315Z",
+      "updated_at": "2027-01-01T23:33:16.315Z"
     }
   ],
   "env_readings": [
@@ -958,7 +958,7 @@
         "area": "ต.ปากน้ำโพ อ.เมือง, นครสวรรค์"
       },
       "observed_at": "2027-01-01T10:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:air_quality:open_meteo:nakhonsawan_center",
@@ -970,100 +970,19 @@
       "district": "อ.เมืองนครสวรรค์",
       "latitude": 15.700005,
       "longitude": 100.100006,
-      "primary_value": 17.1,
+      "primary_value": 9.3,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดี",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 17.1,
-        "pm10": 17.3,
-        "us_aqi": 93,
-        "ozone": 101,
-        "no2": 10.3,
+        "pm25": 9.3,
+        "pm10": 9.7,
+        "us_aqi": 65,
+        "ozone": 64,
+        "no2": 6.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:water_level:thaiwater:1082427",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "CHK001",
-      "station_name": "บ่อดินขาว",
-      "district": "อ.ตาคลี",
-      "latitude": 15.169044,
-      "longitude": 100.41471,
-      "primary_value": 14.97,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 14.97,
-        "waterlevel_m": null,
-        "storage_percent": 89.05,
-        "situation_level": 4,
-        "river": "คลองอนุศาสนนันท์",
-        "diff_wl_bank": 1.84,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ช่องแค",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:water_level:thaiwater:592",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "SKG004",
-      "station_name": "สะพานแม่เล่ย์",
-      "district": "อ.แม่วงก์",
-      "latitude": 15.84175,
-      "longitude": 99.41808,
-      "primary_value": 133.02,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำมาก",
-      "metrics": {
-        "waterlevel_msl": 133.02,
-        "waterlevel_m": null,
-        "storage_percent": 85.53,
-        "situation_level": 4,
-        "river": "คลองห้วยทราย",
-        "diff_wl_bank": 3.57,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "แม่เล่ย์",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:water_level:thaiwater:573",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "NAN008",
-      "station_name": "ชุมแสง",
-      "district": "อ.ชุมแสง",
-      "latitude": 15.86923,
-      "longitude": 100.26481,
-      "primary_value": 19.45,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 19.45,
-        "waterlevel_m": null,
-        "storage_percent": 27.59,
-        "situation_level": 2,
-        "river": "แม่น้ำน่าน",
-        "diff_wl_bank": 8.52,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "เกยไชย",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:1091551",
@@ -1075,22 +994,103 @@
       "district": "อ.ตาคลี",
       "latitude": 15.181689,
       "longitude": 100.41453,
-      "primary_value": 4.68,
+      "primary_value": -0.16,
       "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
+      "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 4.68,
+        "waterlevel_msl": -0.16,
         "waterlevel_m": null,
-        "storage_percent": 27.56,
-        "situation_level": 2,
+        "storage_percent": 0.67,
+        "situation_level": 1,
         "river": "คลองอนุศาสนนันท์",
-        "diff_wl_bank": 13.04,
+        "diff_wl_bank": 17.88,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ช่องแค",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "nakhonsawan:water_level:thaiwater:1082427",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CHK001",
+      "station_name": "บ่อดินขาว",
+      "district": "อ.ตาคลี",
+      "latitude": 15.169044,
+      "longitude": 100.41471,
+      "primary_value": 14.92,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 14.92,
+        "waterlevel_m": null,
+        "storage_percent": 88.75,
+        "situation_level": 4,
+        "river": "คลองอนุศาสนนันท์",
+        "diff_wl_bank": 1.89,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ช่องแค",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "nakhonsawan:water_level:thaiwater:592",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKG004",
+      "station_name": "สะพานแม่เล่ย์",
+      "district": "อ.แม่วงก์",
+      "latitude": 15.84175,
+      "longitude": 99.41808,
+      "primary_value": 133.01,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำมาก",
+      "metrics": {
+        "waterlevel_msl": 133.01,
+        "waterlevel_m": null,
+        "storage_percent": 85.48,
+        "situation_level": 4,
+        "river": "คลองห้วยทราย",
+        "diff_wl_bank": 3.58,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แม่เล่ย์",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "nakhonsawan:water_level:thaiwater:573",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "NAN008",
+      "station_name": "ชุมแสง",
+      "district": "อ.ชุมแสง",
+      "latitude": 15.86923,
+      "longitude": 100.26481,
+      "primary_value": 19.47,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 19.47,
+        "waterlevel_m": null,
+        "storage_percent": 27.73,
+        "situation_level": 2,
+        "river": "แม่น้ำน่าน",
+        "diff_wl_bank": 8.5,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "เกยไชย",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:577",
@@ -1108,7 +1108,7 @@
       "metrics": {
         "waterlevel_msl": 27.37,
         "waterlevel_m": null,
-        "storage_percent": 20.63,
+        "storage_percent": 20.59,
         "situation_level": 2,
         "river": "แม่น้ำปิง",
         "diff_wl_bank": 4.16,
@@ -1116,8 +1116,8 @@
         "tambon": "หัวดง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:587",
@@ -1129,22 +1129,22 @@
       "district": "อ.ลาดยาว",
       "latitude": 15.7832,
       "longitude": 99.65321,
-      "primary_value": 70.98,
+      "primary_value": 71.01,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 70.98,
+        "waterlevel_msl": 71.01,
         "waterlevel_m": null,
-        "storage_percent": 17.76,
+        "storage_percent": 18.55,
         "situation_level": 2,
         "river": "คลองตะกวด",
-        "diff_wl_bank": 3.12,
+        "diff_wl_bank": 3.09,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ศาลเจ้าไก่ต่อ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:2832",
@@ -1171,7 +1171,34 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "nakhonsawan:water_level:thaiwater:568",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "CPY001",
+      "station_name": "สะพานเดชาติวงศ์",
+      "district": "อ.เมืองนครสวรรค์",
+      "latitude": 15.68849,
+      "longitude": 100.12381,
+      "primary_value": 17.5,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 17.5,
+        "waterlevel_m": null,
+        "storage_percent": 52.93,
+        "situation_level": 3,
+        "river": "แม่น้ำเจ้าพระยา",
+        "diff_wl_bank": 8.56,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ปากน้ำโพ",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:2811",
@@ -1198,34 +1225,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:water_level:thaiwater:568",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "CPY001",
-      "station_name": "สะพานเดชาติวงศ์",
-      "district": "อ.เมืองนครสวรรค์",
-      "latitude": 15.68849,
-      "longitude": 100.12381,
-      "primary_value": 17.44,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ปกติ",
-      "metrics": {
-        "waterlevel_msl": 17.44,
-        "waterlevel_m": null,
-        "storage_percent": 52.57,
-        "situation_level": 3,
-        "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 8.62,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ปากน้ำโพ",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:2830",
@@ -1252,7 +1252,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:2821",
@@ -1279,7 +1279,7 @@
         "agency": "ชป."
       },
       "observed_at": "2027-01-01T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:584",
@@ -1291,22 +1291,22 @@
       "district": "อ.พยุหะคีรี",
       "latitude": 15.42655,
       "longitude": 100.13471,
-      "primary_value": 15.42,
+      "primary_value": 15.47,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 15.42,
+        "waterlevel_msl": 15.47,
         "waterlevel_m": null,
-        "storage_percent": 47.04,
+        "storage_percent": 47.47,
         "situation_level": 3,
         "river": "แม่น้ำเจ้าพระยา",
-        "diff_wl_bank": 5.91,
+        "diff_wl_bank": 5.86,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าน้ำอ้อย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:2795",
@@ -1333,34 +1333,34 @@
         "agency": "ชป."
       },
       "observed_at": "2027-01-01T08:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
-      "id": "nakhonsawan:water_level:thaiwater:1316575",
+      "id": "nakhonsawan:water_level:thaiwater:1316413",
       "province_slug": "nakhonsawan",
       "source_id": "nakhonsawan_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TY.58",
-      "station_name": "วัดท่าไม้",
-      "district": "อ.ชุมแสง",
-      "latitude": 15.915063,
-      "longitude": 100.247163,
-      "primary_value": 20.04,
+      "station_id": "TSK.13",
+      "station_name": "อบต.ศาลเจ้าไก่ต่อ",
+      "district": "อ.ลาดยาว",
+      "latitude": 15.773471,
+      "longitude": 99.667092,
+      "primary_value": 70.25,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 20.04,
+        "waterlevel_msl": 70.25,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 20.04,
+        "diff_wl_bank": 70.25,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ท่าไม้",
+        "tambon": "ศาลเจ้าไก่ต่อ",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:1316389",
@@ -1386,35 +1386,8 @@
         "tambon": "วังมหากร",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:water_level:thaiwater:1316413",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSK.13",
-      "station_name": "อบต.ศาลเจ้าไก่ต่อ",
-      "district": "อ.ลาดยาว",
-      "latitude": 15.773471,
-      "longitude": 99.667092,
-      "primary_value": 70.24,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 70.24,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 70.24,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ศาลเจ้าไก่ต่อ",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:water_level:thaiwater:1316393",
@@ -1426,22 +1399,49 @@
       "district": "อ.ตาคลี",
       "latitude": 15.145483,
       "longitude": 100.411717,
-      "primary_value": 12.91,
+      "primary_value": 12.97,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 12.91,
+        "waterlevel_msl": 12.97,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 12.91,
+        "diff_wl_bank": 12.97,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "พรหมนิมิต",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "nakhonsawan:water_level:thaiwater:1316575",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TY.58",
+      "station_name": "วัดท่าไม้",
+      "district": "อ.ชุมแสง",
+      "latitude": 15.915063,
+      "longitude": 100.247163,
+      "primary_value": 20.06,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 20.06,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 20.06,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่าไม้",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:568",
@@ -1462,8 +1462,8 @@
         "tambon": "ปากน้ำโพ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:571",
@@ -1484,8 +1484,8 @@
         "tambon": "โกรกพระ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:573",
@@ -1506,8 +1506,8 @@
         "tambon": "เกยไชย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:574",
@@ -1528,8 +1528,8 @@
         "tambon": "หนองบัว",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:575",
@@ -1550,8 +1550,8 @@
         "tambon": "บางตาหงาย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:577",
@@ -1572,8 +1572,8 @@
         "tambon": "หัวดง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:578",
@@ -1594,8 +1594,8 @@
         "tambon": "ตาคลี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:581",
@@ -1616,8 +1616,8 @@
         "tambon": "ท่าตะโก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:582",
@@ -1638,8 +1638,8 @@
         "tambon": "ไพศาลี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:583",
@@ -1660,8 +1660,8 @@
         "tambon": "เขาทอง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:584",
@@ -1682,8 +1682,8 @@
         "tambon": "ท่าน้ำอ้อย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:587",
@@ -1704,8 +1704,8 @@
         "tambon": "ศาลเจ้าไก่ต่อ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:588",
@@ -1726,8 +1726,8 @@
         "tambon": "ตากฟ้า",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:589",
@@ -1748,8 +1748,8 @@
         "tambon": "แม่วงก์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:rainfall:thaiwater:592",
@@ -1770,60 +1770,8 @@
         "tambon": "แม่เล่ย์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:weather:tmd:48400",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48400",
-      "station_name": "สถานีอุตุนิยมวิทยา นครสวรรค์ ",
-      "district": "สถานีนครสวรรค์ ",
-      "latitude": 15.67183,
-      "longitude": 100.13236,
-      "primary_value": 19.7,
-      "primary_unit": "°C",
-      "status_label": "อากาศเย็น",
-      "metrics": {
-        "temperature_c": 19.7,
-        "max_temp_c": 33,
-        "min_temp_c": 19.1,
-        "relative_humidity_pct": 98,
-        "pressure_hpa": 1013.32,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "nakhonsawan:weather:tmd:48401",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48401",
-      "station_name": "สถานีอุตุนิยมวิทยา ตากฟ้า สกษ.",
-      "district": "สถานีตากฟ้า สกษ.",
-      "latitude": 15.34944,
-      "longitude": 100.53028,
-      "primary_value": 20.7,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
-      "metrics": {
-        "temperature_c": 20.7,
-        "max_temp_c": 33,
-        "min_temp_c": 17,
-        "relative_humidity_pct": 77,
-        "pressure_hpa": 1013.35,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "nakhonsawan:hotspot:firms_viirs:nakhonsawan",
@@ -1835,11 +1783,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดนครสวรรค์",
       "latitude": 15.703,
       "longitude": 100.1372,
-      "primary_value": 37,
+      "primary_value": 42,
       "primary_unit": "จุด/24ชม.",
       "status_label": "หนาแน่นสูง",
       "metrics": {
-        "hotspot_count_24h": 37,
+        "hotspot_count_24h": 42,
         "high_confidence_count": 0,
         "max_frp_mw": 34.86,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -1934,8 +1882,8 @@
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2027-01-01T06:44:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T19:17:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     }
   ],
   "news": [
@@ -1954,7 +1902,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_sao_1126b13dfa247e08e55cfa17",
@@ -1971,7 +1919,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_sao_7b8a589e7888c0fc074c64d5",
@@ -1988,7 +1936,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_sao_11c8a7404f91429041b89ce5",
@@ -2005,24 +1953,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
-    },
-    {
-      "id": "nakhonsawan_sao_9bc8610b126302eefcb83b98",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_sao_audit",
-      "title": "[สตง.] แห่สร้างเพียบหลายร้อยล.! สตง.ขยายผลสอบสร้างหลังคาคลุมลานกิจกรรมทั่วปท.-ประเดิมนครสวรรค์",
-      "summary": "แห่สร้างเพียบหลายร้อยล.! สตง.ขยายผลสอบสร้างหลังคาคลุมลานกิจกรรมทั่วปท.-ประเดิมนครสวรรค์ (ที่มา: สำนักข่าวอิศรา)",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KQWVHYUJUNUN3dWE2X2d3MlNjNW8zalJVNVZoUlNkSXJDYTY4MUpUb3dvV1RyeWo1cXFuZUY0dHJkZnRGU3VVOW52QUViNGdpMVlOVFlPaEdMdlhZdlFGMmhzelJBc29FUGhucGkzWW1uOEdZ?oc=5",
-      "agency": "สตง. / สำนักข่าวอิศรา",
-      "published_at": "2019-12-21T08:00:00.000Z",
-      "tags": [
-        "นครสวรรค์",
-        "สตง.",
-        "ตรวจสอบงบประมาณ",
-        "กิจกรรมตรวจสอบ สตง."
-      ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_nacc_566b0fdc397abbea0f7e2eaf",
@@ -2039,7 +1970,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_nacc_bd0d7944fca10d9afb81bc4b",
@@ -2056,7 +1987,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_nacc_097a6b7e0fde5bcb2d102ead",
@@ -2073,7 +2004,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_nacc_8a6bb2521c8b4d53de316f2a",
@@ -2090,7 +2021,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_nacc_1e6be570c48aaf249f0c6d97",
@@ -2107,7 +2038,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_nacc_d9703012849d12c9f747042c",
@@ -2124,7 +2055,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "nakhonsawan_news_d862d10b8d92c2c49c8be942",
@@ -2140,23 +2071,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     },
     {
-      "id": "nakhonsawan_news_2fc09730d77ace75d9901612",
+      "id": "nakhonsawan_news_7c4be0738940419d0f3c3ac4",
       "province_slug": "nakhonsawan",
       "source_id": "nakhonsawan_news_rss",
-      "title": "เข้าร่วมประชุมคณะกรรมการดำเนินการเลือกตั้งประจำจังหวัดนครสวรรค์ ครั้งที่ 5/2569 เพื่อเตรียมความพร้อมในการรับสมัครรับเลือกตั้งผู้แทนฝ่ายนายจ้างและผู้แทนฝ่ายผู้ประกันตนเป็นกรรมการประกันสังคม - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "เข้าร่วมประชุมคณะกรรมการดำเนินการเลือกตั้งประจำจังหวัดนครสวรรค์ ครั้งที่ 5/2569 เพื่อเตรียมความพร้อมในการรับสมัครรับเลือกตั้งผู้แทนฝ่ายนายจ้างและผู้แทนฝ่ายผู้ประกันตนเป็นกรรมการประกันสังคม สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04eEduaF9NcXNsQnViYnlyR19jWUZxdDV1R1UwQ3p6ZlRZQjFJXzVZM3ZhODVGM0FTZnJFMWE1clk3aFI3bDRCbktnQTRkOUxBeG9ZdkFIMXIycWFiaDlzcTFGVHZXdHprdEhHSG9wLWhIOHlyaThj?oc=5",
+      "title": "รองผู้อำนวยการสำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดนครสวรรค์ พร้อมพนักงาน ร่วมในพิธีเพื่อน้อมรำลึกในพระมหากรุณาธิคุณ พิธีเผาดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "รองผู้อำนวยการสำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดนครสวรรค์ พร้อมพนักงาน ร่วมในพิธีเพื่อน้อมรำลึกในพระมหากรุณาธิคุณ พิธีเผาดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKMW5abkJkaTF3SDF5d2ZMRDVIMWhUMTkyWGpmQkFRRHBMM0tiNDhOa1N5NEJvRnY0b3ZuTHhURWtidF9GckJYR0NRVi1vU1dRbkRBdFp2R3lYMFFPV2c4b3Fxdy1xR1dWd1JYMWpNUTRWRG5kbUJ3?oc=5",
       "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-09-16T07:00:00.000Z",
+      "published_at": "2026-12-16T08:00:00.000Z",
       "tags": [
         "นครสวรรค์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
+    },
+    {
+      "id": "nakhonsawan_news_ea4bc237925c6b4a96d38327",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_news_rss",
+      "title": "จังหวัดนครสวรรค์ ปล่อยแถวป้องกันปราบปรามอาชญากรรม ช่วงวันคริสต์มาสและเทศกาลปีใหม่ - กรมประชาสัมพันธ์",
+      "summary": "จังหวัดนครสวรรค์ ปล่อยแถวป้องกันปราบปรามอาชญากรรม ช่วงวันคริสต์มาสและเทศกาลปีใหม่ กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVWVMeDg0TVlMZ1Rrc0h5R1ZvNVFvbmJmSW96QTZSejBadE9heW5jMW9aVGZ2R2RKY1d4TE1NTVhVaUxkNWtxSHZObWo5NFNrVTYwVkZDMFRVRGlIMTFya21wTXpidEFrSTl5OGJFTE5SR0pFWlE?oc=5",
+      "agency": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-25T08:00:00.000Z",
+      "tags": [
+        "นครสวรรค์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     },
     {
       "id": "nakhonsawan_news_5b8b6476d5ade93d8941ffc5",
@@ -2172,23 +2119,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
-    },
-    {
-      "id": "nakhonsawan_news_6646a2cdf98ab1b4b045d97e",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_news_rss",
-      "title": "จังหวัดนครสวรรค์ จัดงานมหกรรมประกวดสัตว์ปากน้ำโพ ครั้งที่ 10 - NBT CONNEXT",
-      "summary": "จังหวัดนครสวรรค์ จัดงานมหกรรมประกวดสัตว์ปากน้ำโพ ครั้งที่ 10 NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jR1RGOVR0aWVzaUFQRTdCSGt6Y3lJXzdJaHNyT2FMQXVmeHp2dTJSTFpVbUc1YlpVbTdfUm5wd1RYSmVwempUMGRycjNMSzcxMkhGV0NyQnZYM09Zc28zWU5XclhiUTR1cU5mQw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-11-21T08:00:00.000Z",
-      "tags": [
-        "นครสวรรค์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     },
     {
       "id": "nakhonsawan_news_8301e75286ecb8de15e1b461",
@@ -2204,7 +2135,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     },
     {
       "id": "nakhonsawan_news_ff5a7c0bf0c7a0ce48ef05c5",
@@ -2220,7 +2151,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     },
     {
       "id": "nakhonsawan_news_d5d01de29c3ffcfe713dc83b",
@@ -2236,23 +2167,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
-    },
-    {
-      "id": "nakhonsawan_news_9a9f463db16c4c68c7292601",
-      "province_slug": "nakhonsawan",
-      "source_id": "nakhonsawan_news_rss",
-      "title": "กลุ่ม KTIS โดย EPAC มอบบรรจุภัณฑ์ชานอ้อย “อ้อยพลัส” แก่จังหวัดนครสวรรค์ เพื่อถวายเป็นพระราชกุศล - efin.finance",
-      "summary": "กลุ่ม KTIS โดย EPAC มอบบรรจุภัณฑ์ชานอ้อย “อ้อยพลัส” แก่จังหวัดนครสวรรค์ เพื่อถวายเป็นพระราชกุศล efin.finance",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNMTctNnBQZUE0ZlJyM0JtejBzRENrZVhWWGU1QXF4NmxseEtua0hCdjg0ZTcta3EwZVpEWnJqLTJ6SUIwRWtUOWZ1RVozQ3UyRmE1S3ctRjJzemFfX3NnVVBR?oc=5",
-      "agency": "efin.finance",
-      "published_at": "2026-12-18T18:27:14.000Z",
-      "tags": [
-        "นครสวรรค์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     },
     {
       "id": "nakhonsawan_news_3372e1dc0525bf18c2a2a709",
@@ -2268,7 +2183,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T14:51:42.449Z"
+      "fetched_at": "2027-01-01T23:33:40.344Z"
+    },
+    {
+      "id": "nakhonsawan_news_2fc09730d77ace75d9901612",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_news_rss",
+      "title": "เข้าร่วมประชุมคณะกรรมการดำเนินการเลือกตั้งประจำจังหวัดนครสวรรค์ ครั้งที่ 5/2569 เพื่อเตรียมความพร้อมในการรับสมัครรับเลือกตั้งผู้แทนฝ่ายนายจ้างและผู้แทนฝ่ายผู้ประกันตนเป็นกรรมการประกันสังคม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "เข้าร่วมประชุมคณะกรรมการดำเนินการเลือกตั้งประจำจังหวัดนครสวรรค์ ครั้งที่ 5/2569 เพื่อเตรียมความพร้อมในการรับสมัครรับเลือกตั้งผู้แทนฝ่ายนายจ้างและผู้แทนฝ่ายผู้ประกันตนเป็นกรรมการประกันสังคม สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04eEduaF9NcXNsQnViYnlyR19jWUZxdDV1R1UwQ3p6ZlRZQjFJXzVZM3ZhODVGM0FTZnJFMWE1clk3aFI3bDRCbktnQTRkOUxBeG9ZdkFIMXIycWFiaDlzcTFGVHZXdHprdEhHSG9wLWhIOHlyaThj?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-09-16T07:00:00.000Z",
+      "tags": [
+        "นครสวรรค์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T23:33:40.344Z"
+    },
+    {
+      "id": "nakhonsawan_news_6646a2cdf98ab1b4b045d97e",
+      "province_slug": "nakhonsawan",
+      "source_id": "nakhonsawan_news_rss",
+      "title": "จังหวัดนครสวรรค์ จัดงานมหกรรมประกวดสัตว์ปากน้ำโพ ครั้งที่ 10 - NBT CONNEXT",
+      "summary": "จังหวัดนครสวรรค์ จัดงานมหกรรมประกวดสัตว์ปากน้ำโพ ครั้งที่ 10 NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jR1RGOVR0aWVzaUFQRTdCSGt6Y3lJXzdJaHNyT2FMQXVmeHp2dTJSTFpVbUc1YlpVbTdfUm5wd1RYSmVwempUMGRycjNMSzcxMkhGV0NyQnZYM09Zc28zWU5XclhiUTR1cU5mQw?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-11-21T08:00:00.000Z",
+      "tags": [
+        "นครสวรรค์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-01T23:33:40.344Z"
     }
   ]
 }

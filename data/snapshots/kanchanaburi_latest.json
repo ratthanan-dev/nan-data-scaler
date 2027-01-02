@@ -1,9 +1,9 @@
 {
   "province": "kanchanaburi",
-  "generated_at": "2027-01-01T15:01:23.476Z",
+  "generated_at": "2027-01-01T23:43:04.982Z",
   "stats": {
-    "checked": 553,
-    "inserted": 553,
+    "checked": 552,
+    "inserted": 552,
     "updated": 0,
     "skipped": 0
   },
@@ -30,11 +30,11 @@
     },
     "kanchanaburi_tmd_weather": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "kanchanaburi_nasa_firms": {
       "ok": true,
-      "count": 11
+      "count": 14
     },
     "kanchanaburi_civic_geo": {
       "ok": true,
@@ -54,7 +54,7 @@
     },
     "kanchanaburi_gdcatalog": {
       "ok": true,
-      "count": 481
+      "count": 482
     },
     "kanchanaburi_data_go_th": {
       "ok": true,
@@ -66,7 +66,7 @@
       "count": 25
     }
   },
-  "datasets_count": 486,
+  "datasets_count": 487,
   "datasets_preview": [
     {
       "id": "kanchanaburi:ref:dopa_districts_71",
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T14:40:08.687Z",
-      "source_modified_at": "2027-01-01T14:40:08.687Z",
+      "source_created_at": "2027-01-01T23:21:53.553Z",
+      "source_modified_at": "2027-01-01T23:21:53.553Z",
       "content_hash": "da7b5fe3d929e9ce3d52cda3142fc1b774dcc056f8a214e17b8841dd7688b02a",
       "search_text": "รายชื่ออำเภอจังหวัดกาญจนบุรี Kanchanaburi 13 อำเภอ 98 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 7101 อำเภอเมืองกาญจนบุรี Mueang Kanchanaburi 71000 บ้านเหนือ, บ้านใต้, ปากแพรก, ท่ามะขาม, แก่งเสี้ยน, หนองบัว, ลาดหญ้า, วังด้ง, ช่องสะเดา, หนองหญ้า, เกาะสำโรง, บ้านเก่า, วังเย็น 7102 อำเภอไทรโยค Sai Yok 71150 ลุ่มสุ่ม, ท่าเสา, สิงห์, ไทรโยค, วังกระแจะ, ศรีมงคล, บ้องตี้ 7103 อำเภอบ่อพลอย Bo Phloi 71160 บ่อพลอย, หนองกุ่ม, หนองรี, หลุมรัง, ช่องด่าน, หนองกร่าง 7104 อำเภอศรีสวัสดิ์ Si Sawat 71250 นาสวน, ด่านแม่แฉลบ, หนองเป็ด, ท่ากระดาน, เขาโจด, แม่กระบุง 7105 อำเภอท่ามะกา Tha Maka 71120 พงตึก, ยางม่วง, ดอนชะเอม, ท่าไม้, ตะคร้ำเอน, ท่ามะกา, ท่าเรือ, โคกตะบอง, ดอนขมิ้น, อุโลกสี่หมื่น, เขาสามสิบหาบ, พระแท่น, หวายเหนียว, แสนตอ, สนามแย้, ท่าเสา, หนองลาน 7106 อำเภอท่าม่วง Tha Muang 71110 ท่าม่วง, วังขนาย, วังศาลา, ท่าล้อ, หนองขาว, ทุ่งทอง, เขาน้อย, ม่วงชุม, บ้านใหม่, พังตรุ, ท่าตะคร้อ, รางสาลี่, หนองตากยา 7107 อำเภอทองผาภูมิ Thong Pha Phum 71180 ท่าขนุน, ปิล๊อก, หินดาด, ลิ่นถิ่น, ชะแล, ห้วยเขย่ง, สหกรณ์นิคม 7108 อำเภอสังขละบุรี Sangkhla Buri 71240 หนองลู, ปรังเผล, ไล่โว่ 7109 อำเภอพนมทวน Phanom Thuan 71140 พนมทวน, หนองโรง, ทุ่งสมอ, ดอนเจดีย์, พังตรุ, รางหวาย, หนองสาหร่าย, ดอนตาเพชร 7110 อำเภอเลาขวัญ Lao Khwan 71210 เลาขวัญ, หนองโสน, หนองประดู่, หนองปลิง, หนองนกแก้ว, ทุ่งกระบ่ำ, หนองฝ้าย 7111 อำเภอด่านมะขามเตี้ย Dan Makham Tia 71260 ด่านมะขามเตี้ย, กลอนโด, จรเข้เผือก, หนองไผ่ 7112 อำเภอหนองปรือ Nong Prue 71220 หนองปรือ, หนองปลาไหล, สมเด็จเจริญ 7113 อำเภอห้วยกระเจา Huai Krachao 71170 ห้วยกระเจา, วังไผ่, ดอนแสลบ, สระลงเรือ",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 98,
         "province_code": "71"
       },
-      "fetched_at": "2027-01-01T14:40:08.687Z",
-      "updated_at": "2027-01-01T14:40:08.687Z"
+      "fetched_at": "2027-01-01T23:21:53.553Z",
+      "updated_at": "2027-01-01T23:21:53.553Z"
     },
     {
       "id": "kanchanaburi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://kri.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
-      "source_modified_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_modified_at": "2027-01-01T23:22:01.854Z",
       "content_hash": "0fbb2e0f944916598461d9bcc76668bd0f78d36c3fb449bfe7a3cc1fb1a2e9f4",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดกาญจนบุรี กาญจนบุรี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลจรเข้เผือก อ.ด่านมะขามเตี้ย จ.กาญจนบุรี ด่านมะขามเตี้ย จรเข้เผือก องค์การบริหารส่วนตำบลกลอนโด อ.ด่านมะขามเตี้ย จ.กาญจนบุรี ด่านมะขามเตี้ย กลอนโด องค์การบริหารส่วนตำบลด่านมะขามเตี้ย อ.ด่านมะขามเตี้ย จ.กาญจนบุรี ด่านมะขามเตี้ย ด่านมะขามเตี้ย องค์การบริหารส่วนตำบลหนองไผ่ อ.ด่านมะขามเตี้ย จ.กาญจนบุรี ด่านมะขามเตี้ย หนองไผ่ องค์การบริหารส่วนตำบลห้วยเขย่ง อ.ทองผาภูมิ จ.กาญจนบุรี ทองผาภูมิ ห้วยเขย่ง องค์การบริหารส่วนตำบลหินดาด อ.ทองผาภูมิ จ.กาญจนบุรี ทองผาภูมิ หินดาด องค์การบริหารส่วนตำบลชะแล อ.ทองผาภูมิ จ.กาญจนบุรี ทองผาภูมิ ชะแล องค์การบริหารส่วนตำบลปิล๊อก อ.ทองผาภูมิ จ.กาญจนบุรี ทองผาภูมิ ปิล๊อก องค์การบริหารส่วนตำบลพังตรุ อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง พังตรุ องค์การบริหารส่วนตำบลหนองตากยา อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง หนองตากยา องค์การบริหารส่วนตำบลบ้านใหม่ อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง บ้านใหม่ องค์การบริหารส่วนตำบลทุ่งทอง อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง ทุ่งทอง องค์การบริหารส่วนตำบลท่าตะคร้อ อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง ท่าตะคร้อ องค์การบริหารส่วนตำบลท่าม่วง อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง ท่าม่วง องค์การบริหารส่วนตำบลรางสาลี่ อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง รางสาลี่ องค์การบริหารส่วนตำบลเขาน้อย อ.ท่าม่วง จ.กาญจนบุรี ท่าม่วง เขาน้อย องค์การบริหารส่วนตำบลตะคร้ำเอน อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา ตะคร้ำเอน องค์การบริหารส่วนตำบลท่าเสา อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา ท่าเสา องค์การบริหารส่วนตำบลท่ามะกา อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา ท่ามะกา องค์การบริหารส่วนตำบลหวายเหนียว อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา หวายเหนียว องค์การบริหารส่วนตำบลแสนตอ อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา แสนตอ องค์การบริหารส่วนตำบลดอนชะเอม อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา ดอนชะเอม องค์การบริหารส่วนตำบลเขาสามสิบหาบ อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา เขาสามสิบหาบ องค์การบริหารส่วนตำบลโคกตะบอง อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา โคกตะบอง องค์การบริหารส่วนตำบลยางม่วง อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา ยางม่วง องค์การบริหารส่วนตำบลสนามแย้ อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา สนามแย้ องค์การบริหารส่วนตำบลพงตึก อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา พงตึก องค์การบริหารส่วนตำบลอุโลกสี่หมื่น อ.ท่ามะกา จ.กาญจนบุรี ท่ามะกา อุโลกสี่หมื่น องค์การบริหารส่วนตำบลท่าเสา อ.ไทรโยค จ.กาญจนบุรี ไทรโยค ท่าเสา องค์การบริหารส่วนตำบลลุ่มสุ่ม อ.ไทรโยค จ.กาญจนบุรี ไทรโยค ลุ่มสุ่ม องค์การบริหารส่วนตำบลวังกระแจะ อ.ไทรโยค จ.กาญจนบุรี ไทรโยค วังกระแจะ องค์การบริหารส่วนตำบลศรีมงคล อ.ไทรโยค จ.กาญจนบุรี ไทรโยค ศรีมงคล องค์การบริหารส่วนตำบลสิงห์ อ.ไทรโยค จ.กาญจนบุรี ไทรโยค สิงห์ องค์การบริหารส่วนตำบลบ้องตี้ อ.ไทรโยค จ.กาญจนบุรี ไทรโยค บ้องตี้ องค์การบริหารส่วนตำบลบ่อพลอย อ.บ่อพลอย จ.กาญจนบุรี บ่อพลอย บ่อพลอย องค์การบริหารส่วนตำบลหนองกุ่ม อ.บ่อพลอย จ.กาญจนบุรี บ่อพลอย หนองกุ่ม องค์การบริหารส่วนตำบลหลุมรัง อ.บ่อพลอย จ.กาญจนบุรี บ่อพลอย หลุมรัง องค์การบริหารส่วนตำบลช่องด่าน อ.บ่อพลอย จ.กาญจนบุรี บ่อพลอย ช่องด่าน องค์การบริหารส่วนตำบลหนองรี อ.บ่อพลอย จ.กาญจนบุรี บ่อพลอย หนองรี องค์การบริหารส่วนตำบลหนองกร่าง อ.บ่อพลอย จ.กาญจนบุรี บ่อพลอย หนองกร่าง องค์การบริหารส่วนตำบลพนมทวน อ.พนมทวน จ.กาญจนบุรี พนมทวน พนมทวน องค์การบริหารส่วนตำบลพังตรุ อ.พนมทวน จ.กาญจนบุรี พนมทวน พังตรุ องค์การบริหารส่วนตำบลหนองโรง อ.พนมทวน จ.กาญจนบุรี พนมทวน หนองโรง องค์การบริหารส่วนตำบลทุ่งสมอ อ.พนมทวน จ.กาญจนบุรี พนมทวน ทุ่งสมอ องค์การบริหารส่วนตำบลดอนตาเพชร อ.พนมทวน จ.กาญจนบุรี พนมทวน ดอนตาเพชร องค์การบริหารส่วนตำบลแก่งเสี้ยน อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี แก่งเสี้ยน องค์การบริหารส่วนตำบลช่องสะเดา อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี ช่องสะเดา องค์การบริหารส่วนตำบลลาดหญ้า อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี ลาดหญ้า องค์การบริหารส่วนตำบลวังด้ง อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี วังด้ง องค์การบริหารส่วนตำบลเกาะสำโรง อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี เกาะสำโรง องค์การบริหารส่วนตำบลบ้านเก่า อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี บ้านเก่า องค์การบริหารส่วนตำบลวังเย็น อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี วังเย็น องค์การบริหารส่วนตำบลหนองบัว อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี หนองบัว องค์การบริหารส่วนตำบลหนองหญ้า อ.เมืองกาญจนบุรี จ.กาญจนบุรี เมืองกาญจนบุรี หนองหญ้า องค์การบริหารส่วนตำบลเลาข",
       "raw_metadata": {
         "entity_count": 125,
         "subdomain": "kri"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://kri.audit.go.th/",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
       "source_modified_at": "2026-09-21T09:16:04Z",
       "content_hash": "cf8472cb1c984ae8de2fb6efa0c7220dddc51dcc82ab0d99ec7bbba91b1829a2",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดกาญจนบุรี กาญจนบุรี ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ การประชุมสัมมนาเพิ่มความรู้ และทักษะการตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานของ สตภ.12 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 12 (เพชรบุรี) กิจกรรมตรวจสอบ สตง. 18-08-2569 สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรีร่วมลงพื้นที่เฝ้าระวังและป้องปรามการทุจริต โครงการลงทุนขนาดใหญ่ของรัฐที่มีวงเงินงบประมาณตั้งแต่ 500 ล้านบาทขึ้นไป สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี กิจกรรมตรวจสอบ สตง. 24-06-2569 สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี ร่วมลงพื้นที่เฝ้าระวังและป้องปรามการทุจริต โครงการลงทุนขนาดใหญ่ของรัฐ วงเงินงบประมาณตั้งแต่ 500 ล้านบาท สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี กิจกรรมตรวจสอบ สตง. 09-06-2569 สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรีร่วมลงพื้นที่เฝ้าระวังและป้องปรามการทุจริต สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี กิจกรรมตรวจสอบ สตง. 2569-05-06 ผู้อำนวยการสำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี เข้าร่วมประชุมคณะกรรมการธรรมาภิบาลจังหวัดกาญจนบุรี ครั้งที่ 2/2569 สำนักตรวจเงินแผ่นดินจังหวัดกาญจนบุรี กิจกรรมตรวจสอบ สตง. สตง. เผยผลตรวจสอบถังเก็บน้ำ 24 โครงการ จ.กาญจนบุรี พบคุณภาพน้ำผ่านเกณฑ์เพียง 1 โครงการ สตง. / ช่อง3 กิจกรรมตรวจสอบ สตง. สตง.เปิดผลสอบถังเก็บน้ำ 1 ล้านลิตร กาญจนบุรี พบ 23 โครงการน้ำไม่ผ่านมาตรฐาน เสียหายกว่า 11.5 ล้านบาท สตง. / ผู้จัดการออนไลน์ กิจกรรมตรวจสอบ สตง. ยันไปดูงานจริงแต่ สตง.ไม่เชื่อ! เปิดชื่อบิ๊กพลังงานกาญจนบุรี-พวก ถูกสอบเบิกเงินเท็จ 9.2 หมื่น สตง. / สำนักข่าวอิศรา",
@@ -172,8 +172,8 @@
         "report_count": 8,
         "region": "rao12"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T14:40:17.162Z",
+      "source_created_at": "2027-01-01T23:22:01.854Z",
       "source_modified_at": "2026-12-21T08:00:00.000Z",
       "content_hash": "30ab8a2dd9254b205364fc843fd89c6c1a1ce72574c8e8ee23a943e8981e141a",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดกาญจนบุรี กาญจนบุรี ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.กาญจนบุรี ลงพื้นที่ห้วยกระเจา ติดตามข้อร้องเรียนโรงงานถลุงแร่พลวง กำชับตรวจสอบผลกระทบชุมชน ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต ป.ป.ช.ภาค 7 ถกผู้ว่าฯ กาญจนบุรี วางมาตรการสกัดทุจริตบริหารแรงงานข้ามชาติ ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต ป.ป.ช.ประจำจังหวัดกาญจนบุรี เสริมพลัง STRONG ประชาชนถอนหมุดพื้นที่เสี่ยงทุจริตผ่าน กิจกรรมการประชุมเชิงปฏิบัติการคณะกรรมการชมรม STRONG-จิตพอเพียงต้านทุจริต NBT CONNEXT ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลความผิด อดีตผู้ว่าฯกาญจนบุรี-พวก เอื้อประโยชน์ให้ผู้รับจ้าง โครงการซ่อมสะพานมอญ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต พลิกปูมคดีอดีตพลังงานกาญจนบุรี-พวก เบิกเงินไปราชการเท็จ ก่อนรอลงอาญา-ป.ป.ช.ขออุทธรณ์สู้ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช. กาญจนบุรี ตามติด โครงการรัฐที่ถูกร้องผ่านสื่อ เร่งหาข้อเท็จจริง ลดเสี่ยงทุจริต RYT9 ภารกิจป้องกันการทุจริต ป.ป.ช. เชือด 'อดีตนายกอบจ.กาญจนบุรี-พวก' ทุจริตจัดซื้อคอมฯ สื่อการเร... สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 7,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T14:40:17.162Z",
-      "updated_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z",
+      "updated_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T14:43:32.179Z",
-      "source_modified_at": "2027-01-01T14:43:32.179Z",
+      "source_created_at": "2027-01-01T23:25:25.696Z",
+      "source_modified_at": "2027-01-01T23:25:25.696Z",
       "content_hash": "1dce5e8f5b5c5436c4b65d062c7458f4350dbb38e7e7c43e33b2be72d77f7699",
       "search_text": "สถิติท่องเที่ยว จังหวัดกาญจนบุรี Kanchanaburi ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 15151969 คน รายได้ 38129.27 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T14:43:32.179Z",
-      "updated_at": "2027-01-01T14:43:32.179Z"
+      "fetched_at": "2027-01-01T23:25:25.696Z",
+      "updated_at": "2027-01-01T23:25:25.696Z"
     },
     {
       "id": "kanchanaburi:ckan:90bb7642-de9b-4aa2-b50a-9c8e624437f9",
@@ -290,8 +290,8 @@
           "ทุเรียนจังหวัดกาญจนบุรี"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:51952168-05bb-4b96-8a01-a3f540c38baf",
@@ -326,8 +326,8 @@
           "ประเด็นการพัฒนาที่ 2 (ประจำปีงบประมาณ พ.ศ. 2566-2570)"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:6f6fb921-a079-466d-ad5a-882019f77f7c",
@@ -360,8 +360,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:c3383323-1b58-4d80-bb18-2cca3920cac7",
@@ -395,8 +395,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:2002437a-1065-42e2-9944-f60df6140a12",
@@ -430,8 +430,8 @@
           "การท่องเที่ยว"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:e990a3bd-644a-4b2c-8462-ab34e718942b",
@@ -464,8 +464,8 @@
           "ประเด็นการพัฒนาที่ 2 (ประจำปีงบประมาณ พ.ศ. 2566-2570)"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:45944970-c180-49bd-b731-0c83a7b9eabe",
@@ -500,8 +500,8 @@
           "ประเด็นการพัฒนาที่ 2 (ประจำปีงบประมาณ พ.ศ. 2566-2570)"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:c399efb7-5b98-408b-bf9a-a4f1b4c3b1c6",
@@ -532,8 +532,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:e96c9145-eb29-475d-b143-95355a36908b",
@@ -567,8 +567,8 @@
           "การท่องเที่ยว"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:3ad2bb76-572b-482e-99f0-fa42a5d8c49c",
@@ -602,8 +602,8 @@
           "การท่องเที่ยว"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:539d35cd-2f03-4497-867c-ec6fde897490",
@@ -637,8 +637,8 @@
           "การท่องเที่ยว"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:d9857770-e0fc-4f78-9afa-186269c3720e",
@@ -671,8 +671,8 @@
           "การท่องเที่ยว"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:2fc0b29d-4cf1-4a60-b160-fa935c1e541c",
@@ -709,8 +709,8 @@
           "การท่องเที่ยวเชิงอนุรักษ์ทางธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:7538fe4d-4691-41e0-94d1-c6ecf031e02e",
@@ -742,8 +742,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:1b693e24-0ddf-47b8-8d0f-420a0bc8c5b2",
@@ -774,8 +774,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:cf9ac9f4-3e47-453d-b7d1-674ce43ec458",
@@ -808,8 +808,8 @@
           "ทุเรียนจังหวัดกาญจนบุรี"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:d78d07ee-580b-477f-b30b-507a7ef17bf3",
@@ -843,8 +843,8 @@
           "การท่องเที่ยวเชิงอนุรักษ์ทางธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:120d8c64-3059-4dc2-b806-f299c8159009",
@@ -878,8 +878,8 @@
           "ทุเรียนจังหวัดกาญจนบุรี"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:504c182d-b796-439b-a5fe-ed65e1fa3503",
@@ -916,8 +916,8 @@
           "ประเด็นการพัฒนาที่ 2 (ประจำปีงบประมาณ พ.ศ. 2566-2570)"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     },
     {
       "id": "kanchanaburi:ckan:716e89b1-e50c-414a-a002-e2daef5b7037",
@@ -952,8 +952,8 @@
           "ผลกระทบจากไฟป่าและหมอกควับ"
         ]
       },
-      "fetched_at": "2027-01-01T15:01:01.162Z",
-      "updated_at": "2027-01-01T15:01:01.162Z"
+      "fetched_at": "2027-01-01T23:42:43.296Z",
+      "updated_at": "2027-01-01T23:42:43.296Z"
     }
   ],
   "env_readings": [
@@ -967,13 +967,13 @@
       "district": "ต.บ้านเหนือ อ.เมือง",
       "latitude": 14.022376,
       "longitude": 99.536195,
-      "primary_value": 48.1,
+      "primary_value": 45.9,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
       "metrics": {
-        "pm25": 48.1,
-        "pm10": 73,
-        "aqi": 129,
+        "pm25": 45.9,
+        "pm10": 70,
+        "aqi": 123,
         "o3": null,
         "co": null,
         "no2": null,
@@ -981,8 +981,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บ้านเหนือ อ.เมือง, กาญจนบุรี"
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:air_quality:open_meteo:kanchanaburi_center",
@@ -994,19 +994,19 @@
       "district": "อ.เมืองกาญจนบุรี",
       "latitude": 14,
       "longitude": 99.5,
-      "primary_value": 29.9,
+      "primary_value": 20.1,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 29.9,
-        "pm10": 30,
-        "us_aqi": 126,
-        "ozone": 88,
-        "no2": 25.6,
+        "pm25": 20.1,
+        "pm10": 20.1,
+        "us_aqi": 77,
+        "ozone": 41,
+        "no2": 22.4,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:2573",
@@ -1032,8 +1032,8 @@
         "tambon": "ไทรโยค",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T15:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:700592",
@@ -1059,35 +1059,8 @@
         "tambon": "หนองไผ่",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "kanchanaburi:water_level:thaiwater:12476",
-      "province_slug": "kanchanaburi",
-      "source_id": "kanchanaburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "KRN004",
-      "station_name": "ลิ่นถิ่น",
-      "district": "อ.ไทรโยค",
-      "latitude": 14.53559,
-      "longitude": 98.78764,
-      "primary_value": 60.09,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อยวิกฤติ",
-      "metrics": {
-        "waterlevel_msl": 60.09,
-        "waterlevel_m": null,
-        "storage_percent": 2.3,
-        "situation_level": 1,
-        "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 10.43,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ไทรโยค",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:2688",
@@ -1099,22 +1072,22 @@
       "district": "อ.ไทรโยค",
       "latitude": 14.27867,
       "longitude": 98.93408,
-      "primary_value": 84.6,
+      "primary_value": 84.58,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 84.6,
+        "waterlevel_msl": 84.58,
         "waterlevel_m": null,
-        "storage_percent": -1.82,
+        "storage_percent": -2.18,
         "situation_level": 1,
         "river": "ห้วยบ้องตี้",
-        "diff_wl_bank": 5.6,
+        "diff_wl_bank": 5.62,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "วังกระแจะ",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T15:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:700553",
@@ -1126,22 +1099,22 @@
       "district": "อ.เมืองกาญจนบุรี",
       "latitude": 14.01615,
       "longitude": 99.53029,
-      "primary_value": 22.82,
+      "primary_value": 22.94,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 22.82,
+        "waterlevel_msl": 22.94,
         "waterlevel_m": null,
-        "storage_percent": 93.98,
+        "storage_percent": 95.19,
         "situation_level": 4,
         "river": "แม่น้ำแม่กลอง",
-        "diff_wl_bank": 0.59,
+        "diff_wl_bank": 0.47,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หนองหญ้า",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:700556",
@@ -1153,22 +1126,22 @@
       "district": "อ.เมืองกาญจนบุรี",
       "latitude": 14.17509,
       "longitude": 99.43382,
-      "primary_value": 41.32,
+      "primary_value": 41.33,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 41.32,
+        "waterlevel_msl": 41.33,
         "waterlevel_m": null,
-        "storage_percent": 76.04,
+        "storage_percent": 76.07,
         "situation_level": 4,
         "river": "ลำตะเพิน",
-        "diff_wl_bank": 3.82,
+        "diff_wl_bank": 3.81,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ลาดหญ้า",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:505025",
@@ -1180,76 +1153,49 @@
       "district": "อ.เมืองกาญจนบุรี",
       "latitude": 13.99546,
       "longitude": 99.53805,
-      "primary_value": 22.78,
+      "primary_value": 22.77,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 22.78,
+        "waterlevel_msl": 22.77,
         "waterlevel_m": null,
-        "storage_percent": 75.25,
+        "storage_percent": 75.16,
         "situation_level": 4,
         "river": "แม่น้ำแม่กลอง",
-        "diff_wl_bank": 3.02,
+        "diff_wl_bank": 3.03,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปากแพรก",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T15:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
-      "id": "kanchanaburi:water_level:thaiwater:700587",
+      "id": "kanchanaburi:water_level:thaiwater:700552",
       "province_slug": "kanchanaburi",
       "source_id": "kanchanaburi_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "MKVKD04",
-      "station_name": "บ้านปากแซง (K.58)",
-      "district": "อ.ไทรโยค",
-      "latitude": 14.215,
-      "longitude": 99.058,
-      "primary_value": 42.67,
+      "station_id": "MKSND02",
+      "station_name": "บ้านหนองบัว (K.35A)",
+      "district": "อ.เมืองกาญจนบุรี",
+      "latitude": 14.06024,
+      "longitude": 99.44414,
+      "primary_value": 25.7,
       "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
+      "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 42.67,
+        "waterlevel_msl": 25.7,
         "waterlevel_m": null,
-        "storage_percent": 27.83,
-        "situation_level": 2,
-        "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 14.79,
+        "storage_percent": 74.74,
+        "situation_level": 4,
+        "river": "แม่น้ำแควใหญ่",
+        "diff_wl_bank": 1.33,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ท่าเสา",
+        "tambon": "หนองบัว",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "kanchanaburi:water_level:thaiwater:717",
-      "province_slug": "kanchanaburi",
-      "source_id": "kanchanaburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "KRN002",
-      "station_name": "ไทรโยค",
-      "district": "อ.ไทรโยค",
-      "latitude": 14.11265,
-      "longitude": 99.14635,
-      "primary_value": 34.46,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 34.46,
-        "waterlevel_m": null,
-        "storage_percent": 26.95,
-        "situation_level": 2,
-        "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 12.06,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ลุ่มสุ่ม",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:2686",
@@ -1275,89 +1221,62 @@
         "tambon": "ลาดหญ้า",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T15:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
-      "id": "kanchanaburi:water_level:thaiwater:700584",
+      "id": "kanchanaburi:water_level:thaiwater:717",
       "province_slug": "kanchanaburi",
       "source_id": "kanchanaburi_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "MKVKD01",
-      "station_name": "อ.ทองผาภูมิ",
-      "district": "อ.ทองผาภูมิ",
-      "latitude": 14.73758,
-      "longitude": 98.63576,
-      "primary_value": 78.68,
+      "station_id": "KRN002",
+      "station_name": "ไทรโยค",
+      "district": "อ.ไทรโยค",
+      "latitude": 14.11265,
+      "longitude": 99.14635,
+      "primary_value": 34.28,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 78.68,
+        "waterlevel_msl": 34.28,
         "waterlevel_m": null,
-        "storage_percent": 24.1,
+        "storage_percent": 25.89,
         "situation_level": 2,
         "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 14.06,
+        "diff_wl_bank": 12.23,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ท่าขนุน",
-        "agency": "กฟผ."
+        "tambon": "ลุ่มสุ่ม",
+        "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
-      "id": "kanchanaburi:water_level:thaiwater:700586",
+      "id": "kanchanaburi:water_level:thaiwater:700587",
       "province_slug": "kanchanaburi",
       "source_id": "kanchanaburi_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "MKVKD03",
-      "station_name": "บ้านลิ่นถิ่น (K.54)",
-      "district": "อ.ทองผาภูมิ",
-      "latitude": 14.53566,
-      "longitude": 98.78764,
-      "primary_value": 62.32,
+      "station_id": "MKVKD04",
+      "station_name": "บ้านปากแซง (K.58)",
+      "district": "อ.ไทรโยค",
+      "latitude": 14.215,
+      "longitude": 99.058,
+      "primary_value": 41.72,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 62.32,
+        "waterlevel_msl": 41.72,
         "waterlevel_m": null,
-        "storage_percent": 20.89,
+        "storage_percent": 23.22,
         "situation_level": 2,
         "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 7.61,
+        "diff_wl_bank": 15.73,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ลิ่นถิ่น",
+        "tambon": "ท่าเสา",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "kanchanaburi:water_level:thaiwater:700585",
-      "province_slug": "kanchanaburi",
-      "source_id": "kanchanaburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "MKVKD02",
-      "station_name": "บ้านหินดาด",
-      "district": "อ.ทองผาภูมิ",
-      "latitude": 14.59539,
-      "longitude": 98.72946,
-      "primary_value": 65.51,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 65.51,
-        "waterlevel_m": null,
-        "storage_percent": 20.67,
-        "situation_level": 2,
-        "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 5.78,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หินดาด",
-        "agency": "กฟผ."
-      },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:700588",
@@ -1369,22 +1288,49 @@
       "district": "อ.ไทรโยค",
       "latitude": 14.09336,
       "longitude": 99.17583,
-      "primary_value": 33.31,
+      "primary_value": 33.57,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 33.31,
+        "waterlevel_msl": 33.57,
         "waterlevel_m": null,
-        "storage_percent": 20.12,
+        "storage_percent": 21.58,
         "situation_level": 2,
         "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 13.98,
+        "diff_wl_bank": 13.72,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ลุ่มสุ่ม",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "kanchanaburi:water_level:thaiwater:12476",
+      "province_slug": "kanchanaburi",
+      "source_id": "kanchanaburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "KRN004",
+      "station_name": "ลิ่นถิ่น",
+      "district": "อ.ไทรโยค",
+      "latitude": 14.53559,
+      "longitude": 98.78764,
+      "primary_value": 61.83,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 61.83,
+        "waterlevel_m": null,
+        "storage_percent": 18.56,
+        "situation_level": 2,
+        "river": "แม่น้ำแควน้อย",
+        "diff_wl_bank": 8.69,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ไทรโยค",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:832057",
@@ -1411,7 +1357,61 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "kanchanaburi:water_level:thaiwater:700584",
+      "province_slug": "kanchanaburi",
+      "source_id": "kanchanaburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MKVKD01",
+      "station_name": "อ.ทองผาภูมิ",
+      "district": "อ.ทองผาภูมิ",
+      "latitude": 14.73758,
+      "longitude": 98.63576,
+      "primary_value": 76.19,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 76.19,
+        "waterlevel_m": null,
+        "storage_percent": 10.63,
+        "situation_level": 2,
+        "river": "แม่น้ำแควน้อย",
+        "diff_wl_bank": 16.55,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ท่าขนุน",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
+    },
+    {
+      "id": "kanchanaburi:water_level:thaiwater:714",
+      "province_slug": "kanchanaburi",
+      "source_id": "kanchanaburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "KRN001",
+      "station_name": "เมืองกาญจนบุรี",
+      "district": "อ.เมืองกาญจนบุรี",
+      "latitude": 14.06047,
+      "longitude": 99.48325,
+      "primary_value": 23.81,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 23.81,
+        "waterlevel_m": null,
+        "storage_percent": 65.33,
+        "situation_level": 3,
+        "river": "แม่น้ำแควใหญ่",
+        "diff_wl_bank": 1.87,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "แก่งเสี้ยน",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-01T23:10:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:505018",
@@ -1423,22 +1423,22 @@
       "district": "อ.ไทรโยค",
       "latitude": 14.21522,
       "longitude": 99.05822,
-      "primary_value": 42.67,
+      "primary_value": 42.56,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 42.67,
+        "waterlevel_msl": 42.56,
         "waterlevel_m": null,
-        "storage_percent": 66.31,
+        "storage_percent": 65.12,
         "situation_level": 3,
         "river": "แม่น้ำแควน้อย",
-        "diff_wl_bank": 3.13,
+        "diff_wl_bank": 3.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าเสา",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T15:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:700555",
@@ -1456,7 +1456,7 @@
       "metrics": {
         "waterlevel_msl": 128.24,
         "waterlevel_m": null,
-        "storage_percent": 62.05,
+        "storage_percent": 62.03,
         "situation_level": 3,
         "river": "ลำตะเพิน",
         "diff_wl_bank": 1.94,
@@ -1464,35 +1464,35 @@
         "tambon": "หนองปรือ",
         "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
-      "id": "kanchanaburi:water_level:thaiwater:2679",
+      "id": "kanchanaburi:water_level:thaiwater:700585",
       "province_slug": "kanchanaburi",
       "source_id": "kanchanaburi_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "K.11A",
-      "station_name": "บ้านวังขนาย",
-      "district": "อ.ท่าม่วง",
-      "latitude": 13.95024,
-      "longitude": 99.64516,
-      "primary_value": 11.79,
+      "station_id": "MKVKD02",
+      "station_name": "บ้านหินดาด",
+      "district": "อ.ทองผาภูมิ",
+      "latitude": 14.59539,
+      "longitude": 98.72946,
+      "primary_value": 67.83,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 11.79,
+        "waterlevel_msl": 67.83,
         "waterlevel_m": null,
-        "storage_percent": 45.27,
+        "storage_percent": 52.47,
         "situation_level": 3,
-        "river": "แม่น้ำแม่กลอง",
-        "diff_wl_bank": 4.11,
+        "river": "แม่น้ำแควน้อย",
+        "diff_wl_bank": 3.46,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "วังขนาย",
-        "agency": "ชป."
+        "tambon": "หินดาด",
+        "agency": "กฟผ."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:water_level:thaiwater:832059",
@@ -1519,34 +1519,34 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T16:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
-      "id": "kanchanaburi:water_level:thaiwater:714",
+      "id": "kanchanaburi:water_level:thaiwater:2571",
       "province_slug": "kanchanaburi",
       "source_id": "kanchanaburi_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "KRN001",
-      "station_name": "เมืองกาญจนบุรี",
+      "station_id": "K.37",
+      "station_name": "บ้านวังเย็น",
       "district": "อ.เมืองกาญจนบุรี",
-      "latitude": 14.06047,
-      "longitude": 99.48325,
-      "primary_value": 22.65,
+      "latitude": 13.93999,
+      "longitude": 99.41607,
+      "primary_value": 23.82,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 22.65,
+        "waterlevel_msl": 23.82,
         "waterlevel_m": null,
-        "storage_percent": 43.89,
+        "storage_percent": 43.44,
         "situation_level": 3,
-        "river": "แม่น้ำแควใหญ่",
-        "diff_wl_bank": 3.03,
+        "river": "แม่น้ำแควน้อย",
+        "diff_wl_bank": 7.63,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "แก่งเสี้ยน",
-        "agency": "สสน."
+        "tambon": "วังเย็น",
+        "agency": "ชป."
       },
-      "observed_at": "2027-01-01T14:20:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2026-12-29T07:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:1119546",
@@ -1567,8 +1567,8 @@
         "tambon": "ท่ากระดาน",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T13:50:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:50:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:714",
@@ -1589,8 +1589,8 @@
         "tambon": "แก่งเสี้ยน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:716",
@@ -1611,8 +1611,8 @@
         "tambon": "เกาะสำโรง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:717",
@@ -1633,8 +1633,8 @@
         "tambon": "ลุ่มสุ่ม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:718",
@@ -1655,8 +1655,8 @@
         "tambon": "ท่าเสา",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:719",
@@ -1677,8 +1677,8 @@
         "tambon": "ศรีมงคล",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:721",
@@ -1699,8 +1699,8 @@
         "tambon": "นาสวน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:723",
@@ -1721,8 +1721,8 @@
         "tambon": "ดอนชะเอม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:724",
@@ -1743,8 +1743,8 @@
         "tambon": "ท่าขนุน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:726",
@@ -1765,8 +1765,8 @@
         "tambon": "หนองลู",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:729",
@@ -1787,8 +1787,8 @@
         "tambon": "ทุ่งกระบ่ำ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:730",
@@ -1809,8 +1809,8 @@
         "tambon": "จรเข้เผือก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T14:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T22:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:1771",
@@ -1827,12 +1827,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "บ้านเก่า",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:1772",
@@ -1849,12 +1849,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "บ้านเก่า",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:rainfall:thaiwater:1773",
@@ -1871,12 +1871,12 @@
       "status_label": "ไม่มีฝน",
       "metrics": {
         "rain_24h": 0,
-        "rain_1h": null,
+        "rain_1h": 0,
         "tambon": "บ้านเก่า",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T13:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T21:00:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:dam_storage:thaiwater:14",
@@ -1903,7 +1903,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:dam_storage:thaiwater:15",
@@ -1930,59 +1930,7 @@
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
       "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "kanchanaburi:weather:tmd:48450",
-      "province_slug": "kanchanaburi",
-      "source_id": "kanchanaburi_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48450",
-      "station_name": "สถานีอุตุนิยมวิทยา กาญจนบุรี",
-      "district": "สถานีกาญจนบุรี",
-      "latitude": 14.0225,
-      "longitude": 99.53583,
-      "primary_value": 22,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
-      "metrics": {
-        "temperature_c": 22,
-        "max_temp_c": 35,
-        "min_temp_c": 19.5,
-        "relative_humidity_pct": 87,
-        "pressure_hpa": 1012.39,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
-    },
-    {
-      "id": "kanchanaburi:weather:tmd:48421",
-      "province_slug": "kanchanaburi",
-      "source_id": "kanchanaburi_tmd_weather",
-      "metric_type": "weather",
-      "station_id": "48421",
-      "station_name": "สถานีอุตุนิยมวิทยา ทองผาภูมิ",
-      "district": "สถานีทองผาภูมิ",
-      "latitude": 14.74222,
-      "longitude": 98.63639,
-      "primary_value": 20,
-      "primary_unit": "°C",
-      "status_label": "ปกติ",
-      "metrics": {
-        "temperature_c": 20,
-        "max_temp_c": 32.8,
-        "min_temp_c": 19.5,
-        "relative_humidity_pct": 90,
-        "pressure_hpa": 1013.31,
-        "rainfall_mm": 0,
-        "wind_speed_kmh": 0,
-        "provider": "กรมอุตุนิยมวิทยา (TMD)"
-      },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     },
     {
       "id": "kanchanaburi:hotspot:firms_viirs:kanchanaburi",
@@ -1994,11 +1942,11 @@
       "district": "ครอบคลุมพื้นที่จังหวัดกาญจนบุรี",
       "latitude": 14.0228,
       "longitude": 99.5328,
-      "primary_value": 11,
+      "primary_value": 14,
       "primary_unit": "จุด/24ชม.",
       "status_label": "ปานกลาง",
       "metrics": {
-        "hotspot_count_24h": 11,
+        "hotspot_count_24h": 14,
         "high_confidence_count": 0,
         "max_frp_mw": 8.06,
         "satellite": "NOAA-20 VIIRS (375m)",
@@ -2043,6 +1991,14 @@
             "acq_time": "0703"
           },
           {
+            "lat": 14.83312,
+            "lon": 99.56053,
+            "frp": 4,
+            "confidence": "nominal",
+            "acq_date": "2027-01-01",
+            "acq_time": "1917"
+          },
+          {
             "lat": 15.24127,
             "lon": 99.54907,
             "frp": 3.45,
@@ -2081,20 +2037,12 @@
             "confidence": "nominal",
             "acq_date": "2027-01-01",
             "acq_time": "0641"
-          },
-          {
-            "lat": 14.37904,
-            "lon": 99.43744,
-            "frp": 1.93,
-            "confidence": "nominal",
-            "acq_date": "2026-12-31",
-            "acq_time": "1934"
           }
         ],
         "provider": "NASA FIRMS"
       },
-      "observed_at": "2027-01-01T06:44:00.000Z",
-      "fetched_at": "2027-01-01T14:40:01.091Z"
+      "observed_at": "2027-01-01T19:17:00.000Z",
+      "fetched_at": "2027-01-01T23:21:46.866Z"
     }
   ],
   "news": [
@@ -2113,7 +2061,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_sao_47146cf2a0bfedef014e2f42",
@@ -2130,7 +2078,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_sao_9a3527ab130e474317048b41",
@@ -2147,7 +2095,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_sao_880df8cae2c8e70179d00517",
@@ -2164,7 +2112,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_sao_bd4af680367b35987a6291ae",
@@ -2181,7 +2129,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_sao_b6b193b10f9ff1ed87cd34e2",
@@ -2198,7 +2146,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_nacc_3c7e889dc78ee5843240cebe",
@@ -2215,7 +2163,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_nacc_03a53a2aa5ea049418e1042a",
@@ -2232,7 +2180,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_nacc_60469171578bbef16ccf9f24",
@@ -2249,7 +2197,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_nacc_305d772e8bf08f646eac7dd2",
@@ -2266,7 +2214,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_nacc_57140541c4b441245bf9f1ce",
@@ -2283,7 +2231,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_nacc_5814fb48735dd0354b13ea31",
@@ -2300,7 +2248,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T14:40:17.162Z"
+      "fetched_at": "2027-01-01T23:22:01.854Z"
     },
     {
       "id": "kanchanaburi_news_6246bc6e6a178f820555809f",
@@ -2316,7 +2264,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_f6276e39707bae2278f850a6",
@@ -2332,7 +2280,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_7385ca19f225afd792e96dbd",
@@ -2348,7 +2296,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_76a5207cca55fbd4b4196b4f",
@@ -2364,7 +2312,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_b34b047ac4e188161dd91789",
@@ -2380,7 +2328,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_545735cdaf7bffa786573897",
@@ -2396,7 +2344,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_9ac929a54c32e31d94716f59",
@@ -2412,7 +2360,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     },
     {
       "id": "kanchanaburi_news_be8c30364e01fc2b36faff8f",
@@ -2428,7 +2376,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T15:01:21.458Z"
+      "fetched_at": "2027-01-01T23:43:02.996Z"
     }
   ]
 }
