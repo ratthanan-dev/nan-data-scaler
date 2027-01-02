@@ -1,9 +1,9 @@
 {
   "province": "lamphun",
-  "generated_at": "2027-01-01T23:28:22.937Z",
+  "generated_at": "2027-01-02T05:22:49.682Z",
   "stats": {
-    "checked": 432,
-    "inserted": 432,
+    "checked": 433,
+    "inserted": 433,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "lamphun_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "lamphun_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T23:21:53.553Z",
-      "source_modified_at": "2027-01-01T23:21:53.553Z",
+      "source_created_at": "2027-01-02T05:16:19.539Z",
+      "source_modified_at": "2027-01-02T05:16:19.539Z",
       "content_hash": "27ca4fa547e1c0b841e2f8fc2111b4b23e712ca472b795a305678cbbd45185b4",
       "search_text": "รายชื่ออำเภอจังหวัดลำพูน Lamphun 8 อำเภอ 51 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 5101 อำเภอเมืองลำพูน Mueang Lamphun 51000 ในเมือง, เหมืองง่า, อุโมงค์, หนองช้างคืน, ประตูป่า, ริมปิง, ต้นธง, บ้านแป้น, เหมืองจี้, ป่าสัก, เวียงยอง, บ้านกลาง, มะเขือแจ้, ศรีบัวบาน, หนองหนาม 5102 อำเภอแม่ทา Mae Tha 51140 ทาปลาดุก, ทาสบเส้า, ทากาศ, ทาขุมเงิน, ทาทุ่งหลวง, ทาแม่ลอบ 5103 อำเภอบ้านโฮ่ง Ban Hong 51130 บ้านโฮ่ง, ป่าพลู, เหล่ายาว, ศรีเตี้ย, หนองปลาสะวาย 5104 อำเภอลี้ Li 51110 ลี้, แม่ตืน, นาทราย, ดงดำ, ก้อ, แม่ลาน, ป่าไผ่, ศรีวิชัย 5105 อำเภอทุ่งหัวช้าง Thung Hua Chang 51160 ทุ่งหัวช้าง, บ้านปวง, ตะเคียนปม 5106 อำเภอป่าซาง Pa Sang 51120 ปากบ่อง, ป่าซาง, แม่แรง, ม่วงน้อย, บ้านเรือน, มะกอก, ท่าตุ้ม, น้ำดิบ, นครเจดีย์ 5107 อำเภอบ้านธิ Ban Thi 51180 บ้านธิ, ห้วยยาบ 5108 อำเภอเวียงหนองล่อง Wiang Nong Long 51120 หนองล่อง, หนองยวง, วังผาง",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 51,
         "province_code": "51"
       },
-      "fetched_at": "2027-01-01T23:21:53.553Z",
-      "updated_at": "2027-01-01T23:21:53.553Z"
+      "fetched_at": "2027-01-02T05:16:19.539Z",
+      "updated_at": "2027-01-02T05:16:19.539Z"
     },
     {
       "id": "lamphun:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://lpn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
-      "source_modified_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
+      "source_modified_at": "2027-01-02T05:16:27.727Z",
       "content_hash": "1a72cdc1aab746db63acd828eee202f90c5d1cfc4a897e29d31fa88f3e6cf1f0",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดลำพูน ลำพูน อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลตะเคียนปม อ.ทุ่งหัวช้าง จ.ลำพูน ทุ่งหัวช้าง ตะเคียนปม องค์การบริหารส่วนตำบลทุ่งหัวช้าง อ.ทุ่งหัวช้าง จ.ลำพูน ทุ่งหัวช้าง ทุ่งหัวช้าง องค์การบริหารส่วนตำบลบ้านปวง อ.ทุ่งหัวช้าง จ.ลำพูน ทุ่งหัวช้าง บ้านปวง องค์การบริหารส่วนตำบลห้วยยาบ อ.บ้านธิ จ.ลำพูน บ้านธิ ห้วยยาบ องค์การบริหารส่วนตำบลเวียงกานต์ อ.บ้านโฮ่ง จ.ลำพูน บ้านโฮ่ง บ้านโฮ่ง องค์การบริหารส่วนตำบลป่าพลู อ.บ้านโฮ่ง จ.ลำพูน บ้านโฮ่ง ป่าพลู องค์การบริหารส่วนตำบลหนองปลาสะวาย อ.บ้านโฮ่ง จ.ลำพูน บ้านโฮ่ง หนองปลาสะวาย องค์การบริหารส่วนตำบลเหล่ายาว อ.บ้านโฮ่ง จ.ลำพูน บ้านโฮ่ง เหล่ายาว องค์การบริหารส่วนตำบลท่าตุ้ม อ.ป่าซาง จ.ลำพูน ป่าซาง ท่าตุ้ม องค์การบริหารส่วนตำบลนครเจดีย์ อ.ป่าซาง จ.ลำพูน ป่าซาง นครเจดีย์ องค์การบริหารส่วนตำบลน้ำดิบ อ.ป่าซาง จ.ลำพูน ป่าซาง น้ำดิบ องค์การบริหารส่วนตำบลบ้านเรือน อ.ป่าซาง จ.ลำพูน ป่าซาง บ้านเรือน องค์การบริหารส่วนตำบลหนองหนาม อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน หนองหนาม องค์การบริหารส่วนตำบลทาแม่ลอบ อ.แม่ทา จ.ลำพูน แม่ทา ทาแม่ลอบ องค์การบริหารส่วนตำบลนาทราย อ.ลี้ จ.ลำพูน ลี้ นาทราย องค์การบริหารส่วนตำบลเวียงแก้ว อ.ลี้ จ.ลำพูน ลี้ เวียงแก้ว องค์การบริหารส่วนตำบลแม่ลาน อ.ลี้ จ.ลำพูน ลี้ แม่ลาน เทศบาลตำบลบ้านแป้น อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน บ้านแป้น เทศบาลตำบลริมปิง อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ริมปิง เทศบาลตำบลอุโมงค์ อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน อุโมงค์ เทศบาลตำบลมะเขือแจ้ อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน มะเขือแจ้ เทศบาลตำบลบ้านกลาง อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน บ้านกลาง เทศบาลตำบลเวียงยอง อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน เวียงยอง เทศบาลตำบลเหมืองง่า อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน เหมืองง่า เทศบาลตำบลต้นธง อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ต้นธง เทศบาลตำบลประตูป่า อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ประตูป่า เทศบาลตำบลหนองช้างคืน อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน หนองช้างคืน เทศบาลตำบลเหมืองจี้ อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน เหมืองจี้ เทศบาลตำบลท่าเชียงทอง อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ท่าเชียงทอง เทศบาลตำบลศรีบัวบาน อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ศรีบัวบาน เทศบาลตำบลป่าสัก อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ป่าสัก เทศบาลตำบลวังผาง อ.เวียงหนองล่อง จ.ลำพูน เวียงหนองล่อง วังผาง เทศบาลตำบลหนองล่อง อ.เวียงหนองล่อง จ.ลำพูน เวียงหนองล่อง หนองล่อง เทศบาลตำบลหนองยวง อ.เวียงหนองล่อง จ.ลำพูน เวียงหนองล่อง หนองยวง เทศบาลตำบลทากาศ อ.แม่ทา จ.ลำพูน แม่ทา ทากาศ เทศบาลตำบลทาสบเส้า อ.แม่ทา จ.ลำพูน แม่ทา ทาสบเส้า เทศบาลตำบลทาสบชัย อ.แม่ทา จ.ลำพูน แม่ทา ทาสบชัย เทศบาลตำบลทากาศเหนือ อ.แม่ทา จ.ลำพูน แม่ทา ทากาศเหนือ เทศบาลตำบลทาขุมเงิน อ.แม่ทา จ.ลำพูน แม่ทา ทาขุมเงิน เทศบาลตำบลทาทุ่งหลวง อ.แม่ทา จ.ลำพูน แม่ทา ทาทุ่งหลวง เทศบาลตำบลทาปลาดุก อ.แม่ทา จ.ลำพูน แม่ทา ทาปลาดุก เทศบาลตำบลทุ่งหัวช้าง อ.ทุ่งหัวช้าง จ.ลำพูน ทุ่งหัวช้าง ทุ่งหัวช้าง เทศบาลตำบลบ้านโฮ่ง อ.บ้านโฮ่ง จ.ลำพูน บ้านโฮ่ง บ้านโฮ่ง เทศบาลตำบลศรีเตี้ย อ.บ้านโฮ่ง จ.ลำพูน บ้านโฮ่ง ศรีเตี้ย เทศบาลตำบลบ้านธิ อ.บ้านธิ จ.ลำพูน บ้านธิ บ้านธิ เทศบาลตำบลป่าซาง อ.ป่าซาง จ.ลำพูน ป่าซาง ป่าซาง เทศบาลตำบลม่วงน้อย อ.ป่าซาง จ.ลำพูน ป่าซาง ม่วงน้อย เทศบาลตำบลแม่แรง อ.ป่าซาง จ.ลำพูน ป่าซาง แม่แรง เทศบาลตำบลมะกอก อ.ป่าซาง จ.ลำพูน ป่าซาง มะกอก เทศบาลตำบลแม่ตืน อ.ลี้ จ.ลำพูน ลี้ แม่ตืน เทศบาลตำบลวังดิน อ.ลี้ จ.ลำพูน ลี้ วังดิน เทศบาลตำบลดงดำ อ.ลี้ จ.ลำพูน ลี้ ดงดำ เทศบาลตำบลลี้ อ.ลี้ จ.ลำพูน ลี้ ลี้ เทศบาลตำบลศรีวิชัย อ.ลี้ จ.ลำพูน ลี้ ศรีวิชัย เทศบาลตำบลก้อ อ.ลี้ จ.ลำพูน ลี้ ก้อ เทศบาลตำบลป่าไผ่ อ.ลี้ จ.ลำพูน ลี้ ป่าไผ่ เทศบาลเมืองลำพูน อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ในเมือง องค์การบริหารส่วนจังหวัดลำพูน อ.เมืองลำพูน จ.ลำพูน เมืองลำพูน ป่าสัก สภากาชาดไทย ลำพูน เมืองลำพูน ในเมือง จังหวัดลำพูน ลำพูน เมืองลำพูน เมืองลำพูน ในเมือง",
       "raw_metadata": {
         "entity_count": 60,
         "subdomain": "lpn"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://lpn.audit.go.th/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-12-25T12:25:53Z",
       "content_hash": "e0eac6ff599a19303838eca3d6208c43b446c35877e61e7c5fdf4e9c172ab996",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดลำพูน ลำพูน ตรวจสอบรายงานการเงิน สรุปสถิติการส่งรายงานการเงินของหน่วยงานภาครัฐและองค์กรปกครองส่วนท้องถิ่นในจังหวัดลำพูน ตาม พ.ร.บ. วินัยการเงินการคลังของรัฐ พ.ศ. 2561 สำนักตรวจเงินแผ่นดินจังหวัดลำพูน ตรวจสอบรายงานการเงิน สรุปสถิติการส่งรายงานการเงินของหน่วยงานภาครัฐและองค์กรปกครองส่วนท้องถิ่นในจังหวัดลำพูน ตาม พ.ร.บ. วินัยการเงินการคลังของรัฐ พ.ศ. 2561 สำนักตรวจเงินแผ่นดินจังหวัดลำพูน ตรวจสอบรายงานการเงิน สรุปสถิติการส่งรายงานการเงินของหน่วยงานภาครัฐและองค์กรปกครองส่วนท้องถิ่นในจังหวัดลำพูน ตาม พ.ร.บ. วินัยการเงินการคลังของรัฐ พ.ศ. 2561 สำนักตรวจเงินแผ่นดินจังหวัดลำพูน กิจกรรมตรวจสอบ สตง. วันอังคารที่ 23 มิถุนายน 2569 เวลา 14.00 น. สำนักตรวจเงินแผ่นดินจังหวัดลำพูน นำโดยนางสาวจุฬาลักษณ์ อินทรพัฒน์ ผู้อำนวยการสำนักตรวจเงินแผ่นดินจังหวัดลำพูน พร้อมเจ้าหน้าที่ตรวจสอบ ลงพื้นที่ร่วมกับ ป.ป.ช. ประจำจังหวัดลำพูน และเครือข่ายภาคประชาชนในพื้นที่ เพื่อสัง สำนักตรวจเงินแผ่นดินจังหวัดลำพูน กิจกรรมตรวจสอบ สตง. วันอังคารที่ 23 มิถุนายน 2569 เวลา 08.15 น. สำนักตรวจเงินแผ่นดินจังหวัดลำพูน นำโดยนางสาวจุฬาลักษณ์ อินทรพัฒน์ ผู้อำนวยการสำนักตรวจเงินแผ่นดินจังหวัดลำพูน พร้อมเจ้าหน้าที่ตรวจสอบ ลงพื้นที่ร่วมกับ ป.ป.ช. ประจำจังหวัดลำพูน และ ป.ป.ท. เขต 5 (จังหวัดเชียงใหม่) เพื่ สำนักตรวจเงินแผ่นดินจังหวัดลำพูน กิจกรรมตรวจสอบ สตง. วันจันทร์ที่ 23 มีนาคม 2569 นางสาวจุฬาลักษณ์ อินทรพัฒน์ ผู้อำนวยการสำนักตรวจเงินแผ่นดินจังหวัดลำพูน พร้อมด้วยข้าราชการในสังกัด ร่วมประชุมปิดการตรวจสอบกับองค์การบริหารส่วนจังหวัดลำพูน เพื่อสรุปผลการตรวจสอบและเปิดโอกาสให้หน่วยรับตรวจได้ชี้แจงและอธิบายรายละเอียดข สำนักตรวจเงินแผ่นดินจังหวัดลำพูน จัดซื้อจัดจ้าง/โครงการ ประกาศสำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 8 (จังหวัดเชียงใหม่) เรื่อง ประกวดราคาจ้างก่อสร้างงานปรับปรุงอาคารสำนักตรวจเงินแผ่นดินจังหวัดลำพูน ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 8 (เชียงใหม่)",
@@ -172,8 +172,8 @@
         "report_count": 7,
         "region": "rao8"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-03-25T07:00:00.000Z",
       "content_hash": "d73a14554ed1dc4dd44a238f37f52ee7b3ef4099a3354e53189a982f2e07e859",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดลำพูน ลำพูน ลงพื้นที่ตรวจสอบ/ไต่สวน ลำพูน ป.ป.ช.ลำพูน รุกแก้ทุจริตจัดซื้อจัดจ้าง อปท. หลังพบยอดร้องเรียนพุ่งอันดับ 1 topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ลำพูน ผนึกเครือข่าย STRONG จับตาโครงการรัฐ “Watch & Voice” ถอนหมุดพื้นที่เสี่ยงทุจริต www.topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช. ลำพูน นำทีมชมรม STRONG \"ถอนหมุดพื้นที่เสี่ยงทุจริต\" จัดการแรงงานข้ามชาติ topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. ลำพูน ลุยตรวจ ระบบกระจายน้ำด้วยพลังงานแสงอาทิตย์อ่างเก็บน้ำแจ้ซ้อน ข่าวสด ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ตรวจสอบโครงการปรับปรุงถนนรอบเมืองลำพูน หลังพบ ยังไม่เรียบร้อยแต่ตีเส้นจราจรแล้ว Matichon Online ชี้มูลความผิด/ดำเนินคดี เสียหาย 7.6 ล.! ป.ป.ช.ชี้มูลผิด นายก อบจ.ลำพูน-พวก ทุจริตจัดซื้อแคร์เซ็ตแพงเกินจริง สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.เร่งตรวจสอบปมจัดซื้อชุดดูแลผู้สูงอายุจังหวัดลำพูน Thaipost.net",
@@ -208,8 +208,8 @@
         "item_count": 7,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T23:25:25.696Z",
-      "source_modified_at": "2027-01-01T23:25:25.696Z",
+      "source_created_at": "2027-01-02T05:19:50.695Z",
+      "source_modified_at": "2027-01-02T05:19:50.695Z",
       "content_hash": "33b4748f680ff6e71cb43d0cee8a2b22897c2fd226a150966a170dde4e7b1853",
       "search_text": "สถิติท่องเที่ยว จังหวัดลำพูน Lamphun ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1415425 คน รายได้ 2202.87 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T23:25:25.696Z",
-      "updated_at": "2027-01-01T23:25:25.696Z"
+      "fetched_at": "2027-01-02T05:19:50.695Z",
+      "updated_at": "2027-01-02T05:19:50.695Z"
     },
     {
       "id": "lamphun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -288,8 +288,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:f855f733-6ddc-45ca-9d58-86798d022fc0",
@@ -322,8 +322,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:f3806e79-63b6-4589-9321-a223d2081316",
@@ -355,8 +355,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:6de99ab4-599a-462c-bfe8-b74512f1555c",
@@ -389,8 +389,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:f4f7a1c7-eb4c-448a-ad7e-886438feb1af",
@@ -422,8 +422,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:e1b086b0-fc51-4889-82c5-f247675f4b4f",
@@ -457,8 +457,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:aac1370d-7a9d-4004-adfa-6e1a7207c9bf",
@@ -491,8 +491,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:b3d86e65-67a8-4fad-817b-da5b3cc23533",
@@ -526,8 +526,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:e31bcebf-ac2c-4955-b7ba-28d15cec8ec9",
@@ -561,8 +561,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:1fd0128a-53e1-4172-89fd-d4a03bcc3d64",
@@ -599,8 +599,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:c34de6c0-03e9-408e-a906-95b2de79b97b",
@@ -634,8 +634,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:866ec8be-d566-4a1b-a036-341118de96e1",
@@ -666,8 +666,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -701,8 +701,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:2192bdc2-dc29-456a-9a1f-f21137111ae2",
@@ -736,8 +736,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:93fe04b6-b6bb-4701-94c4-c64c5c714f21",
@@ -773,8 +773,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:646436e4-bddb-4b8e-a2be-0b8db0ec7f0f",
@@ -807,8 +807,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -843,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:449c29de-139a-4023-8b99-888c2db2b559",
@@ -880,8 +880,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:23f79531-9e09-4eee-ab65-adc5c5443478",
@@ -918,8 +918,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     },
     {
       "id": "lamphun:ckan:f6ecbf43-008c-4df9-a225-b15a80a0d7f3",
@@ -959,8 +959,8 @@
           "เทศกาลโคมล้านนา ที่เมืองลำพูน"
         ]
       },
-      "fetched_at": "2027-01-01T23:27:45.071Z",
-      "updated_at": "2027-01-01T23:27:45.071Z"
+      "fetched_at": "2027-01-02T05:22:11.365Z",
+      "updated_at": "2027-01-02T05:22:11.365Z"
     }
   ],
   "env_readings": [
@@ -974,13 +974,13 @@
       "district": "ต.บ้านกลาง อ.เมือง",
       "latitude": 18.567194,
       "longitude": 99.038639,
-      "primary_value": 34.8,
+      "primary_value": 32.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 34.8,
+        "pm25": 32.3,
         "pm10": null,
-        "aqi": 89,
+        "aqi": 79,
         "o3": null,
         "co": null,
         "no2": null,
@@ -988,8 +988,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.บ้านกลาง อ.เมือง, ลำพูน"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:air_quality:air4thai:o28",
@@ -1001,13 +1001,13 @@
       "district": "ต.ลี้ อ.ลี้",
       "latitude": 17.802222,
       "longitude": 98.949722,
-      "primary_value": 26.8,
+      "primary_value": 24.8,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 26.8,
+        "pm25": 24.8,
         "pm10": null,
-        "aqi": 58,
+        "aqi": 50,
         "o3": null,
         "co": null,
         "no2": null,
@@ -1015,8 +1015,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ลี้ อ.ลี้, ลำพูน"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:air_quality:open_meteo:lamphun_center",
@@ -1028,19 +1028,19 @@
       "district": "อ.เมืองลำพูน",
       "latitude": 18.599998,
       "longitude": 99,
-      "primary_value": 28.1,
+      "primary_value": 12.9,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 28.1,
-        "pm10": 28.1,
-        "us_aqi": 85,
-        "ozone": 24,
-        "no2": 31.1,
+        "pm25": 12.9,
+        "pm10": 13,
+        "us_aqi": 79,
+        "ozone": 137,
+        "no2": 2.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198300",
@@ -1066,8 +1066,8 @@
         "tambon": "ลี้",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:670715",
@@ -1094,7 +1094,7 @@
         "agency": "พพภ"
       },
       "observed_at": "2027-01-01T18:40:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3186",
@@ -1106,22 +1106,22 @@
       "district": "อ.แม่ทา",
       "latitude": 18.43338,
       "longitude": 99.08508,
-      "primary_value": 366.67,
+      "primary_value": 366.7,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 366.67,
+        "waterlevel_msl": 366.7,
         "waterlevel_m": null,
-        "storage_percent": 22.18,
+        "storage_percent": 23.21,
         "situation_level": 2,
         "river": "น้ำแม่ทา",
-        "diff_wl_bank": 2.28,
+        "diff_wl_bank": 2.25,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทาสบเส้า",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3149",
@@ -1133,49 +1133,22 @@
       "district": "อ.ลี้",
       "latitude": 18.14145,
       "longitude": 98.89652,
-      "primary_value": 364.3,
+      "primary_value": 364.25,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 364.3,
+        "waterlevel_msl": 364.25,
         "waterlevel_m": null,
-        "storage_percent": 15.11,
+        "storage_percent": 14.21,
         "situation_level": 2,
         "river": "น้ำแม่ลี้",
-        "diff_wl_bank": 4.72,
+        "diff_wl_bank": 4.77,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ศรีวิชัย",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "lamphun:water_level:thaiwater:1198301",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "PIN011",
-      "station_name": "น้ำก้อ",
-      "district": "อ.ลี้",
-      "latitude": 17.636518,
-      "longitude": 98.77956,
-      "primary_value": 257.97,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 257.97,
-        "waterlevel_m": null,
-        "storage_percent": 13.82,
-        "situation_level": 2,
-        "river": "ห้วยน้ำแม่ก้อ",
-        "diff_wl_bank": 1.83,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ก้อ",
-        "agency": "สสน."
-      },
-      "observed_at": "2026-12-31T00:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3220",
@@ -1187,22 +1160,49 @@
       "district": "อ.ป่าซาง",
       "latitude": 18.5191,
       "longitude": 98.94227,
-      "primary_value": 288.87,
+      "primary_value": 288.88,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 288.87,
+        "waterlevel_msl": 288.88,
         "waterlevel_m": null,
-        "storage_percent": 13.81,
+        "storage_percent": 14.02,
         "situation_level": 2,
         "river": "น้ำแม่ทา",
-        "diff_wl_bank": 4.18,
+        "diff_wl_bank": 4.17,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ป่าซาง",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "lamphun:water_level:thaiwater:1198301",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "PIN011",
+      "station_name": "น้ำก้อ",
+      "district": "อ.ลี้",
+      "latitude": 17.636518,
+      "longitude": 98.77956,
+      "primary_value": 257.95,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อย",
+      "metrics": {
+        "waterlevel_msl": 257.95,
+        "waterlevel_m": null,
+        "storage_percent": 12.88,
+        "situation_level": 2,
+        "river": "ห้วยน้ำแม่ก้อ",
+        "diff_wl_bank": 1.85,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ก้อ",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198299",
@@ -1228,8 +1228,8 @@
         "tambon": "บ้านโฮ่ง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198297",
@@ -1241,22 +1241,22 @@
       "district": "อ.แม่ทา",
       "latitude": 18.546852,
       "longitude": 99.25007,
-      "primary_value": 439.99,
+      "primary_value": 439.97,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 439.99,
+        "waterlevel_msl": 439.97,
         "waterlevel_m": null,
-        "storage_percent": 58.77,
+        "storage_percent": 58.26,
         "situation_level": 3,
         "river": "น้ำแม่ทา",
-        "diff_wl_bank": 1.61,
+        "diff_wl_bank": 1.63,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทาปลาดุก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:670714",
@@ -1282,8 +1282,8 @@
         "tambon": "บ้านธิ",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:3174",
@@ -1295,22 +1295,22 @@
       "district": "อ.บ้านโฮ่ง",
       "latitude": 18.36645,
       "longitude": 98.77206,
-      "primary_value": 289.94,
+      "primary_value": 289.95,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 289.94,
+        "waterlevel_msl": 289.95,
         "waterlevel_m": null,
-        "storage_percent": 40.72,
+        "storage_percent": 40.87,
         "situation_level": 3,
         "river": "น้ำแม่ลี้",
-        "diff_wl_bank": 3.93,
+        "diff_wl_bank": 3.92,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เหล่ายาว",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T05:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1198298",
@@ -1322,22 +1322,22 @@
       "district": "อ.เมืองลำพูน",
       "latitude": 18.471687,
       "longitude": 98.95513,
-      "primary_value": 303.72,
+      "primary_value": 303.71,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 303.72,
+        "waterlevel_msl": 303.71,
         "waterlevel_m": null,
-        "storage_percent": 35.46,
+        "storage_percent": 35.13,
         "situation_level": 3,
         "river": "น้ำแม่ทา",
-        "diff_wl_bank": 1.99,
+        "diff_wl_bank": 2,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เหมืองจี้",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:water_level:thaiwater:1316469",
@@ -1349,22 +1349,22 @@
       "district": "อ.ป่าซาง",
       "latitude": 18.525197,
       "longitude": 98.902161,
-      "primary_value": 285.45,
+      "primary_value": 285.35,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 285.45,
+        "waterlevel_msl": 285.35,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 285.45,
+        "diff_wl_bank": 285.35,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "บ้านเรือน",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1119609",
@@ -1376,17 +1376,17 @@
       "district": "อ.ลี้",
       "latitude": 17.87745,
       "longitude": 98.9253,
-      "primary_value": 0.6,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.6,
+        "rain_24h": 0.2,
         "rain_1h": null,
         "tambon": "ป่าไผ่",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1101067",
@@ -1398,61 +1398,17 @@
       "district": "อ.แม่ทา",
       "latitude": 18.51201,
       "longitude": 99.21359,
-      "primary_value": 0.2,
+      "primary_value": 0.1,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
+      "status_label": "ไม่มีฝน",
       "metrics": {
-        "rain_24h": 0.2,
+        "rain_24h": 0.1,
         "rain_1h": null,
         "tambon": "ทาปลาดุก",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "lamphun:rainfall:thaiwater:1601334",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "RES012",
-      "station_name": "อ่างเก็บน้ำห้วยไคร้",
-      "district": "อ.แม่ทา",
-      "latitude": 18.50746,
-      "longitude": 99.22739,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "ทาปลาดุก",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "lamphun:rainfall:thaiwater:1601345",
-      "province_slug": "lamphun",
-      "source_id": "lamphun_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "RES023",
-      "station_name": "อ่างเก็บน้ำห้วยหินฝน",
-      "district": "อ.ทุ่งหัวช้าง",
-      "latitude": 18.00469,
-      "longitude": 99.00955,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": 0,
-        "tambon": "ทุ่งหัวช้าง",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:443",
@@ -1473,8 +1429,8 @@
         "tambon": "ในเมือง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:448",
@@ -1495,8 +1451,8 @@
         "tambon": "ป่าซาง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1293",
@@ -1517,8 +1473,8 @@
         "tambon": "ทาปลาดุก",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1294",
@@ -1539,8 +1495,8 @@
         "tambon": "ทาสบเส้า",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1296",
@@ -1561,8 +1517,8 @@
         "tambon": "ทาขุมเงิน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1297",
@@ -1583,8 +1539,8 @@
         "tambon": "ทาแม่ลอบ",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1298",
@@ -1605,8 +1561,8 @@
         "tambon": "ป่าพลู",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T20:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1299",
@@ -1627,8 +1583,8 @@
         "tambon": "ป่าพลู",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1300",
@@ -1649,8 +1605,8 @@
         "tambon": "ป่าพลู",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1302",
@@ -1671,8 +1627,8 @@
         "tambon": "ลี้",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:rainfall:thaiwater:1303",
@@ -1693,8 +1649,78 @@
         "tambon": "แม่ตืน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "lamphun:rainfall:thaiwater:1304",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0656",
+      "station_name": "บ้านแม่หว่างพัฒนา",
+      "district": "อ.ลี้",
+      "latitude": 17.674499,
+      "longitude": 99.006732,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นาทราย",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "lamphun:rainfall:thaiwater:1305",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0655",
+      "station_name": "บ้านผาลาดเหนือ",
+      "district": "อ.ลี้",
+      "latitude": 17.696257,
+      "longitude": 98.945512,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "นาทราย",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "lamphun:weather:tmd:48329",
+      "province_slug": "lamphun",
+      "source_id": "lamphun_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48329",
+      "station_name": "สถานีอุตุนิยมวิทยา ลำพูน",
+      "district": "สถานีลำพูน",
+      "latitude": 18.56667,
+      "longitude": 99.03333,
+      "primary_value": 19,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 19,
+        "max_temp_c": 33.2,
+        "min_temp_c": 18,
+        "relative_humidity_pct": 86,
+        "pressure_hpa": 1017.64,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "lamphun:hotspot:firms_viirs:lamphun",
@@ -1806,7 +1832,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2027-01-01T19:14:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     }
   ],
   "news": [
@@ -1825,7 +1851,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_sao_047fd8c49290d26fb9bdefff",
@@ -1842,7 +1868,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_sao_1d964858707828cdc5b67a1f",
@@ -1859,7 +1885,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_sao_5d8298a378309e6aedd26a7f",
@@ -1876,7 +1902,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_sao_b93c8ee0b96315ca1dcf637d",
@@ -1893,7 +1919,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_sao_c7b08addc8c1c15394902db1",
@@ -1910,7 +1936,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_nacc_98d91abe66952e4bedccf64c",
@@ -1927,7 +1953,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_nacc_d1e1068121bdbca0c80d9e87",
@@ -1944,7 +1970,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_nacc_3eab52f8b0f45ce54d44ecb4",
@@ -1961,7 +1987,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_nacc_691955119fc1a40061166419",
@@ -1978,7 +2004,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_nacc_b476e054c93494ff24c7fa31",
@@ -1995,7 +2021,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_nacc_537f9787113c2142d4c2fbe3",
@@ -2012,7 +2038,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "lamphun_news_d72d3f9921c726b6258c1914",
@@ -2028,7 +2054,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_f162ecc70176195b3d0c351b",
@@ -2044,7 +2070,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_44e434aa90025232c26ba5fa",
@@ -2060,7 +2086,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_e352cb6bc0a45a81b0100c06",
@@ -2076,7 +2102,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_c65658bbf26a5c49e0da0c60",
@@ -2092,7 +2118,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_7eebc9891172f36b4957826b",
@@ -2108,7 +2134,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_de5c9a1b258c3f97cb6da295",
@@ -2124,7 +2150,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     },
     {
       "id": "lamphun_news_02ee2d6afad7d7330a218466",
@@ -2140,7 +2166,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:28:20.996Z"
+      "fetched_at": "2027-01-02T05:22:47.735Z"
     }
   ]
 }

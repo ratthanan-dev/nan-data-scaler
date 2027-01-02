@@ -1,9 +1,9 @@
 {
   "province": "prachinburi",
-  "generated_at": "2027-01-01T23:59:31.397Z",
+  "generated_at": "2027-01-02T05:54:20.636Z",
   "stats": {
-    "checked": 330,
-    "inserted": 330,
+    "checked": 332,
+    "inserted": 332,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "prachinburi_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "prachinburi_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T23:21:53.553Z",
-      "source_modified_at": "2027-01-01T23:21:53.553Z",
+      "source_created_at": "2027-01-02T05:16:19.539Z",
+      "source_modified_at": "2027-01-02T05:16:19.539Z",
       "content_hash": "33cbe006c80fa012da4b579409381a2a87e5da589cb069dc854c1aacc05aa32d",
       "search_text": "รายชื่ออำเภอจังหวัดปราจีนบุรี Prachin Buri 7 อำเภอ 65 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 2501 อำเภอเมืองปราจีนบุรี Mueang Prachin Buri 25000 หน้าเมือง, รอบเมือง, วัดโบสถ์, บางเดชะ, ท่างาม, บางบริบูรณ์, ดงพระราม, บ้านพระ, โคกไม้ลาย, ไม้เค็ด, ดงขี้เหล็ก, เนินหอม, โนนห้อม 2502 อำเภอกบินทร์บุรี Kabin Buri 25110 กบินทร์, เมืองเก่า, วังดาล, นนทรี, ย่านรี, วังตะเคียน, หาดนางแก้ว, ลาดตะเคียน, บ้านนา, บ่อทอง, หนองกี่, นาแขม, เขาไม้แก้ว, วังท่าช้าง 2503 อำเภอนาดี Na Di 25220 นาดี, สำพันตา, สะพานหิน, ทุ่งโพธิ์, แก่งดินสอ, บุพราหมณ์ 2506 อำเภอบ้านสร้าง Ban Sang 25150 บ้านสร้าง, บางกระเบา, บางเตย, บางยาง, บางแตน, บางพลวง, บางปลาร้า, บางขาม, กระทุ่มแพ้ว 2507 อำเภอประจันตคาม Prachantakham 25130 ประจันตคาม, เกาะลอย, บ้านหอย, หนองแสง, ดงบัง, คำโตนด, บุฝ้าย, หนองแก้ว, โพธิ์งาม 2508 อำเภอศรีมหาโพธิ Si Maha Phot 25140 ศรีมหาโพธิ, สัมพันธ์, บ้านทาม, ท่าตูม, บางกุ้ง, ดงกระทงยาม, หนองโพรง, หัวหว้า, หาดยาง, กรอกสมบูรณ์ 2509 อำเภอศรีมโหสถ Si Mahosot 25190 โคกปีบ, โคกไทย, คู้ลำพัน, ไผ่ชะเลือด",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 65,
         "province_code": "25"
       },
-      "fetched_at": "2027-01-01T23:21:53.553Z",
-      "updated_at": "2027-01-01T23:21:53.553Z"
+      "fetched_at": "2027-01-02T05:16:19.539Z",
+      "updated_at": "2027-01-02T05:16:19.539Z"
     },
     {
       "id": "prachinburi:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://pri.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
-      "source_modified_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
+      "source_modified_at": "2027-01-02T05:16:27.727Z",
       "content_hash": "98ebbb15d3b84ed04692af3450da299e264c09a7c9d398a8934374bad50be062",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดปราจีนบุรี ปราจีนบุรี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกบินทร์ อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี กบินทร์ องค์การบริหารส่วนตำบลเขาไม้แก้ว อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี เขาไม้แก้ว องค์การบริหารส่วนตำบลนนทรี อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี นนทรี องค์การบริหารส่วนตำบลนาแขม อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี นาแขม องค์การบริหารส่วนตำบลบ่อทอง อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี บ่อทอง องค์การบริหารส่วนตำบลบ้านนา อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี บ้านนา องค์การบริหารส่วนตำบลเมืองเก่า อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี เมืองเก่า องค์การบริหารส่วนตำบลย่านรี อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี ย่านรี องค์การบริหารส่วนตำบลลาดตะเคียน อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี ลาดตะเคียน องค์การบริหารส่วนตำบลวังดาล อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี วังดาล องค์การบริหารส่วนตำบลวังตะเคียน อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี วังตะเคียน องค์การบริหารส่วนตำบลวังท่าช้าง อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี วังท่าช้าง องค์การบริหารส่วนตำบลหาดนางแก้ว อ.กบินทร์บุรี จ.ปราจีนบุรี กบินทร์บุรี หาดนางแก้ว องค์การบริหารส่วนตำบลแก่งดินสอ อ.นาดี จ.ปราจีนบุรี นาดี แก่งดินสอ องค์การบริหารส่วนตำบลทุ่งโพธิ์ อ.นาดี จ.ปราจีนบุรี นาดี ทุ่งโพธิ์ องค์การบริหารส่วนตำบลนาดี อ.นาดี จ.ปราจีนบุรี นาดี นาดี องค์การบริหารส่วนตำบลบุพราหมณ์ อ.นาดี จ.ปราจีนบุรี นาดี บุพราหมณ์ องค์การบริหารส่วนตำบลสะพานหิน อ.นาดี จ.ปราจีนบุรี นาดี สะพานหิน องค์การบริหารส่วนตำบลสำพันตา อ.นาดี จ.ปราจีนบุรี นาดี สำพันตา องค์การบริหารส่วนตำบลบางกระเบา อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บางกระเบา องค์การบริหารส่วนตำบลบางเตย อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บางเตย องค์การบริหารส่วนตำบลบางแตน อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บางแตน องค์การบริหารส่วนตำบลบางปลาร้า อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บางปลาร้า องค์การบริหารส่วนตำบลบางพลวง อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บางพลวง องค์การบริหารส่วนตำบลบางยาง อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บางยาง องค์การบริหารส่วนตำบลบ้านสร้าง อ.บ้านสร้าง จ.ปราจีนบุรี บ้านสร้าง บ้านสร้าง องค์การบริหารส่วนตำบลเกาะลอย อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม เกาะลอย องค์การบริหารส่วนตำบลคำโตนด อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม คำโตนด องค์การบริหารส่วนตำบลดงบัง อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม ดงบัง องค์การบริหารส่วนตำบลบ้านหอย อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม บ้านหอย องค์การบริหารส่วนตำบลบุฝ้าย อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม บุฝ้าย องค์การบริหารส่วนตำบลประจันตคาม อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม ประจันตคาม องค์การบริหารส่วนตำบลหนองแก้ว อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม หนองแก้ว องค์การบริหารส่วนตำบลหนองแสง อ.ประจันตคาม จ.ปราจีนบุรี ประจันตคาม หนองแสง องค์การบริหารส่วนตำบลโคกไม้ลาย อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี โคกไม้ลาย องค์การบริหารส่วนตำบลดงขี้เหล็ก อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี ดงขี้เหล็ก องค์การบริหารส่วนตำบลดงพระราม อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี ดงพระราม องค์การบริหารส่วนตำบลท่างาม อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี ท่างาม องค์การบริหารส่วนตำบลเนินหอม อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี เนินหอม องค์การบริหารส่วนตำบลโนนห้อม อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี โนนห้อม องค์การบริหารส่วนตำบลบางเดชะ อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี บางเดชะ องค์การบริหารส่วนตำบลบ้านพระ อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี บ้านพระ องค์การบริหารส่วนตำบลไม้เค็ด อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี ไม้เค็ด องค์การบริหารส่วนตำบลรอบเมือง อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี รอบเมือง องค์การบริหารส่วนตำบลวัดโบสถ์ อ.เมืองปราจีนบุรี จ.ปราจีนบุรี เมืองปราจีนบุรี วัดโบสถ์ องค์การบริหารส่วนตำบลกรอกสมบูรณ์ อ.ศรีมหาโพธิ จ.ปราจีนบุรี ศรีมหาโพธิ กรอกสมบูรณ์ องค์การบริหารส่วนตำบลดงกระทงยาม อ.ศรีมหาโพธิ จ.ปราจีนบุรี ศรีมหาโพธิ ดงกระทงยาม องค์การบริหารส่วนตำบลท่าตูม อ.ศรีมหาโพธิ จ.ปราจีนบุรี ศรีมหาโพธิ ท่าตูม องค์การบริหารส่วนตำบลบ้านทาม อ.ศรีมหาโพธิ จ.ปราจีนบุรี ศรีมหาโพธิ บ้านทาม องค์การบริหารส่วนตำบลศรีมหาโพธิ อ.ศรีมหาโพธิ จ.ปราจีนบุรี ศรีมหาโพธิ ศรีมหาโพธิ องค์การบริหารส่วนตำบลหนองโพรง อ.ศรีมหาโพธิ จ.ปราจีนบุรี ศรีมหาโพธิ หนองโพ",
       "raw_metadata": {
         "entity_count": 73,
         "subdomain": "pri"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://pri.audit.go.th/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-12-11T09:01:29Z",
       "content_hash": "4d51ee634a8b1cea7c6d4d69e45c3f2123204391e16e81e5d6e5125dcc8e84bf",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดปราจีนบุรี ปราจีนบุรี กิจกรรมตรวจสอบ สตง. รองผู้ตรวจเงินแผ่นดิน (สตภ.1) นำคณะลงพื้นที่คลองขนมจีน เพื่อสำรวจข้อมูลในโครงการ “Blue Value” ยกระดับการประเมินคุณค่าและบริหารจัดการทรัพยากรน้ำ สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) ตรวจสอบการปฏิบัติตามกฎหมาย ข้าราชการ สตภ.1 ตัวแทนสำนักงานการตรวจเงินแผ่นดิน เข้าร่วมประชุมระจำปีคณะอนุกรรมการด้านการตรวจสอบการปฏิบัติตามกฎหมาย ขององค์การสถาบันการตรวจสอบสูงสุดระหว่างประเทศ ครั้งที่ 23 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. รองผู้ตรวจเงินแผ่นดิน (สตภ.1) เป็นผู้แทน เข้าร่วมการประชุมระหว่างประเทศ “Closing the Loop: Towards Green Follow-Up Audit” ครั้งที่ 1 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี ประชุมขับเคลื่อนการใช้งานระบบ e-Office ภายใต้โครงการ GDCC สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี กิจกรรมตรวจสอบ สตง. สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี จัดประชุมเปิดตรวจเทศบาลเมืองหนองกี่ ผ่านระบบอิเล็กทรอนิกส์ มุ่งสร้างความเข้าใจและความร่วมมือในการตรวจสอบ สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี กิจกรรมตรวจสอบ สตง. สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 ร่วมประชุมเสวนา “จากความเสี่ยงด้านสภาพภูมิอากาศสู่ความเสี่ยงทางการคลัง” ในกิจกรรมคู่ขนานการประชุม IMF–ธนาคารโลก ปี 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 1 (พระนครศรีอยุธยา) กิจกรรมตรวจสอบ สตง. สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี ร่วมประชุมคณะกรมการจังหวัด ครั้งที่ ๑๐/๒๕๖๙ พร้อมนำเสนอแนวทางการตรวจสอบด้วยวิธีการทางอิเล็กทรอนิกส์ สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี กิจกรรมตรวจสอบ สตง. สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี เป็นวิทยากรบรรยายในโครงการอบรมความรู้ ด้านระเบียบกฎหมายท้องถิ่นแก่องค์การบริหารส่วนตำบลศรีมหาโพธิ สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ นายวสันต์ จำปาขาว วิศวกรชำนาญการ สตจ.ปราจีนบุรี เป็นวิทยากรถ่ายทอดองค์ความรู้ด้านการจัดซื้อจัดจ้างภาครัฐและการป้องกันการทุจริต เสริมประสิทธิภาพการเงินการคลังท้องถิ่น สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี กิจกรรมตรวจสอบ สตง. สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรีลงพื้นที่ตรวจสอบโครงการ “ขุดดินแลกน้ำ” หลังถูกร้องเรียนขุดทรายแควหนุมาน สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี กิจกรรมตรวจสอบ สตง. งบ 158 ล้านคืบหน้าไม่ถึงครึ่ง สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี เข้าตรวจสอบโครงการก่อสร้างเขื่อนป้องกันตลิ่งริมแม่น้ำปราจีนบุรี หลังถูกร้องเรียนทิ้งงาน สำนักตรวจเงินแผ่นดินจังหวัดปราจีนบุรี",
@@ -172,8 +172,8 @@
         "report_count": 11,
         "region": "rao1"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-12-08T08:00:00.000Z",
       "content_hash": "f47f35d339b80c9e3410677a1fe959d22f2535a7ac9d2b9009c06a0fa40ee102",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดปราจีนบุรี ปราจีนบุรี ลงพื้นที่ตรวจสอบ/ไต่สวน \"ป.ป.ช. ภาค 2\" เดินหน้าภารกิจเชิงรุก ลุยตรวจสอบข้อเท็จจริงข้อมูลที่ดิน กรณีสถานประกอบการล่วงล้ำลำน้ำแควหนุมาน จังหวัดปราจีนบุรี! topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. ลงพื้นที่ปราจีนบุรี ตรวจสอบปมกากอุตสาหกรรมปนเปื้อนแหล่งน้ำ–พื้นที่เกษตร เร่งติดตามผลกระทบต่อประชาชน พร้อมจับตาทุจริตเจ้าหน้าที่รัฐในการกำกับดูแลโรงงาน topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.ลุยสางปัญหาสารพิษปราจีนบุรี ชง 2 ข้อ เชิญ 6 หน่วยงานอัปเดต bangkokbiznews ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลฯ‘ปศุสัตว์จ.สมุทรปราการ-วัฒนธรรมจ.ปราจีนบุรี’ นำ‘รถส่วนกลาง’ไปใช้ปย.ส่วนตัว สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ป.ป.ช. ปราจีนบุรี ตรวจการซ่อมถนนลาดยาง งบสร้าง 9.6 ล. มีข้อสังเกตเป็นการแก้ปัญหาปลายเหตุ สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 5,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T23:25:25.696Z",
-      "source_modified_at": "2027-01-01T23:25:25.696Z",
+      "source_created_at": "2027-01-02T05:19:50.695Z",
+      "source_modified_at": "2027-01-02T05:19:50.695Z",
       "content_hash": "8c232a5693285c4c8440c34383c87b1202c2026ade67c8eef2bf3d51f7a6a0f9",
       "search_text": "สถิติท่องเที่ยว จังหวัดปราจีนบุรี Prachin Buri ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1524619 คน รายได้ 4566.27 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T23:25:25.696Z",
-      "updated_at": "2027-01-01T23:25:25.696Z"
+      "fetched_at": "2027-01-02T05:19:50.695Z",
+      "updated_at": "2027-01-02T05:19:50.695Z"
     },
     {
       "id": "prachinburi:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -288,8 +288,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:49c558ca-453b-4c9d-8c65-6356527e90af",
@@ -322,8 +322,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:60296e70-d7d9-4bc8-a5d8-a05b81c10923",
@@ -355,8 +355,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:03641445-2b62-4fa7-bd9c-f6c812260f7c",
@@ -389,8 +389,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:0d8a82cb-3f1d-4261-8c3c-4827e4281692",
@@ -423,8 +423,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:ea763ef6-f4a7-4307-9691-84219ea957f5",
@@ -458,8 +458,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -493,8 +493,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:bb073e1b-4840-4404-abf9-6cc245c278e7",
@@ -527,8 +527,8 @@
           "ผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:b9d15cee-14aa-4fbd-b8c6-853cf6761713",
@@ -562,8 +562,8 @@
           "ผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:a623bf78-bead-4905-8463-3fcbb158f66d",
@@ -596,8 +596,8 @@
           "ผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:0af62fa1-0abc-4303-aa95-dea81d0e0fa5",
@@ -630,8 +630,8 @@
           "สถิติทางการที่จังหวัดเป็นเจ้าของ Owner"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:af8b44f8-9498-46e3-9499-ba9617a161d1",
@@ -664,8 +664,8 @@
           "ผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:5cd088f6-4304-46e4-b6ff-357ebdcc835e",
@@ -697,8 +697,8 @@
           "ผู้สูงอายุ"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:5a82cba5-07c0-48b5-b2dc-a5ba56b8af25",
@@ -732,8 +732,8 @@
           "สถิติทางการที่จังหวัดเป็นเจ้าของ Owner"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:58ef454d-22bc-4c73-af9c-204a2b3e6b13",
@@ -768,8 +768,8 @@
           "สถิติทางการที่จังหวัดเป็นเจ้าของ Owner"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:a7969ab0-bee4-4636-a38a-960e9c096162",
@@ -802,8 +802,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:56688383-2b11-4872-a296-422dd328b232",
@@ -837,8 +837,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:1e53f397-a215-4663-b741-9189a70d4aa6",
@@ -873,8 +873,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:c64437c8-c126-4c78-8a1a-8a7519cfb97a",
@@ -908,8 +908,8 @@
           "สถิติทางการที่จังหวัดเป็นเจ้าของ Owner"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     },
     {
       "id": "prachinburi:ckan:8d13fa51-6110-49eb-8977-1377acb4a0d0",
@@ -942,8 +942,8 @@
           "การบริหารจัดการขยะ"
         ]
       },
-      "fetched_at": "2027-01-01T23:59:01.805Z",
-      "updated_at": "2027-01-01T23:59:01.805Z"
+      "fetched_at": "2027-01-02T05:53:50.821Z",
+      "updated_at": "2027-01-02T05:53:50.821Z"
     }
   ],
   "env_readings": [
@@ -972,7 +972,7 @@
         "area": "ต.ท่าตูม อ.ศรีมหาโพธิ, ปราจีนบุรี"
       },
       "observed_at": "2026-12-25T11:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:air_quality:open_meteo:prachinburi_center",
@@ -984,19 +984,19 @@
       "district": "อ.เมืองปราจีนบุรี",
       "latitude": 14.099998,
       "longitude": 101.399994,
-      "primary_value": 7.1,
+      "primary_value": 10.9,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 7.1,
-        "pm10": 7.3,
-        "us_aqi": 64,
-        "ozone": 34,
-        "no2": 10.9,
+        "pm25": 10.9,
+        "pm10": 11.5,
+        "us_aqi": 56,
+        "ozone": 119,
+        "no2": 1.6,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:169",
@@ -1008,22 +1008,22 @@
       "district": "อ.ประจันตคาม",
       "latitude": 14.070941,
       "longitude": 101.51893,
-      "primary_value": 1.26,
+      "primary_value": 1.41,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 1.26,
+        "waterlevel_msl": 1.41,
         "waterlevel_m": null,
-        "storage_percent": 6.08,
+        "storage_percent": 8.69,
         "situation_level": 1,
         "river": "คลองอินทร์ไตร",
-        "diff_wl_bank": 5.4,
+        "diff_wl_bank": 5.25,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ประจันตคาม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:504999",
@@ -1050,7 +1050,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T12:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:2680",
@@ -1077,7 +1077,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T12:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:504994",
@@ -1103,8 +1103,8 @@
         "tambon": "บ่อทอง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:165",
@@ -1130,8 +1130,8 @@
         "tambon": "สะพานหิน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:2683",
@@ -1158,7 +1158,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T12:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:504990",
@@ -1184,8 +1184,8 @@
         "tambon": "ศรีมหาโพธิ์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1396856",
@@ -1197,22 +1197,22 @@
       "district": "อ.นาดี",
       "latitude": 14.26568,
       "longitude": 101.89133,
-      "primary_value": 81.01,
+      "primary_value": 80.99,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 81.01,
+        "waterlevel_msl": 80.99,
         "waterlevel_m": null,
-        "storage_percent": 44.08,
+        "storage_percent": 43.72,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 3.08,
+        "diff_wl_bank": 3.1,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บุพราหมณ์",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1098957",
@@ -1238,8 +1238,8 @@
         "tambon": "แก่งดินสอ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1197957",
@@ -1251,22 +1251,22 @@
       "district": "อ.นาดี",
       "latitude": 14.136408,
       "longitude": 101.857475,
-      "primary_value": 31.44,
+      "primary_value": 31.43,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 31.44,
+        "waterlevel_msl": 31.43,
         "waterlevel_m": null,
-        "storage_percent": 40.31,
+        "storage_percent": 40.21,
         "situation_level": 3,
         "river": "ห้วยยาง",
-        "diff_wl_bank": 5.95,
+        "diff_wl_bank": 5.96,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ทุ่งโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1098955",
@@ -1292,8 +1292,8 @@
         "tambon": "ทุ่งโพธิ์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-30T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1066916",
@@ -1320,88 +1320,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T12:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "prachinburi:water_level:thaiwater:1316661",
-      "province_slug": "prachinburi",
-      "source_id": "prachinburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKgt61",
-      "station_name": "หอทอง",
-      "district": "อ.บ้านสร้าง",
-      "latitude": 13.960857,
-      "longitude": 101.216475,
-      "primary_value": 1.87,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 1.87,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 1.87,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บางกระเบา",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "prachinburi:water_level:thaiwater:1316674",
-      "province_slug": "prachinburi",
-      "source_id": "prachinburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKgt51",
-      "station_name": "ประจันตคาม",
-      "district": "อ.ประจันตคาม",
-      "latitude": 14.069966,
-      "longitude": 101.518579,
-      "primary_value": 0.38,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.38,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.38,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "โพธิ์งาม",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "prachinburi:water_level:thaiwater:1316672",
-      "province_slug": "prachinburi",
-      "source_id": "prachinburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKgt53",
-      "station_name": "บ้านตะเภาลาย",
-      "district": "อ.บ้านสร้าง",
-      "latitude": 14.012733,
-      "longitude": 101.265193,
-      "primary_value": 0.66,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.66,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.66,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บางพลวง",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1316662",
@@ -1413,22 +1332,130 @@
       "district": "อ.ศรีมหาโพธิ",
       "latitude": 13.973075,
       "longitude": 101.512525,
-      "primary_value": 1.49,
+      "primary_value": 1.69,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 1.49,
+        "waterlevel_msl": 1.69,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 1.49,
+        "diff_wl_bank": 1.69,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ศรีมหาโพธิ์",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "prachinburi:water_level:thaiwater:1316672",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKgt53",
+      "station_name": "บ้านตะเภาลาย",
+      "district": "อ.บ้านสร้าง",
+      "latitude": 14.012733,
+      "longitude": 101.265193,
+      "primary_value": 0.8,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.8,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.8,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บางพลวง",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "prachinburi:water_level:thaiwater:1316674",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKgt51",
+      "station_name": "ประจันตคาม",
+      "district": "อ.ประจันตคาม",
+      "latitude": 14.069966,
+      "longitude": 101.518579,
+      "primary_value": 0.67,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.67,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.67,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "โพธิ์งาม",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "prachinburi:water_level:thaiwater:1316673",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKgt52",
+      "station_name": "วัดสง่างาม",
+      "district": "อ.เมืองปราจีนบุรี",
+      "latitude": 14.031635,
+      "longitude": 101.42646,
+      "primary_value": 0.64,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 0.64,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 0.64,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บางบริบูรณ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "prachinburi:water_level:thaiwater:1316661",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKgt61",
+      "station_name": "หอทอง",
+      "district": "อ.บ้านสร้าง",
+      "latitude": 13.960857,
+      "longitude": 101.216475,
+      "primary_value": 2.01,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 2.01,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 2.01,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "บางกระเบา",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:water_level:thaiwater:1316680",
@@ -1454,35 +1481,8 @@
         "tambon": "วังท่าช้าง",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "prachinburi:water_level:thaiwater:1316673",
-      "province_slug": "prachinburi",
-      "source_id": "prachinburi_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKgt52",
-      "station_name": "วัดสง่างาม",
-      "district": "อ.เมืองปราจีนบุรี",
-      "latitude": 14.031635,
-      "longitude": 101.42646,
-      "primary_value": 0.5,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 0.5,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 0.5,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "บางบริบูรณ์",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1054",
@@ -1503,8 +1503,8 @@
         "tambon": "บุพราหมณ์",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:3697",
@@ -1525,8 +1525,8 @@
         "tambon": "หน้าเมือง",
         "agency": "อต."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:3705",
@@ -1547,8 +1547,8 @@
         "tambon": "กบินทร์",
         "agency": "อต."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:435494",
@@ -1569,8 +1569,8 @@
         "tambon": "บางแตน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:458737",
@@ -1591,8 +1591,8 @@
         "tambon": "นาแขม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:855506",
@@ -1613,8 +1613,8 @@
         "tambon": "เนินหอม",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1080871",
@@ -1635,8 +1635,8 @@
         "tambon": "เนินหอม",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1080881",
@@ -1657,8 +1657,8 @@
         "tambon": "บุพราหมณ์",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1109560",
@@ -1679,8 +1679,8 @@
         "tambon": "แก่งดินสอ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1109565",
@@ -1701,8 +1701,8 @@
         "tambon": "เนินหอม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1119579",
@@ -1723,8 +1723,8 @@
         "tambon": "บุพราหมณ์",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T21:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1123814",
@@ -1745,8 +1745,8 @@
         "tambon": "หนองแก้ว",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1197955",
@@ -1767,8 +1767,8 @@
         "tambon": "หนองกี่",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1197957",
@@ -1789,8 +1789,8 @@
         "tambon": "ทุ่งโพธิ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:rainfall:thaiwater:1207971",
@@ -1811,8 +1811,8 @@
         "tambon": "นาดี",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T21:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:dam_storage:thaiwater:37",
@@ -1824,22 +1824,74 @@
       "district": "อ.นาดี",
       "latitude": 14.080838,
       "longitude": 102.027308,
-      "primary_value": 87.4,
+      "primary_value": 87.14,
       "primary_unit": "% ความจุ",
       "status_label": "น้ำมาก",
       "metrics": {
-        "dam_storage_mcm": 257.6,
-        "dam_storage_percent": 87.4,
+        "dam_storage_mcm": 256.84,
+        "dam_storage_percent": 87.14,
         "dam_inflow": 0,
         "dam_released": 0.5,
-        "dam_uses_water": 243.35,
+        "dam_uses_water": 242.59,
         "basin": "ลุ่มน้ำบางปะกง",
-        "dam_date": "2027-01-01",
+        "dam_date": "2027-01-02",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "prachinburi:weather:tmd:48430",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48430",
+      "station_name": "สถานีอุตุนิยมวิทยา ปราจีนบุรี",
+      "district": "สถานีปราจีนบุรี",
+      "latitude": 14.05842,
+      "longitude": 101.3693,
+      "primary_value": 23.8,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 23.8,
+        "max_temp_c": 35.4,
+        "min_temp_c": 22.2,
+        "relative_humidity_pct": 77,
+        "pressure_hpa": 1015.42,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "prachinburi:weather:tmd:48439",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48439",
+      "station_name": "สถานีอุตุนิยมวิทยา กบินทร์บุรี",
+      "district": "สถานีกบินทร์บุรี",
+      "latitude": 13.98333,
+      "longitude": 101.70722,
+      "primary_value": 22.7,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 22.7,
+        "max_temp_c": 35.5,
+        "min_temp_c": 20.5,
+        "relative_humidity_pct": 73,
+        "pressure_hpa": 1016.53,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 6,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "prachinburi:hotspot:firms_viirs:prachinburi",
@@ -1935,7 +1987,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2027-01-01T19:17:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     }
   ],
   "news": [
@@ -1954,7 +2006,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_sao_41feba4da184b8b37bb5530b",
@@ -1971,7 +2023,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_sao_ee4fe1091fc5e1e439faa75e",
@@ -1988,7 +2040,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_sao_f3e6182596dfdf1f722c6dc5",
@@ -2005,7 +2057,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_sao_99284118c689cc982d5986e5",
@@ -2022,7 +2074,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_sao_6340a476bdd3788171152377",
@@ -2039,7 +2091,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_nacc_4700c7ca5f20446b8cb193b1",
@@ -2056,7 +2108,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_nacc_59c1b8ca6919ddcd14485409",
@@ -2073,7 +2125,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_nacc_e753c392f11b32df2b9a5b5d",
@@ -2090,7 +2142,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_nacc_eb4b560121bd30d9e00f639f",
@@ -2107,7 +2159,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "prachinburi_nacc_98d3b33a54ba3897dedbf103",
@@ -2124,23 +2176,23 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
-      "id": "prachinburi_news_d9696f8c5c78690cd34f0862",
+      "id": "prachinburi_news_f78f25c56e2dd22b934841c0",
       "province_slug": "prachinburi",
       "source_id": "prachinburi_news_rss",
-      "title": "ผู้ว่าฯ ปราจีนบุรี เปิดงานมหกรรมเฉลิมฉลอง ๑๑๘ ปี ลายพระหัตถ์ฯ ครั้งที่ ๑๙ สืบสานประวัติศาสตร์และวัฒนธรรมท้องถิ่น - NBT CONNEXT",
-      "summary": "ผู้ว่าฯ ปราจีนบุรี เปิดงานมหกรรมเฉลิมฉลอง ๑๑๘ ปี ลายพระหัตถ์ฯ ครั้งที่ ๑๙ สืบสานประวัติศาสตร์และวัฒนธรรมท้องถิ่น NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Sb3hWSUlZcHZJb01ZRXo4THIwWUNSdnV0Z3BIQ0haSU11Vk05NS1YWm9XZmNxR3pzVUotYmFNMEFDLW83NDl6RHlWRmUtb08taEw1MzR0ZzUzQkRvNkNFSDFzRVhyWlZEZmtxUm5RVQ?oc=5",
+      "title": "ผู้ว่าฯ ปราจีนบุรี นำทีมรองผู้ว่าฯ ตรวจเยี่ยมและร่วมซ้อมใหญ่พิธีถวายดอกไม้จันทน์ เตรียมความพร้อมให้เป็นไปอย่างสมพระเกียรติ - NBT CONNEXT",
+      "summary": "ผู้ว่าฯ ปราจีนบุรี นำทีมรองผู้ว่าฯ ตรวจเยี่ยมและร่วมซ้อมใหญ่พิธีถวายดอกไม้จันทน์ เตรียมความพร้อมให้เป็นไปอย่างสมพระเกียรติ NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lMnhQUE5tejV3WXYxQUFSZWx4cGhoM2FNcEJNbXlKb0VUSVZjeU9XRnBHcGI5RVNXdHhyZExkenprQ252Z2pqVzdjc3pSaW0xWVVURm9LaFp1cWY3S2k0ZGl6ZzBSaUcyTGtpTHdmMA?oc=5",
       "agency": "NBT CONNEXT",
-      "published_at": "2026-12-30T08:51:45.000Z",
+      "published_at": "2027-01-01T09:55:39.000Z",
       "tags": [
         "ปราจีนบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
       "id": "prachinburi_news_9fc5fa2f8ac5277b87528cf9",
@@ -2156,7 +2208,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
       "id": "prachinburi_news_ace4aeb129b40fb2139cbc67",
@@ -2172,7 +2224,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
+    },
+    {
+      "id": "prachinburi_news_d9696f8c5c78690cd34f0862",
+      "province_slug": "prachinburi",
+      "source_id": "prachinburi_news_rss",
+      "title": "ผู้ว่าฯ ปราจีนบุรี เปิดงานมหกรรมเฉลิมฉลอง ๑๑๘ ปี ลายพระหัตถ์ฯ ครั้งที่ ๑๙ สืบสานประวัติศาสตร์และวัฒนธรรมท้องถิ่น - NBT CONNEXT",
+      "summary": "ผู้ว่าฯ ปราจีนบุรี เปิดงานมหกรรมเฉลิมฉลอง ๑๑๘ ปี ลายพระหัตถ์ฯ ครั้งที่ ๑๙ สืบสานประวัติศาสตร์และวัฒนธรรมท้องถิ่น NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Sb3hWSUlZcHZJb01ZRXo4THIwWUNSdnV0Z3BIQ0haSU11Vk05NS1YWm9XZmNxR3pzVUotYmFNMEFDLW83NDl6RHlWRmUtb08taEw1MzR0ZzUzQkRvNkNFSDFzRVhyWlZEZmtxUm5RVQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-30T08:51:45.000Z",
+      "tags": [
+        "ปราจีนบุรี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
       "id": "prachinburi_news_a0d66a916038dc690c331f41",
@@ -2188,23 +2256,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
-      "id": "prachinburi_news_acace02ea5af0b25e52c6d74",
+      "id": "prachinburi_news_4fc02f63a07ca7c0c47bc531",
       "province_slug": "prachinburi",
       "source_id": "prachinburi_news_rss",
-      "title": "”เข้าร่วมพิธีเจริญชัยมงคลคาถางานก่อสร้างซุ้มถวายดอกไม้จันทร์” - ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดปราจีนบุรี - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "”เข้าร่วมพิธีเจริญชัยมงคลคาถางานก่อสร้างซุ้มถวายดอกไม้จันทร์” - ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดปราจีนบุรี สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ELXd6Zko5aGJvTTU2NDhybTBQWUtDbHZpdktFaEp0ZFdrWnFLTDRhdW9QLUhfRGd6NjM4bWhSV1ZvSC1ydXFBZWlVMEVMNEtIMGlGN2xpVC12czczS2Z0ZFdYNjFFMkpIbV81RDdfX19oQXVHdXVZ?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-12-13T08:00:00.000Z",
+      "title": "ปราจีนบุรีเปิดเส้นทางปั่น “เบญจบูรพา จากภูผาสู่มหาสมุทร” เชื่อม 5 จังหวัดตะวันออก กระตุ้นท่องเที่ยว - www.topnews.co.th",
+      "summary": "ปราจีนบุรีเปิดเส้นทางปั่น “เบญจบูรพา จากภูผาสู่มหาสมุทร” เชื่อม 5 จังหวัดตะวันออก กระตุ้นท่องเที่ยว www.topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nSE5aQVZCVHFiUm53dEJ3TVhMTDluVHBfZ1dtZjNPVHJBUnNVU1daakNaQ3Z2NU1vMkVuWmFlYWVFNGtwcWFKb3J6WkJMeFE?oc=5",
+      "agency": "www.topnews.co.th",
+      "published_at": "2026-12-21T12:37:11.000Z",
       "tags": [
         "ปราจีนบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
       "id": "prachinburi_news_3f424efb60f9411d8fc8435f",
@@ -2220,55 +2288,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
-      "id": "prachinburi_news_067ce105ff3f4e72b33757ca",
+      "id": "prachinburi_news_a6ee16615e7e1e8f8b0d056d",
       "province_slug": "prachinburi",
       "source_id": "prachinburi_news_rss",
-      "title": "อดีตผู้ว่าฯ ปราจีนบุรี เปิดใจ ปมย้าย \"นอภ.บ้านสร้าง\" ออกนอกพื้นที่ - Thai PBS",
-      "summary": "อดีตผู้ว่าฯ ปราจีนบุรี เปิดใจ ปมย้าย \"นอภ.บ้านสร้าง\" ออกนอกพื้นที่ Thai PBS",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0TEZiNHNodnBrVnJ1T25pc2xTU25hUEdRZ1RvQjJrWVJNNXhYOXdsdkxNMVE3eklFUHpTaUhycFAyOERNNzNUbFAydUYxcXBSWldWMHFZUFg?oc=5",
+      "title": "ค้านย้ายอุตสาหกรรมจังหวัดปราจีนบุรีมา “สมุทรสาคร” - Thai PBS",
+      "summary": "ค้านย้ายอุตสาหกรรมจังหวัดปราจีนบุรีมา “สมุทรสาคร” Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15V1NFRU1KYmVUUnhCT3dvY3lGX3NXYUtXYUlCMnF3N2NxX0t6QjdHczlob196UDN5WjU1ZFZLbUUwVVZUaEhXcVE0RnVXWEVvaFZubkhSeEU?oc=5",
       "agency": "Thai PBS",
-      "published_at": "2026-10-07T07:00:00.000Z",
+      "published_at": "2026-12-04T08:00:00.000Z",
       "tags": [
         "ปราจีนบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     },
     {
-      "id": "prachinburi_news_310b5ec5fe135004f957129d",
+      "id": "prachinburi_news_e9b80541a6253e587718750a",
       "province_slug": "prachinburi",
       "source_id": "prachinburi_news_rss",
-      "title": "การประชุมคณะกรมการจังหวัดปราจีนบุรีครั้งที่ 10/2569 ประจำเดือนตุลาคม 2569 - กระทรวงแรงงาน",
-      "summary": "การประชุมคณะกรมการจังหวัดปราจีนบุรีครั้งที่ 10/2569 ประจำเดือนตุลาคม 2569 กระทรวงแรงงาน",
-      "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxQT2tYLWcyaUt5d2EtZGxET2pObzJ4dDZTNDVOY01NcVlQTkxvb2xQdGszTnRNZFI0Vkl3SVJUM2xGTGRERC0wRXhpTWU1RmlhRWdtcllmZ2RlWnlpZ3ZtN01XV3E1cDByendrRnBCcnowOXFjOUJ0UVpvS3dLdGt1WGN1SFowQmdjTWEwQzZEbFAwRTQ0TVFCYV9pTVVGLXdVZkJUWG9uLUF4VlBfYlY0cHNySzU5ZDF0XzY4bUhoVllKVmVUbEN2ZXU2T21qRS1UbHRNd2E5QTc0dHRwa3BoSmdJVGZ0bWYwbXlzRE9YMDZNWDAxQ3ZrZmlWcHc0ZUZUTmlwV0t1M0w0VVlBa1RJUkVGeUpPR0pmMzBpS0pJRlM0cDZWMU5CQnZ6UE5JY3ZjZl9CdXI4VkRtbHFJY2xZRWI3WFltaUhvNFN0YUJEdmJIY1VOaGpNMmZlbzBncXJ2RTN5dG1oMjZzVG43S0hhQjJZUEp3YWJjM0FCMHdyblVadWpOSmwyMTBhb3U4aFVsaEpmTlpmNHg4NUlTNUlzb1kzSmhmRHpHNzcwckRIel93bHFfMzhiSkMxX1BQZDJsQ0l3a2dBU1k3aWJKdUg2aGxWM1RlY1FMejlMZU5wZGhDN2VhMDd0WnZzNDJzaUl4RDJXUWhJZjdlRmZSendEQnFTX3JvbW1mU29QeFY5R0MzUUlnTm1QbmtuSlIzY3pxbnRQblpTNXFDeVByMlliM0FOVlJXcFJrWnh5NDRfR3ROX0NBVzlkMGx2dUQ1Rmxva3NkaTRmTkZwcE9GU1ZSWGEzbndYZWNacnJuTlFOODZXaUR0QVlJcnczQ1JxODU2RVE4a2RZN01ZSF9lcHFRY0R4dmxpS1lsUzZ4UVVyNlkwMXlSLXNVcFRqYjc3U1RMUkJQVkdLdWs3QjZtTWJBYzZ3Q3pzQUlNWG5NQmtWcTljWlNSQjloTDdULXRmS2JJMXJ4YVY4N2preDBoNlhIMU5BcEJaTE1GWXBHX2VYOXJHNmhfNGF4SkxhSkV5d1J2bHEtakhuUQ?oc=5",
-      "agency": "กระทรวงแรงงาน",
-      "published_at": "2026-10-27T11:32:35.000Z",
+      "title": "อุต๊ะ! เปิดประวัติผู้ว่าฯ สระบุรี ดินแดนภูเขาขยะพิษ ที่แท้เคยเป็นรองผู้ว่าฯ ปราจีนบุรี ยุคลุงตู่! ท่ามกลางเสียงคัดค้านของชาวสระบุรีต่อการขนย้ายขยะพิษจากจังหวัดปราจีนบุรีเข้ามาเผาในพื้นที่ เมื่อย้อนดูประวัติการรับราชการของผู้บริหารจังหวัดทั้งสองแห่ง กลับพบข้อมูลที่น่าสนใจอย่างยิ่ง นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อเดือนตุลาคม 2563 ในยุครัฐบาล พล.อ.ประยุทธ์ จันทร์โอชา ขณะที่นายสุรพันธ์ ศิลปสุวรรณ ผู้ว่าราชการจังหวัดปราจีนบุรีคนปัจจุบัน ก็เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดสระบุรี ก่อนจะได้รับการแต่งตั้งเมื่อเดือนพฤศจิกายน 2569 สิ่งที่น่าตั้งคำถามคือ ทำไมชื่อของนายบัญชา เชาวรินทร์ จึงปรากฏอยู่ในประวัติการบริหารราชการของทั้งสองจังหวัดที่กำลังเผชิญปัญหาขยะพิษและกากอุตสาหกรรม จากอดีตรองผู้ว่าฯ จังหวัดที่มีปัญหาขยะพิษ สู่ผู้ว่าฯ จังหวัดที่มีภูเขาขยะพิษ และวันนี้ขยะพิษจากจังหวัดเดิมกลับถูกขนมาเผาในจังหวัดที่ตนเองบริหารอยู่! นายบัญชาต้องตอบให้ชัดเจนว่า ในช่วงที่ดำรงตำแหน่งรองผู้ว่าฯ ปราจีนบุรี ได้รับมอบหมายให้กำกั - Facebook",
+      "summary": "อุต๊ะ! เปิดประวัติผู้ว่าฯ สระบุรี ดินแดนภูเขาขยะพิษ ที่แท้เคยเป็นรองผู้ว่าฯ ปราจีนบุรี ยุคลุงตู่! ท่ามกลางเสียงคัดค้านของชาวสระบุรีต่อการขนย้ายขยะพิษจากจังหวัดปราจีนบุรีเข้ามาเผาในพื้นที่ เมื่อย้อนดูประวัติการรับราชการของผู้บริหารจังหวัดทั้งสองแห่ง กลับพบข้อมูลที่น่าสนใจอย่างยิ่ง นายบัญชา เชาวรินทร์ ผู้ว่าราชการจังหวัดสระบุรีคนปัจจุบัน เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดปราจีนบุรี เมื่อเดือนตุลาคม 2563 ในยุครัฐบาล พล.อ.ประยุทธ์ จันทร์โอชา ขณะที่นายสุรพันธ์ ศิลปสุวรรณ ผู้ว่าราชการจังหวัดปราจีนบุรีคนปัจจุบัน ก็เคยดำรงตำแหน่งรองผู้ว่าราชการจังหวัดสระบุรี ก่อนจะได้รับการแต่งตั้งเมื่อเดือนพฤศจิกาย",
+      "url": "https://news.google.com/rss/articles/CBMi9AdBVV95cUxQbjZFUk1wc2ROdjVxQm9DY01qN0xyVWk5SGQwaGpNWlNKeTl1dk1mQThXWFNpVVRCQld6MEVrbFNPM1kxaFR2c0d2VERoNkw0Qk9RbUdlV0pvcTZDNWdrUV96djloZGpGUHFvNkZpOXZpdzByM2tkVmlZbjRUMUE5bkRucmVLNXluZlhCdjgtNFlyamRVb1d4cVEzOTFnT2JPckFNallUT1ZQM3VrUXZuY0I1OEpuV2Nuc2Y5UGR4M1ppQ3UzRUZ2YThyanEtQWZZNUU4VlNaUmdFRFNTUVFDRkVROS1LTWJtaE12SHNBbFVNYVR4SThORlIzOFZmUl9tdGw5Sm1aZTVSMloxZVNxWGJmRVFUYW5WNXo3TEVpYnJzYTVmTEdHaUE4VDQ5ZWVGRTNxQUxldmFZa2pZYTNpbmowclV4WlUybnlPMGhCZC1kajJKWG84aXR5Z1o4MG5vM3FjLTAxV0dBNjRZc3ZFcDRSZG9ERFBNQy14V3hFb0daeFg1b0FmYklJc004akJCcm1Ya2Q0aFlsX3NaRlA1clZSaG5tVUJiR2VsbFJkZGhyTDFUS3F0WEVmbGtjZWtZNk9uWGRNSDdSQ3hlaF9aN241b0JkN1dQRWVuamxaYVF4cFdWNUdoS3NXczUySERod004UEJOZjJScWdGTm1TYkRGdzQ2d015SzlpV21lb0dlREFWOEVaaG5XOEQtZnd0Y3NEeHhKdGhxdjFVUHdQc2RxVHBpVmR3V240T2pUN1NUSWlnYl9kUUhkQnlGcFM0dGdGNjRFQ3N0czhQdW5MSEkybXUtM2MzRGVfUFhHMVo0SzRlLWJ4Vy1kX2Z4cWlrbEhDeEZ2QjVRQXdXRFVKc181T0hVZkt6YmlWZS03cXI2TWhoUjR4ODNCUDYzVHNCR0pWN0JwTGpuRmttTkhPd0Z3anhRN1FoN0VKd2RwWW9WQjFVXzNPYnBxVDIzb2d0WkFwSGdmNzVvelBLVDFDMTdibV9FSjdCZEZPcnhmVXBRd0tzbG9vYWN2SjBTVlpCOGlqbDdNNzRIN0U4SFRUS3p5bGpJUHRpdHpmQi1LQlY5bUxSNlNXVzVUU3hzbGh6SU9QTXJDYkt1X2wxNU9HOUsyZ0JSYnBWRDl2UjMtWkRNaTlxZG9HUllORi1rVzlvSlVEcXlGOXp6MkdiOUdBb010MUxVaDI2T2VLX3pXbHVFTnJFRzU2akpIWVg3RFJpdUNKbGQ1djVValNxcG5Gdjh3dXNUTG9ibWMzY1Eta0NWMHg0Ulp5eGFmejJudUJoanNTTDBlbFhaZnZ3TFNuNWFOWU1CVDVuanBqWnM4bjBIMWtC?oc=5",
+      "agency": "Facebook",
+      "published_at": "2026-12-09T08:00:00.000Z",
       "tags": [
         "ปราจีนบุรี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
-    },
-    {
-      "id": "prachinburi_news_8c7ac33817b3cedc50f4683d",
-      "province_slug": "prachinburi",
-      "source_id": "prachinburi_news_rss",
-      "title": "ผู้ว่าฯ ปราจีนบุรี ลงพื้นที่บ้านสระมะเขือ ชี้แจงผลการดำเนินงานตรวจสอบโรงงาน รับฟังปัญหาประชาชน พร้อมสั่งการหน่วยงานเร่งแก้ไขผลกระทบ - NBT CONNEXT",
-      "summary": "ผู้ว่าฯ ปราจีนบุรี ลงพื้นที่บ้านสระมะเขือ ชี้แจงผลการดำเนินงานตรวจสอบโรงงาน รับฟังปัญหาประชาชน พร้อมสั่งการหน่วยงานเร่งแก้ไขผลกระทบ NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0aXBsaFhpejMtdHNzc0Q4TW1qa09rTWxRVDVMR0N1R1VBaW1TWWpfQkxUM3BhNHRHd2M3a1l5VWpoYzhiWXkzT0RfN2FET3hOUmJiZk5PSUl2WXJNbTUwLUF2TzgzOHRMVnlIRUY3bw?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-30T06:07:33.000Z",
-      "tags": [
-        "ปราจีนบุรี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:59:29.347Z"
+      "fetched_at": "2027-01-02T05:54:18.652Z"
     }
   ]
 }

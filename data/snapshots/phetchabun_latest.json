@@ -1,9 +1,9 @@
 {
   "province": "phetchabun",
-  "generated_at": "2027-01-01T23:33:16.314Z",
+  "generated_at": "2027-01-02T05:27:47.140Z",
   "stats": {
-    "checked": 372,
-    "inserted": 372,
+    "checked": 375,
+    "inserted": 375,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "phetchabun_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 3
     },
     "phetchabun_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T23:21:53.553Z",
-      "source_modified_at": "2027-01-01T23:21:53.553Z",
+      "source_created_at": "2027-01-02T05:16:19.539Z",
+      "source_modified_at": "2027-01-02T05:16:19.539Z",
       "content_hash": "4d23cc9f7fda112e9378e51e86639bf4dea95f75f6fd325c8af8cd7947729e77",
       "search_text": "รายชื่ออำเภอจังหวัดเพชรบูรณ์ Phetchabun 11 อำเภอ 117 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 6701 อำเภอเมืองเพชรบูรณ์ Mueang Phetchabun 67000 ในเมือง, ตะเบาะ, บ้านโตก, สะเดียง, ป่าเลา, นางั่ว, ท่าพล, ดงมูลเหล็ก, บ้านโคก, ชอนไพร, นาป่า, นายม, วังชมภู, น้ำร้อน, ห้วยสะแก, ห้วยใหญ่, ระวิง 6702 อำเภอชนแดน Chon Daen 67150 ชนแดน, ดงขุย, ท่าข้าม, พุทธบาท, ลาดแค, บ้านกล้วย, ซับพุทรา, ตะกุดไร, ศาลาลาย 6703 อำเภอหล่มสัก Lom Sak 67110 หล่มสัก, วัดป่า, ตาลเดี่ยว, ฝายนาแซง, หนองสว่าง, น้ำเฮี้ย, สักหลง, ท่าอิบุญ, บ้านโสก, บ้านติ้ว, ห้วยไร่, น้ำก้อ, ปากช่อง, น้ำชุน, หนองไขว่, ลานบ่า, บุ่งคล้า, บุ่งน้ำเต้า, บ้านกลาง, ช้างตะลูด, บ้านไร่, ปากดุก, บ้านหวาย 6704 อำเภอหล่มเก่า Lom Kao 67120 หล่มเก่า, นาซำ, หินฮาว, บ้านเนิน, ศิลา, นาแซง, วังบาล, นาเกาะ, ตาดกลอย 6705 อำเภอวิเชียรบุรี Wichian Buri 67130 ท่าโรง, สระประดู่, สามแยก, โคกปรง, น้ำร้อน, บ่อรัง, พุเตย, พุขาม, ภูน้ำหยด, ซับสมบูรณ์, บึงกระจับ, วังใหญ่, ยางสาว, ซับน้อย 6706 อำเภอศรีเทพ Si Thep 67170 ศรีเทพ, สระกรวด, คลองกระจัง, นาสนุ่น, โคกสะอาด, หนองย่างทอย, ประดู่งาม 6707 อำเภอหนองไผ่ Nong Phai 67140 กองทูล, นาเฉลียง, บ้านโภชน์, ท่าแดง, เพชรละคร, บ่อไทย, ห้วยโป่ง, วังท่าดี, บัววัฒนา, หนองไผ่, วังโบสถ์, ยางงาม, ท่าด้วง 6708 อำเภอบึงสามพัน Bueng Sam Phan 67160 ซับสมอทอด, ซับไม้แดง, หนองแจง, กันจุ, วังพิกุล, พญาวัง, ศรีมงคล, สระแก้ว, บึงสามพัน 6709 อำเภอน้ำหนาว Nam Nao 67260 น้ำหนาว, หลักด่าน, วังกวาง, โคกมน 6710 อำเภอวังโป่ง Wang Pong 67240 วังโป่ง, ท้ายดง, ซับเปิบ, วังหิน, วังศาล 6711 อำเภอเขาค้อ Khao Kho 67270 ทุ่งสมอ, แคมป์สน, เขาค้อ, ริมสีม่วง, สะเดาะพง, หนองแม่นา, เข็กน้อย",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 117,
         "province_code": "67"
       },
-      "fetched_at": "2027-01-01T23:21:53.553Z",
-      "updated_at": "2027-01-01T23:21:53.553Z"
+      "fetched_at": "2027-01-02T05:16:19.539Z",
+      "updated_at": "2027-01-02T05:16:19.539Z"
     },
     {
       "id": "phetchabun:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://pnb.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
-      "source_modified_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
+      "source_modified_at": "2027-01-02T05:16:27.727Z",
       "content_hash": "310e0bf35032d8b4ac0163e8a4004ba2968be00779e8c41c7cf706138a9c6b83",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดเพชรบูรณ์ เพชรบูรณ์ อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลเข็กน้อย อ.เขาค้อ จ.เพชรบูรณ์ เขาค้อ เข็กน้อย องค์การบริหารส่วนตำบลเขาค้อ อ.เขาค้อ จ.เพชรบูรณ์ เขาค้อ เขาค้อ องค์การบริหารส่วนตำบลทุ่งสมอ อ.เขาค้อ จ.เพชรบูรณ์ เขาค้อ ทุ่งสมอ องค์การบริหารส่วนตำบลหนองแม่นา อ.เขาค้อ จ.เพชรบูรณ์ เขาค้อ หนองแม่นา องค์การบริหารส่วนตำบลชนแดน อ.ชนแดน จ.เพชรบูรณ์ ชนแดน ชนแดน องค์การบริหารส่วนตำบลซับพุทรา อ.ชนแดน จ.เพชรบูรณ์ ชนแดน ซับพุทรา องค์การบริหารส่วนตำบลดงขุย อ.ชนแดน จ.เพชรบูรณ์ ชนแดน ดงขุย องค์การบริหารส่วนตำบลตะกุดไร อ.ชนแดน จ.เพชรบูรณ์ ชนแดน ตะกุดไร องค์การบริหารส่วนตำบลท่าข้าม อ.ชนแดน จ.เพชรบูรณ์ ชนแดน ท่าข้าม องค์การบริหารส่วนตำบลบ้านกล้วย อ.ชนแดน จ.เพชรบูรณ์ ชนแดน บ้านกล้วย องค์การบริหารส่วนตำบลพุทธบาท อ.ชนแดน จ.เพชรบูรณ์ ชนแดน พุทธบาท องค์การบริหารส่วนตำบลลาดแค อ.ชนแดน จ.เพชรบูรณ์ ชนแดน ลาดแค องค์การบริหารส่วนตำบลโคกมน อ.น้ำหนาว จ.เพชรบูรณ์ น้ำหนาว โคกมน องค์การบริหารส่วนตำบลน้ำหนาว อ.น้ำหนาว จ.เพชรบูรณ์ น้ำหนาว น้ำหนาว องค์การบริหารส่วนตำบลวังกวาง อ.น้ำหนาว จ.เพชรบูรณ์ น้ำหนาว วังกวาง องค์การบริหารส่วนตำบลหลักด่าน อ.น้ำหนาว จ.เพชรบูรณ์ น้ำหนาว หลักด่าน องค์การบริหารส่วนตำบลกันจุ อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน กันจุ องค์การบริหารส่วนตำบลซับไม้แดง อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน ซับไม้แดง องค์การบริหารส่วนตำบลซับสมอทอด อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน ซับสมอทอด องค์การบริหารส่วนตำบลบึงสามพัน อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน บึงสามพัน องค์การบริหารส่วนตำบลพญาวัง อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน พญาวัง องค์การบริหารส่วนตำบลวังพิกุล อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน วังพิกุล องค์การบริหารส่วนตำบลศรีมงคล อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน ศรีมงคล องค์การบริหารส่วนตำบลสระแก้ว อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน สระแก้ว องค์การบริหารส่วนตำบลหนองแจง อ.บึงสามพัน จ.เพชรบูรณ์ บึงสามพัน หนองแจง องค์การบริหารส่วนตำบลชอนไพร อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ชอนไพร องค์การบริหารส่วนตำบลดงมูลเหล็ก อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ดงมูลเหล็ก องค์การบริหารส่วนตำบลตะเบาะ อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ตะเบาะ องค์การบริหารส่วนตำบลท่าพล อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ท่าพล องค์การบริหารส่วนตำบลนาป่า อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ นาป่า องค์การบริหารส่วนตำบลนายม อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ นายม องค์การบริหารส่วนตำบลน้ำร้อน อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ น้ำร้อน องค์การบริหารส่วนตำบลบ้านโคก อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ บ้านโคก องค์การบริหารส่วนตำบลบ้านโตก อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ บ้านโตก องค์การบริหารส่วนตำบลป่าเลา อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ป่าเลา องค์การบริหารส่วนตำบลระวิง อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ระวิง องค์การบริหารส่วนตำบลวังชมภู อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ วังชมภู องค์การบริหารส่วนตำบลสะเดียง อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ สะเดียง องค์การบริหารส่วนตำบลห้วยสะแก อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ห้วยสะแก องค์การบริหารส่วนตำบลห้วยใหญ่ อ.เมืองเพชรบูรณ์ จ.เพชรบูรณ์ เมืองเพชรบูรณ์ ห้วยใหญ่ องค์การบริหารส่วนตำบลซับเปิบ อ.วังโป่ง จ.เพชรบูรณ์ วังโป่ง ซับเปิบ องค์การบริหารส่วนตำบลท้ายดง อ.วังโป่ง จ.เพชรบูรณ์ วังโป่ง ท้ายดง องค์การบริหารส่วนตำบลวังโป่ง อ.วังโป่ง จ.เพชรบูรณ์ วังโป่ง วังโป่ง องค์การบริหารส่วนตำบลวังศาล อ.วังโป่ง จ.เพชรบูรณ์ วังโป่ง วังศาล องค์การบริหารส่วนตำบลวังหิน อ.วังโป่ง จ.เพชรบูรณ์ วังโป่ง วังหิน องค์การบริหารส่วนตำบลโคกปรง อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี โคกปรง องค์การบริหารส่วนตำบลซับน้อย อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี ซับน้อย องค์การบริหารส่วนตำบลซับสมบูรณ์ อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี ซับสมบูรณ์ องค์การบริหารส่วนตำบลท่าโรง อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี ท่าโรง องค์การบริหารส่วนตำบลน้ำร้อน อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี น้ำร้อน องค์การบริหารส่วนตำบลบ่อรัง อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี บ่อรัง องค์การบริหารส่วนตำบลบึงกระจับ อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี บึงกระจับ องค์การบริหารส่วนตำบลพุขาม อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี พุขาม องค์การบริหารส่วนตำบลพุเตย อ.วิเชียรบุรี จ.เพชรบูรณ์ วิเชียรบุรี พุเตย องค์การบริหาร",
       "raw_metadata": {
         "entity_count": 131,
         "subdomain": "pnb"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun:nacc:cases_and_ita",
@@ -164,7 +164,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-01-15T08:00:00.000Z",
       "content_hash": "f9c5ca9dc6594f302a6a0f5748a2c29e761a49e870a906700cf86de12b0e443e",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดเพชรบูรณ์ เพชรบูรณ์ บัญชีทรัพย์สิน/ร่ำรวยผิดปกติ ไม่มีมูล! ป.ป.ช.ตีตกข้อกล่าวหา‘ณัฐวุฒิ พั้วช่วย’อดีตสมาชิกสภา‘อบจ.เพชรบูรณ์’ร่ำรวยผิดปกติ สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี นายกอบจ.เพชรบูรณ์ รอด! ป.ป.ช.ชี้มูลอาญา-วินัย 'ขรก.-จนท.30 คน ปกปิดข่าวประกวดราคา สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.เพชรบูรณ์ ลงพื้นที่ตรวจสอบ “ห้องเย็นร้าง 3.9 ล้าน” topnews.co.th ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.เพชรบูรณ์ ลุยตรวจทุจริต ห้องเย็น 3.9 ล้าน สร้างเสร็จแล้วร้าง-ยังใช้งานไม่ได้ ข่าวสด ภารกิจป้องกันการทุจริต ป.ป.ช.ตีตกข้อกล่าวหา ‘อดีตนายก ทต.บ่อไทย’ จ.เพชรบูรณ์ ปมเปิดใช้งานศูนย์เด็กเล็ก ชี้ไม่มีมูล Matichon Online ลงพื้นที่ตรวจสอบ/ไต่สวน ในประเทศ - ป.ป.ช.เพชรบูรณ์ รุดตรวจสอบ-นายกฯอบต.ใช้งบหลวง'ดึงไฟเข้าธุรกิจส่วนตัว' แนวหน้า ภารกิจป้องกันการทุจริต ในประเทศ - ป.ป.ช.เพชรบูรณ์ขยับ! จี้ซ่อมถนนคอนกรีตหมู่1 'บ้านวังรี' หลังพบพังยับใน4เดือน แนวหน้า ชี้มูลความผิด/ดำเนินคดี (คลิป)ปปช.เพชรบูรณ์ ฟันกราวรูด!นายก อบต.พื้นที่หล่มสัก เกือบครึ่งร้อย ซื้อที่ดินแพงเกินจริง-เร่งทำเสร็จภายในวันเดียว ผู้จัดการออนไลน์ ลงพื้นที่ตรวจสอบ/ไต่สวน ‘ป.ป.ช.’ เพชรบูรณ์ เปิดผลตรวจสอบทุจริตคอรัปชั่น ต.ค.65-มิ.ย.66 รวมกว่า 60 เรื่อง มติชนออนไลน์ ภารกิจป้องกันการทุจริต ป.ป.ช.เพชรบูรณ์ ย่องตรวจ เสาไฟรูปช้าง ต้นละแสนสี่ พบมีชำรุด อุปกรณ์สูญหาย Thairath.co.th ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ชี้มูลอาญา นายก อบต.วังหิน เพชรบูรณ์- 2 เจ้าของร้านก่อสร้าง ทุจริตจ้างเหมาถมดิน สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ศาลฎีกาฯยกคำร้องรองนายก อบต. ท่าพล จ.เพชรบูรณ์ ยื่นเท็จ ป.ป.ช.3 ครั้ง ขาดอายุความ สำนักข่าวอิศรา ภารกิจป้องกันการทุจริต ‘นพรัตน์-บิ๊ก พศ.’โดนอีก! ป.ป.ช.แจ้งข้อหาพันทุจริตเงินทอนวัดญาณเมธี จ.เพชรบูรณ์ สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช. ตั้งอนุไต่สวนเหมืองทอง \"พิจิตร-พิษณุโลก-เพชรบูรณ์\" ปมให้สัมปทานมิชอบ พ่วงจ่ายสินบนเจ้าหน้าที่รัฐ ThaiPublica",
@@ -172,8 +172,8 @@
         "item_count": 14,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun:mots:tourism_monthly",
@@ -199,8 +199,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T23:25:25.696Z",
-      "source_modified_at": "2027-01-01T23:25:25.696Z",
+      "source_created_at": "2027-01-02T05:19:50.695Z",
+      "source_modified_at": "2027-01-02T05:19:50.695Z",
       "content_hash": "3973c89deb8cbcf084f525201e778d5742b414cd2bb048ac67c552193934217c",
       "search_text": "สถิติท่องเที่ยว จังหวัดเพชรบูรณ์ Phetchabun ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 2817509 คน รายได้ 10013.6 ล้านบาท",
       "raw_metadata": {
@@ -220,8 +220,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T23:25:25.696Z",
-      "updated_at": "2027-01-01T23:25:25.696Z"
+      "fetched_at": "2027-01-02T05:19:50.695Z",
+      "updated_at": "2027-01-02T05:19:50.695Z"
     },
     {
       "id": "phetchabun:ckan:b853e2a1-7ca4-437b-9276-80a9bfa2175e",
@@ -254,8 +254,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:1e092900-2f18-442d-9f2c-5bd7cc5170ba",
@@ -289,8 +289,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:3acce288-2675-46fd-b86b-3c4962c51df6",
@@ -324,8 +324,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -361,8 +361,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:495c6de8-d25e-48ef-9ee6-1e417518170c",
@@ -397,8 +397,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:34cf85fd-312c-45eb-9286-7ac2a56c6ac9",
@@ -432,8 +432,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:e0cb8d24-702f-453f-b11d-ec43079783b7",
@@ -467,8 +467,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:091fe79a-32e9-4ca5-ae78-7e7f2907393a",
@@ -507,8 +507,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:c6d86792-8198-49cb-b79b-a8075c311797",
@@ -542,8 +542,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:2c2aeb38-347c-4819-949a-eae844983292",
@@ -578,8 +578,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:c9d78390-91a1-4c7e-9f90-4e8c3c4f50da",
@@ -613,8 +613,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:70ec8499-9874-427b-a62d-b2ccb692adbe",
@@ -649,8 +649,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:e76ff79f-2ce1-4c8f-9417-370eb2b7ded0",
@@ -686,8 +686,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -720,8 +720,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:2dc22ec0-42ed-4990-aee6-7ccce4ff2d0f",
@@ -755,8 +755,8 @@
           "สถิติทรัพยากรธรรมชาติและสิ่งแวดล้อม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:7f359d14-e0e2-4f71-9162-a6e53f1e0db1",
@@ -791,8 +791,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -829,8 +829,8 @@
           "สาขาการเกษตรและประมง"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:4d4d801c-d1c4-4b4b-bf99-9a227bbb7124",
@@ -864,8 +864,8 @@
           "สาขายุติธรรม ความมั่นคง การเมืองและการปกครอง"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:db004533-16c0-4e72-8ba7-4b6a42014dec",
@@ -900,8 +900,8 @@
           "สาธารณภัย"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:50cff4ef-e1de-4fcc-aff0-087b95df69b0",
@@ -936,8 +936,8 @@
           "สาขาการค้าและราคา"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     },
     {
       "id": "phetchabun:ckan:6d3c0c9f-ad27-4892-9179-92e5320dd165",
@@ -974,8 +974,8 @@
           "ส่งเสริมและพัฒนาการท่องเที่ยวเพื่อสร้างสรรค์มูลค่าเพิ่ม"
         ]
       },
-      "fetched_at": "2027-01-01T23:32:41.430Z",
-      "updated_at": "2027-01-01T23:32:41.430Z"
+      "fetched_at": "2027-01-02T05:27:10.320Z",
+      "updated_at": "2027-01-02T05:27:10.320Z"
     }
   ],
   "env_readings": [
@@ -989,22 +989,22 @@
       "district": "ต.ในเมือง อ.เมือง",
       "latitude": 16.418417,
       "longitude": 101.156556,
-      "primary_value": 31.7,
+      "primary_value": 30.3,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 31.7,
-        "pm10": 50,
-        "aqi": 77,
-        "o3": 26,
-        "co": 0.2,
-        "no2": 4,
+        "pm25": 30.3,
+        "pm10": 47,
+        "aqi": 72,
+        "o3": 27,
+        "co": 0.3,
+        "no2": 2,
         "so2": 4,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ในเมือง อ.เมือง, เพชรบูรณ์"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:air_quality:open_meteo:phetchabun_center",
@@ -1016,19 +1016,73 @@
       "district": "อ.เมืองเพชรบูรณ์",
       "latitude": 16.400002,
       "longitude": 101.20001,
-      "primary_value": 7.2,
+      "primary_value": 8.5,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 7.2,
-        "pm10": 7.3,
-        "us_aqi": 53,
-        "ozone": 8,
-        "no2": 16,
+        "pm25": 8.5,
+        "pm10": 8.9,
+        "us_aqi": 51,
+        "ozone": 120,
+        "no2": 1.1,
         "provider": "Open-Meteo Atmospheric Model"
       },
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:2985",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "S.33",
+      "station_name": "บ้านท่าไฮหยอง",
+      "district": "อ.หล่มเก่า",
+      "latitude": 17.00406,
+      "longitude": 101.3529,
+      "primary_value": 192.41,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 192.41,
+        "waterlevel_m": null,
+        "storage_percent": 9.94,
+        "situation_level": 1,
+        "river": "แม่น้ำป่าสัก",
+        "diff_wl_bank": 6.52,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "ตาดกลอย",
+        "agency": "ชป."
+      },
       "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:2915",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "N.73",
+      "station_name": "บ้านทานตะวัน",
+      "district": "อ.เขาค้อ",
+      "latitude": 16.56912,
+      "longitude": 100.89179,
+      "primary_value": 685.81,
+      "primary_unit": "ม.รทก.",
+      "status_label": "น้ำน้อยวิกฤติ",
+      "metrics": {
+        "waterlevel_msl": 685.81,
+        "waterlevel_m": null,
+        "storage_percent": 9.89,
+        "situation_level": 1,
+        "river": "น้ำเข็ก",
+        "diff_wl_bank": 7.93,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หนองแม่นา",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:8270289",
@@ -1040,22 +1094,22 @@
       "district": "อ.หล่มเก่า",
       "latitude": 16.94808,
       "longitude": 101.21521,
-      "primary_value": 164.86,
+      "primary_value": 164.85,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 164.86,
+        "waterlevel_msl": 164.85,
         "waterlevel_m": null,
-        "storage_percent": 0.97,
+        "storage_percent": 0.92,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 6.05,
+        "diff_wl_bank": 6.06,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หินฮาว",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T02:30:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:693",
@@ -1067,22 +1121,22 @@
       "district": "อ.หล่มสัก",
       "latitude": 16.78151,
       "longitude": 101.2467,
-      "primary_value": 140.37,
+      "primary_value": 140.36,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 140.37,
+        "waterlevel_msl": 140.36,
         "waterlevel_m": null,
-        "storage_percent": 28.83,
+        "storage_percent": 28.66,
         "situation_level": 2,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 4.1,
+        "diff_wl_bank": 4.11,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หล่มสัก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2881",
@@ -1094,22 +1148,22 @@
       "district": "อ.เมืองเพชรบูรณ์",
       "latitude": 16.42322,
       "longitude": 101.16208,
-      "primary_value": 110.39,
+      "primary_value": 110.38,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 110.39,
+        "waterlevel_msl": 110.38,
         "waterlevel_m": null,
-        "storage_percent": 24.25,
+        "storage_percent": 24.11,
         "situation_level": 2,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 5.31,
+        "diff_wl_bank": 5.32,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ในเมือง",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2799",
@@ -1135,62 +1189,8 @@
         "tambon": "สระประดู่",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:2985",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "S.33",
-      "station_name": "บ้านท่าไฮหยอง",
-      "district": "อ.หล่มเก่า",
-      "latitude": 17.00406,
-      "longitude": 101.3529,
-      "primary_value": 192.42,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 192.42,
-        "waterlevel_m": null,
-        "storage_percent": 10.08,
-        "situation_level": 2,
-        "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 6.51,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "ตาดกลอย",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:2915",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "N.73",
-      "station_name": "บ้านทานตะวัน",
-      "district": "อ.เขาค้อ",
-      "latitude": 16.56912,
-      "longitude": 100.89179,
-      "primary_value": 685.82,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 685.82,
-        "waterlevel_m": null,
-        "storage_percent": 10,
-        "situation_level": 2,
-        "river": "น้ำเข็ก",
-        "diff_wl_bank": 7.92,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หนองแม่นา",
-        "agency": "ชป."
-      },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1178947",
@@ -1217,7 +1217,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:700",
@@ -1229,22 +1229,22 @@
       "district": "อ.หนองไผ่",
       "latitude": 16.11497,
       "longitude": 101.09709,
-      "primary_value": 90.39,
+      "primary_value": 90.37,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 90.39,
+        "waterlevel_msl": 90.37,
         "waterlevel_m": null,
-        "storage_percent": 40.62,
+        "storage_percent": 40.21,
         "situation_level": 3,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 3.15,
+        "diff_wl_bank": 3.17,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "นาเฉลียง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1178949",
@@ -1271,7 +1271,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:2576",
@@ -1298,7 +1298,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:691",
@@ -1310,130 +1310,22 @@
       "district": "อ.เมืองเพชรบูรณ์",
       "latitude": 16.44786,
       "longitude": 101.17017,
-      "primary_value": 111.22,
+      "primary_value": 111.19,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 111.22,
+        "waterlevel_msl": 111.19,
         "waterlevel_m": null,
-        "storage_percent": 30.62,
+        "storage_percent": 30.36,
         "situation_level": 3,
         "river": "แม่น้ำป่าสัก",
-        "diff_wl_bank": 5.91,
+        "diff_wl_bank": 5.93,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สะเดียง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316433",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.19",
-      "station_name": "คลองกองทูล",
-      "district": "อ.หนองไผ่",
-      "latitude": 15.937227,
-      "longitude": 101.094117,
-      "primary_value": 80.98,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 80.98,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 80.98,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "กองทูล",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316420",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.4",
-      "station_name": "เพชรบูรณ์",
-      "district": "อ.เมืองเพชรบูรณ์",
-      "latitude": 16.365006,
-      "longitude": 101.155818,
-      "primary_value": 108.46,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 108.46,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 108.46,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ชอนไพร",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316430",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.16",
-      "station_name": "คลองปู่เจ้า",
-      "district": "อ.เมืองเพชรบูรณ์",
-      "latitude": 16.146186,
-      "longitude": 101.08415,
-      "primary_value": 93.18,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 93.18,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 93.18,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ห้วยสะแก",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "phetchabun:water_level:thaiwater:1316434",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TS.20",
-      "station_name": "คลองท่าเสา",
-      "district": "อ.หนองไผ่",
-      "latitude": 15.893215,
-      "longitude": 101.09118,
-      "primary_value": 80.84,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 80.84,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 80.84,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เพชรละคร",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1316431",
@@ -1459,8 +1351,8 @@
         "tambon": "วังโบสถ์",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:water_level:thaiwater:1316429",
@@ -1472,22 +1364,130 @@
       "district": "อ.หล่มสัก",
       "latitude": 16.744616,
       "longitude": 101.228165,
-      "primary_value": 138.37,
+      "primary_value": 138.38,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 138.37,
+        "waterlevel_msl": 138.38,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 138.37,
+        "diff_wl_bank": 138.38,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "หนองไขว่",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316434",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.20",
+      "station_name": "คลองท่าเสา",
+      "district": "อ.หนองไผ่",
+      "latitude": 15.893215,
+      "longitude": 101.09118,
+      "primary_value": 80.83,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 80.83,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 80.83,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เพชรละคร",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316433",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.19",
+      "station_name": "คลองกองทูล",
+      "district": "อ.หนองไผ่",
+      "latitude": 15.937227,
+      "longitude": 101.094117,
+      "primary_value": 80.97,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 80.97,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 80.97,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "กองทูล",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316430",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.16",
+      "station_name": "คลองปู่เจ้า",
+      "district": "อ.เมืองเพชรบูรณ์",
+      "latitude": 16.146186,
+      "longitude": 101.08415,
+      "primary_value": 93.18,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 93.18,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 93.18,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ห้วยสะแก",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:water_level:thaiwater:1316420",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TS.4",
+      "station_name": "เพชรบูรณ์",
+      "district": "อ.เมืองเพชรบูรณ์",
+      "latitude": 16.365006,
+      "longitude": 101.155818,
+      "primary_value": 108.46,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 108.46,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 108.46,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ชอนไพร",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:501335",
@@ -1499,17 +1499,17 @@
       "district": "อ.วังโป่ง",
       "latitude": 16.375355,
       "longitude": 100.869106,
-      "primary_value": 7.5,
+      "primary_value": 4.5,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 7.5,
-        "rain_1h": 0.5,
+        "rain_24h": 4.5,
+        "rain_1h": 0,
         "tambon": "ซับเปิบ",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:1121271",
@@ -1521,17 +1521,17 @@
       "district": "อ.หล่มเก่า",
       "latitude": 17.082167,
       "longitude": 101.45538,
-      "primary_value": 2.8,
+      "primary_value": 3.4,
       "primary_unit": "มม./24ชม.",
       "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 2.8,
-        "rain_1h": 0,
+        "rain_24h": 3.4,
+        "rain_1h": 0.4,
         "tambon": "ศิลา",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:690",
@@ -1552,8 +1552,8 @@
         "tambon": "ในเมือง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:691",
@@ -1574,8 +1574,8 @@
         "tambon": "สะเดียง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:692",
@@ -1596,8 +1596,8 @@
         "tambon": "ชนแดน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:693",
@@ -1618,8 +1618,8 @@
         "tambon": "หล่มสัก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:695",
@@ -1640,8 +1640,8 @@
         "tambon": "หล่มเก่า",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:696",
@@ -1662,8 +1662,8 @@
         "tambon": "ตาดกลอย",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:698",
@@ -1684,8 +1684,8 @@
         "tambon": "ท่าโรง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:699",
@@ -1706,8 +1706,8 @@
         "tambon": "ศรีเทพ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:700",
@@ -1728,8 +1728,8 @@
         "tambon": "นาเฉลียง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:701",
@@ -1750,8 +1750,8 @@
         "tambon": "หนองไผ่",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:702",
@@ -1772,8 +1772,8 @@
         "tambon": "บึงสามพัน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:704",
@@ -1794,8 +1794,8 @@
         "tambon": "วังโป่ง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:rainfall:thaiwater:705",
@@ -1816,8 +1816,86 @@
         "tambon": "ทุ่งสมอ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:weather:tmd:48379",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48379",
+      "station_name": "สถานีอุตุนิยมวิทยา เพชรบูรณ์",
+      "district": "สถานีเพชรบูรณ์",
+      "latitude": 16.43333,
+      "longitude": 101.15,
+      "primary_value": 19.9,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 19.9,
+        "max_temp_c": 34.8,
+        "min_temp_c": 19.5,
+        "relative_humidity_pct": 87,
+        "pressure_hpa": 1013.33,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:weather:tmd:48374",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48374",
+      "station_name": "สถานีอุตุนิยมวิทยา หล่มสัก",
+      "district": "สถานีหล่มสัก",
+      "latitude": 16.77361,
+      "longitude": 101.24944,
+      "primary_value": 21.2,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 21.2,
+        "max_temp_c": 34.1,
+        "min_temp_c": 20.9,
+        "relative_humidity_pct": 76,
+        "pressure_hpa": 1018.67,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 3,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "phetchabun:weather:tmd:48413",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48413",
+      "station_name": "สถานีอุตุนิยมวิทยา วิเชียรบุรี",
+      "district": "สถานีวิเชียรบุรี",
+      "latitude": 15.657,
+      "longitude": 101.108,
+      "primary_value": 19.3,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 19.3,
+        "max_temp_c": 34.7,
+        "min_temp_c": 18.6,
+        "relative_humidity_pct": 86,
+        "pressure_hpa": 1017.51,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "phetchabun:hotspot:firms_viirs:phetchabun",
@@ -1929,7 +2007,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2027-01-01T19:17:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     }
   ],
   "news": [
@@ -1948,7 +2026,7 @@
         "ต้านทุจริต",
         "บัญชีทรัพย์สิน/ร่ำรวยผิดปกติ"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun_nacc_18f57a236e94d58d25197634",
@@ -1965,7 +2043,7 @@
         "ต้านทุจริต",
         "ชี้มูลความผิด/ดำเนินคดี"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun_nacc_00035e1fde3664a7df179694",
@@ -1982,7 +2060,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun_nacc_d8b28ff0bd0713b3b760cca9",
@@ -1999,7 +2077,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun_nacc_d6a128bc99a51361a5d56fa9",
@@ -2016,7 +2094,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "phetchabun_nacc_6780de35ae8d9435ee971897",
@@ -2033,7 +2111,23 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
+    },
+    {
+      "id": "phetchabun_news_b33062e6abc240dbd9760d81",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "สังเกตการณ์การสมัครรับเลือกตั้งสมาชิกสภาเทศบาลเมืองเพชรบูรณ์ เขตเลือกตั้งที่3 (แทนตำแหน่งที่ว่าง) ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "สังเกตการณ์การสมัครรับเลือกตั้งสมาชิกสภาเทศบาลเมืองเพชรบูรณ์ เขตเลือกตั้งที่3 (แทนตำแหน่งที่ว่าง) ข่าว/กิจกรรม สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DRW5IVjUxb01PSHVSN2c1SEFaWlZaQjE4Ty1hQzIwblU5VnU3c0lybFlyVkNBX0RZTDJ3ZVhxcGZwQ1JmUVYzbjJMRzZ1YjExT25vTHAyMGRyODhDUFZ2YlpEZlA5alFReE53VFdldDVEMmNC?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2027-01-01T17:07:53.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
       "id": "phetchabun_news_a3b525db4b7bf37220cdbb82",
@@ -2049,23 +2143,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
-    },
-    {
-      "id": "phetchabun_news_f45a0e1812e87cd4b5d58ffa",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "พิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "พิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWjRGbVdpOVd3cjNTajN1TzdZdDZlWkd1YUJ5cVNydXpnaXVncHVEdG8yX0VNMGRROTNtZ1BJMEZId05KRkRhSEVIdzFac3BUVXppSTJqamtBLVNBTnUzS1ZWTGpTd3ZSQm1pWUxwRXN0YWUy?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-12-30T08:56:09.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
       "id": "phetchabun_news_e14ab925801b0508c93d7644",
@@ -2081,23 +2159,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
-      "id": "phetchabun_news_2a059be0e19383c0808bb4fe",
+      "id": "phetchabun_news_f45a0e1812e87cd4b5d58ffa",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_news_rss",
-      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมคณะกรมการจังหวัดและส่วนราชการประจำจังหวัดเพชรบูรณ์ ครั้งที่ 9/2569” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมคณะกรมการจังหวัดและส่วนราชการประจำจังหวัดเพชรบูรณ์ ครั้งที่ 9/2569” สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnFOcXZSOWNqbkZSNnBna0FlOTRHa0E1cjk4Z0V0Rkh2ZVNDUlE3WG1tMzY5QUN2ZGk5bTRoUWJfQS1xeEdVb3ZHOUw3YS1HTGpBLWt5cnZ3SFVtempVV0dfVlRzaFEyZ0hGUUdEdmM1WnJPUGpweEpLY2FndUdoSDl5eW0zS3huc2ZtTzFHeVE1V3RXLXhHQjV4LWtUREFIUms5MFk1clZUdHVBWTBCQ0d5T184cHgzdm1jSmI2dzVQcnVqR2lnOC14UGt4UW42bEhfSW9uYmt2dDl1Z1NZbF9kRFgzOXpqT3I5WlN4NHVKR2RBMEE3Ym1tSDh4WlJaWS1qSVpHVmRvMWo2azNvSTRCaXRQd29rdXhpa0hZYm5oLUNtYXI0LUd6VDJWdFp0M0xn?oc=5",
-      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-09-28T07:00:00.000Z",
+      "title": "พิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "พิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWjRGbVdpOVd3cjNTajN1TzdZdDZlWkd1YUJ5cVNydXpnaXVncHVEdG8yX0VNMGRROTNtZ1BJMEZId05KRkRhSEVIdzFac3BUVXppSTJqamtBLVNBTnUzS1ZWTGpTd3ZSQm1pWUxwRXN0YWUy?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-30T08:56:09.000Z",
       "tags": [
         "เพชรบูรณ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
       "id": "phetchabun_news_71358c901e3770a04522b934",
@@ -2113,55 +2191,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
-    },
-    {
-      "id": "phetchabun_news_8db8c51a5497d627dccaa63c",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมหัวหน้าส่วนราชการ ครั้งที่ 10/2569 ติดตามภารกิจสำคัญและขับเคลื่อนการพัฒนาจังหวัด” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมหัวหน้าส่วนราชการ ครั้งที่ 10/2569 ติดตามภารกิจสำคัญและขับเคลื่อนการพัฒนาจังหวัด” สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOSk5QYloyV0ZnSDh4MEhNMkxkNFh5UkpGWkJINW5VNlhBY3UxcVBjSzNiNWUtRTNwdVBpMl9wQnlPN0JDOTB4OU9hVXZtYUZaWXVrNU5weVFzLU9KWDYxYlBVVlRzcFFMaHNTYkM3QVlVaXhrN0k3U2loRmtPbXVwMElvV1FnbTlPMU9tMFpLTjZ1VjJYeEJhN0x3aU5QRFNlNVZVbDBXdDkyODFKdDBMRjR2RnktdG1PZXRQel9lTE1jejBPQm90OTJfckQtWGlibW42aTJoWGNDN3l0T0prZlVmekZ1Q1MyNjFmMW9nU3RfcjU5WkFkVm95VHVhQ2NRcU5pYklZWjkzRXdPd05hMzdDWVZDcWtrZGpDOXlLcmI0blVjVDBidEU3R0RaLXZ3Zlow?oc=5",
-      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-10-29T07:00:00.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
-    },
-    {
-      "id": "phetchabun_news_5418850899dd246c9c178cb2",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "กิจกรรมรัฐพิธีวันที่ระลึกวันคล้ายวันสวรรคต พระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "กิจกรรมรัฐพิธีวันที่ระลึกวันคล้ายวันสวรรคต พระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JX0loZGVKeGZfVks2ZHdXMkw2eHB4VXFGYy14dHQ3Y3Vlc0tJaXd1aFNGZDlWNTZ0cG5ua05TdFNmNzhrWVpQd2I5UDhzVjBTamlLSkpHbEY2UXllMTFYZEk3bnphcnN5SFVUQ0k1bDBseTl2?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-27T23:32:57.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
-    },
-    {
-      "id": "phetchabun_news_d2e3220f5069420e870dce44",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "จังหวัดเพชรบูรณ์ประกอบพิธีเผาดอกไม้จันทน์ ณ วัดเพชรวราราม พระอารามหลวง น้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - NBT CONNEXT",
-      "summary": "จังหวัดเพชรบูรณ์ประกอบพิธีเผาดอกไม้จันทน์ ณ วัดเพชรวราราม พระอารามหลวง น้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnUV9PNlhQLTRSdVR1UWFCaGZiUmxZam1waTQtRzRHOW9LSERfc01tR3F4TldDWkc3OFVQck5HelFSTDYtUGo1WnFVQldQQjhYNDJGX01vSV9ydHRPdmRycmV0XzlRZzF1XzZJdUl4UQ?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-30T06:07:26.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
       "id": "phetchabun_news_4589ed1e5c81da0b47f0fb1f",
@@ -2177,23 +2207,103 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
-      "id": "phetchabun_news_aaaa8bfbe259549fcc88b2f1",
+      "id": "phetchabun_news_0403db291edb9bd4bcf79bcf",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_news_rss",
-      "title": "(ศธจ.เพชรบูรณ์) “ประชุมรับการตรวจราชการและติดตามประเมินผลการจัดการศึกษาของกระทรวงศึกษาธิการ กรณีปกติ รอบที่ 2 ประจำปีงบประมาณ 2569 จังหวัดเพชรบูรณ์” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "(ศธจ.เพชรบูรณ์) “ประชุมรับการตรวจราชการและติดตามประเมินผลการจัดการศึกษาของกระทรวงศึกษาธิการ กรณีปกติ รอบที่ 2 ประจำปีงบประมาณ 2569 จังหวัดเพชรบูรณ์” สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNYlByYmV0ZDhEbUEwb1BpTXphMWh0SFp5UXVYUzl1NE93WW1aRTl2R2FuMXJYdk0yUi1UdGh1R1dDbll2UXg3anNGMVlCQzVZaU5nOURSb1RXdFd0aUhEbHdsa05jMHJXcGxfbUFYNEdiQ3JmVFhjRDV5Nk52TUJQN2pyWWNPRjgwOWpIRFJEdWtEdnVsaWotWF9KaVF5Tkk3VEpTczg4X1VQUVdUTkZmQ0s1bF9aTC13QjVZU2dsSDlCU0JMQmFqVFotQV9qS1g4VDZ2cVBkcGtfd0lINkxnNDA1LWRHaldhWXhhRWV0UHRTcXVqWjRtbktuWEZCMjVUSzdUY2FSTUhLU2xwWXAxUU9HUEdjeTc4STNERHhZNjNrTEg1MDB0dXdwS0FwaHFQ?oc=5",
-      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-08-19T07:00:00.000Z",
+      "title": "สมเด็จพระเทพฯ โปรดเกล้าฯ พระราชทานถ้วยรางวัลกรีฑาสูงอายุ - เพชรบูรณ์ คาดสะพัดไม่ต่ำกว่า 40 ล้าน - ข่าวสด",
+      "summary": "สมเด็จพระเทพฯ โปรดเกล้าฯ พระราชทานถ้วยรางวัลกรีฑาสูงอายุ - เพชรบูรณ์ คาดสะพัดไม่ต่ำกว่า 40 ล้าน ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wX2F3bnc4NUlFT3ZRVTBfNEVxaTZ0QzVvcEhTYTJUTHlzaloyanIzcU9mVUpNbTJtLTZ4YVFiVTcxZ3p5M1JiQlZfVThnLW13OVBDQTNyOXM1UQ?oc=5",
+      "agency": "ข่าวสด",
+      "published_at": "2026-12-22T08:52:00.000Z",
       "tags": [
         "เพชรบูรณ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
+    },
+    {
+      "id": "phetchabun_news_d2e3220f5069420e870dce44",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "จังหวัดเพชรบูรณ์ประกอบพิธีเผาดอกไม้จันทน์ ณ วัดเพชรวราราม พระอารามหลวง น้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - NBT CONNEXT",
+      "summary": "จังหวัดเพชรบูรณ์ประกอบพิธีเผาดอกไม้จันทน์ ณ วัดเพชรวราราม พระอารามหลวง น้อมถวายความอาลัยและสำนึกในพระมหากรุณาธิคุณ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง NBT CONNEXT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnUV9PNlhQLTRSdVR1UWFCaGZiUmxZam1waTQtRzRHOW9LSERfc01tR3F4TldDWkc3OFVQck5HelFSTDYtUGo1WnFVQldQQjhYNDJGX01vSV9ydHRPdmRycmV0XzlRZzF1XzZJdUl4UQ?oc=5",
+      "agency": "NBT CONNEXT",
+      "published_at": "2026-12-30T06:07:26.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:27:45.196Z"
+    },
+    {
+      "id": "phetchabun_news_2a059be0e19383c0808bb4fe",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมคณะกรมการจังหวัดและส่วนราชการประจำจังหวัดเพชรบูรณ์ ครั้งที่ 9/2569” - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมคณะกรมการจังหวัดและส่วนราชการประจำจังหวัดเพชรบูรณ์ ครั้งที่ 9/2569” สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnFOcXZSOWNqbkZSNnBna0FlOTRHa0E1cjk4Z0V0Rkh2ZVNDUlE3WG1tMzY5QUN2ZGk5bTRoUWJfQS1xeEdVb3ZHOUw3YS1HTGpBLWt5cnZ3SFVtempVV0dfVlRzaFEyZ0hGUUdEdmM1WnJPUGpweEpLY2FndUdoSDl5eW0zS3huc2ZtTzFHeVE1V3RXLXhHQjV4LWtUREFIUms5MFk1clZUdHVBWTBCQ0d5T184cHgzdm1jSmI2dzVQcnVqR2lnOC14UGt4UW42bEhfSW9uYmt2dDl1Z1NZbF9kRFgzOXpqT3I5WlN4NHVKR2RBMEE3Ym1tSDh4WlJaWS1qSVpHVmRvMWo2azNvSTRCaXRQd29rdXhpa0hZYm5oLUNtYXI0LUd6VDJWdFp0M0xn?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-09-28T07:00:00.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:27:45.196Z"
+    },
+    {
+      "id": "phetchabun_news_f38819d3b88c57d82acd0c52",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "เพชรบูรณ์ พร้อมเป็นเจ้าภาพ ‘กรีฑาสูงอายุฯ ครั้งที่ 31’ ชิงถ้วยพระราชทานฯ คาดทัพนักกีฬาทั่วโลกกว่า 2 พันคนร่วม เงินสะพัด 40 ล้าน - topnews.co.th",
+      "summary": "เพชรบูรณ์ พร้อมเป็นเจ้าภาพ ‘กรีฑาสูงอายุฯ ครั้งที่ 31’ ชิงถ้วยพระราชทานฯ คาดทัพนักกีฬาทั่วโลกกว่า 2 พันคนร่วม เงินสะพัด 40 ล้าน topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15QkJjbmNDdmRZV0RCOTBzWGVhRWdrTENrZS1mV2d5cGFiV0kyanJNRUgwTE45UUhsbkQ5bzItSGJRQmJhamVneGQ0Ml83VmM?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-12-23T08:00:00.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:27:45.196Z"
+    },
+    {
+      "id": "phetchabun_news_b5b101945d2f47e791bc5c27",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "พิธีระลึกวันคล้ายสวรรคตในพระบาทสมเด็จพระมงกุฎเกล้าเจ้าอยู่หัว ”วันสมเด็จพระมหาธีรราชเจ้า” ข่าว/กิจกรรม - - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "พิธีระลึกวันคล้ายสวรรคตในพระบาทสมเด็จพระมงกุฎเกล้าเจ้าอยู่หัว ”วันสมเด็จพระมหาธีรราชเจ้า” ข่าว/กิจกรรม - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HcHAtbWF4TXFnV1NTRkhvWUtBQlJXRFV3SjhUS3hBT0VpeEN0NC1oU0pyRUlNd2k2cFRsVm8wYS1RTnpMWTZqNlpqbWFYc2ZqajUwQnBHend6SnNzQlpsTDlVQ25Kc29MblhlWWpRZlVOa3RtZEE?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-12-15T04:56:41.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:27:45.196Z"
+    },
+    {
+      "id": "phetchabun_news_8db8c51a5497d627dccaa63c",
+      "province_slug": "phetchabun",
+      "source_id": "phetchabun_news_rss",
+      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมหัวหน้าส่วนราชการ ครั้งที่ 10/2569 ติดตามภารกิจสำคัญและขับเคลื่อนการพัฒนาจังหวัด” - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมหัวหน้าส่วนราชการ ครั้งที่ 10/2569 ติดตามภารกิจสำคัญและขับเคลื่อนการพัฒนาจังหวัด” สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOSk5QYloyV0ZnSDh4MEhNMkxkNFh5UkpGWkJINW5VNlhBY3UxcVBjSzNiNWUtRTNwdVBpMl9wQnlPN0JDOTB4OU9hVXZtYUZaWXVrNU5weVFzLU9KWDYxYlBVVlRzcFFMaHNTYkM3QVlVaXhrN0k3U2loRmtPbXVwMElvV1FnbTlPMU9tMFpLTjZ1VjJYeEJhN0x3aU5QRFNlNVZVbDBXdDkyODFKdDBMRjR2RnktdG1PZXRQel9lTE1jejBPQm90OTJfckQtWGlibW42aTJoWGNDN3l0T0prZlVmekZ1Q1MyNjFmMW9nU3RfcjU5WkFkVm95VHVhQ2NRcU5pYklZWjkzRXdPd05hMzdDWVZDcWtrZGpDOXlLcmI0blVjVDBidEU3R0RaLXZ3Zlow?oc=5",
+      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "published_at": "2026-10-29T07:00:00.000Z",
+      "tags": [
+        "เพชรบูรณ์",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
       "id": "phetchabun_news_280bc4caf565f4e5095dfd75",
@@ -2209,55 +2319,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     },
     {
-      "id": "phetchabun_news_cb795ca25761621ca6f2bb83",
+      "id": "phetchabun_news_5418850899dd246c9c178cb2",
       "province_slug": "phetchabun",
       "source_id": "phetchabun_news_rss",
-      "title": "ผู้ว่าฯ เพชรบูรณ์ พร้อมนายกเหล่ากาชาดจังหวัดเพชรบูรณ์ และหัวหน้าส่วนราชการ ร่วมแต่งกายชุดไทย ในโอกาสประเทศไทยเสนอ “ชุดไทย” ขึ้นทะเบียนมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ ต่อ UNESCO - กรมประชาสัมพันธ์",
-      "summary": "ผู้ว่าฯ เพชรบูรณ์ พร้อมนายกเหล่ากาชาดจังหวัดเพชรบูรณ์ และหัวหน้าส่วนราชการ ร่วมแต่งกายชุดไทย ในโอกาสประเทศไทยเสนอ “ชุดไทย” ขึ้นทะเบียนมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ ต่อ UNESCO กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4ZnpwUDdycU54QzV5MUFEcjlLWHd2MGZ1LTVqTEhxNExYNlV4dlJ6ZVVxQWtRdF9PaW05cjF1ODcwMWVOUXRIS1ZmcW95cE52YnJYTXZtWWlvZUpTTElwTDczY0QtZ1hMVFFDQkc4ZFBibUFnaHc?oc=5",
-      "agency": "กรมประชาสัมพันธ์",
-      "published_at": "2026-11-26T08:00:00.000Z",
+      "title": "กิจกรรมรัฐพิธีวันที่ระลึกวันคล้ายวันสวรรคต พระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "กิจกรรมรัฐพิธีวันที่ระลึกวันคล้ายวันสวรรคต พระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JX0loZGVKeGZfVks2ZHdXMkw2eHB4VXFGYy14dHQ3Y3Vlc0tJaXd1aFNGZDlWNTZ0cG5ua05TdFNmNzhrWVpQd2I5UDhzVjBTamlLSkpHbEY2UXllMTFYZEk3bnphcnN5SFVUQ0k1bDBseTl2?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2026-10-27T23:32:57.000Z",
       "tags": [
         "เพชรบูรณ์",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
-    },
-    {
-      "id": "phetchabun_news_4b6d4bd0375a120a2733a54f",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมหัวหน้าส่วนราชการจังหวัดเพชรบูรณ์ ครั้งที่ 7/2569 ขับเคลื่อนนโยบายและติดตามภารกิจสำคัญของจังหวัด” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประชุมหัวหน้าส่วนราชการจังหวัดเพชรบูรณ์ ครั้งที่ 7/2569 ขับเคลื่อนนโยบายและติดตามภารกิจสำคัญของจังหวัด” สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTlAwb2RBbGVqdTBDOGdqSVVTYkFOM1Q0WWdSZlhiNWRJakJ6dTVlVnRiYVhGaEpCaUlHakFHdUVoMTF1U0VlMGVWc1dLQ2xtaTdSX3d5MnpJUFJUWGoyTUxOWVVUTmhkSnZYazQ1eHAtQ1U0QkFvcGVKNVYtWXVxY3JuQWtDN3YzNEZ4bXZjOVBUc052UG1uamRscEs4X19tWlNCNkFuTWpMbDZFbEVVV09iTkxjeXMxWFFlN19qQjlNWXBHejFXaG1oOUhjMXRMaElvTjIydmk1VnEzemsyNWN1VjhvZUpzZGZtWUZkMGQ2X2FOLVNNeVBtSnczSTNkWW8zTTVBNTVYTVZOMHRpVU1xUzRwWEpGM0ZoMDZGcm84VXZxMk9WWHlmQXpWSWVRTzg4?oc=5",
-      "agency": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "published_at": "2026-07-27T07:00:00.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
-    },
-    {
-      "id": "phetchabun_news_f30a864d11a2e54ff11561a5",
-      "province_slug": "phetchabun",
-      "source_id": "phetchabun_news_rss",
-      "title": "จังหวัดเพชรบูรณ์ประกอบพิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ และ พิธีลอยเถ้าดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - NBT CONNEXT",
-      "summary": "จังหวัดเพชรบูรณ์ประกอบพิธีบำเพ็ญกุศลเถ้าดอกไม้จันทน์ และ พิธีลอยเถ้าดอกไม้จันทน์ งานพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwRnAwVC1mMWdWdzh1TXRUYngzd3NPUnR0NFY0YW9yc3BNcFFMa1lKdjU4NFZNYkttY01mbGlHRW1XcG5SOXA1Y3IzOGlaV3ZkeGFacndlZ1EwQW5vX1lsamQ4Y2ZZRUZKOFhyTQ?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-12-17T08:00:00.000Z",
-      "tags": [
-        "เพชรบูรณ์",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:33:14.360Z"
+      "fetched_at": "2027-01-02T05:27:45.196Z"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "province": "sukhothai",
-  "generated_at": "2027-01-01T23:32:08.594Z",
+  "generated_at": "2027-01-02T05:26:37.927Z",
   "stats": {
-    "checked": 476,
-    "inserted": 476,
+    "checked": 478,
+    "inserted": 478,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "sukhothai_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "sukhothai_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T23:21:53.553Z",
-      "source_modified_at": "2027-01-01T23:21:53.553Z",
+      "source_created_at": "2027-01-02T05:16:19.539Z",
+      "source_modified_at": "2027-01-02T05:16:19.539Z",
       "content_hash": "c6b0784c4c8e20ecb88d13b3982c48140fafbbb7e32077a252669edd972e9421",
       "search_text": "รายชื่ออำเภอจังหวัดสุโขทัย Sukhothai 9 อำเภอ 86 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 6401 อำเภอเมืองสุโขทัย Mueang Sukhothai 64000 ธานี, บ้านสวน, เมืองเก่า, ปากแคว, ยางซ้าย, บ้านกล้วย, บ้านหลุม, ตาลเตี้ย, ปากพระ, วังทองแดง 6402 อำเภอบ้านด่านลานหอย Ban Dan Lan Hoi 64140 ลานหอย, บ้านด่าน, วังตะคร้อ, วังน้ำขาว, ตลิ่งชัน, หนองหญ้าปล้อง, วังลึก 6403 อำเภอคีรีมาศ Khiri Mat 64160 โตนด, ทุ่งหลวง, บ้านป้อม, สามพวง, ศรีคีรีมาศ, หนองจิก, นาเชิงคีรี, หนองกระดิ่ง, บ้านน้ำพุ, ทุ่งยางเมือง 6404 อำเภอกงไกรลาศ Kong Krailat 64170 กง, บ้านกร่าง, ไกรนอก, ไกรกลาง, ไกรใน, ดงเดือย, ป่าแฝก, กกแรต, ท่าฉนวน, หนองตูม, บ้านใหม่สุขเกษม 6405 อำเภอศรีสัชนาลัย Si Satchanalai 64130 หาดเสี้ยว, ป่างิ้ว, แม่สำ, แม่สิน, บ้านตึก, หนองอ้อ, ท่าชัย, ศรีสัชนาลัย, ดงคู่, บ้านแก่ง, สารจิตร 6406 อำเภอศรีสำโรง Si Samrong 64120 คลองตาล, วังลึก, สามเรือน, บ้านนา, วังทอง, นาขุนไกร, เกาะตาเลี้ยง, วัดเกาะ, บ้านไร่, ทับผึ้ง, บ้านซ่าน, วังใหญ่, ราวต้นจันทร์ 6407 อำเภอสวรรคโลก Sawankhalok 64110 เมืองสวรรคโลก, ในเมือง, คลองกระจง, วังพิณพาทย์, วังไม้ขอน, ย่านยาว, นาทุ่ง, คลองยาง, เมืองบางยม, ท่าทอง, ปากน้ำ, ป่ากุมเกาะ, เมืองบางขลัง, หนองกลับ 6408 อำเภอศรีนคร Si Nakhon 64180 ศรีนคร, นครเดิฐ, น้ำขุม, คลองมะพลับ, หนองบัว 6409 อำเภอทุ่งเสลี่ยม Thung Saliam 64150 บ้านใหม่ไชยมงคล, ไทยชนะศึก, ทุ่งเสลี่ยม, กลางดง, เขาแก้วศรีสมบูรณ์",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 86,
         "province_code": "64"
       },
-      "fetched_at": "2027-01-01T23:21:53.553Z",
-      "updated_at": "2027-01-01T23:21:53.553Z"
+      "fetched_at": "2027-01-02T05:16:19.539Z",
+      "updated_at": "2027-01-02T05:16:19.539Z"
     },
     {
       "id": "sukhothai:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://sti.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
-      "source_modified_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
+      "source_modified_at": "2027-01-02T05:16:27.727Z",
       "content_hash": "56f202bcd3fd081705a14b7cb96734694b47652413ffb759be26e3601bce3cec",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดสุโขทัย สุโขทัย อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกกแรต อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ กกแรต องค์การบริหารส่วนตำบลกง อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ กง องค์การบริหารส่วนตำบลไกรกลาง อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ ไกรกลาง องค์การบริหารส่วนตำบลไกรนอก อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ ไกรนอก องค์การบริหารส่วนตำบลไกรใน อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ ไกรใน องค์การบริหารส่วนตำบลดงเดือย อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ ดงเดือย องค์การบริหารส่วนตำบลท่าฉนวน อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ ท่าฉนวน องค์การบริหารส่วนตำบลบ้านใหม่สุขเกษม อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ บ้านใหม่สุขเกษม องค์การบริหารส่วนตำบลป่าแฝก อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ ป่าแฝก องค์การบริหารส่วนตำบลหนองตูม อ.กงไกรลาศ จ.สุโขทัย กงไกรลาศ หนองตูม องค์การบริหารส่วนตำบลโตนด อ.คีรีมาศ จ.สุโขทัย คีรีมาศ โตนด องค์การบริหารส่วนตำบลทุ่งยางเมือง อ.คีรีมาศ จ.สุโขทัย คีรีมาศ ทุ่งยางเมือง องค์การบริหารส่วนตำบลนาเชิงคีรี อ.คีรีมาศ จ.สุโขทัย คีรีมาศ นาเชิงคีรี องค์การบริหารส่วนตำบลบ้านน้ำพุ อ.คีรีมาศ จ.สุโขทัย คีรีมาศ บ้านน้ำพุ องค์การบริหารส่วนตำบลบ้านป้อม อ.คีรีมาศ จ.สุโขทัย คีรีมาศ บ้านป้อม องค์การบริหารส่วนตำบลศรีคีรีมาศ อ.คีรีมาศ จ.สุโขทัย คีรีมาศ ศรีคีรีมาศ องค์การบริหารส่วนตำบลสามพวง อ.คีรีมาศ จ.สุโขทัย คีรีมาศ สามพวง องค์การบริหารส่วนตำบลหนองกระดิ่ง อ.คีรีมาศ จ.สุโขทัย คีรีมาศ หนองกระดิ่ง องค์การบริหารส่วนตำบลหนองจิก อ.คีรีมาศ จ.สุโขทัย คีรีมาศ หนองจิก องค์การบริหารส่วนตำบลทุ่งเสลี่ยม อ.ทุ่งเสลี่ยม จ.สุโขทัย ทุ่งเสลี่ยม ทุ่งเสลี่ยม องค์การบริหารส่วนตำบลไทยชนะศึก อ.ทุ่งเสลี่ยม จ.สุโขทัย ทุ่งเสลี่ยม ไทยชนะศึก องค์การบริหารส่วนตำบลบ้านใหม่ไชยมงคล อ.ทุ่งเสลี่ยม จ.สุโขทัย ทุ่งเสลี่ยม บ้านใหม่ไชยมงคล องค์การบริหารส่วนตำบลบ้านด่าน อ.บ้านด่านลานหอย จ.สุโขทัย บ้านด่านลานหอย บ้านด่าน องค์การบริหารส่วนตำบลลานหอย อ.บ้านด่านลานหอย จ.สุโขทัย บ้านด่านลานหอย ลานหอย องค์การบริหารส่วนตำบลวังตะคร้อ อ.บ้านด่านลานหอย จ.สุโขทัย บ้านด่านลานหอย วังตะคร้อ องค์การบริหารส่วนตำบลวังน้ำขาว อ.บ้านด่านลานหอย จ.สุโขทัย บ้านด่านลานหอย วังน้ำขาว องค์การบริหารส่วนตำบลวังลึก อ.บ้านด่านลานหอย จ.สุโขทัย บ้านด่านลานหอย วังลึก องค์การบริหารส่วนตำบลหนองหญ้าปล้อง อ.บ้านด่านลานหอย จ.สุโขทัย บ้านด่านลานหอย หนองหญ้าปล้อง องค์การบริหารส่วนตำบลตาลเตี้ย อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย ตาลเตี้ย องค์การบริหารส่วนตำบลบ้านสวน อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย บ้านสวน องค์การบริหารส่วนตำบลบ้านหลุม อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย บ้านหลุม องค์การบริหารส่วนตำบลปากแคว อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย ปากแคว องค์การบริหารส่วนตำบลปากพระ อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย ปากพระ องค์การบริหารส่วนตำบลเมืองเก่า อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย เมืองเก่า องค์การบริหารส่วนตำบลยางซ้าย อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย ยางซ้าย องค์การบริหารส่วนตำบลวังทองแดง อ.เมืองสุโขทัย จ.สุโขทัย เมืองสุโขทัย วังทองแดง องค์การบริหารส่วนตำบลคลองมะพลับ อ.ศรีนคร จ.สุโขทัย ศรีนคร คลองมะพลับ องค์การบริหารส่วนตำบลนครเดิฐ อ.ศรีนคร จ.สุโขทัย ศรีนคร นครเดิฐ องค์การบริหารส่วนตำบลน้ำขุม อ.ศรีนคร จ.สุโขทัย ศรีนคร น้ำขุม องค์การบริหารส่วนตำบลศรีนคร อ.ศรีนคร จ.สุโขทัย ศรีนคร ศรีนคร องค์การบริหารส่วนตำบลหนองบัว อ.ศรีนคร จ.สุโขทัย ศรีนคร หนองบัว องค์การบริหารส่วนตำบลดงคู่ อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย ดงคู่ องค์การบริหารส่วนตำบลบ้านแก่ง อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย บ้านแก่ง องค์การบริหารส่วนตำบลบ้านตึก อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย บ้านตึก องค์การบริหารส่วนตำบลป่างิ้ว อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย ป่างิ้ว องค์การบริหารส่วนตำบลแม่สำ อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย แม่สำ องค์การบริหารส่วนตำบลแม่สิน อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย แม่สิน องค์การบริหารส่วนตำบลสารจิตร อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย สารจิตร องค์การบริหารส่วนตำบลหนองอ้อ อ.ศรีสัชนาลัย จ.สุโขทัย ศรีสัชนาลัย หนองอ้อ องค์การบริหารส่วนตำบลเกาะตาเลี้ยง อ.ศรีสำโรง จ.สุโขทัย ศรีสำโรง เกาะตาเลี้ยง องค์การบริหารส่วนตำบลทับผึ้ง อ.ศรีสำโรง จ.สุโขทัย ศรีสำโรง ทับผึ้ง องค์การบริหารส่วนตำบลนาขุนไกร อ.ศรีสำโรง จ.สุโขทัย ศรีสำโรง นาขุนไกร องค์การบริหารส่วนตำบลบ้านซ่าน อ.ศรีสำโรง จ.สุโขทัย ศรีสำโรง บ้านซ่าน องค์การบริหารส่วนตำบลบ้านนา อ.ศรีสำโรง จ.สุโขทัย ศรีสำโรง บ้านนา องค์การบริหารส่วนตำบลบ้านไร่ ",
       "raw_metadata": {
         "entity_count": 93,
         "subdomain": "sti"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://sti.audit.go.th/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-03-25T08:33:00Z",
       "content_hash": "eaad99b2a66aeccd280c15d13a252ee27e7805679a782180261b498c814d258e",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดสุโขทัย สุโขทัย ตรวจสอบการปฏิบัติตามกฎหมาย การตรวจสอบตามพระราชบัญญัติวินัยการเงินการคลังภาครัฐ พ.ศ. 2561 สำนักตรวจเงินแผ่นดินจังหวัดสุโขทัย กิจกรรมตรวจสอบ สตง. ภารกิจลงพื้นที่ติดตามความก้าวหน้าโครงการก่อสร้างอาคารสำนักงาน สำนักตรวจเงินแผ่นดินจังหวัดสุโขทัย",
@@ -172,8 +172,8 @@
         "report_count": 2,
         "region": "rao10"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-08-13T07:00:00.000Z",
       "content_hash": "663fb523e5a28be6ca67c9d3a203ff9e3d98498ae530706082575c258c58c42f",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดสุโขทัย สุโขทัย ภารกิจป้องกันการทุจริต ปลูกป่าทิพย์ หรือ ป่าจริง? \"ป.ป.ช. ภาค 6\" สุ่มตรวจซ้ำรอบที่ 3 ลุยพื้นที่ทุรกันดาร ตาก-สุโขทัย สแกนงบปลูกป่า สบอ.14 topnews.co.th ภารกิจป้องกันการทุจริต เซ็นจนเมื่อยมือ \"ป.ป.ช.\" บุกรวบ \"อดีต ผอ.ศูนย์การกีฬาฯ\" สุโขทัย ปลอมลายเซ็น 40 ครั้ง ฮุบเงินกว่า 22 ล้านบาท topnews.co.th ภารกิจป้องกันการทุจริต ป.ป.ช. บุกรวบอดีต ผอ.ศูนย์กีฬาฯสุโขทัย ปลอมลายเซ็น ฮุบเงินหลวง 22.8 ล้าน ข่าวสด ภารกิจป้องกันการทุจริต ป.ป.ช.สุโขทัย ป้องกันการทุจริตเชิงรุกในการสอบครูผู้ช่วย banmuang.co.th ภารกิจป้องกันการทุจริต ป.ป.ช.สุโขทัย ลุยจับนายช่าง อบต.ป่างิ้ว ศรีสัชนาลัย เรียกรับเงินผู้ประกอบการ 130,000 บาท ผู้จัดการออนไลน์ ภารกิจป้องกันการทุจริต อดีตนายกฯสุโขทัยธานี รอดคดีร่ำรวย แต่ ป.ป.ช.แจ้งสอบธุรกรรมการเงิน-ภาษี 'อาชีพทนาย' สำนักข่าวอิศรา ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.ลุยตรวจเสาไฟประติมากรรม 'ตาก-สุโขทัย' เจอแม่สอดติดตั้ง 8 แบบ (มีรูป) สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ป.ป.ช.ฟันนายก อบต.ไกรกลาง จ.สุโขทัย-พวก เบิกเงินอบรมดูงาน จ.น่านเป็นเท็จ สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ผู้ว่าฯสุโขทัย สรุปผลสอบบิ๊กเทศบาลกงไกรลาศ หลังถูกป.ป.ช.ชี้มูลผิด ส่งมหาดไทยแล้ว สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี กางกม.‘ป.ป.ช.-มหาดไทย’ ไขปมผู้ว่าฯสุโขทัยตั้งกก.สอบบิ๊กเทศบาลซ้ำหลังถูกชี้มูลได้ไหม? สำนักข่าวอิศรา ชี้มูลความผิด/ดำเนินคดี ย้อนหนังสือป.ป.ช.ฟันบิ๊กเทศบาลกงไกรลาศเบิกจ่ายเท็จ-ไขปมจว.สุโขทัยตั้งกก.สอบซ้ำซ้อน? สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 11,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T23:25:25.696Z",
-      "source_modified_at": "2027-01-01T23:25:25.696Z",
+      "source_created_at": "2027-01-02T05:19:50.695Z",
+      "source_modified_at": "2027-01-02T05:19:50.695Z",
       "content_hash": "b0d480aa39fd9a8413df093a28402f8a7b536c3e8652e00d1d4921f18819f212",
       "search_text": "สถิติท่องเที่ยว จังหวัดสุโขทัย Sukhothai ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1479392 คน รายได้ 3859.58 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T23:25:25.696Z",
-      "updated_at": "2027-01-01T23:25:25.696Z"
+      "fetched_at": "2027-01-02T05:19:50.695Z",
+      "updated_at": "2027-01-02T05:19:50.695Z"
     },
     {
       "id": "sukhothai:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -291,8 +291,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:d25c0eef-5d03-460b-bb64-adb5af5c62a9",
@@ -325,8 +325,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:cb0bdd30-566a-4939-8772-0d98f95c5334",
@@ -358,8 +358,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:e1e2322b-f3f5-450c-b91c-5317de3ddeaa",
@@ -392,8 +392,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -424,8 +424,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:f6f185a6-582a-4b85-af1a-13d7e1bc7a69",
@@ -458,8 +458,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -494,8 +494,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:fb3484e1-5be7-40ec-8082-76e320c698b6",
@@ -527,8 +527,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:10384ce3-332d-4ebe-ae1d-a9ab605ad790",
@@ -562,8 +562,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:7edce0ba-c945-4554-967a-042e6b04aeba",
@@ -597,8 +597,8 @@
           "การท่องเที่ยวจังหวัดสุโขทัย"
         ]
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:e592041c-41ef-46e8-840c-8e166afe9ea5",
@@ -634,8 +634,8 @@
           "แผนพัฒนาสถิติระดับจังหวัดสุโขทัย พ.ศ.2566-2570 ประเด็นการพัฒนาที่ 1 "
         ]
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:fc8bdb21-dc17-4c11-8f9f-cd5bdf7690f4",
@@ -666,8 +666,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:630855ca-0b34-4d2c-a785-cfb1d8d58fb6",
@@ -701,8 +701,8 @@
           "การท่องเที่ยวจังหวัดสุโขทัย"
         ]
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:07169ca0-e4c0-444f-9600-73929db1e0e5",
@@ -733,8 +733,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:f08116db-e63f-4b82-bf99-6bbae269d9cf",
@@ -766,8 +766,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:924713cc-60a5-491e-a1e9-0b2d22a88a72",
@@ -798,8 +798,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:5f52665c-ce6f-4887-98e6-305770979a0f",
@@ -830,8 +830,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:ba86420a-ac57-4235-9d87-66385a7eb618",
@@ -862,8 +862,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:bc06bb0f-ff0e-43e9-9157-485e2cf66094",
@@ -896,8 +896,8 @@
           "การท่องเที่ยวจังหวัดสุโขทัย"
         ]
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     },
     {
       "id": "sukhothai:ckan:2f99bbc4-53c1-4ccc-967b-f47e9d40e405",
@@ -927,8 +927,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:31:37.399Z",
-      "updated_at": "2027-01-01T23:31:37.399Z"
+      "fetched_at": "2027-01-02T05:26:06.783Z",
+      "updated_at": "2027-01-02T05:26:06.783Z"
     }
   ],
   "env_readings": [
@@ -942,22 +942,22 @@
       "district": "ต.ธานี อ.เมือง",
       "latitude": 17.006059,
       "longitude": 99.81927,
-      "primary_value": 39.1,
+      "primary_value": 36,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 39.1,
+        "pm25": 36,
         "pm10": null,
-        "aqi": 105,
+        "aqi": 94,
         "o3": null,
         "co": null,
-        "no2": 7,
+        "no2": 3,
         "so2": 1,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.ธานี อ.เมือง, สุโขทัย"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:air_quality:open_meteo:sukhothai_center",
@@ -969,19 +969,19 @@
       "district": "อ.เมืองสุโขทัย",
       "latitude": 17,
       "longitude": 99.80002,
-      "primary_value": 36.1,
+      "primary_value": 15,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 36.1,
-        "pm10": 36.2,
-        "us_aqi": 93,
-        "ozone": 15,
-        "no2": 37.8,
+        "pm25": 15,
+        "pm10": 15.2,
+        "us_aqi": 84,
+        "ozone": 141,
+        "no2": 2.7,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:1357744",
@@ -1008,7 +1008,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:647",
@@ -1020,22 +1020,22 @@
       "district": "อ.ศรีสัชนาลัย",
       "latitude": 17.51715,
       "longitude": 99.75877,
-      "primary_value": 59.51,
+      "primary_value": 59.4,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 59.51,
+        "waterlevel_msl": 59.4,
         "waterlevel_m": null,
-        "storage_percent": 8.16,
+        "storage_percent": 7.32,
         "situation_level": 1,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 12.42,
+        "diff_wl_bank": 12.53,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หาดเสี้ยว",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:11648255",
@@ -1047,22 +1047,22 @@
       "district": "อ.ศรีสัชนาลัย",
       "latitude": 17.43854,
       "longitude": 99.6882,
-      "primary_value": 70.51,
+      "primary_value": 70.5,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 70.51,
+        "waterlevel_msl": 70.5,
         "waterlevel_m": null,
-        "storage_percent": 5.32,
+        "storage_percent": 5.09,
         "situation_level": 1,
         "river": null,
-        "diff_wl_bank": 4.07,
+        "diff_wl_bank": 4.08,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านแก่ง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:1109530",
@@ -1074,22 +1074,22 @@
       "district": "อ.สวรรคโลก",
       "latitude": 17.219545,
       "longitude": 99.8896,
-      "primary_value": 52.76,
+      "primary_value": 52.64,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 52.76,
+        "waterlevel_msl": 52.64,
         "waterlevel_m": null,
-        "storage_percent": 1.65,
+        "storage_percent": -2.96,
         "situation_level": 1,
         "river": "คลองแม่น้ำเก่า",
-        "diff_wl_bank": 2.56,
+        "diff_wl_bank": 2.68,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ปากน้ำ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:638734",
@@ -1101,22 +1101,22 @@
       "district": "อ.เมืองสุโขทัย",
       "latitude": 17.050436,
       "longitude": 99.664345,
-      "primary_value": 59.44,
+      "primary_value": 59.43,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อยวิกฤติ",
       "metrics": {
-        "waterlevel_msl": 59.44,
+        "waterlevel_msl": 59.43,
         "waterlevel_m": null,
-        "storage_percent": -7,
+        "storage_percent": -7.32,
         "situation_level": 1,
         "river": "คลองแม่รำพัน",
-        "diff_wl_bank": 3.4,
+        "diff_wl_bank": 3.41,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เมืองเก่า",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T22:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:640",
@@ -1128,49 +1128,22 @@
       "district": "อ.เมืองสุโขทัย",
       "latitude": 17.02127,
       "longitude": 99.81973,
-      "primary_value": 45.02,
+      "primary_value": 44.98,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 45.02,
+        "waterlevel_msl": 44.98,
         "waterlevel_m": null,
-        "storage_percent": 28.96,
+        "storage_percent": 28.58,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 6.95,
+        "diff_wl_bank": 6.99,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ธานี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "sukhothai:water_level:thaiwater:11648258",
-      "province_slug": "sukhothai",
-      "source_id": "sukhothai_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "SKT004",
-      "station_name": "สะพานบ้านคันแม่น้ำบน",
-      "district": "อ.คีรีมาศ",
-      "latitude": 16.81476,
-      "longitude": 99.80374,
-      "primary_value": 45.29,
-      "primary_unit": "ม.รทก.",
-      "status_label": "น้ำน้อย",
-      "metrics": {
-        "waterlevel_msl": 45.29,
-        "waterlevel_m": null,
-        "storage_percent": 28.63,
-        "situation_level": 2,
-        "river": null,
-        "diff_wl_bank": 2.9,
-        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-        "tambon": "หนองกระดิ่ง",
-        "agency": "สสน."
-      },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:1109529",
@@ -1182,22 +1155,22 @@
       "district": "อ.กงไกรลาศ",
       "latitude": 17.074213,
       "longitude": 100.00566,
-      "primary_value": 41.86,
+      "primary_value": 41.85,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 41.86,
+        "waterlevel_msl": 41.85,
         "waterlevel_m": null,
-        "storage_percent": 27.62,
+        "storage_percent": 27.5,
         "situation_level": 2,
         "river": "คลองวังทอง",
-        "diff_wl_bank": 5.74,
+        "diff_wl_bank": 5.75,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ไกรใน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:1161341",
@@ -1224,7 +1197,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:11648256",
@@ -1236,22 +1209,22 @@
       "district": "อ.สวรรคโลก",
       "latitude": 17.22242,
       "longitude": 99.70545,
-      "primary_value": 57.09,
+      "primary_value": 57.06,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 57.09,
+        "waterlevel_msl": 57.06,
         "waterlevel_m": null,
-        "storage_percent": 22.87,
+        "storage_percent": 22.22,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 3.7,
+        "diff_wl_bank": 3.73,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "เมืองบางขลัง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:1109531",
@@ -1263,13 +1236,13 @@
       "district": "อ.สวรรคโลก",
       "latitude": 17.341522,
       "longitude": 99.85578,
-      "primary_value": 54.97,
+      "primary_value": 54.96,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 54.97,
+        "waterlevel_msl": 54.96,
         "waterlevel_m": null,
-        "storage_percent": 19.92,
+        "storage_percent": 19.81,
         "situation_level": 2,
         "river": "คลองแม่น้ำเก่า",
         "diff_wl_bank": 6.95,
@@ -1277,8 +1250,8 @@
         "tambon": "ในเมือง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:653",
@@ -1290,22 +1263,22 @@
       "district": "อ.สวรรคโลก",
       "latitude": 17.2019,
       "longitude": 99.86388,
-      "primary_value": 48.39,
+      "primary_value": 48.32,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 48.39,
+        "waterlevel_msl": 48.32,
         "waterlevel_m": null,
-        "storage_percent": 13.54,
+        "storage_percent": 12.93,
         "situation_level": 2,
         "river": "แม่น้ำยม",
-        "diff_wl_bank": 10.02,
+        "diff_wl_bank": 10.09,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "ท่าทอง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:3041",
@@ -1332,7 +1305,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:3113",
@@ -1359,7 +1332,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:645",
@@ -1377,7 +1350,7 @@
       "metrics": {
         "waterlevel_msl": 39.91,
         "waterlevel_m": null,
-        "storage_percent": 56.89,
+        "storage_percent": 56.85,
         "situation_level": 3,
         "river": "แม่น้ำยม",
         "diff_wl_bank": 4.96,
@@ -1385,8 +1358,8 @@
         "tambon": "กง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:2972",
@@ -1413,7 +1386,34 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "sukhothai:water_level:thaiwater:11648258",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "SKT004",
+      "station_name": "สะพานบ้านคันแม่น้ำบน",
+      "district": "อ.คีรีมาศ",
+      "latitude": 16.81476,
+      "longitude": 99.80374,
+      "primary_value": 45.72,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ปกติ",
+      "metrics": {
+        "waterlevel_msl": 45.72,
+        "waterlevel_m": null,
+        "storage_percent": 39.3,
+        "situation_level": 3,
+        "river": null,
+        "diff_wl_bank": 2.47,
+        "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+        "tambon": "หนองกระดิ่ง",
+        "agency": "สสน."
+      },
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:2986",
@@ -1440,7 +1440,7 @@
         "agency": "ชป."
       },
       "observed_at": "2027-01-01T11:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:3017",
@@ -1467,7 +1467,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T07:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:water_level:thaiwater:1481128",
@@ -1479,115 +1479,49 @@
       "district": "อ.ศรีสัชนาลัย",
       "latitude": 17.586782,
       "longitude": 99.81109,
-      "primary_value": 82.72,
+      "primary_value": 82.71,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 82.72,
+        "waterlevel_msl": 82.71,
         "waterlevel_m": null,
-        "storage_percent": 32.91,
+        "storage_percent": 32.7,
         "situation_level": 3,
         "river": null,
-        "diff_wl_bank": 3.15,
+        "diff_wl_bank": 3.16,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านตึก",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
-      "id": "sukhothai:water_level:thaiwater:1316579",
+      "id": "sukhothai:water_level:thaiwater:1316578",
       "province_slug": "sukhothai",
       "source_id": "sukhothai_thaiwater_level",
       "metric_type": "water_level",
-      "station_id": "TY.54",
-      "station_name": "ปตร.คลองหกบาท",
-      "district": "อ.สวรรคโลก",
-      "latitude": 17.37505,
-      "longitude": 99.808811,
-      "primary_value": 57.74,
+      "station_id": "TY.55",
+      "station_name": "แม่น้ำยม ปากคลองเข้า ปตร.บางพระ",
+      "district": "อ.เมืองสุโขทัย",
+      "latitude": 16.9145,
+      "longitude": 99.8438,
+      "primary_value": 41.78,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 57.74,
+        "waterlevel_msl": 41.78,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 57.74,
+        "diff_wl_bank": 41.78,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ป่ากุมเกาะ",
+        "tambon": "ปากพระ",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "sukhothai:rainfall:thaiwater:1137416",
-      "province_slug": "sukhothai",
-      "source_id": "sukhothai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TE99",
-      "station_name": "บ้านผู้ใหญ่บ้าน เลขที่ 136/4 หมู่ 10",
-      "district": "อ.เมืองสุโขทัย",
-      "latitude": 16.98187,
-      "longitude": 99.81192,
-      "primary_value": 0.5,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.5,
-        "rain_1h": null,
-        "tambon": "บ้านกล้วย",
-        "agency": "ปภ."
-      },
-      "observed_at": "2027-01-01T21:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "sukhothai:rainfall:thaiwater:1101130",
-      "province_slug": "sukhothai",
-      "source_id": "sukhothai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "TF14",
-      "station_name": "โรงเรียนบ้านผาเวียง หมู่ 3",
-      "district": "อ.ศรีสัชนาลัย",
-      "latitude": 17.67497,
-      "longitude": 99.64759,
-      "primary_value": 0.2,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ฝนตกเล็กน้อย",
-      "metrics": {
-        "rain_24h": 0.2,
-        "rain_1h": null,
-        "tambon": "แม่สิน",
-        "agency": "ปภ."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "sukhothai:rainfall:thaiwater:1101124",
-      "province_slug": "sukhothai",
-      "source_id": "sukhothai_thaiwater_rain",
-      "metric_type": "rainfall",
-      "station_id": "FB02",
-      "station_name": "บ้านน้ำตกสายรุ้ง ม.4",
-      "district": "อ.คีรีมาศ",
-      "latitude": 16.82376,
-      "longitude": 99.63215,
-      "primary_value": 0.1,
-      "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
-      "metrics": {
-        "rain_24h": 0.1,
-        "rain_1h": null,
-        "tambon": "บ้านน้ำพุ",
-        "agency": "ปภ."
-      },
-      "observed_at": "2027-01-01T21:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:1101123",
@@ -1599,17 +1533,39 @@
       "district": "อ.กงไกรลาศ",
       "latitude": 16.87701,
       "longitude": 99.86265,
-      "primary_value": 0.1,
+      "primary_value": 0.2,
       "primary_unit": "มม./24ชม.",
-      "status_label": "ไม่มีฝน",
+      "status_label": "ฝนตกเล็กน้อย",
       "metrics": {
-        "rain_24h": 0.1,
+        "rain_24h": 0.2,
         "rain_1h": null,
         "tambon": "ท่าฉนวน",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T21:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1137416",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "TE99",
+      "station_name": "บ้านผู้ใหญ่บ้าน เลขที่ 136/4 หมู่ 10",
+      "district": "อ.เมืองสุโขทัย",
+      "latitude": 16.98187,
+      "longitude": 99.81192,
+      "primary_value": 0.2,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ฝนตกเล็กน้อย",
+      "metrics": {
+        "rain_24h": 0.2,
+        "rain_1h": null,
+        "tambon": "บ้านกล้วย",
+        "agency": "ปภ."
+      },
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:640",
@@ -1630,8 +1586,8 @@
         "tambon": "ธานี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:642",
@@ -1652,8 +1608,8 @@
         "tambon": "โตนด",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:645",
@@ -1674,8 +1630,8 @@
         "tambon": "กง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:647",
@@ -1696,8 +1652,8 @@
         "tambon": "หาดเสี้ยว",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:650",
@@ -1718,8 +1674,8 @@
         "tambon": "เมืองสวรรคโลก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:653",
@@ -1740,8 +1696,8 @@
         "tambon": "ท่าทอง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:654",
@@ -1762,8 +1718,8 @@
         "tambon": "ศรีนคร",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:655",
@@ -1784,8 +1740,8 @@
         "tambon": "ทุ่งเสลี่ยม",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:1712",
@@ -1806,8 +1762,8 @@
         "tambon": "ตลิ่งชัน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:1713",
@@ -1828,8 +1784,8 @@
         "tambon": "ตลิ่งชัน",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:rainfall:thaiwater:1714",
@@ -1850,8 +1806,104 @@
         "tambon": "แม่สำ",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1715",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0904",
+      "station_name": "บ้านแม่เทินเหนือ",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.758944,
+      "longitude": 99.786703,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "แม่สิน",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "sukhothai:rainfall:thaiwater:1716",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_thaiwater_rain",
+      "metric_type": "rainfall",
+      "station_id": "STN0030",
+      "station_name": "บ้านห้วยตม",
+      "district": "อ.ศรีสัชนาลัย",
+      "latitude": 17.669157,
+      "longitude": 99.929983,
+      "primary_value": 0,
+      "primary_unit": "มม./24ชม.",
+      "status_label": "ไม่มีฝน",
+      "metrics": {
+        "rain_24h": 0,
+        "rain_1h": 0,
+        "tambon": "บ้านตึก",
+        "agency": "ทน."
+      },
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "sukhothai:weather:tmd:48372",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48372",
+      "station_name": "สถานีอุตุนิยมวิทยา สุโขทัย",
+      "district": "สถานีสุโขทัย",
+      "latitude": 17.10611,
+      "longitude": 99.8,
+      "primary_value": 20.6,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 20.6,
+        "max_temp_c": 32.9,
+        "min_temp_c": 20.6,
+        "relative_humidity_pct": 87,
+        "pressure_hpa": 1017.07,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "sukhothai:weather:tmd:48373",
+      "province_slug": "sukhothai",
+      "source_id": "sukhothai_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48373",
+      "station_name": "สถานีอุตุนิยมวิทยา ศรีสำโรง สกษ.",
+      "district": "สถานีศรีสำโรง สกษ.",
+      "latitude": 17.16136,
+      "longitude": 99.86167,
+      "primary_value": 20.1,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 20.1,
+        "max_temp_c": 33.2,
+        "min_temp_c": 20,
+        "relative_humidity_pct": 89,
+        "pressure_hpa": 1016.94,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "sukhothai:hotspot:firms_viirs:sukhothai",
@@ -1915,7 +1967,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2026-12-31T07:03:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     }
   ],
   "news": [
@@ -1934,7 +1986,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_sao_a75dcb71480a3fe03f06c055",
@@ -1951,7 +2003,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_nacc_40b3069d24b402023b7e9741",
@@ -1968,7 +2020,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_nacc_a89dc4c561d65f23f7b1679e",
@@ -1985,7 +2037,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_nacc_5fa71ff0096e4f73a4bc80cd",
@@ -2002,7 +2054,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_nacc_34b40c769ca3ef0710662804",
@@ -2019,7 +2071,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_nacc_6f99a8b3ce0731b11324ea96",
@@ -2036,7 +2088,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_nacc_003cb91e2f6ac310d825a7e8",
@@ -2053,7 +2105,7 @@
         "ต้านทุจริต",
         "ภารกิจป้องกันการทุจริต"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "sukhothai_news_aae881219409489e528c6dd5",
@@ -2069,7 +2121,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_b46c64ebc913034aae3aa421",
@@ -2085,7 +2137,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_73d8fa5ed3cb0105b337500b",
@@ -2101,7 +2153,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_1ec0f6b7dea85dde8c8662a3",
@@ -2117,7 +2169,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_5209897e3e65eb2719dcda4a",
@@ -2133,7 +2185,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_c60e6b55e45b682c7c15b7cf",
@@ -2149,7 +2201,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_e175cbb41b060175cad12290",
@@ -2165,7 +2217,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_45519ed480c499ee9556ab0f",
@@ -2181,7 +2233,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_cf5a54bffbf3e4755c738327",
@@ -2197,7 +2249,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_90713ca01bf2d3ee68112e3a",
@@ -2213,7 +2265,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_e6f51802803eb05ac8f7a854",
@@ -2229,7 +2281,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     },
     {
       "id": "sukhothai_news_6902e83cb02f40746241fd83",
@@ -2245,7 +2297,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:32:06.592Z"
+      "fetched_at": "2027-01-02T05:26:35.938Z"
     }
   ]
 }

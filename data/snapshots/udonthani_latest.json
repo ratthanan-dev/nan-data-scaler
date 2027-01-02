@@ -1,9 +1,9 @@
 {
   "province": "udonthani",
-  "generated_at": "2027-01-01T23:52:05.690Z",
+  "generated_at": "2027-01-02T05:46:47.993Z",
   "stats": {
-    "checked": 299,
-    "inserted": 299,
+    "checked": 300,
+    "inserted": 300,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "udonthani_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "udonthani_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T23:21:53.553Z",
-      "source_modified_at": "2027-01-01T23:21:53.553Z",
+      "source_created_at": "2027-01-02T05:16:19.539Z",
+      "source_modified_at": "2027-01-02T05:16:19.539Z",
       "content_hash": "bd1ec4fdea29f7691cce8076588fbf8358e4206ed71baa3fdebc577c25ec32f2",
       "search_text": "รายชื่ออำเภอจังหวัดอุดรธานี Udon Thani 20 อำเภอ 156 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 4101 อำเภอเมืองอุดรธานี Mueang Udon Thani 41000 หมากแข้ง, นิคมสงเคราะห์, บ้านขาว, หนองบัว, บ้านตาด, โนนสูง, หมูม่น, เชียงยืน, หนองนาคำ, กุดสระ, นาดี, บ้านเลื่อม, เชียงพิณ, สามพร้าว, หนองไฮ, นาข่า, บ้านจั่น, หนองขอนกว้าง, โคกสะอาด, นากว้าง, หนองไผ่ 4102 อำเภอกุดจับ Kut Chap 41250 กุดจับ, ปะโค, ขอนยูง, เชียงเพ็ง, สร้างก่อ, เมืองเพีย, ตาลเลียน 4103 อำเภอหนองวัวซอ Nong Wua So 41220 หมากหญ้า, หนองอ้อ, อูบมุง, กุดหมากไฟ, น้ำพ่น, หนองบัวบาน, โนนหวาย, หนองวัวซอ 4104 อำเภอกุมภวาปี Kumphawapi 41110 ตูมใต้, พันดอน, เวียงคำ, แชแล, เชียงแหว, ห้วยเกิ้ง, เสอเพลอ, สีออ, ปะโค, ผาสุก, ท่าลี่, กุมภวาปี, หนองหว้า 4105 อำเภอโนนสะอาด Non Sa-At 41240 โนนสะอาด, บุ่งแก้ว, โพธิ์ศรีสำราญ, ทมนางาม, หนองกุงศรี, โคกกลาง 4106 อำเภอหนองหาน Nong Han 41130 หนองหาน, หนองเม็ก, พังงู, สะแบง, สร้อยพร้าว, บ้านเชียง, บ้านยา, โพนงาม, ผักตบ, หนองไผ่, ดอนหายโศก, หนองสระปลา 4107 อำเภอทุ่งฝน Thung Fon 41310 ทุ่งฝน, ทุ่งใหญ่, นาชุมแสง, นาทม 4108 อำเภอไชยวาน Chai Wan 41290 ไชยวาน, หนองหลัก, คำเลาะ, โพนสูง 4109 อำเภอศรีธาตุ Si That 41230 ศรีธาตุ, จำปี, บ้านโปร่ง, หัวนาคำ, หนองนกเขียน, นายูง, ตาดทอง 4110 อำเภอวังสามหมอ Wang Sam Mo 41280 หนองกุงทับม้า, หนองหญ้าไซ, บะยาว, ผาสุก, คำโคกสูง, วังสามหมอ 4111 อำเภอบ้านดุง Ban Dung 41190 ศรีสุทโธ, บ้านดุง, ดงเย็น, โพนสูง, อ้อมกอ, บ้านจันทน์, บ้านชัย, นาไหม, ถ่อนนาลับ, วังทอง, บ้านม่วง, บ้านตาด, นาคำ 4117 อำเภอบ้านผือ Ban Phue 41160 บ้านผือ, หายโศก, เขือน้ำ, คำบง, โนนทอง, ข้าวสาร, จำปาโมง, กลางใหญ่, เมืองพาน, คำด้วง, หนองหัวคู, บ้านค้อ, หนองแวง 4118 อำเภอน้ำโสม Nam Som 41210 นางัว, น้ำโสม, หนองแวง, บ้านหยวก, โสมเยี่ยม, ศรีสำราญ, สามัคคี 4119 อำเภอเพ็ญ Phen 41150 เพ็ญ, บ้านธาตุ, นาพู่, เชียงหวาง, สุมเส้า, นาบัว, บ้านเหล่า, จอมศรี, เตาไห, โคกกลาง, สร้างแป้น 4120 อำเภอสร้างคอม Sang Khom 41260 สร้างคอม, เชียงดา, บ้านยวด, บ้านโคก, นาสะอาด, บ้านหินโงม 4121 อำเภอหนองแสง Nong Saeng 41340 หนองแสง, แสงสว่าง, นาดี, ทับกุง 4122 อำเภอนายูง Na Yung 41380 นายูง, บ้านก้อง, นาแค, โนนทอง 4123 อำเภอพิบูลย์รักษ์ Phibun Rak 41130 บ้านแดง, นาทราย, ดอนกลอย 4124 อำเภอกู่แก้ว Ku Kaeo 41130 บ้านจีต, โนนทองอินทร์, ค้อใหญ่, คอนสาย 4125 อำเภอประจักษ์ศิลปาคม Prachaksinlapakhom 41110 นาม่วง, ห้วยสามพาด, อุ่มจาน",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 156,
         "province_code": "41"
       },
-      "fetched_at": "2027-01-01T23:21:53.553Z",
-      "updated_at": "2027-01-01T23:21:53.553Z"
+      "fetched_at": "2027-01-02T05:16:19.539Z",
+      "updated_at": "2027-01-02T05:16:19.539Z"
     },
     {
       "id": "udonthani:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://udn.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
-      "source_modified_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
+      "source_modified_at": "2027-01-02T05:16:27.727Z",
       "content_hash": "a23c8df9206bc3594a21210330e435e55f94975ebcdf9e5ced2245ef6fb0cfa7",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดอุดรธานี อุดรธานี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลกุดจับ อ.กุดจับ จ.อุดรธานี กุดจับ กุดจับ องค์การบริหารส่วนตำบลขอนยูง อ.กุดจับ จ.อุดรธานี กุดจับ ขอนยูง องค์การบริหารส่วนตำบลตานเลียน อ.กุดจับ จ.อุดรธานี กุดจับ ตานเลียน องค์การบริหารส่วนตำบลสร้างก่อ อ.กุดจับ จ.อุดรธานี กุดจับ สร้างก่อ องค์การบริหารส่วนตำบลกุมภวาปี อ.กุมภวาปี จ.อุดรธานี กุมภวาปี กุมภวาปี องค์การบริหารส่วนตำบลตูมใต้ อ.กุมภวาปี จ.อุดรธานี กุมภวาปี ตูมใต้ องค์การบริหารส่วนตำบลท่าลี่ อ.กุมภวาปี จ.อุดรธานี กุมภวาปี ท่าลี่ องค์การบริหารส่วนตำบลผาสุก อ.กุมภวาปี จ.อุดรธานี กุมภวาปี ผาสุก องค์การบริหารส่วนตำบลสีออ อ.กุมภวาปี จ.อุดรธานี กุมภวาปี สีออ องค์การบริหารส่วนตำบลเสอเพลอ อ.กุมภวาปี จ.อุดรธานี กุมภวาปี เสอเพลอ องค์การบริหารส่วนตำบลค้อใหญ่ อ.กู่แก้ว จ.อุดรธานี กู่แก้ว ค้อใหญ่ องค์การบริหารส่วนตำบลโนนทองอินทร์ อ.กู่แก้ว จ.อุดรธานี กู่แก้ว โนนทองอินทร์ องค์การบริหารส่วนตำบลคำเลาะ อ.ไชยวาน จ.อุดรธานี ไชยวาน คำเลาะ องค์การบริหารส่วนตำบลหนองหลัก อ.ไชยวาน จ.อุดรธานี ไชยวาน หนองหลัก องค์การบริหารส่วนตำบลกุดค้า อ.ทุ่งฝน จ.อุดรธานี ทุ่งฝน ทุ่งฝน องค์การบริหารส่วนตำบลนาชุมแสง อ.ทุ่งฝน จ.อุดรธานี ทุ่งฝน นาชุมแสง องค์การบริหารส่วนตำบลนาทม อ.ทุ่งฝน จ.อุดรธานี ทุ่งฝน นาทม องค์การบริหารส่วนตำบลนาแค อ.นายูง จ.อุดรธานี นายูง นาแค องค์การบริหารส่วนตำบลบ้านก้อง อ.นายูง จ.อุดรธานี นายูง บ้านก้อง องค์การบริหารส่วนตำบลนางัว อ.น้ำโสม จ.อุดรธานี น้ำโสม นางัว องค์การบริหารส่วนตำบลน้ำโสม อ.น้ำโสม จ.อุดรธานี น้ำโสม น้ำโสม องค์การบริหารส่วนตำบลบ้านหยวก อ.น้ำโสม จ.อุดรธานี น้ำโสม บ้านหยวก องค์การบริหารส่วนตำบลศรีสำราญ อ.น้ำโสม จ.อุดรธานี น้ำโสม ศรีสำราญ องค์การบริหารส่วนตำบลสามัคคี อ.น้ำโสม จ.อุดรธานี น้ำโสม สามัคคี องค์การบริหารส่วนตำบลโสมเยี่ยม อ.น้ำโสม จ.อุดรธานี น้ำโสม โสมเยี่ยม องค์การบริหารส่วนตำบลหนองแวง อ.น้ำโสม จ.อุดรธานี น้ำโสม หนองแวง องค์การบริหารส่วนตำบลโคกกลาง อ.โนนสะอาด จ.อุดรธานี โนนสะอาด โคกกลาง องค์การบริหารส่วนตำบลทมนางาม อ.โนนสะอาด จ.อุดรธานี โนนสะอาด ทมนางาม องค์การบริหารส่วนตำบลบุ่งแก้ว อ.โนนสะอาด จ.อุดรธานี โนนสะอาด บุ่งแก้ว องค์การบริหารส่วนตำบลโพธิ์ศรีสำราญ อ.โนนสะอาด จ.อุดรธานี โนนสะอาด โพธิ์ศรีสำราญ องค์การบริหารส่วนตำบลหนองกุงศรี อ.โนนสะอาด จ.อุดรธานี โนนสะอาด หนองกุงศรี องค์การบริหารส่วนตำบลดงเย็น อ.บ้านดุง จ.อุดรธานี บ้านดุง ดงเย็น องค์การบริหารส่วนตำบลถ่อนนาลับ อ.บ้านดุง จ.อุดรธานี บ้านดุง ถ่อนนาลับ องค์การบริหารส่วนตำบลนาคำ อ.บ้านดุง จ.อุดรธานี บ้านดุง นาคำ องค์การบริหารส่วนตำบลนาไหม อ.บ้านดุง จ.อุดรธานี บ้านดุง นาไหม องค์การบริหารส่วนตำบลบ้านจันทน์ อ.บ้านดุง จ.อุดรธานี บ้านดุง บ้านจันทน์ องค์การบริหารส่วนตำบลบ้านชัย อ.บ้านดุง จ.อุดรธานี บ้านดุง บ้านชัย องค์การบริหารส่วนตำบลบ้านดุง อ.บ้านดุง จ.อุดรธานี บ้านดุง บ้านดุง องค์การบริหารส่วนตำบลบ้านตาด อ.บ้านดุง จ.อุดรธานี บ้านดุง บ้านตาด องค์การบริหารส่วนตำบลบ้านม่วง อ.บ้านดุง จ.อุดรธานี บ้านดุง บ้านม่วง องค์การบริหารส่วนตำบลโพนสูง อ.บ้านดุง จ.อุดรธานี บ้านดุง โพนสูง องค์การบริหารส่วนตำบลวังทอง อ.บ้านดุง จ.อุดรธานี บ้านดุง วังทอง องค์การบริหารส่วนตำบลอ้อมกอ อ.บ้านดุง จ.อุดรธานี บ้านดุง อ้อมกอ องค์การบริหารส่วนตำบลข้าวสาร อ.บ้านผือ จ.อุดรธานี บ้านผือ ข้าวสาร องค์การบริหารส่วนตำบลเขือน้ำ อ.บ้านผือ จ.อุดรธานี บ้านผือ เขือน้ำ องค์การบริหารส่วนตำบลคำด้วง อ.บ้านผือ จ.อุดรธานี บ้านผือ คำด้วง องค์การบริหารส่วนตำบลจำปาโมง อ.บ้านผือ จ.อุดรธานี บ้านผือ จำปาโมง องค์การบริหารส่วนตำบลโนนทอง อ.บ้านผือ จ.อุดรธานี บ้านผือ โนนทอง องค์การบริหารส่วนตำบลบ้านค้อ อ.บ้านผือ จ.อุดรธานี บ้านผือ บ้านค้อ องค์การบริหารส่วนตำบลบ้านผือ อ.บ้านผือ จ.อุดรธานี บ้านผือ บ้านผือ องค์การบริหารส่วนตำบลเมืองพาน อ.บ้านผือ จ.อุดรธานี บ้านผือ เมืองพาน องค์การบริหารส่วนตำบลหนองแวง อ.บ้านผือ จ.อุดรธานี บ้านผือ หนองแวง องค์การบริหารส่วนตำบลหนองหัวคู อ.บ้านผือ จ.อุดรธานี บ้านผือ หนองหัวคู องค์การบริหารส่วนตำบลหายโศก อ.บ้านผือ จ.อุดรธานี บ้านผือ หายโศก องค์การบริหารส่วนตำบลนาม่วง อ.ประจักษ์ศิลปาคม จ.อุดรธานี ประจักษ์ศิลปาคม นาม่วง องค์การบริหารส่วนตำบลห้วยสามพาด อ.ประจักษ์ศิลปาคม จ.อุดรธานี ประจักษ์ศิลปาคม ห้วยสามพาด องค์การบริหารส่วนตำบลอุ่มจาน อ.ประจักษ์ศิลปาคม จ.อุดรธานี ประจักษ์ศิลปาคม อุ่มจาน องค์การบริหารส่วนตำบลดอนกลอย อ.พิบูลย์รักษ์ จ.อุดรธานี พิบูลย์รักษ์ ดอนกลอย องค์การบริหารส่",
       "raw_metadata": {
         "entity_count": 185,
         "subdomain": "udn"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://udn.audit.go.th/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-10-27T09:33:00Z",
       "content_hash": "b612441fad8356a116711ec0b0e17392c0e10c50c7889a3ba8a814288460617d",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดอุดรธานี อุดรธานี กิจกรรมตรวจสอบ สตง. หารือ “แนวปฏิบัติการจัดส่งเอกสารอิเล็กทรอนิกส์เพื่อการตรวจสอบของสำนักงานการตรวจเงินแผ่นดิน (สตง.) สำหรับหน่วยงานระดับภูมิภาค” สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี ตรวจสอบการปฏิบัติตามกฎหมาย ผู้ตรวจเงินแผ่นดิน (สตภ. 6) เข้าพบผู้ว่าราชการจังหวัดอุดรธานี หารือความร่วมมือด้านการตรวจเงินแผ่นดินและการส่งเสริมวินัยการเงินการคลังภาครัฐ สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 6 (อุดรธานี) กิจกรรมตรวจสอบ สตง. สตภ.6 จัดพิธีมอบโล่รางวัล FFDA ประจำปีงบประมาณ 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 6 (อุดรธานี) กิจกรรมตรวจสอบ สตง. สำนักงานการตรวจเงินแผ่นดินร่วมสังเกตการณ์การลงพื้นที่ตรวจสอบโครงการก่อสร้างโรงพยาบาลส่งเสริมสุขภาพตำบลบ้านหลวง จังหวัดอุดรธานี สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 6 (อุดรธานี) กิจกรรมตรวจสอบ สตง. ตรวจสอบสังเกตการณ์ “โครงการเช่ารถและเครื่องจักรกลงานดินชนิดต่าง ๆ” ของโครงการก่อสร้าง สำนักงานชลประทานที่ 5 สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี กิจกรรมตรวจสอบ สตง. “สตจ.อุดรธานี สรุปผลการตรวจสอบการเช่าใช้อุปกรณ์การเรียนการสอน สำหรับครูและนักเรียนฯ ของ สพม.อุดรธานี สำหรับปีงบประมาณ พ.ศ. 2569” สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ ประชุมปิดตรวจ การตรวจสอบผลสัมฤทธิ์และประสิทธิภาพการดำเนินงานโครงการติดตั้งระบบผลิตไฟฟ้าจากพลังงานแสงอาทิตย์ (Solar cell / Solar Rooftop)ฯ ของที่ทำการปกครองจังหวัดอุดรธานี สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี กิจกรรมตรวจสอบ สตง. ประชุมปิดตรวจฯ “โครงการก่อสร้างระบบประปาหอสูงฯ ประจำปี พ.ศ. 2565” ของเทศบาลตำบลปะโค อ.กุดจับ จ.อุดรธานี สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี กิจกรรมตรวจสอบ สตง. ประชุมหารือแนวทางการดำเนินการ “โครงการจ้างปรับปรุงถนนผิวจราจรแอสฟัลท์คอนกรีตโครงสร้างชั้นพื้นทางดินซีเมนต์ผสมน้ำยาเชื่อมประสาน ตามบัญชีนวัตกรรมไทย รหัส 01010052ฯ” สำนักตรวจเงินแผ่นดินจังหวัดอุดรธานี กิจกรรมตรวจสอบ สตง. ผู้ว่าฯ อุดรธานี ควง สตง. ลุยตรวจ รพ.สต.บ้านหลวง งบ 39 ล้าน เบิกครบ 100% แต่ยังสร้างไม่เสร็จ สตง. / ข่าวสด กิจกรรมตรวจสอบ สตง. ผู้ว่าฯ อุดรธานี นำทีม สตง. ตำรวจ ลงพื้นที่ตรวจสอบโรงพยาบาลส่งเสริมสุขภาพตำบลบ้านหลวง หลังถูกสื่อโซเชียลแฉงานไม่เสร็จแต่เงินหมด สตง. / Head Topics กิจกรรมตรวจสอบ สตง. สตง.ลงพื้นที่ติดตามความคืบหน้า \"พืชสวนโลก อุดรธานี\" มั่นใจโปร่งใส เดินหน้าตามแผน ทันเปิด 1 พ.ย.69 สตง. / thairath.co.th กิจกรรมตรวจสอบ สตง. ผู้ว่าฯ สตง. ฟันธง “พืชสวนโลกอุดรธานี” โปร่งใส เดินหน้าฉลุย เปิดทัน 1 พ.ย.69 สตง. / thansettakij กิจกรรมตรวจสอบ สตง. สตง. ชี้ท้องถิ่น จ.อุดรธานี ใช้งบสร้างถนนแอสฟัลท์เติมสารโพลิเมอร์ แพงผิดปกติ ราคาพุ่งเกือบ 10 ล้านบาท จี้ มหาดไทย สำนักงบฯ ทบทวนการใช้งบและโครงการสร้างถนน สตง. / NBT CONNEXT ตรวจสอบผลสัมฤทธิ์และประสิทธิภาพ Investigative - เปิดกรุผลสอบสตง.(19) ตรวจสำนักงาน กศน. อุดรธานี ไร้ประสิทธิภาพ-จบช้า/น้อย-พบนศ.ผี สตง. / สำนักข่าวอิศรา กิจกรรมตรวจสอบ สตง. เปิดปมเทศบาลนครอุดรธานี สั่งรื้อป้าย LED -เอาผิดเอกชน หลังสตง.สอบพบปัญหาเอื้อปย. สตง. / สำนักข่าวอิศรา จัดซื้อจัดจ้าง/โครงการ จัดซื้อวัวไม่มีหลักฐาน! สตง.สุ่มตรวจกองทุนหมู่บ้านอุดรธานี ยุค 'บิ๊กตู่' ส่อทุจริตเพียบ สตง. / สำนักข่าวอิศรา",
@@ -172,8 +172,8 @@
         "report_count": 17,
         "region": "rao6"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2023-08-05T07:00:00.000Z",
       "content_hash": "15e2345a9ed1449110ff5352153cf0b4d5c2a1d4eb474c4a9142940722e33728",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดอุดรธานี อุดรธานี ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.อุดรธานี ลงพื้นที่ตรวจสอบบ่อน้ำบาดาล-อาคาร สร้างเสร็จ 3 ปี ถูกปล่อยทิ้ง สำนักข่าวอิศรา",
@@ -208,8 +208,8 @@
         "item_count": 1,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T23:25:25.696Z",
-      "source_modified_at": "2027-01-01T23:25:25.696Z",
+      "source_created_at": "2027-01-02T05:19:50.695Z",
+      "source_modified_at": "2027-01-02T05:19:50.695Z",
       "content_hash": "ccf5d1ce2533e6dbb6b87df930b365b254efb89e1f402b53f3d4dca0d2b33341",
       "search_text": "สถิติท่องเที่ยว จังหวัดอุดรธานี Udon Thani ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 5171939 คน รายได้ 14529.9 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T23:25:25.696Z",
-      "updated_at": "2027-01-01T23:25:25.696Z"
+      "fetched_at": "2027-01-02T05:19:50.695Z",
+      "updated_at": "2027-01-02T05:19:50.695Z"
     },
     {
       "id": "udonthani:ckan:ca56f1af-79e9-4e44-95cb-c4d9087686ed",
@@ -290,8 +290,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:425af254-6b05-4f8a-b84c-9eec85e304be",
@@ -323,8 +323,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:cb1ce3ef-f76a-4742-9a81-5aaaaf5ac2d9",
@@ -357,8 +357,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -389,8 +389,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:3d7fe88e-1648-46f3-9733-65f6ac9f8d6d",
@@ -424,8 +424,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:e3d7fe20-436c-4772-8461-fbf4bfb958f4",
@@ -462,8 +462,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:a698b464-8c49-4abb-857f-676c06ef5f59",
@@ -496,8 +496,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:22bf5435-259d-474c-a12d-8e06a74be9b8",
@@ -531,8 +531,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:321423d3-1d0f-4b8c-b028-62e531ee7641",
@@ -563,8 +563,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:cfbde37f-c90d-4a0a-b7cf-706d49e37b24",
@@ -598,8 +598,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:5852e1c5-065d-4956-a8dd-a8c4bc48377b",
@@ -631,8 +631,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:7f6a6d1e-f77b-460c-b931-5d33eace1e17",
@@ -666,8 +666,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -701,8 +701,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:c7e9eadd-073d-4d4a-8cab-b66b682331c2",
@@ -736,8 +736,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:df41c6e2-bf90-49db-a9f1-b9e59db68d99",
@@ -773,8 +773,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:5ffacee0-983a-494e-96c1-116fc4342ccd",
@@ -807,8 +807,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -843,8 +843,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:d152e71e-d155-43f2-abf9-cb9dd8f3fcae",
@@ -876,8 +876,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:57a99869-1f61-46a5-b206-7e23d73d59e3",
@@ -910,8 +910,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     },
     {
       "id": "udonthani:ckan:cf844ff5-6642-421b-8c50-7ddf2a017a6a",
@@ -945,8 +945,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:51:27.907Z",
-      "updated_at": "2027-01-01T23:51:27.907Z"
+      "fetched_at": "2027-01-02T05:46:10.069Z",
+      "updated_at": "2027-01-02T05:46:10.069Z"
     }
   ],
   "env_readings": [
@@ -960,13 +960,13 @@
       "district": "ต.หมากแข้ง อ.เมือง",
       "latitude": 17.414174,
       "longitude": 102.780926,
-      "primary_value": 25.3,
+      "primary_value": 19.2,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ปานกลาง",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 25.3,
+        "pm25": 19.2,
         "pm10": null,
-        "aqi": 52,
+        "aqi": 36,
         "o3": null,
         "co": null,
         "no2": null,
@@ -974,8 +974,8 @@
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.หมากแข้ง อ.เมือง, อุดรธานี"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:air_quality:open_meteo:udonthani_center",
@@ -987,19 +987,19 @@
       "district": "อ.เมืองอุดรธานี",
       "latitude": 17.400002,
       "longitude": 102.80002,
-      "primary_value": 14.6,
+      "primary_value": 18,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "ดีมาก",
+      "status_label": "ดี",
       "metrics": {
-        "pm25": 14.6,
-        "pm10": 14.6,
-        "us_aqi": 54,
-        "ozone": 60,
-        "no2": 6.8,
+        "pm25": 18,
+        "pm10": 18.3,
+        "us_aqi": 56,
+        "ozone": 119,
+        "no2": 1.6,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:3076",
@@ -1011,22 +1011,22 @@
       "district": "อ.เมืองอุดรธานี",
       "latitude": 17.02456,
       "longitude": 101.31561,
-      "primary_value": 166.69,
+      "primary_value": 166.67,
       "primary_unit": "ม.รทก.",
       "status_label": "ล้นตลิ่ง",
       "metrics": {
-        "waterlevel_msl": 166.69,
+        "waterlevel_msl": 166.67,
         "waterlevel_m": null,
-        "storage_percent": 115.25,
+        "storage_percent": 115.31,
         "situation_level": 5,
         "river": "ห้วยหลวง",
-        "diff_wl_bank": 4.81,
+        "diff_wl_bank": 4.83,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หมูม่น",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:3032",
@@ -1038,22 +1038,22 @@
       "district": "อ.หนองวัวซอ",
       "latitude": 16.00672,
       "longitude": 101.22692,
-      "primary_value": 204.04,
+      "primary_value": 204.02,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 204.04,
+        "waterlevel_msl": 204.02,
         "waterlevel_m": null,
-        "storage_percent": 97.87,
+        "storage_percent": 97.85,
         "situation_level": 4,
         "river": "ห้วยหลวง",
-        "diff_wl_bank": 2.26,
+        "diff_wl_bank": 2.28,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หนองวัวซอ",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:3117",
@@ -1065,22 +1065,22 @@
       "district": "อ.บ้านดุง",
       "latitude": 15.22723,
       "longitude": 101.30012,
-      "primary_value": 147.57,
+      "primary_value": 147.56,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำมาก",
       "metrics": {
-        "waterlevel_msl": 147.57,
+        "waterlevel_msl": 147.56,
         "waterlevel_m": null,
-        "storage_percent": 92.58,
+        "storage_percent": 92.57,
         "situation_level": 4,
         "river": "แม่น้ำสงคราม",
-        "diff_wl_bank": 7.23,
+        "diff_wl_bank": 7.24,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านจันทน์",
         "agency": "ชป."
       },
-      "observed_at": "2026-12-31T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-01T23:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:11648469",
@@ -1092,22 +1092,22 @@
       "district": "อ.บ้านผือ",
       "latitude": 17.69902,
       "longitude": 102.4467,
-      "primary_value": 170.64,
+      "primary_value": 170.58,
       "primary_unit": "ม.รทก.",
       "status_label": "น้ำน้อย",
       "metrics": {
-        "waterlevel_msl": 170.64,
+        "waterlevel_msl": 170.58,
         "waterlevel_m": null,
-        "storage_percent": 14.7,
+        "storage_percent": 13.18,
         "situation_level": 2,
         "river": null,
-        "diff_wl_bank": 3.41,
+        "diff_wl_bank": 3.47,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "บ้านผือ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:11648468",
@@ -1119,13 +1119,13 @@
       "district": "อ.หนองหาน",
       "latitude": 17.38925,
       "longitude": 103.08734,
-      "primary_value": 164.05,
+      "primary_value": 164.04,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 164.05,
+        "waterlevel_msl": 164.04,
         "waterlevel_m": null,
-        "storage_percent": 36.5,
+        "storage_percent": 36.28,
         "situation_level": 3,
         "river": null,
         "diff_wl_bank": 2.38,
@@ -1133,8 +1133,8 @@
         "tambon": "หนองหาน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:335",
@@ -1146,184 +1146,22 @@
       "district": "อ.เมืองอุดรธานี",
       "latitude": 17.482368,
       "longitude": 102.79713,
-      "primary_value": 167.3,
+      "primary_value": 167.29,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 167.3,
+        "waterlevel_msl": 167.29,
         "waterlevel_m": null,
-        "storage_percent": 34.82,
+        "storage_percent": 34.67,
         "situation_level": 3,
         "river": "ห้วยหลวง",
-        "diff_wl_bank": 4.2,
+        "diff_wl_bank": 4.21,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "หมูม่น",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "udonthani:water_level:thaiwater:1316817",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKH.121",
-      "station_name": "ศูนย์การเรียนรู้ อบต.เตาไห",
-      "district": "อ.เพ็ญ",
-      "latitude": 17.638449,
-      "longitude": 103.098806,
-      "primary_value": 158.69,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 158.69,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 158.69,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เตาไห",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "udonthani:water_level:thaiwater:1316815",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKH.119",
-      "station_name": "สะพานห้วยลม",
-      "district": "อ.หนองวัวซอ",
-      "latitude": 17.323277,
-      "longitude": 102.543788,
-      "primary_value": 133.53,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 133.53,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 133.53,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "น้ำพ่น",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "udonthani:water_level:thaiwater:1316823",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKH.130",
-      "station_name": "อ่างเก็บน้ำห้วยหลวง",
-      "district": "อ.หนองวัวซอ",
-      "latitude": 17.375118,
-      "longitude": 102.599133,
-      "primary_value": 200.83,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 200.83,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 200.83,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "หนองบัวบาน",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "udonthani:water_level:thaiwater:1316818",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKH.124",
-      "station_name": "สะพานห้วยน้ำขุ่น",
-      "district": "อ.เพ็ญ",
-      "latitude": 17.550091,
-      "longitude": 102.958432,
-      "primary_value": 169.39,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 169.39,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 169.39,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "นาบัว",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "udonthani:water_level:thaiwater:1316820",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TKH.128",
-      "station_name": "อบต. บ้านแมด",
-      "district": "อ.เมืองอุดรธานี",
-      "latitude": 17.445194,
-      "longitude": 102.854528,
-      "primary_value": 167.9,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 167.9,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 167.9,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "สามพร้าว",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "udonthani:water_level:thaiwater:1316911",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "LP-02",
-      "station_name": "สถานีฝายกุมภวาปี",
-      "district": "อ.กุมภวาปี",
-      "latitude": 17.0762,
-      "longitude": 103.0233,
-      "primary_value": 166.44,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 166.44,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 166.44,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เวียงคำ",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:water_level:thaiwater:1316816",
@@ -1349,8 +1187,170 @@
         "tambon": "บ้านโคก",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:water_level:thaiwater:1316818",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKH.124",
+      "station_name": "สะพานห้วยน้ำขุ่น",
+      "district": "อ.เพ็ญ",
+      "latitude": 17.550091,
+      "longitude": 102.958432,
+      "primary_value": 169.39,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 169.39,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 169.39,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "นาบัว",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:water_level:thaiwater:1316817",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKH.121",
+      "station_name": "ศูนย์การเรียนรู้ อบต.เตาไห",
+      "district": "อ.เพ็ญ",
+      "latitude": 17.638449,
+      "longitude": 103.098806,
+      "primary_value": 158.69,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 158.69,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 158.69,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เตาไห",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:water_level:thaiwater:1316815",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKH.119",
+      "station_name": "สะพานห้วยลม",
+      "district": "อ.หนองวัวซอ",
+      "latitude": 17.323277,
+      "longitude": 102.543788,
+      "primary_value": 133.52,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 133.52,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 133.52,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "น้ำพ่น",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:water_level:thaiwater:1316823",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKH.130",
+      "station_name": "อ่างเก็บน้ำห้วยหลวง",
+      "district": "อ.หนองวัวซอ",
+      "latitude": 17.375118,
+      "longitude": 102.599133,
+      "primary_value": 200.83,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 200.83,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 200.83,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "หนองบัวบาน",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:water_level:thaiwater:1316820",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TKH.128",
+      "station_name": "อบต. บ้านแมด",
+      "district": "อ.เมืองอุดรธานี",
+      "latitude": 17.445194,
+      "longitude": 102.854528,
+      "primary_value": 167.91,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 167.91,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 167.91,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "สามพร้าว",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:water_level:thaiwater:1316911",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "LP-02",
+      "station_name": "สถานีฝายกุมภวาปี",
+      "district": "อ.กุมภวาปี",
+      "latitude": 17.0762,
+      "longitude": 103.0233,
+      "primary_value": 166.44,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 166.44,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 166.44,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เวียงคำ",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:334",
@@ -1371,8 +1371,8 @@
         "tambon": "หมากแข้ง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:335",
@@ -1393,8 +1393,8 @@
         "tambon": "หมูม่น",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:336",
@@ -1415,8 +1415,8 @@
         "tambon": "กุมภวาปี",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:338",
@@ -1437,8 +1437,8 @@
         "tambon": "บะยาว",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:340",
@@ -1459,8 +1459,8 @@
         "tambon": "บ้านผือ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:341",
@@ -1481,8 +1481,8 @@
         "tambon": "ศรีสุทโธ",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:1106",
@@ -1503,8 +1503,8 @@
         "tambon": "น้ำโสม",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:1107",
@@ -1525,8 +1525,8 @@
         "tambon": "นาแค",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:1109",
@@ -1547,8 +1547,8 @@
         "tambon": "นาแค",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:1110",
@@ -1569,8 +1569,8 @@
         "tambon": "นาแค",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:1123",
@@ -1591,8 +1591,8 @@
         "tambon": "นาแค",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:3654",
@@ -1613,8 +1613,8 @@
         "tambon": "หนองขอนกว้าง",
         "agency": "อต."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:501231",
@@ -1635,8 +1635,8 @@
         "tambon": "คำด้วง",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:855478",
@@ -1657,8 +1657,8 @@
         "tambon": "นาแค",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:rainfall:thaiwater:855479",
@@ -1679,8 +1679,8 @@
         "tambon": "นาม่วง",
         "agency": "พพภ"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:dam_storage:thaiwater:5",
@@ -1692,22 +1692,48 @@
       "district": "อ.กุดจับ",
       "latitude": 17.3604,
       "longitude": 102.5724,
-      "primary_value": 47.26,
+      "primary_value": 47.11,
       "primary_unit": "% ความจุ",
       "status_label": "น้ำปานกลาง",
       "metrics": {
-        "dam_storage_mcm": 64.07,
-        "dam_storage_percent": 47.26,
+        "dam_storage_mcm": 63.87,
+        "dam_storage_percent": 47.11,
         "dam_inflow": 0,
         "dam_released": 0.08,
-        "dam_uses_water": 57.48,
+        "dam_uses_water": 57.28,
         "basin": "ลุ่มน้ำโขงตะวันออกเฉียงเหนือ",
-        "dam_date": "2027-01-01",
+        "dam_date": "2027-01-02",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "udonthani:weather:tmd:48354",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48354",
+      "station_name": "สถานีอุตุนิยมวิทยา อุดรธานี",
+      "district": "สถานีอุดรธานี",
+      "latitude": 17.38333,
+      "longitude": 102.8,
+      "primary_value": 16.2,
+      "primary_unit": "°C",
+      "status_label": "อากาศเย็น",
+      "metrics": {
+        "temperature_c": 16.2,
+        "max_temp_c": 30.6,
+        "min_temp_c": 16.1,
+        "relative_humidity_pct": 90,
+        "pressure_hpa": 1021.51,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "udonthani:hotspot:firms_viirs:udonthani",
@@ -1819,7 +1845,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2027-01-01T19:14:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     }
   ],
   "news": [
@@ -1838,7 +1864,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_sao_7900980851eb2dd5bbda14ea",
@@ -1855,7 +1881,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบการปฏิบัติตามกฎหมาย"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_sao_0c88b083e836ee905f5b5fc8",
@@ -1872,7 +1898,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_sao_c89f77823333132451f13c71",
@@ -1889,7 +1915,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_sao_1263d26c9a30c38cdd3b911c",
@@ -1906,7 +1932,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_sao_dc8e4766dd7d4ad817adb4b0",
@@ -1923,7 +1949,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_nacc_6e1d23d4e4f333850a1ec60a",
@@ -1940,7 +1966,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "udonthani_news_ee45afb569fcc348b5db9809",
@@ -1956,7 +1982,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_280bf5e3259eb204dae146d3",
@@ -1972,7 +1998,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_1e308b97afee4d8a88d0c1b5",
@@ -1988,7 +2014,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_d9abac8170586a5f829560a7",
@@ -2004,7 +2030,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_eb71a4fc732f193efd31a833",
@@ -2020,7 +2046,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_65cc230b50dec1d71378169a",
@@ -2036,7 +2062,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_c2f9c7aea34d89aa3b3cf025",
@@ -2052,7 +2078,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_f31cb6707054e40816236f26",
@@ -2068,7 +2094,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_a681cef7df89f869930c089c",
@@ -2084,23 +2110,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
-    },
-    {
-      "id": "udonthani_news_8784d564ec3014b815878223",
-      "province_slug": "udonthani",
-      "source_id": "udonthani_news_rss",
-      "title": "“ผู้ว่าอุดรฯ” เปิดจวนเลี้ยงโต๊ะจีนปีใหม่ คนเก็บขยะ-กวาดถนน-จนท. 377 ชีวิต | สวพ.FM91 - LINE TODAY",
-      "summary": "“ผู้ว่าอุดรฯ” เปิดจวนเลี้ยงโต๊ะจีนปีใหม่ คนเก็บขยะ-กวาดถนน-จนท. 377 ชีวิต | สวพ.FM91 LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wWkNyQ3RlckxIal9ZaXlZUVBWR3poSzBKNEhBbkp1OVotQjdwNnhUTG5uT2tranZ6d2UzLVBRb3FRR2ZYMWw2YlRGNWdOVFExM2hrbkhB?oc=5",
-      "agency": "LINE TODAY",
-      "published_at": "2026-12-21T08:00:00.000Z",
-      "tags": [
-        "อุดรธานี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_dae0d995d5c3532dee396efe",
@@ -2116,7 +2126,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_3cce141efc2206b02a79af75",
@@ -2132,7 +2142,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     },
     {
       "id": "udonthani_news_09f268f834f330b6791e2b44",
@@ -2148,7 +2158,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:52:03.712Z"
+      "fetched_at": "2027-01-02T05:46:46.023Z"
+    },
+    {
+      "id": "udonthani_news_28c03965678c354825735d2c",
+      "province_slug": "udonthani",
+      "source_id": "udonthani_news_rss",
+      "title": "เปิดภารกิจ นายกฯ นำ ครม.สัญจร ตรวจราชการ อุดรธานี-หนองคาย 2-3 พ.ย.นี้ - Matichon Online",
+      "summary": "เปิดภารกิจ นายกฯ นำ ครม.สัญจร ตรวจราชการ อุดรธานี-หนองคาย 2-3 พ.ย.นี้ Matichon Online",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5scXlWU0RraGVwVmNOcmtmQ2wyR3ZZT0hCS20yLUkxMWRoemR5aVFpZ3B6bGx6LXBSWmh0UDVobmstbDlZUk5LLUY2LXU3eHNMZ1lwQ3NzdjJ3V180?oc=5",
+      "agency": "Matichon Online",
+      "published_at": "2026-11-01T07:00:00.000Z",
+      "tags": [
+        "อุดรธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:46:46.023Z"
     }
   ]
 }

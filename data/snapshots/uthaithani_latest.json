@@ -1,9 +1,9 @@
 {
   "province": "uthaithani",
-  "generated_at": "2027-01-01T23:35:37.003Z",
+  "generated_at": "2027-01-02T05:30:15.999Z",
   "stats": {
-    "checked": 409,
-    "inserted": 409,
+    "checked": 410,
+    "inserted": 410,
     "updated": 0,
     "skipped": 0
   },
@@ -30,7 +30,7 @@
     },
     "uthaithani_tmd_weather": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "uthaithani_nasa_firms": {
       "ok": true,
@@ -92,8 +92,8 @@
       "license": "Open Government Data (MIT thailand-geography-json)",
       "update_frequency": "annual",
       "source_url": "https://stat.bora.dopa.go.th/",
-      "source_created_at": "2027-01-01T23:21:53.553Z",
-      "source_modified_at": "2027-01-01T23:21:53.553Z",
+      "source_created_at": "2027-01-02T05:16:19.539Z",
+      "source_modified_at": "2027-01-02T05:16:19.539Z",
       "content_hash": "745c676f8f41bb58f20acf3ea5e33a06ad8e9fec62192e370879a0d620a4c9b6",
       "search_text": "รายชื่ออำเภอจังหวัดอุทัยธานี Uthai Thani 8 อำเภอ 70 ตำบล รหัสกรมการปกครอง DOPA รหัสไปรษณีย์ 6101 อำเภอเมืองอุทัยธานี Mueang Uthai Thani 61000 อุทัยใหม่, น้ำซึม, สะแกกรัง, ดอนขวาง, หาดทนง, เกาะเทโพ, ท่าซุง, หนองแก, โนนเหล็ก, หนองเต่า, หนองไผ่แบน, หนองพังค่า, ทุ่งใหญ่, เนินแจง 6102 อำเภอทัพทัน Thap Than 61120 ทัพทัน, ทุ่งนาไทย, เขาขี้ฝอย, หนองหญ้าปล้อง, โคกหม้อ, หนองยายดา, หนองกลางดง, หนองกระทุ่ม, หนองสระ, ตลุกดู่ 6103 อำเภอสว่างอารมณ์ Sawang Arom 61150 สว่างอารมณ์, หนองหลวง, พลวงสองนาง, ไผ่เขียว, บ่อยาง 6104 อำเภอหนองฉาง Nong Chang 61110 หนองฉาง, หนองยาง, หนองนางนวล, หนองสรวง, บ้านเก่า, อุทัยเก่า, ทุ่งโพ, ทุ่งพง, เขาบางแกรก, เขากวางทอง 6105 อำเภอหนองขาหย่าง Nong Khayang 61130 หนองขาหย่าง, หนองไผ่, ดอนกลอย, ห้วยรอบ, ทุ่งพึ่ง, ท่าโพ, หมกแถว, หลุมเข้า, ดงขวาง 6106 อำเภอบ้านไร่ Ban Rai 61140 บ้านไร่, ทัพหลวง, ห้วยแห้ง, คอกควาย, วังหิน, เมืองการุ้ง, แก่นมะกรูด, หนองจอก, หูช้าง, บ้านบึง, บ้านใหม่คลองเคียน, หนองบ่มกล้วย, เจ้าวัด 6107 อำเภอลานสัก Lan Sak 61160 ลานสัก, ประดู่ยืน, ป่าอ้อ, ระบำ, น้ำรอบ, ทุ่งนางาม 6108 อำเภอห้วยคต Huai Khot 61170 สุขฤทัย, ทองหลาง, ห้วยคต",
       "raw_metadata": {
@@ -101,8 +101,8 @@
         "subdistrict_total": 70,
         "province_code": "61"
       },
-      "fetched_at": "2027-01-01T23:21:53.553Z",
-      "updated_at": "2027-01-01T23:21:53.553Z"
+      "fetched_at": "2027-01-02T05:16:19.539Z",
+      "updated_at": "2027-01-02T05:16:19.539Z"
     },
     {
       "id": "uthaithani:sao:audited_entities",
@@ -128,16 +128,16 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "monthly",
       "source_url": "https://uti.audit.go.th/%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
-      "source_modified_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
+      "source_modified_at": "2027-01-02T05:16:27.727Z",
       "content_hash": "241dba5f61c48b69dedba835617434091926fb165a1e49621e3576e043fc4309",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน หน่วยรับตรวจ จังหวัดอุทัยธานี อุทัยธานี อบจ เทศบาล อบต องค์กรปกครองส่วนท้องถิ่น องค์การบริหารส่วนตำบลโคกหม้อ อ.ทัพทัน จ.อุทัยธานี ทัพทัน โคกหม้อ องค์การบริหารส่วนตำบลหนองกระทุ่ม อ.ทัพทัน จ.อุทัยธานี ทัพทัน หนองกระทุ่ม องค์การบริหารส่วนตำบลหนองกลางดง อ.ทัพทัน จ.อุทัยธานี ทัพทัน หนองกลางดง องค์การบริหารส่วนตำบลหนองยายดา อ.ทัพทัน จ.อุทัยธานี ทัพทัน หนองยายดา องค์การบริหารส่วนตำบลคอกควาย อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ คอกควาย องค์การบริหารส่วนตำบลเจ้าวัด อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ เจ้าวัด องค์การบริหารส่วนตำบลทัพหลวง อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ ทัพหลวง องค์การบริหารส่วนตำบลบ้านบึง อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ บ้านบึง องค์การบริหารส่วนตำบลบ้านไร่ อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ บ้านไร่ องค์การบริหารส่วนตำบลบ้านใหม่คลองเคียน อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ บ้านใหม่คลองเคียน องค์การบริหารส่วนตำบลเมืองการุ้ง อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ เมืองการุ้ง องค์การบริหารส่วนตำบลวังหิน อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ วังหิน องค์การบริหารส่วนตำบลหนองจอก อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ หนองจอก องค์การบริหารส่วนตำบลหนองบ่มกล้วย อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ หนองบ่มกล้วย องค์การบริหารส่วนตำบลห้วยแห้ง อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ ห้วยแห้ง องค์การบริหารส่วนตำบลหูช้าง อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ หูช้าง องค์การบริหารส่วนตำบลเกาะเทโพ อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี เกาะเทโพ องค์การบริหารส่วนตำบลดอนขวาง อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี ดอนขวาง องค์การบริหารส่วนตำบลท่าซุง อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี ท่าซุง องค์การบริหารส่วนตำบลน้ำซึม อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี น้ำซึม องค์การบริหารส่วนตำบลเนินแจง อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี เนินแจง องค์การบริหารส่วนตำบลสะแกกรัง อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี สะแกกรัง องค์การบริหารส่วนตำบลหนองแก อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี หนองแก องค์การบริหารส่วนตำบลหนองไผ่แบน อ.เมืองอุทัยธานี จ.อุทัยธานี เมืองอุทัยธานี หนองไผ่แบน องค์การบริหารส่วนตำบลทุ่งนางาม อ.ลานสัก จ.อุทัยธานี ลานสัก ทุ่งนางาม องค์การบริหารส่วนตำบลน้ำรอบ อ.ลานสัก จ.อุทัยธานี ลานสัก น้ำรอบ องค์การบริหารส่วนตำบลประดู่ยืน อ.ลานสัก จ.อุทัยธานี ลานสัก ประดู่ยืน องค์การบริหารส่วนตำบลป่าอ้อ อ.ลานสัก จ.อุทัยธานี ลานสัก ป่าอ้อ องค์การบริหารส่วนตำบลระบำ อ.ลานสัก จ.อุทัยธานี ลานสัก ระบำ องค์การบริหารส่วนตำบลลานสัก อ.ลานสัก จ.อุทัยธานี ลานสัก ลานสัก องค์การบริหารส่วนตำบลบ่อยาง อ.สว่างอารมณ์ จ.อุทัยธานี สว่างอารมณ์ บ่อยาง องค์การบริหารส่วนตำบลไผ่เขียว อ.สว่างอารมณ์ จ.อุทัยธานี สว่างอารมณ์ ไผ่เขียว องค์การบริหารส่วนตำบลหนองหลวง อ.สว่างอารมณ์ จ.อุทัยธานี สว่างอารมณ์ หนองหลวง องค์การบริหารส่วนตำบลดงขวาง อ.หนองขาหย่าง จ.อุทัยธานี หนองขาหย่าง ดงขวาง องค์การบริหารส่วนตำบลท่าโพ อ.หนองขาหย่าง จ.อุทัยธานี หนองขาหย่าง ท่าโพ องค์การบริหารส่วนตำบลหนองขาหย่าง อ.หนองขาหย่าง จ.อุทัยธานี หนองขาหย่าง หนองขาหย่าง องค์การบริหารส่วนตำบลหนองไผ่ อ.หนองขาหย่าง จ.อุทัยธานี หนองขาหย่าง หนองไผ่ องค์การบริหารส่วนตำบลหลุมเข้า อ.หนองขาหย่าง จ.อุทัยธานี หนองขาหย่าง หลุมเข้า องค์การบริหารส่วนตำบลเขากวางทอง อ.หนองฉาง จ.อุทัยธานี หนองฉาง เขากวางทอง องค์การบริหารส่วนตำบลทุ่งพง อ.หนองฉาง จ.อุทัยธานี หนองฉาง ทุ่งพง องค์การบริหารส่วนตำบลทุ่งโพ อ.หนองฉาง จ.อุทัยธานี หนองฉาง ทุ่งโพ องค์การบริหารส่วนตำบลหนองฉาง อ.หนองฉาง จ.อุทัยธานี หนองฉาง หนองฉาง องค์การบริหารส่วนตำบลหนองนางนวล อ.หนองฉาง จ.อุทัยธานี หนองฉาง หนองนางนวล องค์การบริหารส่วนตำบลหนองยาง อ.หนองฉาง จ.อุทัยธานี หนองฉาง หนองยาง องค์การบริหารส่วนตำบลหนองสรวง อ.หนองฉาง จ.อุทัยธานี หนองฉาง หนองสรวง องค์การบริหารส่วนตำบลอุทัยเก่า อ.หนองฉาง จ.อุทัยธานี หนองฉาง อุทัยเก่า องค์การบริหารส่วนตำบลทองหลาง อ.ห้วยคต จ.อุทัยธานี ห้วยคต ทองหลาง องค์การบริหารส่วนตำบลสุขฤทัย อ.ห้วยคต จ.อุทัยธานี ห้วยคต สุขฤทัย องค์การบริหารส่วนตำบลห้วยคต อ.ห้วยคต จ.อุทัยธานี ห้วยคต ห้วยคต เทศบาลตำบลตลุกดู่ อ.ทัพทัน จ.อุทัยธานี ทัพทัน ตลุกดู่ เทศบาลตำบลทัพทัน อ.ทัพทัน จ.อุทัยธานี ทัพทัน ทัพทัน เทศบาลตำบลหนองสระ อ.ทัพทัน จ.อุทัยธานี ทัพทัน หนองสระ เทศบาลตำบลบ้านไร่ อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ บ้านไร่ เทศบาลตำบลเมืองการุ้ง อ.บ้านไร่ จ.อุทัยธานี บ้านไร่ เมืองการุ้ง เทศบาลตำบลลานสัก อ.ลานสัก จ.อุทัยธานี ลานสัก ลานสัก เทศบาลตำบลสว่างอารมณ์ อ.สว่างอารมณ์ จ.อุทัยธานี สว่า",
       "raw_metadata": {
         "entity_count": 66,
         "subdomain": "uti"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani:sao:audit_reports",
@@ -164,7 +164,7 @@
       "license": "Public Government Data (SAO Thailand)",
       "update_frequency": "daily",
       "source_url": "https://uti.audit.go.th/",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2026-11-24T08:37:58Z",
       "content_hash": "2ebf430be0e1428756f01513b2b82eb918be46239e74a35d6abab41c815f3191",
       "search_text": "สตง สำนักงานการตรวจเงินแผ่นดิน รายงานผลการตรวจสอบ ข้อตรวจพบ การเงินการคลัง ผลสัมฤทธิ์ จังหวัดอุทัยธานี อุทัยธานี กิจกรรมตรวจสอบ สตง. ประชุมซักซ้อมแนวทางเพื่อบูรณาการความร่วมมือตามแนวปฏิบัติการตรวจสอบด้วยวิธีอิเล็กทรอนิกส์ สำนักตรวจเงินแผ่นดินจังหวัดอุทัยธานี ตรวจสอบรายงานการเงิน สร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ 2570 “ส่งรายงานการเงินฉับไว ได้ใจ สตง. (ภาค 11) ครั้งที่ 3” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. การตรวจสอบการจัดเก็บรายได้ภาษีที่ดินและสิ่งปลูกสร้าง ประเภทอสังหาริมทรัพย์รอการขายของสถาบันการเงินและบริษัทบริหารสินทรัพย์ ของเทศบาลตำบลหาดทนง สำนักตรวจเงินแผ่นดินจังหวัดอุทัยธานี กิจกรรมตรวจสอบ สตง. การจัดเก็บรายได้ภาษีที่ดินและสิ่งปลูกสร้าง ประเภทอสังหาริมทรัพย์รอการขายของสถาบันการเงินและบริษัทบริหารสินทรัพย์ ของเทศบาลตำบลหาดทนง อำเภอเมืองอุทัยธานี จังหวัดอุทัยธานี ประจำปี พ.ศ. 2568 – 2569 สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) ตรวจสอบรายงานการเงิน โครงการสร้างความดี ชมเชยความเก่ง ประจำปีงบประมาณ พ.ศ. 2569 “ส่งรายงานการเงินฉับไว ได้ใจ สตง.(ภาค11) ครั้งที่ 2” สำนักงานการตรวจเงินแผ่นดินภูมิภาคที่ 11 (นครสวรรค์) กิจกรรมตรวจสอบ สตง. สตง.ชำแหละ! โปรเจกต์บ่อบำบัดน้ำเสียท้องถิ่น 1.3 พัน ล. 4 จังหวัดกลางตอนบน เฉพาะ “ทม.อุทัยธานี” พื้นที่ ส.ส.ชื่อดัง ร้างถาวร! สตง. / ผู้จัดการออนไลน์",
@@ -172,8 +172,8 @@
         "report_count": 6,
         "region": "rao11"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani:nacc:cases_and_ita",
@@ -200,7 +200,7 @@
       "license": "Public News & Official Announcements Index",
       "update_frequency": "daily",
       "source_url": "https://www.nacc.go.th",
-      "source_created_at": "2027-01-01T23:22:01.854Z",
+      "source_created_at": "2027-01-02T05:16:27.727Z",
       "source_modified_at": "2024-09-24T07:00:00.000Z",
       "content_hash": "dd2b49d0c5fe77350aedd2b0995e7314b770ec9f3d4e20735a0dfba25d343fcd",
       "search_text": "ป.ป.ช. ปปช NACC ชี้มูลความผิด ทุจริต ไต่สวน ITA คุณธรรมและความโปร่งใส บัญชีทรัพย์สิน จังหวัดอุทัยธานี อุทัยธานี ลงพื้นที่ตรวจสอบ/ไต่สวน ป.ป.ช.จังหวัดอุทัยธานี จัดกิจกรรมแถลงข่าวผลการดำเนินงานของสำนักงานในรอบ 12 เดือน ประจำปีงบประมาณ พ.ศ.2567 ย้ำ ซื่อสัตย์ เป็นธรรม มืออาชีพ โปร่งใส ตรวจสอบได้ NBT CONNEXT",
@@ -208,8 +208,8 @@
         "item_count": 1,
         "source_type": "public_rss_index"
       },
-      "fetched_at": "2027-01-01T23:22:01.854Z",
-      "updated_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z",
+      "updated_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani:mots:tourism_monthly",
@@ -235,8 +235,8 @@
       "license": "Public Statistics (MOTS / Kaggle compiled)",
       "update_frequency": "monthly",
       "source_url": "https://www.mots.go.th/news/category/820",
-      "source_created_at": "2027-01-01T23:25:25.696Z",
-      "source_modified_at": "2027-01-01T23:25:25.696Z",
+      "source_created_at": "2027-01-02T05:19:50.695Z",
+      "source_modified_at": "2027-01-02T05:19:50.695Z",
       "content_hash": "8ce8da3c680ac860a34c449d43cb5d80dc871a5374e8d2d254a0a5a6bc909cd8",
       "search_text": "สถิติท่องเที่ยว จังหวัดอุทัยธานี Uthai Thani ผู้เยี่ยมเยือน รายได้ท่องเที่ยว อัตราเข้าพัก MOTS 2562 2568 2569 ปี 2568 ผู้เยี่ยมเยือน 1072728 คน รายได้ 1926.76 ล้านบาท",
       "raw_metadata": {
@@ -256,8 +256,8 @@
           "สถานะข้อมูล": "ปรับปรุงแล้ว (R)"
         }
       },
-      "fetched_at": "2027-01-01T23:25:25.696Z",
-      "updated_at": "2027-01-01T23:25:25.696Z"
+      "fetched_at": "2027-01-02T05:19:50.695Z",
+      "updated_at": "2027-01-02T05:19:50.695Z"
     },
     {
       "id": "uthaithani:ckan:986572e0-5560-432c-8755-7894c2fd2f8d",
@@ -291,8 +291,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:24c8e955-a2a2-4ac9-a105-ef220bda6809",
@@ -325,8 +325,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:b960a735-5d62-4eb8-aa84-4244655d17c0",
@@ -359,8 +359,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:b6e48d21-26d3-464f-b275-93a1060732eb",
@@ -391,8 +391,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:af58c918-de4f-43af-9a91-4a8b4f2cf9c1",
@@ -424,8 +424,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:ddf3c8c5-88cd-4bbd-b60d-ab18e87f4cd2",
@@ -458,8 +458,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:2446c264-3f68-4c79-ac44-dd9db8f07ebf",
@@ -494,8 +494,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:0353031f-de93-44cc-b7e3-8b472664c99c",
@@ -528,8 +528,8 @@
           "สาขาทรัพยากรธรรมชาติ"
         ]
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:2cc02ac8-a0b2-47d3-b52c-94dbf6fb2957",
@@ -566,8 +566,8 @@
           "เกษตรอินทรีย์และเกษตรปลอดภัย"
         ]
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:1f802ea2-024e-4f69-b3a5-fb67f05becee",
@@ -597,8 +597,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:b6e5a310-976a-4b0f-8a21-9b5921a971b6",
@@ -626,8 +626,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:8c671df6-9240-498d-a069-76a1e0e877d8",
@@ -662,8 +662,8 @@
           "สภาพภูมิอากาศ"
         ]
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:d1262465-8cac-43dd-a017-d43f9c3bc375",
@@ -699,8 +699,8 @@
           "สภาพภูมิอากาศ"
         ]
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:fea73452-9b2e-4654-99b0-9b759dc38f52",
@@ -731,8 +731,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:0df2c028-2004-4f44-8c98-1cd99e83bb36",
@@ -768,8 +768,8 @@
           "ฝุ่นละออง"
         ]
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:b4360ef0-e7fa-419d-aa5c-834f0cfac22b",
@@ -799,8 +799,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:95607ed3-c6a7-4756-9387-b9d692368c1e",
@@ -834,8 +834,8 @@
           "เกษตรอินทรีย์และเกษตรปลอดภัย"
         ]
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:a0072a36-170d-4505-b8f1-de6d467c5f1b",
@@ -868,8 +868,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:c10379a2-791b-44ae-87a0-53355a99be1b",
@@ -902,8 +902,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     },
     {
       "id": "uthaithani:ckan:a80e842d-1e48-4b32-bdc5-27df3e47dbff",
@@ -936,8 +936,8 @@
         "data_category": "ข้อมูลสาธารณะ",
         "groups": []
       },
-      "fetched_at": "2027-01-01T23:35:02.112Z",
-      "updated_at": "2027-01-01T23:35:02.112Z"
+      "fetched_at": "2027-01-02T05:29:38.509Z",
+      "updated_at": "2027-01-02T05:29:38.509Z"
     }
   ],
   "env_readings": [
@@ -951,22 +951,22 @@
       "district": "ต.อุทัยใหม่ อ.เมือง",
       "latitude": 15.384667,
       "longitude": 100.024992,
-      "primary_value": 39.4,
+      "primary_value": 36.7,
       "primary_unit": "µg/m³ (PM2.5)",
-      "status_label": "เริ่มมีผลกระทบต่อสุขภาพ",
+      "status_label": "ปานกลาง",
       "metrics": {
-        "pm25": 39.4,
-        "pm10": 65,
-        "aqi": 106,
+        "pm25": 36.7,
+        "pm10": 62,
+        "aqi": 97,
         "o3": 20,
-        "co": 0.5,
+        "co": 0.3,
         "no2": null,
         "so2": 0,
         "provider": "Air4Thai (กรมควบคุมมลพิษ)",
         "area": "ต.อุทัยใหม่ อ.เมือง, อุทัยธานี"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:air_quality:open_meteo:uthaithani_center",
@@ -978,19 +978,19 @@
       "district": "อ.เมืองอุทัยธานี",
       "latitude": 15.400002,
       "longitude": 100,
-      "primary_value": 8.7,
+      "primary_value": 10.9,
       "primary_unit": "µg/m³ (PM2.5)",
       "status_label": "ดีมาก",
       "metrics": {
-        "pm25": 8.7,
-        "pm10": 9.1,
-        "us_aqi": 65,
-        "ozone": 62,
-        "no2": 6.5,
+        "pm25": 10.9,
+        "pm10": 11.5,
+        "us_aqi": 55,
+        "ozone": 124,
+        "no2": 1.9,
         "provider": "Open-Meteo Atmospheric Model"
       },
-      "observed_at": "2027-01-01T23:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:2781",
@@ -1017,7 +1017,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:2777",
@@ -1044,7 +1044,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:2770",
@@ -1071,7 +1071,7 @@
         "agency": "ชป."
       },
       "observed_at": "2026-12-29T08:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:598",
@@ -1083,130 +1083,22 @@
       "district": "อ.สว่างอารมณ์",
       "latitude": 15.58585,
       "longitude": 99.86565,
-      "primary_value": 33.67,
+      "primary_value": 33.66,
       "primary_unit": "ม.รทก.",
       "status_label": "ปกติ",
       "metrics": {
-        "waterlevel_msl": 33.67,
+        "waterlevel_msl": 33.66,
         "waterlevel_m": null,
-        "storage_percent": 45.5,
+        "storage_percent": 45.3,
         "situation_level": 3,
         "river": "น้ำตากแดด",
-        "diff_wl_bank": 4.15,
+        "diff_wl_bank": 4.16,
         "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
         "tambon": "สว่างอารมณ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T23:10:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "uthaithani:water_level:thaiwater:1316409",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSK.9",
-      "station_name": "ฝายทับเสลา",
-      "district": "อ.หนองฉาง",
-      "latitude": 15.407623,
-      "longitude": 99.714458,
-      "primary_value": 74.32,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 74.32,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 74.32,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "เขากวางทอง",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "uthaithani:water_level:thaiwater:1316406",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSK.6",
-      "station_name": "เขื่อนทับเสลา",
-      "district": "อ.ลานสัก",
-      "latitude": 15.543873,
-      "longitude": 99.447679,
-      "primary_value": 153.82,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 153.82,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 153.82,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ระบำ",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "uthaithani:water_level:thaiwater:1316414",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSK.14",
-      "station_name": "อบต.สว่างแจ้งสบายใจ",
-      "district": "อ.สว่างอารมณ์",
-      "latitude": 15.559001,
-      "longitude": 99.864809,
-      "primary_value": 33.24,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 33.24,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 33.24,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "สว่างอารมณ์",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "uthaithani:water_level:thaiwater:1316416",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSK.16",
-      "station_name": "วัดเวฬุวนาราม",
-      "district": "อ.เมืองอุทัยธานี",
-      "latitude": 15.325393,
-      "longitude": 100.070035,
-      "primary_value": 15.27,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 15.27,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 15.27,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ท่าซุง",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T05:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:1316734",
@@ -1218,76 +1110,22 @@
       "district": "อ.บ้านไร่",
       "latitude": 15.1054,
       "longitude": 99.5358,
-      "primary_value": 131.62,
+      "primary_value": 131.6,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 131.62,
+        "waterlevel_msl": 131.6,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 131.62,
+        "diff_wl_bank": 131.6,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "ห้วยแห้ง",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "uthaithani:water_level:thaiwater:700559",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "MKSNU03",
-      "station_name": "หน่วยพิทักษ์ป่าเขาบันได",
-      "district": "อ.บ้านไร่",
-      "latitude": 15.27736,
-      "longitude": 99.15219,
-      "primary_value": 210.57,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 210.57,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": "ห้วยแม่ดี",
-        "diff_wl_bank": 210.57,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "แก่นมะกรูด",
-        "agency": "กฟผ."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
-    },
-    {
-      "id": "uthaithani:water_level:thaiwater:1316407",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_thaiwater_level",
-      "metric_type": "water_level",
-      "station_id": "TSK.7",
-      "station_name": "บ้านท่ามะนาว",
-      "district": "อ.ลานสัก",
-      "latitude": 15.474444,
-      "longitude": 99.518583,
-      "primary_value": 114.67,
-      "primary_unit": "ม.รทก.",
-      "status_label": "ไม่ระบุ",
-      "metrics": {
-        "waterlevel_msl": 114.67,
-        "waterlevel_m": null,
-        "storage_percent": null,
-        "situation_level": null,
-        "river": null,
-        "diff_wl_bank": 114.67,
-        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
-        "tambon": "ลานสัก",
-        "agency": "ชป."
-      },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:1316410",
@@ -1313,8 +1151,8 @@
         "tambon": "ตลุกดู่",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:water_level:thaiwater:1316415",
@@ -1326,22 +1164,184 @@
       "district": "อ.ทัพทัน",
       "latitude": 15.534278,
       "longitude": 99.899083,
-      "primary_value": 28.12,
+      "primary_value": 28.11,
       "primary_unit": "ม.รทก.",
       "status_label": "ไม่ระบุ",
       "metrics": {
-        "waterlevel_msl": 28.12,
+        "waterlevel_msl": 28.11,
         "waterlevel_m": null,
         "storage_percent": null,
         "situation_level": null,
         "river": null,
-        "diff_wl_bank": 28.12,
+        "diff_wl_bank": 28.11,
         "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
         "tambon": "โคกหม้อ",
         "agency": "ชป."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316414",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.14",
+      "station_name": "อบต.สว่างแจ้งสบายใจ",
+      "district": "อ.สว่างอารมณ์",
+      "latitude": 15.559001,
+      "longitude": 99.864809,
+      "primary_value": 33.23,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 33.23,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 33.23,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "สว่างอารมณ์",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316416",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.16",
+      "station_name": "วัดเวฬุวนาราม",
+      "district": "อ.เมืองอุทัยธานี",
+      "latitude": 15.325393,
+      "longitude": 100.070035,
+      "primary_value": 15.31,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 15.31,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 15.31,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ท่าซุง",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:700559",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "MKSNU03",
+      "station_name": "หน่วยพิทักษ์ป่าเขาบันได",
+      "district": "อ.บ้านไร่",
+      "latitude": 15.27736,
+      "longitude": 99.15219,
+      "primary_value": 210.57,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 210.57,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": "ห้วยแม่ดี",
+        "diff_wl_bank": 210.57,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "แก่นมะกรูด",
+        "agency": "กฟผ."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316407",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.7",
+      "station_name": "บ้านท่ามะนาว",
+      "district": "อ.ลานสัก",
+      "latitude": 15.474444,
+      "longitude": 99.518583,
+      "primary_value": 114.68,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 114.68,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 114.68,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ลานสัก",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316409",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.9",
+      "station_name": "ฝายทับเสลา",
+      "district": "อ.หนองฉาง",
+      "latitude": 15.407623,
+      "longitude": 99.714458,
+      "primary_value": 74.44,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 74.44,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 74.44,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "เขากวางทอง",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:water_level:thaiwater:1316406",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_thaiwater_level",
+      "metric_type": "water_level",
+      "station_id": "TSK.6",
+      "station_name": "เขื่อนทับเสลา",
+      "district": "อ.ลานสัก",
+      "latitude": 15.543873,
+      "longitude": 99.447679,
+      "primary_value": 153.77,
+      "primary_unit": "ม.รทก.",
+      "status_label": "ไม่ระบุ",
+      "metrics": {
+        "waterlevel_msl": 153.77,
+        "waterlevel_m": null,
+        "storage_percent": null,
+        "situation_level": null,
+        "river": null,
+        "diff_wl_bank": 153.77,
+        "diff_wl_bank_text": "ล้นตลิ่ง (ม.)",
+        "tambon": "ระบำ",
+        "agency": "ชป."
+      },
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1119646",
@@ -1362,8 +1362,8 @@
         "tambon": "ทองหลาง",
         "agency": "ปภ."
       },
-      "observed_at": "2027-01-01T21:50:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:50:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:597",
@@ -1384,8 +1384,8 @@
         "tambon": "ทัพทัน",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:598",
@@ -1406,8 +1406,8 @@
         "tambon": "สว่างอารมณ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:599",
@@ -1428,8 +1428,8 @@
         "tambon": "สว่างอารมณ์",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:600",
@@ -1450,8 +1450,8 @@
         "tambon": "หนองฉาง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:602",
@@ -1472,8 +1472,8 @@
         "tambon": "หนองขาหย่าง",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:603",
@@ -1494,8 +1494,8 @@
         "tambon": "บ้านไร่",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:604",
@@ -1516,8 +1516,8 @@
         "tambon": "ลานสัก",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:606",
@@ -1538,8 +1538,8 @@
         "tambon": "ห้วยคต",
         "agency": "สสน."
       },
-      "observed_at": "2027-01-01T22:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T04:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1654",
@@ -1560,8 +1560,8 @@
         "tambon": "บ้านไร่",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1655",
@@ -1582,8 +1582,8 @@
         "tambon": "บ้านไร่",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1656",
@@ -1604,8 +1604,8 @@
         "tambon": "คอกควาย",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T02:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1657",
@@ -1626,8 +1626,8 @@
         "tambon": "คอกควาย",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1658",
@@ -1648,8 +1648,8 @@
         "tambon": "ห้วยคต",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:rainfall:thaiwater:1659",
@@ -1670,8 +1670,8 @@
         "tambon": "ห้วยคต",
         "agency": "ทน."
       },
-      "observed_at": "2027-01-01T21:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T03:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:dam_storage:thaiwater:18",
@@ -1683,22 +1683,48 @@
       "district": "อ.ลานสัก",
       "latitude": 15.534533,
       "longitude": 99.450405,
-      "primary_value": 88.13,
+      "primary_value": 86.76,
       "primary_unit": "% ความจุ",
       "status_label": "น้ำมาก",
       "metrics": {
-        "dam_storage_mcm": 141.01,
-        "dam_storage_percent": 88.13,
+        "dam_storage_mcm": 138.81,
+        "dam_storage_percent": 86.76,
         "dam_inflow": 0,
-        "dam_released": 2,
-        "dam_uses_water": 124.01,
+        "dam_released": 2.2,
+        "dam_uses_water": 121.81,
         "basin": "ลุ่มน้ำสะแกกรัง",
-        "dam_date": "2027-01-01",
+        "dam_date": "2027-01-02",
         "agency": "ชป.",
         "provider": "สถาบันสารสนเทศทรัพยากรน้ำ (สสน.)"
       },
-      "observed_at": "2027-01-01T00:00:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
+    },
+    {
+      "id": "uthaithani:weather:tmd:48410",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_tmd_weather",
+      "metric_type": "weather",
+      "station_id": "48410",
+      "station_name": "สถานีอุตุนิยมวิทยา อุทัยธานี",
+      "district": "สถานีอุทัยธานี",
+      "latitude": 15.37417,
+      "longitude": 100.03889,
+      "primary_value": 21.9,
+      "primary_unit": "°C",
+      "status_label": "ปกติ",
+      "metrics": {
+        "temperature_c": 21.9,
+        "max_temp_c": 35.2,
+        "min_temp_c": 21.1,
+        "relative_humidity_pct": 84,
+        "pressure_hpa": 1017.78,
+        "rainfall_mm": 0,
+        "wind_speed_kmh": 0,
+        "provider": "กรมอุตุนิยมวิทยา (TMD)"
+      },
+      "observed_at": "2027-01-02T00:00:00.000Z",
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     },
     {
       "id": "uthaithani:hotspot:firms_viirs:uthaithani",
@@ -1770,7 +1796,7 @@
         "provider": "NASA FIRMS"
       },
       "observed_at": "2027-01-01T19:17:00.000Z",
-      "fetched_at": "2027-01-01T23:21:46.866Z"
+      "fetched_at": "2027-01-02T05:16:11.829Z"
     }
   ],
   "news": [
@@ -1789,7 +1815,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_sao_96d07922ae17004688e8c0ef",
@@ -1806,7 +1832,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_sao_8ee23819f9c86d9c9bb6e87f",
@@ -1823,7 +1849,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_sao_0edada505ec08c897b28a091",
@@ -1840,7 +1866,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_sao_c7b384bd3d2ead0694cbd6f7",
@@ -1857,7 +1883,7 @@
         "ตรวจสอบงบประมาณ",
         "ตรวจสอบรายงานการเงิน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_sao_c82bfd5176326bd26a6d3d1d",
@@ -1874,7 +1900,7 @@
         "ตรวจสอบงบประมาณ",
         "กิจกรรมตรวจสอบ สตง."
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_nacc_f97f8d1b94bd83c38ddf091c",
@@ -1891,7 +1917,7 @@
         "ต้านทุจริต",
         "ลงพื้นที่ตรวจสอบ/ไต่สวน"
       ],
-      "fetched_at": "2027-01-01T23:22:01.854Z"
+      "fetched_at": "2027-01-02T05:16:27.727Z"
     },
     {
       "id": "uthaithani_news_57ebcf9339d5563df9379025",
@@ -1907,14 +1933,30 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
+    },
+    {
+      "id": "uthaithani_news_701b3a3ec66c16891c569ef9",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "ร่วมพิธีถวายดอกไม้จันทน์สำหรับประชาชน ในงานพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ร่วมพิธีถวายดอกไม้จันทน์สำหรับประชาชน ในงานพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักงานคณะกรรมการการเลือกตั้ง",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fbnhrZk9NMmdtcTZkcUpDR21fYmJ0a3J1Y1I2M1dtX3VwWktxLXpuSXlsUVIxcUZ4TjgxQzdTa05SVUtkR2paT3poNERySFc2UUZoT0dtWHNkSEpHMzh2bWp0Z0lqWVFXUmdpajFwTTc2Mnda?oc=5",
+      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "published_at": "2027-01-01T23:24:05.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
       "id": "uthaithani_news_631b6ec25d22667a3e1a0184",
       "province_slug": "uthaithani",
       "source_id": "uthaithani_news_rss",
-      "title": "ร่วมพิธีสวดพระพุทธมนต์ และพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "ร่วมพิธีสวดพระพุทธมนต์ และพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง สำนักงานคณะกรรมการการเลือกตั้ง",
+      "title": "ร่วมพิธีสวดพระพุทธมนต์ และพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - undefined - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดอุทัยธานี - สำนักงานคณะกรรมการการเลือกตั้ง",
+      "summary": "ร่วมพิธีสวดพระพุทธมนต์ และพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง - undefined - สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดอุทัยธานี สำนักงานคณะกรรมการการเลือกตั้ง",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82SS1JWkZDN3ZzRUJISXpDN3BObjN2YmpNb0FWcjkyano4dDRuVWx5dGFfSTVSNDZDNkRtR253cXhhZU9NNHFjZmtmOVNnV2JIQlJSaEVadGx5Y0FVTXBvRXVLQm5CR0J1cEFIOEU1dmJoR3FZ?oc=5",
       "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
       "published_at": "2026-12-30T11:42:00.000Z",
@@ -1923,23 +1965,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
-    },
-    {
-      "id": "uthaithani_news_d46b8d636e3100e8bad544df",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_news_rss",
-      "title": "แสดงความมุทิตาจิต เนื่องในโอกาสเกษียณอายุราชการ ปีพุทธศักราช 2569 นายอิทธิพงศ์ ตันมณี รองผู้ว่าราชการจังหวัดอุทัยธานี - กระทรวงแรงงาน",
-      "summary": "แสดงความมุทิตาจิต เนื่องในโอกาสเกษียณอายุราชการ ปีพุทธศักราช 2569 นายอิทธิพงศ์ ตันมณี รองผู้ว่าราชการจังหวัดอุทัยธานี กระทรวงแรงงาน",
-      "url": "https://news.google.com/rss/articles/CBMi0gpBVV95cUxOeDhSVDJkbXpmcUlQRkFxUDNycHcxU3RXVWxBVlNtVHZ6Njc1R2JPSmNpTXRlb0lyN2NjXzlvcUd6X1A5Q0NqN2Z3TkNoLWpjcGk5X056VmVpLXFOWktCT0g1NFBWRzFjWnBkY2tsLWtNQWJhWUpKekI4bjZpSGFuWjN2NndRTm9Kamd5MFVSOUZFWU4zZFEzYVVmTW9zeC1STHpNbTNUeTJXUXh4M29ZTnB2cEtpUUZUQW9hMDVpSTdXLUZPeHlYcXdCQ3pPdVdieWVRNG5uWlRDTk1LeWNfbTVDbEVCWTlPZTc4SnpnS2NzYXkyaWdGaE5UNEo3QjdRQXcxNGtPVkZpR3RXLVRkS09aLW90aGdQQWRTOG4tUEU2NTBQSGNfYVpNdUNld016NFB6S2lxOWR1V09YVUF1TkhKYmZ5RWthRkp0bVlUZUhSdF9kdWZBaDNMUllLc3RiVEZKRmN2OVZCRHdrWWJwV25FcWd5V0JSWG5GNURhdHNTUnA1eG9USDJDY0FDQ0QwaG5JeTdlQUFlY1RqZFE0RHo0M3RySVFfNGM4S1kySi1WVzI3ZWVTYkRTSEJCRG9nRmxWRE01N3d5MmZyU3Z6MXdqdnFCRlBrRVlZY0tTb0hRVFZGYThsbjJyNWFhZ3gwZ0J0Rnd6b3Rsd2dLMWw0bFlxR1N3STJQZUZfaHFNV0lJLWpicFh3WlU4amJHcndzWkU3WTZyb0kydkw4ZG9sRlh1MjdBRjJoNk5GN0syWnFMWW9HMXd4Vms1MS1RY2hlMGRVRkxfZ3R1cHVHVE5xWlMySDZmdDktbVh0NGQ3Vk05Q2Nhd0ZCNlZaRlBGYndpNXBzdl9ERjBlc2toRjBIalI2d3lBdDFBb09OX1p2ZlkwQTBGQnktTExpcldWbjFOcGJ2QU4xdlhNUWk5X3gwaU9aT2ZNMGlBVEl1bE5saWI2OTB2TG9MQk90WjVOTGJUd0FoMnBKV3k1cks1QUNEZzBFTVpZUXNFbmNYSm05ZkwtUmo4WDB1bE9tU3ViVTBvNURCemlXZkpzcTdZMHdyUm1JaHlWbTg5VE04RkQ4LVBQVnZRUWZERDJER0RyX1pocUtZdmJMR0R3QTR2RnpQYUtnNFM2Q1p6SXZRazZ6MkdsUnBHekdQNFlrTnlXSk1JYXhkLWJDWEVXaGNIc0hjSVBfOEhGWWlrMWxMdlFRTDJEVjNndzZNNG1qNW9md1FRTUdZNnUycE5Jd2ltUmd0SjQycDlXd0FGdVEwb0xSZXpfUVpfRVk1Nm96U3o3XzE3N29CY2pjTzJwbTQzZjhodWtRMFpJeGpqazZrdDNHa2FoMldqU0lZMTZCTlhKQmIzSF9fN0lGZVpwRlhVTlFWeFEyR2tEZkRiSUhlMmxEVHEtSGZtQlJvRDZ4MU1fQlVzZXg0WDk4NDJxVm9tVnN3VnVjM29UWURndmdHUXNUS1A4T2ZnSE5DbjN5RlVaQU9wOWg2SndoSVRJc0RjQ0lMNG95UDdoV3NMVHZYQWdRclhBQVFQYkhyaXMxeDNCbDdCQzF5N2lSbVBXOTd1X01iczJvSEdjc0xIZDBzM3hfNjI0SW05T05yLWJ3czJBdlZJSDM1ZWtOd0dkc3dGWFpSTkRKbGhSTC14Z3VmblZ0ME1fTWdVSUQ5XzJ2QnlmZEdQVWxpazB6RGs1OUw0bm5iUk5uUTduWWtVME1JeUpSTXIzdjA3V1R3NzEzR2ZQdVRZMEEzNUFfeVhxY1ZEY3NVX0V4dVNCeVByY245QmNFeTBBT05iZXJJcUdFTU9rTVFXQkE?oc=5",
-      "agency": "กระทรวงแรงงาน",
-      "published_at": "2026-09-21T09:37:43.000Z",
-      "tags": [
-        "อุทัยธานี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
       "id": "uthaithani_news_64c52695bc3770eb16cee7d9",
@@ -1955,7 +1981,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
       "id": "uthaithani_news_14a4a56f7368a907c471f1f7",
@@ -1971,23 +1997,23 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
-      "id": "uthaithani_news_fc2d4235f40ee1a72d8ba9dd",
+      "id": "uthaithani_news_d46b8d636e3100e8bad544df",
       "province_slug": "uthaithani",
       "source_id": "uthaithani_news_rss",
-      "title": "“รมว.ซาบีดา” เปิดงานประเพณีรับขวัญพระแม่โพสพ จ.อุทัยธานี ชูคุณค่าภูมิปัญญา “คนกับข้าว” สืบสานประเพณีท้องถิ่น ต่อยอดทุนวัฒนธรรมสู่การท่องเที่ยวและเศรษฐกิจชุมชน - Thaigov",
-      "summary": "“รมว.ซาบีดา” เปิดงานประเพณีรับขวัญพระแม่โพสพ จ.อุทัยธานี ชูคุณค่าภูมิปัญญา “คนกับข้าว” สืบสานประเพณีท้องถิ่น ต่อยอดทุนวัฒนธรรมสู่การท่องเที่ยวและเศรษฐกิจชุมชน Thaigov",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWkFfOFd1Q3p3X0UyR2F3cGxycERTdExKUTE2NFVEam12eE9jaHNPeEV0QVZUZTRZUFNSemVPY09OOGNUNzVlOENnMkZSRTl5YlE?oc=5",
-      "agency": "Thaigov",
-      "published_at": "2026-08-29T07:00:00.000Z",
+      "title": "แสดงความมุทิตาจิต เนื่องในโอกาสเกษียณอายุราชการ ปีพุทธศักราช 2569 นายอิทธิพงศ์ ตันมณี รองผู้ว่าราชการจังหวัดอุทัยธานี - กระทรวงแรงงาน",
+      "summary": "แสดงความมุทิตาจิต เนื่องในโอกาสเกษียณอายุราชการ ปีพุทธศักราช 2569 นายอิทธิพงศ์ ตันมณี รองผู้ว่าราชการจังหวัดอุทัยธานี กระทรวงแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMi0gpBVV95cUxOeDhSVDJkbXpmcUlQRkFxUDNycHcxU3RXVWxBVlNtVHZ6Njc1R2JPSmNpTXRlb0lyN2NjXzlvcUd6X1A5Q0NqN2Z3TkNoLWpjcGk5X056VmVpLXFOWktCT0g1NFBWRzFjWnBkY2tsLWtNQWJhWUpKekI4bjZpSGFuWjN2NndRTm9Kamd5MFVSOUZFWU4zZFEzYVVmTW9zeC1STHpNbTNUeTJXUXh4M29ZTnB2cEtpUUZUQW9hMDVpSTdXLUZPeHlYcXdCQ3pPdVdieWVRNG5uWlRDTk1LeWNfbTVDbEVCWTlPZTc4SnpnS2NzYXkyaWdGaE5UNEo3QjdRQXcxNGtPVkZpR3RXLVRkS09aLW90aGdQQWRTOG4tUEU2NTBQSGNfYVpNdUNld016NFB6S2lxOWR1V09YVUF1TkhKYmZ5RWthRkp0bVlUZUhSdF9kdWZBaDNMUllLc3RiVEZKRmN2OVZCRHdrWWJwV25FcWd5V0JSWG5GNURhdHNTUnA1eG9USDJDY0FDQ0QwaG5JeTdlQUFlY1RqZFE0RHo0M3RySVFfNGM4S1kySi1WVzI3ZWVTYkRTSEJCRG9nRmxWRE01N3d5MmZyU3Z6MXdqdnFCRlBrRVlZY0tTb0hRVFZGYThsbjJyNWFhZ3gwZ0J0Rnd6b3Rsd2dLMWw0bFlxR1N3STJQZUZfaHFNV0lJLWpicFh3WlU4amJHcndzWkU3WTZyb0kydkw4ZG9sRlh1MjdBRjJoNk5GN0syWnFMWW9HMXd4Vms1MS1RY2hlMGRVRkxfZ3R1cHVHVE5xWlMySDZmdDktbVh0NGQ3Vk05Q2Nhd0ZCNlZaRlBGYndpNXBzdl9ERjBlc2toRjBIalI2d3lBdDFBb09OX1p2ZlkwQTBGQnktTExpcldWbjFOcGJ2QU4xdlhNUWk5X3gwaU9aT2ZNMGlBVEl1bE5saWI2OTB2TG9MQk90WjVOTGJUd0FoMnBKV3k1cks1QUNEZzBFTVpZUXNFbmNYSm05ZkwtUmo4WDB1bE9tU3ViVTBvNURCemlXZkpzcTdZMHdyUm1JaHlWbTg5VE04RkQ4LVBQVnZRUWZERDJER0RyX1pocUtZdmJMR0R3QTR2RnpQYUtnNFM2Q1p6SXZRazZ6MkdsUnBHekdQNFlrTnlXSk1JYXhkLWJDWEVXaGNIc0hjSVBfOEhGWWlrMWxMdlFRTDJEVjNndzZNNG1qNW9md1FRTUdZNnUycE5Jd2ltUmd0SjQycDlXd0FGdVEwb0xSZXpfUVpfRVk1Nm96U3o3XzE3N29CY2pjTzJwbTQzZjhodWtRMFpJeGpqazZrdDNHa2FoMldqU0lZMTZCTlhKQmIzSF9fN0lGZVpwRlhVTlFWeFEyR2tEZkRiSUhlMmxEVHEtSGZtQlJvRDZ4MU1fQlVzZXg0WDk4NDJxVm9tVnN3VnVjM29UWURndmdHUXNUS1A4T2ZnSE5DbjN5RlVaQU9wOWg2SndoSVRJc0RjQ0lMNG95UDdoV3NMVHZYQWdRclhBQVFQYkhyaXMxeDNCbDdCQzF5N2lSbVBXOTd1X01iczJvSEdjc0xIZDBzM3hfNjI0SW05T05yLWJ3czJBdlZJSDM1ZWtOd0dkc3dGWFpSTkRKbGhSTC14Z3VmblZ0ME1fTWdVSUQ5XzJ2QnlmZEdQVWxpazB6RGs1OUw0bm5iUk5uUTduWWtVME1JeUpSTXIzdjA3V1R3NzEzR2ZQdVRZMEEzNUFfeVhxY1ZEY3NVX0V4dVNCeVByY245QmNFeTBBT05iZXJJcUdFTU9rTVFXQkE?oc=5",
+      "agency": "กระทรวงแรงงาน",
+      "published_at": "2026-09-21T09:37:43.000Z",
       "tags": [
         "อุทัยธานี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
       "id": "uthaithani_news_a333bb4716de1d46fc891eb9",
@@ -2003,23 +2029,7 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
-    },
-    {
-      "id": "uthaithani_news_07dd4db5069e11d45706bdaf",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_news_rss",
-      "title": "เสน่ห์แห่งศรัทธา! อุทัยธานีชวนเที่ยว “ตักบาตรเทโว” 26–27 ต.ค. ยิ่งใหญ่เสมือนพระพุทธเจ้าเสด็จจากดาวดึงส์ - เดลินิวส์",
-      "summary": "เสน่ห์แห่งศรัทธา! อุทัยธานีชวนเที่ยว “ตักบาตรเทโว” 26–27 ต.ค. ยิ่งใหญ่เสมือนพระพุทธเจ้าเสด็จจากดาวดึงส์ เดลินิวส์",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSWxvZW1xd2ctbXhhb1NiRy1qQzZ5NVVoUWVtNDFwbW9jQmxDMjNxNEs2M1N1MUhRRktHbkQwMlJNYWdaN25LRmhGN25WM1RScDg4?oc=5",
-      "agency": "เดลินิวส์",
-      "published_at": "2026-09-29T07:00:00.000Z",
-      "tags": [
-        "อุทัยธานี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
       "id": "uthaithani_news_9951e17b9474f3891ce0bdb8",
@@ -2035,7 +2045,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
+    },
+    {
+      "id": "uthaithani_news_07dd4db5069e11d45706bdaf",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "เสน่ห์แห่งศรัทธา! อุทัยธานีชวนเที่ยว “ตักบาตรเทโว” 26–27 ต.ค. ยิ่งใหญ่เสมือนพระพุทธเจ้าเสด็จจากดาวดึงส์ - เดลินิวส์",
+      "summary": "เสน่ห์แห่งศรัทธา! อุทัยธานีชวนเที่ยว “ตักบาตรเทโว” 26–27 ต.ค. ยิ่งใหญ่เสมือนพระพุทธเจ้าเสด็จจากดาวดึงส์ เดลินิวส์",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSWxvZW1xd2ctbXhhb1NiRy1qQzZ5NVVoUWVtNDFwbW9jQmxDMjNxNEs2M1N1MUhRRktHbkQwMlJNYWdaN25LRmhGN25WM1RScDg4?oc=5",
+      "agency": "เดลินิวส์",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:30:14.011Z"
+    },
+    {
+      "id": "uthaithani_news_fc2d4235f40ee1a72d8ba9dd",
+      "province_slug": "uthaithani",
+      "source_id": "uthaithani_news_rss",
+      "title": "“รมว.ซาบีดา” เปิดงานประเพณีรับขวัญพระแม่โพสพ จ.อุทัยธานี ชูคุณค่าภูมิปัญญา “คนกับข้าว” สืบสานประเพณีท้องถิ่น ต่อยอดทุนวัฒนธรรมสู่การท่องเที่ยวและเศรษฐกิจชุมชน - Thaigov",
+      "summary": "“รมว.ซาบีดา” เปิดงานประเพณีรับขวัญพระแม่โพสพ จ.อุทัยธานี ชูคุณค่าภูมิปัญญา “คนกับข้าว” สืบสานประเพณีท้องถิ่น ต่อยอดทุนวัฒนธรรมสู่การท่องเที่ยวและเศรษฐกิจชุมชน Thaigov",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWkFfOFd1Q3p3X0UyR2F3cGxycERTdExKUTE2NFVEam12eE9jaHNPeEV0QVZUZTRZUFNSemVPY09OOGNUNzVlOENnMkZSRTl5YlE?oc=5",
+      "agency": "Thaigov",
+      "published_at": "2026-08-29T07:00:00.000Z",
+      "tags": [
+        "อุทัยธานี",
+        "ข่าวราชการ",
+        "ประกาศ"
+      ],
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
       "id": "uthaithani_news_0eba21cc408de92794d43506",
@@ -2051,55 +2093,39 @@
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
-      "id": "uthaithani_news_0ee6df24090cdb8ba29153d9",
+      "id": "uthaithani_news_35dc22f68f5c650bee09af13",
       "province_slug": "uthaithani",
       "source_id": "uthaithani_news_rss",
-      "title": "พิธีวางพวงมาลาเนื่องในวันปิยมหาราช ประจำปี ๒๕๖๙ - สำนักงานคณะกรรมการการเลือกตั้ง",
-      "summary": "พิธีวางพวงมาลาเนื่องในวันปิยมหาราช ประจำปี ๒๕๖๙ สำนักงานคณะกรรมการการเลือกตั้ง",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNWE4ZVBDUWw0eWZDV180SXFvSV9pVkgyME4yMTlaTXZhSkx3SUtVdTIweWowLWFCMnF2eFFLc1NlUHhqbF9jMV9yeU5fX2tUREFtSk9SY3lPeVJpSkgtNDI0UklKOXNlaTFicFN6d2JUX0Z0?oc=5",
-      "agency": "สำนักงานคณะกรรมการการเลือกตั้ง",
-      "published_at": "2026-10-30T17:49:29.000Z",
+      "title": "ชาวอุทัยธานีกว่า 1,600 คน ร่วมวิ่ง “แสงนำใจไทยทั้งชาติ” ครั้งที่ 12 รณรงค์ต้านโรคหลอดเลือดสมอง - banmuang.co.th",
+      "summary": "ชาวอุทัยธานีกว่า 1,600 คน ร่วมวิ่ง “แสงนำใจไทยทั้งชาติ” ครั้งที่ 12 รณรงค์ต้านโรคหลอดเลือดสมอง banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nMXI5ZkE0c09CR1p6TVZWM1RNcWJ1c2o0SWh5c2VILU9yRVBIQ0dwRHBpd1pqdHl0SkROVGw1R2lVdVVSWkFyUmZIcE9RcDFxSXVqLWdSVno?oc=5",
+      "agency": "banmuang.co.th",
+      "published_at": "2026-11-02T08:00:00.000Z",
       "tags": [
         "อุทัยธานี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     },
     {
-      "id": "uthaithani_news_d5722c20269c0f773479114b",
+      "id": "uthaithani_news_ce42a0af9fe25a4158659d0b",
       "province_slug": "uthaithani",
       "source_id": "uthaithani_news_rss",
-      "title": "เปิดจวนผู้ว่าราชการจังหวัดอุทัยธานี ทำบุญถวายภัตตาหารเพลแด่พระสงฆ์ และกิจกรรมรดน้ำดำหัวผู้ว่าราชการจังหวัดอุทัยธานี เพื่อความเป็นสิริมงคลและขอพรเนื่องในโอกาสเทศกาลสงกรานต์ และวันปีใหม่ไทย ประจำปี 2569 - NBT CONNEXT",
-      "summary": "เปิดจวนผู้ว่าราชการจังหวัดอุทัยธานี ทำบุญถวายภัตตาหารเพลแด่พระสงฆ์ และกิจกรรมรดน้ำดำหัวผู้ว่าราชการจังหวัดอุทัยธานี เพื่อความเป็นสิริมงคลและขอพรเนื่องในโอกาสเทศกาลสงกรานต์ และวันปีใหม่ไทย ประจำปี 2569 NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Tc2Y0eDdOazA5U1BJc1JSTW9nSkU0QTRXSThZcG8tTjBLNjRFREU2TGluN240MDdCRmlpci1jd0I4S05vNnd2QVZreGhzQUNZWGlOMlZnVVE1aVE0RnE1YlBKY2hPVkwzU05SZQ?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-04-10T07:00:00.000Z",
+      "title": "วธ.เดินหน้าโครงการพลังบวรในมิติศาสนา ขับเคลื่อนสังคมคุณธรรม เปิด \"มหกรรมสีสันแห่งศรัทธา\" ระดับภาคกลาง เชื่อมหลักธรรมทางศาสนา หลักปรัชญาของเศรษฐกิจพอเพียง วิถีวัฒนธรรมไทย จังหวัดอุทัยธานี - topnews.co.th",
+      "summary": "วธ.เดินหน้าโครงการพลังบวรในมิติศาสนา ขับเคลื่อนสังคมคุณธรรม เปิด \"มหกรรมสีสันแห่งศรัทธา\" ระดับภาคกลาง เชื่อมหลักธรรมทางศาสนา หลักปรัชญาของเศรษฐกิจพอเพียง วิถีวัฒนธรรมไทย จังหวัดอุทัยธานี topnews.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mbXQ5TFBvWlFqYXFsemRUMFRRQmZjc0V3c1lpXzZDTXozdlVIUU5Zc1FRdUl5cHNSd0dJSHFtQkZsa2NvX3ptSXZXemJEOFU?oc=5",
+      "agency": "topnews.co.th",
+      "published_at": "2026-10-27T07:00:00.000Z",
       "tags": [
         "อุทัยธานี",
         "ข่าวราชการ",
         "ประกาศ"
       ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
-    },
-    {
-      "id": "uthaithani_news_b1be180adf6a7b3b7049b7b5",
-      "province_slug": "uthaithani",
-      "source_id": "uthaithani_news_rss",
-      "title": "ทสจ.อุทัยธานี เปิดกิจกรรม “สวัสดีภาคีเมืองเก่า” เดินหน้าสร้างความร่วมมืออนุรักษ์และพัฒนาเมืองเก่าอุทัยธานี - NBT CONNEXT",
-      "summary": "ทสจ.อุทัยธานี เปิดกิจกรรม “สวัสดีภาคีเมืองเก่า” เดินหน้าสร้างความร่วมมืออนุรักษ์และพัฒนาเมืองเก่าอุทัยธานี NBT CONNEXT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94aEV3Ml94T1JkZl9tRHhObWFRT2k5YmJlN3VzdzFrR0JWall3Z1RJM0otMDNSY2RvS1R4LWpVMlBMNjFpWW5GOG5BSUVKRjBORjZLajFfYm5wbVNGMThKc0VLaGFacGFJZUYwdA?oc=5",
-      "agency": "NBT CONNEXT",
-      "published_at": "2026-09-04T07:00:00.000Z",
-      "tags": [
-        "อุทัยธานี",
-        "ข่าวราชการ",
-        "ประกาศ"
-      ],
-      "fetched_at": "2027-01-01T23:35:35.051Z"
+      "fetched_at": "2027-01-02T05:30:14.011Z"
     }
   ]
 }
