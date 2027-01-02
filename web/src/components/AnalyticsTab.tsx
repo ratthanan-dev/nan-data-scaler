@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { BarChart3, GitCompareArrows, Map as MapIcon } from 'lucide-react';
+import { BarChart3, Check, GitCompareArrows, Link2, Map as MapIcon } from 'lucide-react';
 import {
   api,
   type AnalyticsChartsResponse,
@@ -17,6 +17,14 @@ interface AnalyticsTabProps {
   selectedProvince: string;
   provinces: ProvinceItem[];
   envReadings: EnvReading[];
+  subView?: AnalyticsSubView;
+  onSubViewChange?: (view: AnalyticsSubView) => void;
+  layer?: MapLayerKey;
+  onLayerChange?: (layer: MapLayerKey) => void;
+  chartProvince?: string;
+  onChartProvinceChange?: (slug: string) => void;
+  compareSlugs?: string[];
+  onCompareSlugsChange?: (slugs: string[]) => void;
   initialView?: AnalyticsSubView;
   initialLayer?: MapLayerKey;
   onSelectProvince: (slug: string) => void;
@@ -27,36 +35,68 @@ export function AnalyticsTab({
   selectedProvince,
   provinces,
   envReadings,
+  subView: controlledView,
+  onSubViewChange,
+  layer: controlledLayer,
+  onLayerChange,
+  chartProvince: controlledChartProvince,
+  onChartProvinceChange,
+  compareSlugs: controlledCompareSlugs,
+  onCompareSlugsChange,
   initialView = 'map',
   initialLayer = 'pm25',
   onSelectProvince,
   onAskAi,
 }: AnalyticsTabProps) {
-  const [subView, setSubView] = useState<AnalyticsSubView>(initialView);
-  const [layer, setLayer] = useState<MapLayerKey>(initialLayer);
-  const [mapData, setMapData] = useState<AnalyticsMapResponse | null>(null);
-  const [loadingMap, setLoadingMap] = useState(false);
-  const [allEnv, setAllEnv] = useState<EnvReading[]>(envReadings);
-  const [chartsData, setChartsData] = useState<AnalyticsChartsResponse | null>(null);
-  const [loadingCharts, setLoadingCharts] = useState(false);
-  const [chartProvince, setChartProvince] = useState<string>(
+  const [localView, setLocalView] = useState<AnalyticsSubView>(initialView);
+  const [localLayer, setLocalLayer] = useState<MapLayerKey>(initialLayer);
+  const [localChartProvince, setLocalChartProvince] = useState<string>(
     selectedProvince !== 'all' ? selectedProvince : 'chiangmai'
   );
-  const [compareSlugs, setCompareSlugs] = useState<string[]>(() => {
+  const [localCompareSlugs, setLocalCompareSlugs] = useState<string[]>(() => {
     const base = ['bangkok', 'chiangmai', 'phuket'];
     if (selectedProvince !== 'all' && !base.includes(selectedProvince)) {
       return [selectedProvince, ...base.slice(0, 2)];
     }
     return base;
   });
+  const [copiedLink, setCopiedLink] = useState(false);
+
+  const subView = controlledView ?? localView;
+  const layer = controlledLayer ?? localLayer;
+  const chartProvince = controlledChartProvince ?? localChartProvince;
+  const compareSlugs = controlledCompareSlugs ?? localCompareSlugs;
+
+  const setSubView = (next: AnalyticsSubView) => {
+    setLocalView(next);
+    onSubViewChange?.(next);
+  };
+  const setLayer = (next: MapLayerKey) => {
+    setLocalLayer(next);
+    onLayerChange?.(next);
+  };
+  const setChartProvince = (next: string) => {
+    setLocalChartProvince(next);
+    onChartProvinceChange?.(next);
+  };
+  const setCompareSlugs = (next: string[]) => {
+    setLocalCompareSlugs(next);
+    onCompareSlugsChange?.(next);
+  };
+
+  const [mapData, setMapData] = useState<AnalyticsMapResponse | null>(null);
+  const [loadingMap, setLoadingMap] = useState(false);
+  const [allEnv, setAllEnv] = useState<EnvReading[]>(envReadings);
+  const [chartsData, setChartsData] = useState<AnalyticsChartsResponse | null>(null);
+  const [loadingCharts, setLoadingCharts] = useState(false);
 
   useEffect(() => {
-    if (initialView) setSubView(initialView);
-  }, [initialView]);
+    if (controlledView === undefined && initialView) setLocalView(initialView);
+  }, [initialView, controlledView]);
 
   useEffect(() => {
-    if (initialLayer) setLayer(initialLayer);
-  }, [initialLayer]);
+    if (controlledLayer === undefined && initialLayer) setLocalLayer(initialLayer);
+  }, [initialLayer, controlledLayer]);
 
   useEffect(() => {
     if (selectedProvince !== 'all') {
@@ -107,45 +147,63 @@ export function AnalyticsTab({
   }, [subView, chartProvince]);
 
   const handleAddCompare = (slug: string) => {
-    setCompareSlugs((prev) => {
-      if (prev.includes(slug)) return prev;
-      if (prev.length >= 5) return [...prev.slice(0, 4), slug];
-      return [...prev, slug];
-    });
+    if (compareSlugs.includes(slug)) {
+      setSubView('compare');
+      return;
+    }
+    const next = compareSlugs.length >= 5 ? [...compareSlugs.slice(0, 4), slug] : [...compareSlugs, slug];
+    setCompareSlugs(next);
     setSubView('compare');
+  };
+
+  const handleCopyShareLink = () => {
+    navigator.clipboard.writeText(window.location.href).catch(() => {});
+    setCopiedLink(true);
+    window.setTimeout(() => setCopiedLink(false), 1800);
   };
 
   return (
     <section className="viz-tab" aria-label="แผนที่และกราฟวิเคราะห์ข้อมูลภาครัฐ">
       <div className="section-header" style={{ marginTop: 0 }}>
-        <h2>แผนที่ 77 จังหวัดและกราฟวิเคราะห์ (Visual Analytics)</h2>
-        <div className="viz-subtabs" role="tablist" aria-label="มุมมองวิเคราะห์">
+        <h2>แผนที่ 77 จังหวัดและกราฟวิเคราะห์</h2>
+        <div className="viz-header-actions">
+          <div className="viz-subtabs" role="tablist" aria-label="มุมมองวิเคราะห์">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={subView === 'map'}
+              className={`viz-subtab ${subView === 'map' ? 'active' : ''}`}
+              onClick={() => setSubView('map')}
+            >
+              <MapIcon size={15} /> แผนที่ 77 จังหวัด
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={subView === 'charts'}
+              className={`viz-subtab ${subView === 'charts' ? 'active' : ''}`}
+              onClick={() => setSubView('charts')}
+            >
+              <BarChart3 size={15} /> กราฟท่องเที่ยว & งบ 2570
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={subView === 'compare'}
+              className={`viz-subtab ${subView === 'compare' ? 'active' : ''}`}
+              onClick={() => setSubView('compare')}
+            >
+              <GitCompareArrows size={15} /> เปรียบเทียบ 2–5 จังหวัด
+            </button>
+          </div>
           <button
             type="button"
-            role="tab"
-            aria-selected={subView === 'map'}
-            className={`viz-subtab ${subView === 'map' ? 'active' : ''}`}
-            onClick={() => setSubView('map')}
+            className="btn btn-sm"
+            onClick={handleCopyShareLink}
+            title="คัดลอกลิงก์หน้ามุมมองนี้สำหรับแชร์"
           >
-            <MapIcon size={15} /> แผนที่ 77 จังหวัด
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={subView === 'charts'}
-            className={`viz-subtab ${subView === 'charts' ? 'active' : ''}`}
-            onClick={() => setSubView('charts')}
-          >
-            <BarChart3 size={15} /> กราฟท่องเที่ยว & งบ 2570
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={subView === 'compare'}
-            className={`viz-subtab ${subView === 'compare' ? 'active' : ''}`}
-            onClick={() => setSubView('compare')}
-          >
-            <GitCompareArrows size={15} /> เปรียบเทียบ 2–5 จังหวัด
+            {copiedLink ? <Check size={14} /> : <Link2 size={14} />}
+            {copiedLink ? 'คัดลอกลิงก์แล้ว' : 'คัดลอกลิงก์'}
           </button>
         </div>
       </div>

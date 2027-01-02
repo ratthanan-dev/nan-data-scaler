@@ -75,7 +75,7 @@ export function AdminModerationPanel({
       <div className="section-header" style={{ marginTop: 0 }}>
         <h2>
           <ShieldCheck size={17} style={{ verticalAlign: '-3px', marginRight: 6, color: 'var(--emerald)' }} />
-          Admin Moderation: ตรวจอนุมัติ source_submissions
+          ตรวจอนุมัติแหล่งข้อมูลที่ผู้ใช้เสนอ
         </h2>
         <div className="section-actions">
           <select

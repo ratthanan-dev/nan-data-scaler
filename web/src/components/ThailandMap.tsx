@@ -1,224 +1,35 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  Activity,
   Bot,
-  Building2,
-  Droplets,
-  Flame,
   GitCompareArrows,
-  Landmark,
+  Info,
+  Layers,
   MapPin,
+  Maximize2,
   Minus,
   Plus,
   RotateCcw,
-  Wind,
+  X,
 } from 'lucide-react';
-import mapDataRaw from '../data/thailandMapPaths.json';
-import type { AnalyticsMapResponse, ConstructionPin, EarthquakePin, EnvReading } from '../api';
+import type { AnalyticsMapResponse, EnvReading } from '../api';
+import {
+  LAYER_META,
+  MAP_DATA,
+  REGION_PRESETS,
+  colorForQuake,
+  colorForValue,
+  loadNationalDistrictOverlay,
+  projectLatLon,
+  type MapLayerKey,
+  type NationalDistrictOverlay,
+  type PinItem,
+  type ProvinceEnvAgg,
+} from './mapTypes';
+import { ProvinceDetailModal } from './ProvinceDetailModal';
+import '../styles-map.css';
 
-export type MapLayerKey =
-  | 'pm25'
-  | 'egp_value'
-  | 'egp_construction'
-  | 'hotspot'
-  | 'earthquake'
-  | 'dam';
-
-interface MapProvincePath {
-  slug: string;
-  code: string;
-  name_th: string;
-  name_en: string;
-  region: string;
-  cx: number;
-  cy: number;
-  d: string;
-}
-
-interface MapDataset {
-  viewBox: { width: number; height: number };
-  projection: {
-    minLon: number;
-    maxLon: number;
-    minLat: number;
-    maxLat: number;
-    cosLat: number;
-    scale: number;
-    offsetX: number;
-    offsetY: number;
-  };
-  provinces: MapProvincePath[];
-}
-
-const MAP_DATA = mapDataRaw as MapDataset;
-
-export function projectLatLon(lat: number, lon: number): [number, number] {
-  const { minLon, maxLat, cosLat, scale, offsetX, offsetY } = MAP_DATA.projection;
-  return [
-    offsetX + (lon - minLon) * cosLat * scale,
-    offsetY + (maxLat - lat) * scale,
-  ];
-}
-
-const REGION_PRESETS: Array<{ id: string; label: string; vb: [number, number, number, number] }> = [
-  { id: 'all', label: 'ทั่วไทย', vb: [0, 0, 580, 1000] },
-  { id: 'north', label: 'เหนือ', vb: [10, 0, 310, 360] },
-  { id: 'central', label: 'กลาง', vb: [85, 290, 270, 320] },
-  { id: 'isan', label: 'อีสาน', vb: [220, 130, 355, 340] },
-  { id: 'east', label: 'ตะวันออก', vb: [220, 420, 250, 210] },
-  { id: 'south', label: 'ใต้', vb: [30, 540, 310, 460] },
-];
-
-const LAYER_META: Record<
-  MapLayerKey,
-  {
-    label: string;
-    short: string;
-    unit: string;
-    icon: React.ComponentType<{ size?: number }>;
-    legend: Array<{ color: string; label: string }>;
-  }
-> = {
-  pm25: {
-    label: 'ฝุ่น PM2.5',
-    short: 'PM2.5',
-    unit: 'µg/m³',
-    icon: Wind,
-    legend: [
-      { color: '#1b9e77', label: '≤15 ดีมาก' },
-      { color: '#66c2a5', label: '15–25 ดี' },
-      { color: '#f5b041', label: '25–37.5 ปานกลาง' },
-      { color: '#e67e22', label: '37.5–75 เริ่มกระทบ' },
-      { color: '#c0392b', label: '>75 มีผลกระทบ' },
-    ],
-  },
-  egp_value: {
-    label: 'มูลค่า e-GP',
-    short: 'e-GP',
-    unit: 'ล้านบาท',
-    icon: Landmark,
-    legend: [
-      { color: '#d4ece2', label: '<200' },
-      { color: '#8ccbb4', label: '200–500' },
-      { color: '#45a385', label: '500–1,000' },
-      { color: '#1d755a', label: '1,000–3,000' },
-      { color: '#0d4735', label: '>3,000 ลบ.' },
-    ],
-  },
-  egp_construction: {
-    label: 'โครงการก่อสร้าง GPS',
-    short: 'ก่อสร้าง',
-    unit: 'โครงการ',
-    icon: Building2,
-    legend: [
-      { color: '#e8edf5', label: '<20' },
-      { color: '#b4cbe5', label: '20–50' },
-      { color: '#6d98c9', label: '50–100' },
-      { color: '#33669f', label: '100–200' },
-      { color: '#183d6b', label: '>200 จุด' },
-    ],
-  },
-  hotspot: {
-    label: 'จุดความร้อนไฟป่า',
-    short: 'ไฟป่า',
-    unit: 'จุด/24ชม.',
-    icon: Flame,
-    legend: [
-      { color: '#e6ede9', label: '0 ปกติ' },
-      { color: '#fde3a7', label: '1–10' },
-      { color: '#f59f45', label: '11–30' },
-      { color: '#d9532f', label: '31–60' },
-      { color: '#8c1d18', label: '>60 จุด' },
-    ],
-  },
-  earthquake: {
-    label: 'แผ่นดินไหว TMD',
-    short: 'แผ่นดินไหว',
-    unit: 'M',
-    icon: Activity,
-    legend: [
-      { color: '#f5b041', label: 'M < 2.5 เบา' },
-      { color: '#e67e22', label: 'M 2.5–3.4 เล็กน้อย' },
-      { color: '#c0392b', label: 'M 3.5–4.9 ปานกลาง' },
-      { color: '#7b1113', label: 'M ≥ 5.0 รุนแรง' },
-    ],
-  },
-  dam: {
-    label: 'เขื่อนหลัก สสน.',
-    short: 'เขื่อน',
-    unit: '% ความจุ',
-    icon: Droplets,
-    legend: [
-      { color: '#d97706', label: '<30% น้ำน้อย' },
-      { color: '#eab308', label: '30–50% ปานกลาง' },
-      { color: '#0d9488', label: '50–80% ปกติ' },
-      { color: '#1d4ed8', label: '≥80% น้ำมาก' },
-    ],
-  },
-};
-
-function colorForValue(layer: MapLayerKey, val: number | null | undefined): string {
-  if (val === null || val === undefined || !Number.isFinite(val)) {
-    return 'var(--map-empty)';
-  }
-  switch (layer) {
-    case 'pm25':
-      if (val > 75) return '#c0392b';
-      if (val > 37.5) return '#e67e22';
-      if (val > 25) return '#f5b041';
-      if (val > 15) return '#66c2a5';
-      return '#1b9e77';
-    case 'egp_value':
-      if (val >= 3000) return '#0d4735';
-      if (val >= 1000) return '#1d755a';
-      if (val >= 500) return '#45a385';
-      if (val >= 200) return '#8ccbb4';
-      return '#d4ece2';
-    case 'egp_construction':
-      if (val >= 200) return '#183d6b';
-      if (val >= 100) return '#33669f';
-      if (val >= 50) return '#6d98c9';
-      if (val >= 20) return '#b4cbe5';
-      return '#e8edf5';
-    case 'hotspot':
-      if (val > 60) return '#8c1d18';
-      if (val > 30) return '#d9532f';
-      if (val > 10) return '#f59f45';
-      if (val > 0) return '#fde3a7';
-      return '#e6ede9';
-    case 'dam':
-      if (val >= 80) return '#1d4ed8';
-      if (val >= 50) return '#0d9488';
-      if (val >= 30) return '#eab308';
-      return '#d97706';
-    default:
-      return 'var(--map-base)';
-  }
-}
-
-function colorForQuake(mag: number | null): string {
-  const m = mag ?? 0;
-  if (m >= 5.0) return '#7b1113';
-  if (m >= 3.5) return '#c0392b';
-  if (m >= 2.5) return '#e67e22';
-  return '#f5b041';
-}
-
-interface PinItem {
-  id: string;
-  x: number;
-  y: number;
-  r: number;
-  color: string;
-  pulse?: boolean;
-  label: string;
-  sub: string;
-  provinceSlug?: string;
-  rawType: 'pm25' | 'egp' | 'hotspot' | 'earthquake' | 'dam';
-  construction?: ConstructionPin;
-  earthquake?: EarthquakePin;
-  env?: EnvReading;
-}
+export type { MapLayerKey } from './mapTypes';
+export { projectLatLon } from './mapTypes';
 
 interface ThailandMapProps {
   mapData: AnalyticsMapResponse | null;
@@ -246,34 +57,95 @@ export function ThailandMap({
   const [displayMode, setDisplayMode] = useState<'both' | 'choropleth' | 'pins'>('both');
   const [viewBox, setViewBox] = useState<[number, number, number, number]>([0, 0, 580, 1000]);
   const [activeRegion, setActiveRegion] = useState<string>('all');
+  const [showDistrictLines, setShowDistrictLines] = useState(false);
+  const [natDistrictOverlay, setNatDistrictOverlay] = useState<NationalDistrictOverlay | null>(null);
+  const [loadingDistLines, setLoadingDistLines] = useState(false);
+
   const [hoveredProv, setHoveredProv] = useState<string | null>(null);
   const [hoveredPin, setHoveredPin] = useState<PinItem | null>(null);
   const [inspectedProv, setInspectedProv] = useState<string | null>(
     selectedProvince !== 'all' ? selectedProvince : null
   );
   const [inspectedPin, setInspectedPin] = useState<PinItem | null>(null);
+
+  // Centered expanded modal for province -> ultra-detailed district/subdistrict view
+  const [modalProvSlug, setModalProvSlug] = useState<string | null>(null);
+
+  // Dismissible UI panels (all have × close buttons & restore pills)
+  const [showLegend, setShowLegend] = useState(true);
+  const [showSummaryCard, setShowSummaryCard] = useState(true);
+  const [showTop5Card, setShowTop5Card] = useState(true);
+
   const [pointerPos, setPointerPos] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
-  const dragRef = useRef<{ x: number; y: number; vb: [number, number, number, number] } | null>(null);
+  const dragRef = useRef<{
+    x: number;
+    y: number;
+    vb: [number, number, number, number];
+    pointerId: number;
+    captured: boolean;
+  } | null>(null);
+  const suppressClickRef = useRef(false);
   const svgWrapRef = useRef<HTMLDivElement | null>(null);
 
-  // Aggregate environmental readings per province
+  // Sync inspected province when global province filter changes
+  useEffect(() => {
+    if (selectedProvince !== 'all') {
+      setInspectedProv(selectedProvince);
+    }
+  }, [selectedProvince]);
+
+  // Lazy-load 928-district SVG overlay for national map when toggled ON
+  useEffect(() => {
+    if (!showDistrictLines || natDistrictOverlay) return;
+    let cancelled = false;
+    setLoadingDistLines(true);
+    loadNationalDistrictOverlay()
+      .then((data) => {
+        if (!cancelled) setNatDistrictOverlay(data);
+      })
+      .catch(() => {
+        if (!cancelled) setShowDistrictLines(false);
+      })
+      .finally(() => {
+        if (!cancelled) setLoadingDistLines(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [showDistrictLines, natDistrictOverlay]);
+
+  // Aggregate environmental readings per province (tracking real station vs Open-Meteo model)
   const envByProvince = useMemo(() => {
-    const out: Record<
-      string,
-      { pm25: number | null; pm25Status: string; hotspots: number; damPct: number | null; damCount: number }
-    > = {};
+    const out: Record<string, ProvinceEnvAgg> = {};
     const damSums: Record<string, { sum: number; count: number }> = {};
 
     for (const r of envReadings) {
       const slug = r.province_slug;
-      if (!out[slug]) out[slug] = { pm25: null, pm25Status: '', hotspots: 0, damPct: null, damCount: 0 };
+      if (!out[slug]) {
+        out[slug] = {
+          pm25: null,
+          pm25Status: '',
+          pm25IsModel: false,
+          pm25RealCount: 0,
+          pm25ModelCount: 0,
+          hotspots: 0,
+          damPct: null,
+          damCount: 0,
+          tempC: null,
+        };
+      }
       if (
         (r.metric_type === 'air_quality' || r.metric_type === 'air_quality_model') &&
         typeof r.primary_value === 'number'
       ) {
+        const isModel = r.metric_type === 'air_quality_model';
+        if (isModel) out[slug].pm25ModelCount += 1;
+        else out[slug].pm25RealCount += 1;
+
         if (out[slug].pm25 === null || r.primary_value > out[slug].pm25!) {
           out[slug].pm25 = r.primary_value;
           out[slug].pm25Status = r.status_label;
+          out[slug].pm25IsModel = isModel;
         }
       } else if (r.metric_type === 'hotspot') {
         out[slug].hotspots += Number(r.primary_value) || 0;
@@ -281,8 +153,11 @@ export function ThailandMap({
         if (!damSums[slug]) damSums[slug] = { sum: 0, count: 0 };
         damSums[slug].sum += r.primary_value;
         damSums[slug].count += 1;
+      } else if (r.metric_type === 'weather' && typeof r.primary_value === 'number') {
+        out[slug].tempC = r.primary_value;
       }
     }
+
     for (const [slug, d] of Object.entries(damSums)) {
       out[slug].damPct = Number((d.sum / d.count).toFixed(1));
       out[slug].damCount = d.count;
@@ -326,14 +201,16 @@ export function ThailandMap({
         if (r.metric_type !== 'air_quality' && r.metric_type !== 'air_quality_model') continue;
         if (typeof r.latitude !== 'number' || typeof r.longitude !== 'number') continue;
         const [x, y] = projectLatLon(r.latitude, r.longitude);
+        const isModel = r.metric_type === 'air_quality_model';
         items.push({
           id: r.id,
           x,
           y,
-          r: r.metric_type === 'air_quality' ? 4.4 : 3.2,
+          r: isModel ? 3.3 : 4.6,
           color: colorForValue('pm25', r.primary_value),
-          label: `${r.station_name}`,
-          sub: `${r.primary_value ?? '—'} µg/m³ · ${r.status_label}`,
+          isModel,
+          label: `${isModel ? '~ ' : ''}${r.station_name}`,
+          sub: `${isModel ? 'โมเดล Open-Meteo: ~' : ''}${r.primary_value ?? '—'} µg/m³ · ${r.status_label}`,
           provinceSlug: r.province_slug,
           rawType: 'pm25',
           env: r,
@@ -419,6 +296,11 @@ export function ThailandMap({
     return items;
   }, [layer, envReadings, mapData]);
 
+  const openProvinceModal = (slug: string) => {
+    setInspectedProv(slug);
+    setModalProvSlug(slug);
+  };
+
   const top5 = useMemo(() => {
     if (layer === 'earthquake') {
       return (mapData?.earthquake_pins || [])
@@ -429,7 +311,7 @@ export function ThailandMap({
           key: eq.id,
           label: eq.area || eq.origin,
           value: eq.magnitude !== null ? `M${eq.magnitude.toFixed(1)}` : '—',
-          sub: eq.datetime_th,
+          isModel: false,
           onClick: () => {
             const [x, y] = projectLatLon(eq.lat, eq.lon);
             setInspectedPin({
@@ -452,27 +334,30 @@ export function ThailandMap({
         slug: p.slug,
         name: p.name_th,
         val: provinceMetric[p.slug],
+        isModel: layer === 'pm25' && Boolean(envByProvince[p.slug]?.pm25IsModel),
       }))
-      .filter((x): x is { slug: string; name: string; val: number } => typeof x.val === 'number' && Number.isFinite(x.val))
+      .filter((x): x is { slug: string; name: string; val: number; isModel: boolean } =>
+        typeof x.val === 'number' && Number.isFinite(x.val)
+      )
       .sort((a, b) => b.val - a.val)
       .slice(0, 5);
 
     return list.map((x) => ({
       key: x.slug,
       label: x.name,
-      value: `${x.val.toLocaleString('th-TH', { maximumFractionDigits: layer === 'pm25' || layer === 'dam' ? 1 : 0 })} ${LAYER_META[layer].unit}`,
-      sub: '',
+      value: `${x.isModel ? '~' : ''}${x.val.toLocaleString('th-TH', { maximumFractionDigits: layer === 'pm25' || layer === 'dam' ? 1 : 0 })} ${LAYER_META[layer].unit}`,
+      isModel: x.isModel,
       onClick: () => {
-        setInspectedProv(x.slug);
         setInspectedPin(null);
+        openProvinceModal(x.slug);
       },
     }));
-  }, [layer, provinceMetric, mapData]);
+  }, [layer, provinceMetric, mapData, envByProvince]);
 
   const zoomBy = (factor: number) => {
     setViewBox(([x, y, w, h]) => {
-      const nw = Math.max(120, Math.min(900, w * factor));
-      const nh = Math.max(200, Math.min(1300, h * factor));
+      const nw = Math.max(90, Math.min(900, w * factor));
+      const nh = Math.max(150, Math.min(1300, h * factor));
       const cx = x + w / 2;
       const cy = y + h / 2;
       return [cx - nw / 2, cy - nh / 2, nw, nh];
@@ -493,8 +378,14 @@ export function ThailandMap({
 
   const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if ((e.target as Element).closest('[data-pin="true"]')) return;
-    dragRef.current = { x: e.clientX, y: e.clientY, vb: viewBox };
-    (e.currentTarget as Element).setPointerCapture?.(e.pointerId);
+    suppressClickRef.current = false;
+    dragRef.current = {
+      x: e.clientX,
+      y: e.clientY,
+      vb: viewBox,
+      pointerId: e.pointerId,
+      captured: false,
+    };
   };
 
   const handlePointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
@@ -503,14 +394,36 @@ export function ThailandMap({
       setPointerPos({ x: e.clientX - rect.left, y: e.clientY - rect.top });
     }
     if (!dragRef.current || !svgWrapRef.current) return;
+    const dist = Math.abs(e.clientX - dragRef.current.x) + Math.abs(e.clientY - dragRef.current.y);
+    if (dist < 5) return;
+    if (!dragRef.current.captured) {
+      dragRef.current.captured = true;
+      try {
+        (e.currentTarget as Element).setPointerCapture?.(dragRef.current.pointerId);
+      } catch {
+        /* ignore */
+      }
+    }
+    suppressClickRef.current = true;
     const rect = svgWrapRef.current.getBoundingClientRect();
     const dx = ((e.clientX - dragRef.current.x) / rect.width) * dragRef.current.vb[2];
     const dy = ((e.clientY - dragRef.current.y) / rect.height) * dragRef.current.vb[3];
-    if (Math.abs(e.clientX - dragRef.current.x) + Math.abs(e.clientY - dragRef.current.y) < 3) return;
-    setViewBox([dragRef.current.vb[0] - dx, dragRef.current.vb[1] - dy, dragRef.current.vb[2], dragRef.current.vb[3]]);
+    setViewBox([
+      dragRef.current.vb[0] - dx,
+      dragRef.current.vb[1] - dy,
+      dragRef.current.vb[2],
+      dragRef.current.vb[3],
+    ]);
   };
 
-  const handlePointerUp = () => {
+  const handlePointerUp = (e?: React.PointerEvent<SVGSVGElement>) => {
+    if (dragRef.current?.captured && e) {
+      try {
+        (e.currentTarget as Element).releasePointerCapture?.(dragRef.current.pointerId);
+      } catch {
+        /* ignore */
+      }
+    }
     dragRef.current = null;
   };
 
@@ -524,8 +437,11 @@ export function ThailandMap({
   const inspectedSummary = inspectedProv ? mapData?.provinces_summary?.[inspectedProv] : null;
   const inspectedEnv = inspectedProv ? envByProvince[inspectedProv] : null;
   const hoveredProvInfo = hoveredProv ? MAP_DATA.provinces.find((p) => p.slug === hoveredProv) || null : null;
+  const hoveredProvEnv = hoveredProv ? envByProvince[hoveredProv] : null;
+  const modalProvInfo = modalProvSlug ? MAP_DATA.provinces.find((p) => p.slug === modalProvSlug) || null : null;
 
-  const pinRadiusScale = Math.max(0.45, Math.min(1.1, viewBox[2] / 580));
+  const pinRadiusScale = Math.max(0.42, Math.min(1.1, viewBox[2] / 580));
+  const hasHiddenSideCards = !showSummaryCard || !showTop5Card;
 
   return (
     <div className="viz-map-section">
@@ -554,7 +470,7 @@ export function ThailandMap({
         })}
       </div>
 
-      {/* Main Grid: Map Canvas + Side Panel */}
+      {/* Main Grid: Watermark-Free SVG Map Canvas + Side Panel */}
       <div className="viz-map-grid">
         <div className="viz-map-card">
           <div className="viz-map-toolbar">
@@ -569,6 +485,15 @@ export function ThailandMap({
                   {rp.label}
                 </button>
               ))}
+              <button
+                type="button"
+                className={`viz-chip viz-chip-toggle ${showDistrictLines ? 'active' : ''}`}
+                onClick={() => setShowDistrictLines((v) => !v)}
+                title="แสดงเส้นขอบเขต 928 อำเภอ/เขตบนแผนที่ SVG"
+              >
+                <Layers size={12} />
+                {loadingDistLines ? 'กำลังโหลด...' : 'เส้นอำเภอ'}
+              </button>
             </div>
             <div className="viz-mode-controls">
               <div className="viz-seg" role="group" aria-label="โหมดการแสดงแผนที่">
@@ -617,7 +542,7 @@ export function ThailandMap({
                 setHoveredPin(null);
               }}
               role="img"
-              aria-label={`แผนที่ประเทศไทย 77 จังหวัด แสดงเลเยอร์${meta.label}`}
+              aria-label={`แผนที่ประเทศไทย SVG 77 จังหวัด ไร้ลายน้ำ แสดงเลเยอร์${meta.label}`}
             >
               {/* 77 Province Polygons */}
               <g>
@@ -632,18 +557,28 @@ export function ThailandMap({
                       d={p.d}
                       fill={fill}
                       stroke={isSel ? 'var(--emerald)' : isHover ? 'var(--ink)' : 'var(--map-stroke)'}
-                      strokeWidth={(isSel ? 2.2 : isHover ? 1.5 : 0.7) * pinRadiusScale}
+                      strokeWidth={(isSel ? 2.2 : isHover ? 1.5 : 0.75) * pinRadiusScale}
                       className="viz-prov-path"
                       onMouseEnter={() => setHoveredProv(p.slug)}
                       onMouseLeave={() => setHoveredProv((prev) => (prev === p.slug ? null : prev))}
                       onClick={() => {
-                        setInspectedProv(p.slug);
+                        if (suppressClickRef.current) return;
                         setInspectedPin(null);
+                        openProvinceModal(p.slug);
                       }}
                     />
                   );
                 })}
               </g>
+
+              {/* Optional 928-district boundary lines */}
+              {showDistrictLines && natDistrictOverlay && (
+                <path
+                  d={natDistrictOverlay.d}
+                  className="viz-nat-district-overlay"
+                  strokeWidth={Math.max(0.22, 0.35 * pinRadiusScale)}
+                />
+              )}
 
               {/* Coordinate Pins */}
               {showPins && (
@@ -674,14 +609,25 @@ export function ThailandMap({
                             className="viz-pin-pulse"
                           />
                         )}
+                        {pin.isModel && (
+                          <circle
+                            cx={pin.x}
+                            cy={pin.y}
+                            r={rr * 1.48}
+                            fill="none"
+                            stroke={pin.color}
+                            strokeWidth={Math.max(0.6, 0.9 * pinRadiusScale)}
+                            strokeDasharray={`${1.8 * pinRadiusScale} ${1.3 * pinRadiusScale}`}
+                          />
+                        )}
                         <circle
                           cx={pin.x}
                           cy={pin.y}
                           r={isPicked ? rr * 1.35 : rr}
                           fill={pin.color}
-                          fillOpacity={0.88}
+                          fillOpacity={pin.isModel ? 0.78 : 0.9}
                           stroke="#ffffff"
-                          strokeWidth={Math.max(0.7, 1.2 * pinRadiusScale)}
+                          strokeWidth={Math.max(0.65, 1.15 * pinRadiusScale)}
                         />
                       </g>
                     );
@@ -690,42 +636,80 @@ export function ThailandMap({
               )}
             </svg>
 
-            {/* Hover Tooltip */}
+            {/* Hover Tooltip (pointer-events: none, edge clamped) */}
             {(hoveredPin || hoveredProvInfo) && (
               <div
                 className="viz-map-tooltip"
                 style={{
-                  left: Math.min(pointerPos.x + 14, (svgWrapRef.current?.clientWidth || 320) - 210),
-                  top: Math.max(10, pointerPos.y - 12),
+                  left: Math.max(
+                    8,
+                    Math.min(pointerPos.x + 14, (svgWrapRef.current?.clientWidth || 320) - 246)
+                  ),
+                  top: Math.max(
+                    8,
+                    Math.min(pointerPos.y - 12, (svgWrapRef.current?.clientHeight || 360) - 88)
+                  ),
                 }}
               >
                 {hoveredPin ? (
                   <>
                     <div className="viz-tt-title">{hoveredPin.label}</div>
                     <div className="viz-tt-val">{hoveredPin.sub}</div>
+                    <div className="viz-tt-hint">คลิกเพื่อดูรายละเอียดหมุด</div>
                   </>
                 ) : hoveredProvInfo ? (
                   <>
                     <div className="viz-tt-title">
-                      {hoveredProvInfo.name_th} <span className="viz-tt-sub">({hoveredProvInfo.region})</span>
+                      {hoveredProvInfo.name_th}{' '}
+                      <span className="viz-tt-sub">
+                        ({hoveredProvInfo.region}
+                        {hoveredProvInfo.district_count ? ` · ${hoveredProvInfo.district_count} อำเภอ` : ''})
+                      </span>
                     </div>
                     <div className="viz-tt-val">
-                      {provinceMetric[hoveredProvInfo.slug] !== null && provinceMetric[hoveredProvInfo.slug] !== undefined
-                        ? `${meta.short}: ${Number(provinceMetric[hoveredProvInfo.slug]).toLocaleString('th-TH', { maximumFractionDigits: 2 })} ${meta.unit}`
-                        : `คลิกเพื่อดูข้อมูลจังหวัด`}
+                      {provinceMetric[hoveredProvInfo.slug] !== null &&
+                      provinceMetric[hoveredProvInfo.slug] !== undefined ? (
+                        <>
+                          {meta.short}:{' '}
+                          {layer === 'pm25' && hoveredProvEnv?.pm25IsModel ? (
+                            <span className="viz-model-badge viz-model-badge-inline">
+                              ~{Number(provinceMetric[hoveredProvInfo.slug]).toLocaleString('th-TH', { maximumFractionDigits: 1 })}
+                            </span>
+                          ) : (
+                            Number(provinceMetric[hoveredProvInfo.slug]).toLocaleString('th-TH', { maximumFractionDigits: 2 })
+                          )}{' '}
+                          {meta.unit}
+                        </>
+                      ) : (
+                        'ไม่มีข้อมูลเลเยอร์นี้'
+                      )}
                     </div>
+                    <div className="viz-tt-hint">คลิกเพื่อขยายดูแผนที่ระดับอำเภอกลางจอ</div>
                   </>
                 ) : null}
               </div>
             )}
+          </div>
 
-            {/* Legend */}
-            <div className="viz-map-legend">
-              <div className="viz-legend-title">
-                {meta.label}
-                {showPins && pins.length > 0 && (
-                  <span className="viz-legend-count"> · {pins.length.toLocaleString()} หมุด</span>
-                )}
+          {/* Non-overlapping Legend BELOW canvas with × close button */}
+          {showLegend ? (
+            <div className="viz-map-legend-bar">
+              <div className="viz-legend-head-row">
+                <div className="viz-legend-title">
+                  {meta.label}
+                  {showPins && pins.length > 0 && (
+                    <span className="viz-legend-count"> · {pins.length.toLocaleString()} หมุด</span>
+                  )}
+                </div>
+                <button
+                  type="button"
+                  className="viz-close-btn"
+                  onClick={() => setShowLegend(false)}
+                  aria-label="ปิดคำอธิบายสีแผนที่"
+                  title="ซ่อนคำอธิบายสี"
+                >
+                  <X size={14} />
+                </button>
               </div>
               <div className="viz-legend-items">
                 {meta.legend.map((it) => (
@@ -735,43 +719,105 @@ export function ThailandMap({
                   </span>
                 ))}
               </div>
+              {layer === 'pm25' && (
+                <div className="viz-legend-note">
+                  <span className="viz-model-badge viz-model-badge-inline">~41.4</span>
+                  <span>
+                    ตัวเลขมีเครื่องหมาย ~ (กรอบประ) คือค่าประมาณโมเดล Open-Meteo สำหรับจังหวัดที่ไม่มีสถานีวัดจริง
+                  </span>
+                </div>
+              )}
+            </div>
+          ) : null}
+
+          <div className="viz-map-footer-bar">
+            <span className="viz-svg-badge">SVG เวกเตอร์ 77 จังหวัด · ไร้ลายน้ำ</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <span className="viz-map-hint">คลิกที่จังหวัดใดก็ได้เพื่อขยายดูระดับอำเภอ/ตำบลกลางจอ</span>
+              {!showLegend && (
+                <button
+                  type="button"
+                  className="viz-restore-pill"
+                  onClick={() => setShowLegend(true)}
+                >
+                  <Info size={12} /> คำอธิบายสี
+                </button>
+              )}
             </div>
           </div>
         </div>
 
-        {/* Right Side Panel: KPI + Inspector + Top 5 */}
+        {/* Right Side Panel: Every card has a × close button + restore pills */}
         <aside className="viz-map-side">
-          {/* Headline Summary */}
-          <div className="card viz-side-card">
-            <div className="viz-side-title">สรุปทั้งประเทศ · {meta.label}</div>
-            <div className="viz-side-kpis">
-              <div>
-                <div className="viz-mini-kpi">
-                  {mapData?.totals?.egp_gps_projects ? mapData.totals.egp_gps_projects.toLocaleString() : '—'}
-                </div>
-                <div className="viz-mini-label">โครงการก่อสร้างมี GPS</div>
-              </div>
-              <div>
-                <div className="viz-mini-kpi">
-                  {mapData?.totals?.egp_contract_mthb
-                    ? `${Math.round(mapData.totals.egp_contract_mthb).toLocaleString()} ลบ.`
-                    : '—'}
-                </div>
-                <div className="viz-mini-label">มูลค่าสัญญา e-GP</div>
-              </div>
+          {hasHiddenSideCards && (
+            <div className="viz-restore-bar">
+              <span>การ์ดที่ปิดอยู่:</span>
+              {!showSummaryCard && (
+                <button type="button" className="viz-restore-pill" onClick={() => setShowSummaryCard(true)}>
+                  + สรุปทั้งประเทศ
+                </button>
+              )}
+              {!showTop5Card && (
+                <button type="button" className="viz-restore-pill" onClick={() => setShowTop5Card(true)}>
+                  + 5 อันดับสูงสุด
+                </button>
+              )}
             </div>
-            {layer === 'egp_construction' && (
-              <p className="viz-note">
-                สีจังหวัดแสดงจำนวนโครงการก่อสร้างมีพิกัด GPS ทั้งหมด · หมุดสีฟ้า = สัญญามูลค่าสูงสุด / สีส้ม = e-bidding ผู้เสนอราคารายเดียว (เชิงสถิติ)
-              </p>
-            )}
-          </div>
+          )}
+
+          {/* Headline Summary */}
+          {showSummaryCard && (
+            <div className="card viz-side-card">
+              <div className="viz-side-head-row">
+                <div className="viz-side-title">สรุปทั้งประเทศ · {meta.label}</div>
+                <button
+                  type="button"
+                  className="viz-close-btn"
+                  onClick={() => setShowSummaryCard(false)}
+                  aria-label="ปิดการ์ดสรุปทั้งประเทศ"
+                >
+                  <X size={14} />
+                </button>
+              </div>
+              <div className="viz-side-kpis">
+                <div>
+                  <div className="viz-mini-kpi">
+                    {mapData?.totals?.egp_gps_projects ? mapData.totals.egp_gps_projects.toLocaleString() : '—'}
+                  </div>
+                  <div className="viz-mini-label">โครงการก่อสร้างมี GPS</div>
+                </div>
+                <div>
+                  <div className="viz-mini-kpi">
+                    {mapData?.totals?.egp_contract_mthb
+                      ? `${Math.round(mapData.totals.egp_contract_mthb).toLocaleString()} ลบ.`
+                      : '—'}
+                  </div>
+                  <div className="viz-mini-label">มูลค่าสัญญา e-GP</div>
+                </div>
+              </div>
+              {layer === 'egp_construction' && (
+                <p className="viz-note">
+                  สีจังหวัดแสดงจำนวนโครงการก่อสร้างมีพิกัด GPS ทั้งหมด · หมุดสีฟ้า = สัญญามูลค่าสูงสุด / สีส้ม = e-bidding ผู้เสนอราคารายเดียว (เชิงสถิติ)
+                </p>
+              )}
+            </div>
+          )}
 
           {/* Clicked Pin Inspector */}
-          {inspectedPin && (inspectedPin.construction || inspectedPin.earthquake) && (
+          {inspectedPin && (inspectedPin.construction || inspectedPin.earthquake || inspectedPin.env) && (
             <div className="card viz-side-card viz-inspector-pin">
-              <div className="viz-side-title">
-                <MapPin size={13} /> รายละเอียดหมุดพิกัด
+              <div className="viz-side-head-row">
+                <div className="viz-side-title">
+                  <MapPin size={13} /> รายละเอียดหมุดพิกัด
+                </div>
+                <button
+                  type="button"
+                  className="viz-close-btn"
+                  onClick={() => setInspectedPin(null)}
+                  aria-label="ปิดรายละเอียดหมุดพิกัด"
+                >
+                  <X size={14} />
+                </button>
               </div>
               {inspectedPin.construction && (
                 <>
@@ -811,6 +857,33 @@ export function ThailandMap({
                   </div>
                 </>
               )}
+              {inspectedPin.env && !inspectedPin.construction && !inspectedPin.earthquake && (
+                <>
+                  <div className="viz-insp-heading">{inspectedPin.label}</div>
+                  <div className="viz-insp-meta">
+                    <span>{inspectedPin.sub}</span>
+                    {inspectedPin.env.district && (
+                      <span><strong>อำเภอ/เขต:</strong> {inspectedPin.env.district}</span>
+                    )}
+                    {typeof inspectedPin.env.latitude === 'number' && (
+                      <span className="viz-coord-mono">
+                        GPS: {inspectedPin.env.latitude}, {inspectedPin.env.longitude}
+                      </span>
+                    )}
+                  </div>
+                </>
+              )}
+              {inspectedPin.provinceSlug && (
+                <div className="viz-insp-actions" style={{ marginTop: 10 }}>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    onClick={() => openProvinceModal(inspectedPin.provinceSlug!)}
+                  >
+                    <Maximize2 size={12} /> ขยายดูระดับอำเภอ
+                  </button>
+                </div>
+              )}
             </div>
           )}
 
@@ -822,15 +895,36 @@ export function ThailandMap({
                   <div className="viz-insp-prov">{inspectedProvInfo.name_th}</div>
                   <div className="viz-tt-sub">
                     {inspectedProvInfo.name_en} · {inspectedProvInfo.region}
+                    {inspectedProvInfo.district_count ? ` · ${inspectedProvInfo.district_count} อำเภอ` : ''}
                   </div>
                 </div>
-                <span className="badge badge-teal">รหัส {inspectedProvInfo.code}</span>
+                <div className="viz-insp-head-right">
+                  <span className="badge badge-teal">รหัส {inspectedProvInfo.code}</span>
+                  <button
+                    type="button"
+                    className="viz-close-btn"
+                    onClick={() => setInspectedProv(null)}
+                    aria-label="ปิดการ์ดข้อมูลจังหวัด"
+                  >
+                    <X size={14} />
+                  </button>
+                </div>
               </div>
 
               <div className="viz-insp-stats">
                 <div className="viz-insp-stat">
-                  <span>PM2.5</span>
-                  <strong>{inspectedEnv?.pm25 !== null && inspectedEnv?.pm25 !== undefined ? `${inspectedEnv.pm25} µg/m³` : '—'}</strong>
+                  <span>PM2.5 {inspectedEnv?.pm25IsModel ? '(~ โมเดล)' : ''}</span>
+                  <strong>
+                    {inspectedEnv?.pm25 !== null && inspectedEnv?.pm25 !== undefined ? (
+                      inspectedEnv.pm25IsModel ? (
+                        <span className="viz-model-badge viz-model-badge-inline">~{inspectedEnv.pm25} µg/m³</span>
+                      ) : (
+                        `${inspectedEnv.pm25} µg/m³`
+                      )
+                    ) : (
+                      '—'
+                    )}
+                  </strong>
                 </div>
                 <div className="viz-insp-stat">
                   <span>ไฟป่า 24ชม.</span>
@@ -863,7 +957,8 @@ export function ThailandMap({
                 <div className="viz-insp-stat">
                   <span>งบระบุจังหวัด 2570</span>
                   <strong>
-                    {inspectedSummary?.budget?.budget_2570_mthb !== null && inspectedSummary?.budget?.budget_2570_mthb !== undefined
+                    {inspectedSummary?.budget?.budget_2570_mthb !== null &&
+                    inspectedSummary?.budget?.budget_2570_mthb !== undefined
                       ? `${Math.round(inspectedSummary.budget.budget_2570_mthb).toLocaleString()} ลบ.`
                       : '—'}
                   </strong>
@@ -874,6 +969,13 @@ export function ThailandMap({
                 <button
                   type="button"
                   className="btn btn-sm btn-primary"
+                  onClick={() => openProvinceModal(inspectedProvInfo.slug)}
+                >
+                  <Maximize2 size={13} /> ขยายดูระดับอำเภอ
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-sm"
                   onClick={() => onSelectProvince(inspectedProvInfo.slug)}
                 >
                   เลือกจังหวัดนี้
@@ -889,7 +991,9 @@ export function ThailandMap({
                   type="button"
                   className="btn btn-sm"
                   onClick={() =>
-                    onAskAi(`สรุปสถานการณ์ฝุ่น PM2.5 ไฟป่า จัดซื้อจัดจ้าง e-GP และท่องเที่ยวของจังหวัด${inspectedProvInfo.name_th}`)
+                    onAskAi(
+                      `สรุปสถานการณ์ฝุ่น PM2.5 ไฟป่า จัดซื้อจัดจ้าง e-GP และท่องเที่ยวของจังหวัด${inspectedProvInfo.name_th}`
+                    )
                   }
                 >
                   <Bot size={13} /> ถาม AI
@@ -899,29 +1003,59 @@ export function ThailandMap({
           )}
 
           {/* Top 5 Leaderboard */}
-          <div className="card viz-side-card">
-            <div className="viz-side-title">5 อันดับสูงสุด · {meta.short}</div>
-            <div className="viz-rank-list">
-              {top5.length === 0 ? (
-                <div className="viz-note">ยังไม่มีข้อมูลสำหรับเลเยอร์นี้</div>
-              ) : (
-                top5.map((item, idx) => (
-                  <button
-                    key={item.key}
-                    type="button"
-                    className="viz-rank-item"
-                    onClick={item.onClick}
-                  >
-                    <span className="viz-rank-num">{idx + 1}</span>
-                    <span className="viz-rank-label">{item.label}</span>
-                    <strong className="viz-rank-val">{item.value}</strong>
-                  </button>
-                ))
-              )}
+          {showTop5Card && (
+            <div className="card viz-side-card">
+              <div className="viz-side-head-row">
+                <div className="viz-side-title">5 อันดับสูงสุด · {meta.short}</div>
+                <button
+                  type="button"
+                  className="viz-close-btn"
+                  onClick={() => setShowTop5Card(false)}
+                  aria-label="ปิดการ์ด 5 อันดับสูงสุด"
+                >
+                  <X size={14} />
+                </button>
+              </div>
+              <div className="viz-rank-list">
+                {top5.length === 0 ? (
+                  <div className="viz-note">ยังไม่มีข้อมูลสำหรับเลเยอร์นี้</div>
+                ) : (
+                  top5.map((item, idx) => (
+                    <button
+                      key={item.key}
+                      type="button"
+                      className="viz-rank-item"
+                      onClick={item.onClick}
+                    >
+                      <span className="viz-rank-num">{idx + 1}</span>
+                      <span className="viz-rank-label">{item.label}</span>
+                      <strong className={`viz-rank-val ${item.isModel ? 'viz-model-badge viz-model-badge-inline' : ''}`}>
+                        {item.value}
+                      </strong>
+                    </button>
+                  ))
+                )}
+              </div>
             </div>
-          </div>
+          )}
         </aside>
       </div>
+
+      {/* Centered Expanded Province Detail Modal (District + Subdistrict SVG) */}
+      {modalProvInfo && (
+        <ProvinceDetailModal
+          province={modalProvInfo}
+          initialLayer={layer}
+          selectedProvince={selectedProvince}
+          mapData={mapData}
+          envReadings={envReadings}
+          provinceEnv={envByProvince[modalProvInfo.slug] || null}
+          onClose={() => setModalProvSlug(null)}
+          onSelectProvince={onSelectProvince}
+          onAddCompare={onAddCompare}
+          onAskAi={onAskAi}
+        />
+      )}
     </div>
   );
 }

@@ -1,5 +1,18 @@
 export type TabKey = 'overview' | 'analytics' | 'entity' | 'ask' | 'datasets' | 'connect' | 'playground' | 'sources';
 
+export type AnalyticsViewParam = 'map' | 'charts' | 'compare';
+export type MapLayerParam = 'pm25' | 'egp_value' | 'egp_construction' | 'hotspot' | 'earthquake' | 'dam';
+
+const VALID_ANALYTICS_VIEWS: readonly AnalyticsViewParam[] = ['map', 'charts', 'compare'];
+const VALID_MAP_LAYERS: readonly MapLayerParam[] = [
+  'pm25',
+  'egp_value',
+  'egp_construction',
+  'hotspot',
+  'earthquake',
+  'dam',
+];
+
 export function statusBadgeClass(label: string): string {
   if (/ดีมาก|ดี$|ปกติ|ไม่มีฝน|เบามาก|เบา$|ok|completed/.test(label)) return 'badge badge-ok';
   if (/ปานกลาง|เล็กน้อย|น้ำน้อย|อากาศเย็น|น้ำปานกลาง|skipped/.test(label)) return 'badge badge-warn';
@@ -14,12 +27,27 @@ export function parseInitialRoute(): {
   query: string;
   entityType?: 'auto' | 'province' | 'agency' | 'contractor';
   entityQuery?: string;
+  analyticsView?: AnalyticsViewParam;
+  analyticsLayer?: MapLayerParam;
+  chartProvince?: string | null;
+  compareProvinces?: string[];
 } {
   try {
     const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
     const params = new URLSearchParams(window.location.search);
     const qProv = params.get('province')?.trim().toLowerCase() || null;
     const qSearch = params.get('q')?.trim() || '';
+
+    const rawView = (params.get('view') || '').trim().toLowerCase() as AnalyticsViewParam;
+    const analyticsView = VALID_ANALYTICS_VIEWS.includes(rawView) ? rawView : undefined;
+    const rawLayer = (params.get('layer') || '').trim().toLowerCase() as MapLayerParam;
+    const analyticsLayer = VALID_MAP_LAYERS.includes(rawLayer) ? rawLayer : undefined;
+    const chartProvince = params.get('chartProvince')?.trim().toLowerCase() || null;
+    const rawCompare = (params.get('provinces') || '')
+      .split(',')
+      .map((s) => s.trim().toLowerCase())
+      .filter(Boolean);
+    const compareProvinces = Array.from(new Set(rawCompare)).slice(0, 5);
 
     if (pathname.startsWith('/province/')) {
       const slug = decodeURIComponent(pathname.slice('/province/'.length)).trim().toLowerCase();
@@ -41,17 +69,49 @@ export function parseInitialRoute(): {
       const entityQuery = parts.length >= 2 ? decodeURIComponent(parts.slice(1).join('/')) : (parts[0] ? decodeURIComponent(parts[0]) : qSearch);
       return { tab: 'entity', province: qProv, datasetId: null, query: qSearch, entityType, entityQuery };
     }
-    if (pathname === '/map') {
-      return { tab: 'analytics', province: qProv, datasetId: null, query: qSearch };
+    if (pathname === '/map' || pathname === '/analytics') {
+      return {
+        tab: 'analytics',
+        province: qProv,
+        datasetId: null,
+        query: qSearch,
+        analyticsView: pathname === '/map' ? (analyticsView || 'map') : analyticsView,
+        analyticsLayer,
+        chartProvince,
+        compareProvinces: compareProvinces.length >= 2 ? compareProvinces : undefined,
+      };
     }
     const section = pathname.slice(1) as TabKey;
-    if (['analytics', 'entity', 'ask', 'datasets', 'connect', 'playground', 'sources'].includes(section)) {
+    if (['entity', 'ask', 'datasets', 'connect', 'playground', 'sources'].includes(section)) {
       return { tab: section, province: qProv, datasetId: null, query: qSearch };
     }
     return { tab: 'overview', province: qProv, datasetId: null, query: qSearch };
   } catch {
     return { tab: 'overview', province: null, datasetId: null, query: '' };
   }
+}
+
+const NON_NUMERIC_COL_PATTERN = /(^id$|_id$|รหัส|เลขประจำตัว|เลขนิติบุคคล|เลขที่|ทะเบียน|โทรศัพท์|โทร\.|ไปรษณีย์|zip|phone|tax|code|year|ปีงบ|ปี\s*พ\.ศ\.|วันที่|date|lat|lon|ละติจูด|ลองจิจูด)/i;
+
+/**
+ * Checks whether a column name and sample values represent quantitative numeric data
+ * suitable for right-aligned tabular-nums rendering.
+ */
+export function isNumericColumn(colName: string, values: unknown[]): boolean {
+  if (NON_NUMERIC_COL_PATTERN.test(colName.trim())) return false;
+  let checked = 0;
+  let numeric = 0;
+  for (const v of values) {
+    if (v === null || v === undefined) continue;
+    const s = String(v).trim();
+    if (!s || s === '—' || s === '-') continue;
+    checked++;
+    const cleaned = s.replace(/,/g, '').replace(/%$/, '').replace(/\s*(บาท|ลบ\.|คน|จุด|กม\.|มม\.|°C|µg\/m³)$/i, '').trim();
+    if (/^[+-]?\d+(\.\d+)?$/.test(cleaned)) {
+      numeric++;
+    }
+  }
+  return checked > 0 && numeric / checked >= 0.8;
 }
 
 export function encodeDatasetPath(id: string): string {

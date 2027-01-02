@@ -131,7 +131,7 @@ export function EntityProfileTab({
       <div className="card" style={{ marginBottom: 18 }}>
         <div className="section-header" style={{ marginTop: 0 }}>
           <div>
-            <h2>โปรไฟล์เชื่อมโยงข้ามหน่วยงาน (Entity Profile)</h2>
+            <h2>โปรไฟล์เชื่อมโยงข้ามหน่วยงาน</h2>
             <p style={{ margin: '4px 0 0', fontSize: '0.86rem', color: 'var(--ink-soft)' }}>
               รวมข้อมูลข้ามชุดข้อมูล: e-GP + งบประมาณ 2570 + กทม. OCDS + ทะเบียนนิติบุคคล DBD + ประชากร DOPA + สตง./ป.ป.ช. + 3 ระบบศาลไทย + ราชกิจจานุเบกษา
             </p>
@@ -148,7 +148,7 @@ export function EntityProfileTab({
         </div>
 
         <form
-          className="filter-bar"
+          className="entity-search-bar"
           onSubmit={(e) => {
             e.preventDefault();
             if (searchInput.trim()) {

@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import {
   Activity,
+  ArrowRight,
   BarChart3,
   Bot,
   Building2,
@@ -37,6 +38,7 @@ interface OverviewTabProps {
   onSearchSubmit: (query: string) => void;
   onAskAi: (prompt: string) => void;
   onOpenAnalytics?: (view?: AnalyticsSubView, layer?: MapLayerKey) => void;
+  onOpenDatasets?: () => void;
   stats: HubStats | null;
   loadingOverview: boolean;
   refreshingEnv: boolean;
@@ -45,6 +47,15 @@ interface OverviewTabProps {
   news: NewsItem[];
   formatProvShort: (slug: string) => string;
 }
+
+const HERO_QUICK_CHIPS = [
+  'e-GP ก่อสร้าง',
+  'งบประมาณ 2570',
+  'PM2.5',
+  'Traffy Fondue',
+  'ราชกิจจานุเบกษา',
+  'ท่องเที่ยว',
+];
 
 export function OverviewTab({
   selectedProvince,
@@ -55,6 +66,7 @@ export function OverviewTab({
   onSearchSubmit,
   onAskAi,
   onOpenAnalytics,
+  onOpenDatasets,
   stats,
   loadingOverview,
   refreshingEnv,
@@ -147,11 +159,10 @@ export function OverviewTab({
               ? `ครบทั้ง ${activeCount}/77 จังหวัดทั่วไทย · เหนือ 17 · กลาง 19 · อีสาน 20 · ตะวันออก 7 · ใต้ 14`
               : `${provinceDisplayName} (${activeCount}/77 จังหวัด)`}
           </span>
-          <h1>ข้อมูลรัฐ{provinceDisplayName} รวมไว้ที่เดียว พร้อมให้ AI เรียกใช้ได้ทันที</h1>
+          <h1>ข้อมูลเปิดภาครัฐ{provinceDisplayName} รวมไว้ที่เดียว</h1>
           <p>
-            รวบรวมบัญชีข้อมูลเปิดภาครัฐ ตาราง CSV/XLSX/JSON 928 อำเภอทั่วไทย (DOPA) แผ่นดินไหว TMD แบบเรียลไทม์
-            Traffy Fondue 77 จังหวัดและหัวเมืองหลัก (กทม./ภูเก็ต/หาดใหญ่–สงขลา) ค่าฝุ่น PM2.5 จุดความร้อนไฟป่า 24 ชม.
-            ระดับน้ำท่า เขื่อนหลัก และข่าวราชการ
+            ค้นหางบประมาณ จัดซื้อจัดจ้าง e-GP กฎหมาย ข่าวราชการ และสถานการณ์ฝุ่น–น้ำ–ไฟป่าครบ {activeCount} จังหวัด
+            พร้อมให้ AI สรุปคำตอบพร้อมแหล่งอ้างอิงได้ทันที
           </p>
           <form
             className="hero-search"
@@ -162,7 +173,7 @@ export function OverviewTab({
           >
             <input
               className="input"
-              placeholder="ค้นหา เช่น ขยะ, ข้าว, ชลบุรี, ภูเก็ต, ขอนแก่น, เชียงใหม่..."
+              placeholder="ค้นหา เช่น ขยะ, ข้าว, เชียงใหม่, ภูเก็ต, งบ 2570..."
               value={heroSearch}
               onChange={(e) => onHeroSearchChange(e.target.value)}
             />
@@ -179,25 +190,71 @@ export function OverviewTab({
               </button>
             </div>
           </form>
+          <div className="hero-quick-chips" aria-label="คำค้นยอดนิยม">
+            <span className="hero-quick-label">ลองค้น:</span>
+            {HERO_QUICK_CHIPS.map((chip) => (
+              <button
+                key={chip}
+                type="button"
+                className="hero-quick-chip"
+                onClick={() => {
+                  onHeroSearchChange(chip);
+                  onSearchSubmit(chip);
+                }}
+              >
+                {chip}
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="kpi-grid">
-          <div className="kpi-card">
-            <div className="kpi-value">{stats ? stats.datasets_count.toLocaleString() : '—'}</div>
+          <button
+            type="button"
+            className="kpi-card kpi-card-interactive"
+            onClick={() => onOpenDatasets?.()}
+            aria-label="เปิดคลังชุดข้อมูลเปิด"
+          >
+            <div className="kpi-value">
+              {stats ? stats.datasets_count.toLocaleString() : loadingOverview ? <span className="skeleton-block skeleton-kpi" /> : '—'}
+            </div>
             <div className="kpi-label">ชุดข้อมูลเปิด</div>
-          </div>
-          <div className="kpi-card">
-            <div className="kpi-value">{stats ? stats.env_readings_count.toLocaleString() : '—'}</div>
+          </button>
+          <button
+            type="button"
+            className="kpi-card kpi-card-interactive"
+            onClick={() => onOpenAnalytics?.('map', 'pm25')}
+            aria-label="เปิดแผนที่จุดตรวจวัดสิ่งแวดล้อม"
+          >
+            <div className="kpi-value">
+              {stats ? stats.env_readings_count.toLocaleString() : loadingOverview ? <span className="skeleton-block skeleton-kpi" /> : '—'}
+            </div>
             <div className="kpi-label">จุดตรวจวัด/ดาวเทียม</div>
-          </div>
-          <div className="kpi-card">
-            <div className="kpi-value">{stats ? stats.tabular_records_count.toLocaleString() : '—'}</div>
+          </button>
+          <button
+            type="button"
+            className="kpi-card kpi-card-interactive"
+            onClick={() => onOpenDatasets?.()}
+            aria-label="เปิดตารางชุดข้อมูลพร้อมค้น"
+          >
+            <div className="kpi-value">
+              {stats ? stats.tabular_records_count.toLocaleString() : loadingOverview ? <span className="skeleton-block skeleton-kpi" /> : '—'}
+            </div>
             <div className="kpi-label">แถวตารางพร้อมค้น</div>
-          </div>
-          <div className="kpi-card">
-            <div className="kpi-value">{stats ? stats.news_count.toLocaleString() : '—'}</div>
+          </button>
+          <button
+            type="button"
+            className="kpi-card kpi-card-interactive"
+            onClick={() => {
+              document.getElementById('overview-news-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }}
+            aria-label="เลื่อนไปยังข่าวประกาศราชการ"
+          >
+            <div className="kpi-value">
+              {stats ? stats.news_count.toLocaleString() : loadingOverview ? <span className="skeleton-block skeleton-kpi" /> : '—'}
+            </div>
             <div className="kpi-label">ข่าวประกาศราชการ</div>
-          </div>
+          </button>
         </div>
       </section>
 
@@ -205,7 +262,7 @@ export function OverviewTab({
         <section className="quick-viz-strip" aria-label="สำรวจแผนที่ 77 จังหวัดและกราฟวิเคราะห์">
           <div className="quick-viz-head">
             <span className="quick-viz-title">
-              <MapIcon size={15} /> สำรวจแผนที่ 77 จังหวัดและกราฟวิเคราะห์ (Visual Analytics)
+              <MapIcon size={15} /> สำรวจแผนที่ 77 จังหวัดและกราฟวิเคราะห์
             </span>
           </div>
           <div className="quick-viz-grid">
@@ -247,11 +304,25 @@ export function OverviewTab({
       </div>
 
       {loadingOverview ? (
-        <div className="empty-state">กำลังโหลดข้อมูลตรวจวัด{provinceDisplayName}...</div>
+        <div className="env-grid" aria-busy="true" aria-label="กำลังโหลดข้อมูลตรวจวัด">
+          {Array.from({ length: 6 }).map((_, idx) => (
+            <div className="env-card env-skeleton-card" key={`skel-${idx}`}>
+              <div className="skeleton-block" style={{ width: '68%', height: 14 }} />
+              <div className="skeleton-block" style={{ width: '48%', height: 30 }} />
+              <div className="skeleton-block" style={{ width: '88%', height: 13 }} />
+              <div className="skeleton-block" style={{ width: '42%', height: 11 }} />
+            </div>
+          ))}
+        </div>
       ) : (
         <div className="env-grid">
           {hotspotStations.length > 0 && selectedProvince === 'all' && (
-            <div className="env-card" key="hotspot-agg">
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key="hotspot-agg"
+              onClick={() => onOpenAnalytics?.('map', 'hotspot')}
+            >
               <div className="env-card-head">
                 <span>
                   <Flame size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
@@ -268,14 +339,20 @@ export function OverviewTab({
               <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
                 สูงสุด: {formatProvShort(hotspotStations[0].province_slug)} ({hotspotStations[0].primary_value ?? 0} จุด) · NASA FIRMS VIIRS
               </div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(hotspotStations[0].observed_at)}</span>
+                <span className="env-card-cta">ดูบนแผนที่ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           )}
 
           {selectedProvince !== 'all' && hotspotStations.slice(0, 1).map((r) => (
-            <div className="env-card" key={r.id}>
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key={r.id}
+              onClick={() => onOpenAnalytics?.('map', 'hotspot')}
+            >
               <div className="env-card-head">
                 <span>
                   <Flame size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
@@ -290,14 +367,20 @@ export function OverviewTab({
               <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
                 พื้นที่จังหวัดและแนวชายแดน · ความแรงสูงสุด {String(r.metrics?.max_frp_mw ?? 0)} MW
               </div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(r.observed_at)}</span>
+                <span className="env-card-cta">ดูบนแผนที่ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           ))}
 
           {airHighlights.slice(0, 2).map((r) => (
-            <div className="env-card" key={r.id}>
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key={r.id}
+              onClick={() => onOpenAnalytics?.('map', 'pm25')}
+            >
               <div className="env-card-head">
                 <span>
                   <Wind size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
@@ -310,14 +393,20 @@ export function OverviewTab({
                 <span className="env-metric-unit">µg/m³</span>
               </div>
               <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>{r.station_name}</div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(r.observed_at)}</span>
+                <span className="env-card-cta">ดูบนแผนที่ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           ))}
 
           {damHighlights.slice(0, 2).map((r) => (
-            <div className="env-card" key={r.id}>
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key={r.id}
+              onClick={() => onOpenAnalytics?.('map', 'dam')}
+            >
               <div className="env-card-head">
                 <span>
                   <Droplets size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--teal)' }} />
@@ -335,14 +424,20 @@ export function OverviewTab({
                   ? ` · ${String(r.metrics.dam_storage_mcm)} ล้าน ลบ.ม.`
                   : ''}
               </div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(r.observed_at)}</span>
+                <span className="env-card-cta">ดูบนแผนที่ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           ))}
 
           {weatherStations.slice(0, 1).map((r) => (
-            <div className="env-card" key={r.id}>
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key={r.id}
+              onClick={() => onOpenAnalytics?.('map', 'pm25')}
+            >
               <div className="env-card-head">
                 <span>
                   <Thermometer size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
@@ -360,14 +455,20 @@ export function OverviewTab({
                   ? ` · ความชื้น ${String(r.metrics.relative_humidity_pct)}%`
                   : ''}
               </div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(r.observed_at)}</span>
+                <span className="env-card-cta">ดูบนแผนที่ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           ))}
 
           {rainStations.slice(0, 1).map((r) => (
-            <div className="env-card" key={r.id}>
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key={r.id}
+              onClick={() => onOpenAnalytics?.('map', 'dam')}
+            >
               <div className="env-card-head">
                 <span>
                   <CloudRain size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
@@ -382,14 +483,20 @@ export function OverviewTab({
               <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
                 {r.station_name} · {r.district} {selectedProvince === 'all' ? `(${formatProvShort(r.province_slug)})` : ''}
               </div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(r.observed_at)}</span>
+                <span className="env-card-cta">ดูแผนที่น้ำ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           ))}
 
           {earthquakeReadings.slice(0, 1).map((r) => (
-            <div className="env-card" key={r.id}>
+            <button
+              type="button"
+              className="env-card env-card-interactive"
+              key={r.id}
+              onClick={() => onOpenAnalytics?.('map', 'earthquake')}
+            >
               <div className="env-card-head">
                 <span>
                   <Activity size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
@@ -406,10 +513,11 @@ export function OverviewTab({
                 {selectedProvince === 'all' && r.metrics?.in_thailand === false ? ' (ภูมิภาคใกล้เคียง)' : ''}
                 {earthquakeReadings.length > 1 ? ` · รวม ${earthquakeReadings.length} เหตุการณ์ล่าสุด` : ''}
               </div>
-              <div className="news-meta">
+              <div className="news-meta env-card-foot">
                 <span>{formatThaiDateTime(r.observed_at)}</span>
+                <span className="env-card-cta">ดูบนแผนที่ <ArrowRight size={12} /></span>
               </div>
-            </div>
+            </button>
           ))}
         </div>
       )}
@@ -461,7 +569,7 @@ export function OverviewTab({
           </div>
         </div>
 
-        <div className="card">
+        <div className="card" id="overview-news-section">
           <div className="section-header" style={{ marginTop: 0 }}>
             <h2>
               <Newspaper size={17} style={{ verticalAlign: '-3px', marginRight: 6, color: 'var(--emerald)' }} />

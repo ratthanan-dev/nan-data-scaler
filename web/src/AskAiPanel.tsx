@@ -159,6 +159,72 @@ function renderInline(text: string): React.ReactNode[] {
   return parts;
 }
 
+function splitTableRow(line: string): string[] {
+  let trimmed = line.trim();
+  if (trimmed.startsWith('|')) trimmed = trimmed.slice(1);
+  if (trimmed.endsWith('|') && !trimmed.endsWith('\\|')) trimmed = trimmed.slice(0, -1);
+  const cells: string[] = [];
+  let current = '';
+  for (let i = 0; i < trimmed.length; i++) {
+    const ch = trimmed[i];
+    if (ch === '\\' && trimmed[i + 1] === '|') {
+      current += '|';
+      i += 1;
+      continue;
+    }
+    if (ch === '|') {
+      cells.push(current.trim());
+      current = '';
+      continue;
+    }
+    current += ch;
+  }
+  cells.push(current.trim());
+  return cells;
+}
+
+function isTableSeparator(line: string): boolean {
+  const trimmed = line.trim();
+  if (!trimmed.includes('|') && !trimmed.includes('-')) return false;
+  const cells = splitTableRow(trimmed);
+  return cells.length >= 2 && cells.every((c) => /^:?-{2,}:?$/.test(c));
+}
+
+function parseTableAlignments(line: string): Array<'left' | 'center' | 'right'> {
+  return splitTableRow(line).map((c) => {
+    const left = c.startsWith(':');
+    const right = c.endsWith(':');
+    if (left && right) return 'center';
+    if (right) return 'right';
+    return 'left';
+  });
+}
+
+function AiCodeBlock({ language, code }: { language: string; code: string }) {
+  const [copied, setCopied] = useState(false);
+
+  const handleCopy = () => {
+    navigator.clipboard.writeText(code).catch(() => {});
+    setCopied(true);
+    window.setTimeout(() => setCopied(false), 1800);
+  };
+
+  return (
+    <div className="ai-md-codewrap">
+      <div className="ai-md-codehead">
+        <span className="ai-md-codelang">{language || 'code'}</span>
+        <button type="button" className="ai-md-copybtn" onClick={handleCopy}>
+          {copied ? <Check size={12} /> : <Copy size={12} />}
+          {copied ? 'คัดลอกแล้ว' : 'คัดลอก'}
+        </button>
+      </div>
+      <pre className="ai-md-pre">
+        <code>{code}</code>
+      </pre>
+    </div>
+  );
+}
+
 function SafeMarkdown({ content, isStreaming }: { content: string; isStreaming?: boolean }) {
   const blocks = useMemo(() => {
     const lines = String(content || '').replace(/\r\n/g, '\n').split('\n');
@@ -190,10 +256,95 @@ function SafeMarkdown({ content, isStreaming }: { content: string; isStreaming?:
       }
     };
 
-    for (const rawLine of lines) {
+    for (let i = 0; i < lines.length; i++) {
+      const rawLine = lines[i];
+
+      // 1. Fenced code block (```lang ... ```) — handles unclosed blocks while streaming
+      const fenceMatch = rawLine.match(/^\s*```([a-zA-Z0-9_+-]*)\s*$/);
+      if (fenceMatch) {
+        flushLists();
+        const language = fenceMatch[1] || '';
+        const codeLines: string[] = [];
+        let j = i + 1;
+        while (j < lines.length && !/^\s*```\s*$/.test(lines[j])) {
+          codeLines.push(lines[j]);
+          j += 1;
+        }
+        nodes.push(
+          <AiCodeBlock key={`code-${keyIdx++}`} language={language} code={codeLines.join('\n')} />
+        );
+        i = j;
+        continue;
+      }
+
       const line = rawLine.trim();
       if (!line) {
         flushLists();
+        continue;
+      }
+
+      // 2. GFM Markdown table (header + separator + body rows)
+      if (line.includes('|') && i + 1 < lines.length && isTableSeparator(lines[i + 1])) {
+        flushLists();
+        const headers = splitTableRow(rawLine);
+        const aligns = parseTableAlignments(lines[i + 1]);
+        const bodyRows: string[][] = [];
+        let j = i + 2;
+        while (j < lines.length) {
+          const rowRaw = lines[j];
+          const rowTrim = rowRaw.trim();
+          if (
+            !rowTrim ||
+            !rowTrim.includes('|') ||
+            /^\s*```/.test(rowRaw) ||
+            /^#{1,4}\s+/.test(rowTrim)
+          ) {
+            break;
+          }
+          const parsed = splitTableRow(rowRaw);
+          const normalized = headers.map((_, colIdx) => parsed[colIdx] ?? '');
+          bodyRows.push(normalized);
+          j += 1;
+        }
+        nodes.push(
+          <div key={`tbl-${keyIdx++}`} className="table-wrap ai-md-table-wrap">
+            <table className="ai-md-table">
+              <thead>
+                <tr>
+                  {headers.map((h, colIdx) => (
+                    <th
+                      key={colIdx}
+                      style={aligns[colIdx] && aligns[colIdx] !== 'left' ? { textAlign: aligns[colIdx] } : undefined}
+                    >
+                      {renderInline(h)}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              {bodyRows.length > 0 && (
+                <tbody>
+                  {bodyRows.map((row, rowIdx) => (
+                    <tr key={rowIdx}>
+                      {row.map((cell, colIdx) => (
+                        <td
+                          key={colIdx}
+                          style={
+                            aligns[colIdx] && aligns[colIdx] !== 'left'
+                              ? { textAlign: aligns[colIdx] }
+                              : undefined
+                          }
+                        >
+                          {renderInline(cell)}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              )}
+            </table>
+          </div>
+        );
+        i = j - 1;
         continue;
       }
 
@@ -203,21 +354,12 @@ function SafeMarkdown({ content, isStreaming }: { content: string; isStreaming?:
         continue;
       }
 
-      if (line.startsWith('### ')) {
+      const headingMatch = line.match(/^#{1,4}\s+(.*)$/);
+      if (headingMatch) {
         flushLists();
         nodes.push(
           <h4 key={`h-${keyIdx++}`} className="ai-md-heading">
-            {renderInline(line.slice(4))}
-          </h4>
-        );
-        continue;
-      }
-
-      if (line.startsWith('## ')) {
-        flushLists();
-        nodes.push(
-          <h4 key={`h-${keyIdx++}`} className="ai-md-heading">
-            {renderInline(line.slice(3))}
+            {renderInline(headingMatch[1])}
           </h4>
         );
         continue;
@@ -657,9 +799,9 @@ export function AskAiPanel({
             <Bot size={18} />
           </div>
           <div className="ai-header-text">
-            <h2>ถาม AI ข้อมูลภาครัฐ (Streaming)</h2>
+            <h2>ถาม AI ข้อมูลภาครัฐ</h2>
             <p className="ai-header-sub">
-              ตอบไหลทันทีแบบ Real-time SSE จากข้อมูลจริงในระบบพร้อมลิงก์อ้างอิง
+              ตอบกลับแบบเรียลไทม์จากข้อมูลจริงในระบบพร้อมลิงก์อ้างอิง
             </p>
           </div>
         </div>

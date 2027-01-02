@@ -21,6 +21,7 @@ import {
   Bot,
   Map as MapIcon,
   Network,
+  Search,
 } from 'lucide-react';
 import {
   api,
@@ -55,7 +56,10 @@ import { OverviewTab } from './components/OverviewTab';
 import { AnalyticsTab, type AnalyticsSubView } from './components/AnalyticsTab';
 import { EntityProfileTab } from './components/EntityProfileTab';
 import type { MapLayerKey } from './components/ThailandMap';
-import { DatasetsTab } from './components/DatasetsTab';
+import { DatasetsTab, type BookmarkAuthPromptState } from './components/DatasetsTab';
+import { CommandPalette } from './components/CommandPalette';
+import './styles-quickwins.css';
+import './styles-ux.css';
 import { DatasetDrawer } from './components/DatasetDrawer';
 import { ConnectTab } from './components/ConnectTab';
 import { PlaygroundTab } from './components/PlaygroundTab';
@@ -110,9 +114,31 @@ export default function App() {
   const [loadingMoreDatasets, setLoadingMoreDatasets] = useState(false);
   const [heroSearch, setHeroSearch] = useState(initialRoute.tab === 'ask' ? '' : initialRoute.query);
 
-  // Analytics tab state
-  const [analyticsInitialView, setAnalyticsInitialView] = useState<AnalyticsSubView>('map');
-  const [analyticsInitialLayer, setAnalyticsInitialLayer] = useState<MapLayerKey>('pm25');
+  // Analytics tab state (URL-synced)
+  const [analyticsView, setAnalyticsView] = useState<AnalyticsSubView>(initialRoute.analyticsView || 'map');
+  const [analyticsLayer, setAnalyticsLayer] = useState<MapLayerKey>(initialRoute.analyticsLayer || 'pm25');
+  const [analyticsChartProvince, setAnalyticsChartProvince] = useState<string>(() => {
+    if (initialRoute.chartProvince) return initialRoute.chartProvince;
+    return initialRoute.province && initialRoute.province !== 'all' ? initialRoute.province : 'chiangmai';
+  });
+  const [analyticsCompareSlugs, setAnalyticsCompareSlugs] = useState<string[]>(() => {
+    if (initialRoute.compareProvinces && initialRoute.compareProvinces.length >= 2) {
+      return initialRoute.compareProvinces;
+    }
+    const base = ['bangkok', 'chiangmai', 'phuket'];
+    const p = initialRoute.province;
+    if (p && p !== 'all' && !base.includes(p)) {
+      return [p, ...base.slice(0, 2)];
+    }
+    return base;
+  });
+
+  // Command palette state
+  const [cmdkOpen, setCmdkOpen] = useState(false);
+  const isMac = useMemo(
+    () => typeof navigator !== 'undefined' && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || ''),
+    []
+  );
 
   // Detail drawer state
   const [selectedDataset, setSelectedDataset] = useState<DatasetItem | null>(null);
@@ -122,6 +148,14 @@ export default function App() {
 
   // Bookmarks & submissions (authenticated)
   const [bookmarkIds, setBookmarkIds] = useState<Set<string>>(new Set());
+  const [showBookmarksOnly, setShowBookmarksOnly] = useState(false);
+  const [bookmarkedDatasetsMap, setBookmarkedDatasetsMap] = useState<Record<string, DatasetItem>>({});
+  const [loadingBookmarkedDatasets, setLoadingBookmarkedDatasets] = useState(false);
+  const [bookmarkAuthPrompt, setBookmarkAuthPrompt] = useState<BookmarkAuthPromptState>({
+    open: false,
+    pendingDatasetId: null,
+    reason: 'save',
+  });
   const [submissions, setSubmissions] = useState<SubmissionRow[]>([]);
   const [subForm, setSubForm] = useState<SubFormState>({
     province_slug: 'nan',
@@ -234,6 +268,16 @@ export default function App() {
         const params = new URLSearchParams();
         if (selectedProvince !== 'all') params.set('province', selectedProvince);
         if (tab === 'datasets' && dsQuery.trim()) params.set('q', dsQuery.trim());
+        if (tab === 'analytics') {
+          params.set('view', analyticsView);
+          if (analyticsView === 'map') params.set('layer', analyticsLayer);
+          if (analyticsView === 'charts' && analyticsChartProvince) {
+            params.set('chartProvince', analyticsChartProvince);
+          }
+          if (analyticsView === 'compare' && analyticsCompareSlugs.length >= 2) {
+            params.set('provinces', analyticsCompareSlugs.join(','));
+          }
+        }
         const qs = params.toString();
         nextPath = qs ? `/${tab}?${qs}` : `/${tab}`;
         const tabTitles: Record<Exclude<TabKey, 'overview'>, string> = {
@@ -270,7 +314,20 @@ export default function App() {
     } catch {
       /* ignore */
     }
-  }, [tab, selectedProvince, selectedDataset, dsQuery, provinceDisplayName, origin]);
+  }, [
+    tab,
+    selectedProvince,
+    selectedDataset,
+    dsQuery,
+    provinceDisplayName,
+    origin,
+    entityType,
+    entityQuery,
+    analyticsView,
+    analyticsLayer,
+    analyticsChartProvince,
+    analyticsCompareSlugs,
+  ]);
 
   // Auth listener
   useEffect(() => {
@@ -293,6 +350,8 @@ export default function App() {
         }
       } else {
         setBookmarkIds(new Set());
+        setShowBookmarksOnly(false);
+        setBookmarkedDatasetsMap({});
         setSubmissions([]);
         setAdminAuthHeaders(null);
       }
@@ -415,7 +474,13 @@ export default function App() {
   useEffect(() => {
     let lastY = window.scrollY;
     let acc = 0;
+    const mobileMq = window.matchMedia('(max-width: 680px)');
     const onScroll = () => {
+      if (!mobileMq.matches) {
+        acc = 0;
+        setTopHidden(false);
+        return;
+      }
       const y = window.scrollY;
       const dy = y - lastY;
       lastY = y;
@@ -428,8 +493,28 @@ export default function App() {
       if (acc > 40) setTopHidden(true);
       else if (acc < -20) setTopHidden(false);
     };
+    const onViewportChange = () => {
+      if (!mobileMq.matches) setTopHidden(false);
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    mobileMq.addEventListener('change', onViewportChange);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      mobileMq.removeEventListener('change', onViewportChange);
+    };
+  }, []);
+
+  // Global Ctrl+K / Cmd+K shortcut for Command Palette
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setMenuOpen(false);
+        setCmdkOpen((o) => !o);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
   useEffect(() => {
@@ -475,18 +560,84 @@ export default function App() {
     }
   };
 
-  const handleToggleBookmark = async (datasetId: string) => {
-    let activeUser = auth.currentUser;
-    if (!activeUser) {
-      try {
-        activeUser = await signInWithGoogle();
-      } catch {
-        setAuthNotice('กรุณาเข้าสู่ระบบด้วย Google เพื่อบันทึกชุดข้อมูลโปรด');
-        setShowOpenBrowserLink(true);
-        return;
+  useEffect(() => {
+    if (bookmarkIds.size === 0 || datasets.length === 0) return;
+    setBookmarkedDatasetsMap((prev) => {
+      let changed = false;
+      const next = { ...prev };
+      for (const ds of datasets) {
+        if (bookmarkIds.has(ds.id) && !next[ds.id]) {
+          next[ds.id] = ds;
+          changed = true;
+        }
       }
+      return changed ? next : prev;
+    });
+  }, [datasets, bookmarkIds]);
+
+  useEffect(() => {
+    if (!showBookmarksOnly || !user) return;
+    const missingIds = [...bookmarkIds].filter((id) => !bookmarkedDatasetsMap[id]);
+    if (missingIds.length === 0) return;
+    let cancelled = false;
+    setLoadingBookmarkedDatasets(true);
+
+    (async () => {
+      const batchSize = 6;
+      const fetched: Record<string, DatasetItem> = {};
+      for (let i = 0; i < missingIds.length; i += batchSize) {
+        const chunk = missingIds.slice(i, i + batchSize);
+        const results = await Promise.allSettled(chunk.map((id) => api.datasetDetail(id)));
+        if (cancelled) return;
+        const nowIso = new Date().toISOString();
+        results.forEach((res, idx) => {
+          const id = chunk[idx];
+          if (res.status === 'fulfilled' && res.value?.dataset) {
+            fetched[id] = res.value.dataset;
+          } else {
+            fetched[id] = {
+              id,
+              external_id: id,
+              province_slug: id.includes(':') ? id.split(':')[0] || 'all' : 'all',
+              source_id: '',
+              title: id,
+              description: 'ไม่พบรายละเอียดชุดข้อมูลนี้ในระบบแล้ว (สามารถนำออกจากรายการโปรดได้)',
+              organization: '—',
+              category: 'general',
+              tags: [],
+              formats: [],
+              license: '',
+              update_frequency: '',
+              source_url: '',
+              source_modified_at: null,
+              fetched_at: nowIso,
+              updated_at: nowIso,
+            };
+          }
+        });
+      }
+      if (!cancelled) {
+        setBookmarkedDatasetsMap((prev) => ({ ...prev, ...fetched }));
+        setLoadingBookmarkedDatasets(false);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [showBookmarksOnly, user, bookmarkIds, bookmarkedDatasetsMap]);
+
+  const bookmarkedDatasets = useMemo(
+    () => [...bookmarkIds].map((id) => bookmarkedDatasetsMap[id]).filter((d): d is DatasetItem => Boolean(d)),
+    [bookmarkIds, bookmarkedDatasetsMap]
+  );
+
+  const handleToggleBookmark = async (datasetId: string) => {
+    const activeUser = auth.currentUser;
+    if (!activeUser) {
+      setBookmarkAuthPrompt({ open: true, pendingDatasetId: datasetId, reason: 'save' });
+      return;
     }
-    if (!activeUser) return;
     try {
       if (bookmarkIds.has(datasetId)) {
         await removeUserBookmark(datasetId);
@@ -498,9 +649,71 @@ export default function App() {
       } else {
         await addUserBookmark(datasetId, '');
         setBookmarkIds((prev) => new Set(prev).add(datasetId));
+        const cached =
+          datasets.find((d) => d.id === datasetId) ||
+          (selectedDataset?.id === datasetId ? selectedDataset : undefined);
+        if (cached) {
+          setBookmarkedDatasetsMap((prev) => ({ ...prev, [datasetId]: cached }));
+        }
       }
     } catch (err) {
       setAuthNotice(err instanceof Error ? err.message : 'บันทึกไม่สำเร็จ');
+    }
+  };
+
+  const handleToggleBookmarksOnly = () => {
+    if (!user) {
+      setBookmarkAuthPrompt({ open: true, pendingDatasetId: null, reason: 'filter' });
+      return;
+    }
+    setShowBookmarksOnly((prev) => !prev);
+  };
+
+  const handleConfirmBookmarkSignIn = async () => {
+    const pendingId = bookmarkAuthPrompt.pendingDatasetId;
+    const reason = bookmarkAuthPrompt.reason;
+    setAuthNotice('');
+    setShowOpenBrowserLink(false);
+    if (isEmbeddedPreview()) {
+      setAuthNotice('กำลังเปิดในกรอบตัวอย่าง หากเข้าสู่ระบบไม่สำเร็จ ให้กดเปิดในแท็บเบราว์เซอร์ใหม่');
+      setShowOpenBrowserLink(true);
+    }
+    try {
+      const signedInUser = await signInWithGoogle();
+      if (signedInUser) {
+        if (pendingId) {
+          try {
+            await addUserBookmark(pendingId, '');
+            setBookmarkIds((prev) => new Set(prev).add(pendingId));
+            const cached =
+              datasets.find((d) => d.id === pendingId) ||
+              (selectedDataset?.id === pendingId ? selectedDataset : undefined);
+            if (cached) {
+              setBookmarkedDatasetsMap((prev) => ({ ...prev, [pendingId]: cached }));
+            }
+          } catch (err) {
+            setAuthNotice(err instanceof Error ? err.message : 'บันทึกไม่สำเร็จ');
+          }
+        }
+        if (reason === 'filter') {
+          setShowBookmarksOnly(true);
+        }
+      }
+      setBookmarkAuthPrompt({ open: false, pendingDatasetId: null, reason: 'save' });
+    } catch (err: unknown) {
+      const msg = err instanceof Error ? err.message : String(err);
+      setBookmarkAuthPrompt({ open: false, pendingDatasetId: null, reason: 'save' });
+      if (
+        msg.includes('popup-blocked') ||
+        msg.includes('popup-closed-by-user') ||
+        msg.includes('cancelled-popup-request') ||
+        msg.includes('unauthorized-domain')
+      ) {
+        setAuthNotice('ไม่สามารถเปิดหน้าต่างเข้าสู่ระบบในหน้าต่างนี้ได้ กรุณาเปิดลิงก์ในเบราว์เซอร์โดยตรง');
+        setShowOpenBrowserLink(true);
+      } else {
+        setAuthNotice(`เข้าสู่ระบบไม่สำเร็จ: ${msg}`);
+      }
     }
   };
 
@@ -530,6 +743,9 @@ export default function App() {
 
   const openDetail = async (ds: DatasetItem) => {
     setSelectedDataset(ds);
+    if (bookmarkIds.has(ds.id)) {
+      setBookmarkedDatasetsMap((prev) => ({ ...prev, [ds.id]: ds }));
+    }
     setLoadingDetail(true);
     setDetailResources([]);
     setDetailRecords([]);
@@ -575,6 +791,9 @@ export default function App() {
     try {
       const detail = await api.datasetDetail(datasetId);
       setSelectedDataset(detail.dataset);
+      if (bookmarkIds.has(detail.dataset.id)) {
+        setBookmarkedDatasetsMap((prev) => ({ ...prev, [detail.dataset.id]: detail.dataset }));
+      }
       setDetailResources(detail.resources);
       setDetailRecords(detail.sample_records);
     } catch (err) {
@@ -618,7 +837,8 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <header className={`topbar ${topHidden && !menuOpen && !provMenuOpen ? 'topbar-hidden' : ''}`}>
+      <a href="#main-content" className="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+      <header className={`topbar ${topHidden && !menuOpen && !provMenuOpen && !cmdkOpen ? 'topbar-hidden' : ''}`}>
         <div className="topbar-inner">
           <div className="brand">
             <div className="brand-mark" aria-hidden="true">
@@ -636,6 +856,18 @@ export default function App() {
           </div>
 
           <div className="topbar-actions">
+            <button
+              type="button"
+              className="cmdk-trigger"
+              onClick={() => setCmdkOpen(true)}
+              aria-label={`ค้นหาด่วน (${isMac ? 'Cmd+K' : 'Ctrl+K'})`}
+              title={`ค้นหาจังหวัด ชุดข้อมูล หน่วยงาน หรือถาม AI (${isMac ? '⌘K' : 'Ctrl+K'})`}
+            >
+              <Search size={15} />
+              <span className="cmdk-trigger-text">ค้นหาด่วน...</span>
+              <kbd className="cmdk-kbd">{isMac ? '⌘K' : 'Ctrl K'}</kbd>
+            </button>
+
             <ProvincePicker
               variant="desktop"
               selectedProvince={selectedProvince}
@@ -654,7 +886,7 @@ export default function App() {
             ) : (
               <button className="btn btn-primary btn-sm" onClick={handleSignIn}>
                 <LogIn size={14} />
-                <span className="auth-btn-full">Sign in with Google</span>
+                <span className="auth-btn-full">เข้าสู่ระบบด้วย Google</span>
                 <span className="auth-btn-short">เข้าสู่ระบบ</span>
               </button>
             )}
@@ -662,35 +894,52 @@ export default function App() {
             <div className="menu-wrap" ref={menuRef}>
               <button
                 type="button"
-                className={`btn btn-icon menu-trigger ${menuOpen ? 'active' : ''}`}
+                className={`btn btn-icon menu-trigger ${menuOpen ? 'active' : ''} ${
+                  tab === 'sources' || tab === 'connect' || tab === 'playground' ? 'has-active-tab' : ''
+                }`}
                 onClick={() => setMenuOpen((o) => !o)}
-                aria-label="เมนูเครื่องมือ AI และ API"
+                aria-label="เมนูสำหรับนักพัฒนาและระบบ"
                 aria-expanded={menuOpen}
                 aria-haspopup="menu"
-                title="คู่มือ API / MCP / llms.txt"
+                title="สำหรับนักพัฒนา / ระบบ"
               >
                 {menuOpen ? <X size={18} /> : <Menu size={18} />}
               </button>
 
               {menuOpen && (
                 <div className="menu-popover" role="menu">
-                  <div className="menu-section-label">เชื่อมต่อ AI และนักพัฒนา</div>
+                  <div className="menu-section-label">สำหรับนักพัฒนา / ระบบ</div>
                   <button
                     type="button"
-                    className="menu-item"
+                    className={`menu-item ${tab === 'sources' ? 'active' : ''}`}
                     role="menuitem"
-                    onClick={() => switchTab('connect')}
+                    aria-current={tab === 'sources' ? 'page' : undefined}
+                    onClick={() => switchTab('sources')}
                   >
-                    <Plug size={16} className="menu-item-icon" />
+                    <RefreshCw size={16} className="menu-item-icon" />
                     <span className="menu-item-body">
-                      <span className="menu-item-title">เชื่อมต่อ MCP</span>
-                      <span className="menu-item-sub">/mcp · Claude, Cursor, Agent</span>
+                      <span className="menu-item-title">สถานะแหล่งข้อมูล</span>
+                      <span className="menu-item-sub">สถานะการเชื่อมต่อ · 77 จังหวัด · เสนอข้อมูล</span>
                     </span>
                   </button>
                   <button
                     type="button"
-                    className="menu-item"
+                    className={`menu-item ${tab === 'connect' ? 'active' : ''}`}
                     role="menuitem"
+                    aria-current={tab === 'connect' ? 'page' : undefined}
+                    onClick={() => switchTab('connect')}
+                  >
+                    <Plug size={16} className="menu-item-icon" />
+                    <span className="menu-item-body">
+                      <span className="menu-item-title">เชื่อมต่อ AI (MCP / API)</span>
+                      <span className="menu-item-sub">/mcp · Claude, Cursor, Python SDK</span>
+                    </span>
+                  </button>
+                  <button
+                    type="button"
+                    className={`menu-item ${tab === 'playground' ? 'active' : ''}`}
+                    role="menuitem"
+                    aria-current={tab === 'playground' ? 'page' : undefined}
                     onClick={() => switchTab('playground')}
                   >
                     <Terminal size={16} className="menu-item-icon" />
@@ -699,6 +948,8 @@ export default function App() {
                       <span className="menu-item-sub">ทดสอบผลลัพธ์ API จริงสำหรับนักพัฒนา</span>
                     </span>
                   </button>
+                  <div className="menu-divider" role="separator" />
+                  <div className="menu-section-label">เอกสารเปิด</div>
                   <a
                     className="menu-item"
                     role="menuitem"
@@ -773,34 +1024,25 @@ export default function App() {
         </div>
 
         <nav className="nav-tabs" aria-label="เมนูหลัก">
-          <button className={`nav-tab ${tab === 'overview' ? 'active' : ''}`} onClick={() => switchTab('overview')}>
-            <Activity size={15} /> ภาพรวม{selectedProvince === 'all' ? 'ทั้งหมด' : currentProvinceObj?.slug === 'bangkok' ? ' กทม.' : currentProvinceObj?.name_th || ''}
+          <button className={`nav-tab ${tab === 'overview' ? 'active' : ''}`} aria-current={tab === 'overview' ? 'page' : undefined} onClick={() => switchTab('overview')}>
+            <Activity size={15} /> ภาพรวม{selectedProvince === 'all' ? '' : ` · ${currentProvinceObj?.slug === 'bangkok' ? 'กทม.' : currentProvinceObj?.name_th || ''}`}
           </button>
-          <button className={`nav-tab ${tab === 'analytics' ? 'active' : ''}`} onClick={() => switchTab('analytics')}>
+          <button className={`nav-tab ${tab === 'analytics' ? 'active' : ''}`} aria-current={tab === 'analytics' ? 'page' : undefined} onClick={() => switchTab('analytics')}>
             <MapIcon size={15} /> แผนที่และกราฟ
           </button>
-          <button className={`nav-tab ${tab === 'entity' ? 'active' : ''}`} onClick={() => switchTab('entity')}>
+          <button className={`nav-tab ${tab === 'entity' ? 'active' : ''}`} aria-current={tab === 'entity' ? 'page' : undefined} onClick={() => switchTab('entity')}>
             <Network size={15} /> โปรไฟล์เชื่อมโยง
           </button>
-          <button className={`nav-tab ${tab === 'ask' ? 'active' : ''}`} onClick={() => switchTab('ask')}>
+          <button className={`nav-tab ${tab === 'ask' ? 'active' : ''}`} aria-current={tab === 'ask' ? 'page' : undefined} onClick={() => switchTab('ask')}>
             <Bot size={15} /> ถาม AI
           </button>
-          <button className={`nav-tab ${tab === 'datasets' ? 'active' : ''}`} onClick={() => switchTab('datasets')}>
-            <Layers size={15} /> คลังชุดข้อมูลเปิด
-          </button>
-          <button className={`nav-tab ${tab === 'connect' ? 'active' : ''}`} onClick={() => switchTab('connect')}>
-            <Plug size={15} /> เชื่อมต่อ AI
-          </button>
-          <button className={`nav-tab ${tab === 'playground' ? 'active' : ''}`} onClick={() => switchTab('playground')}>
-            <Terminal size={15} /> ทดลองค้นหา
-          </button>
-          <button className={`nav-tab ${tab === 'sources' ? 'active' : ''}`} onClick={() => switchTab('sources')}>
-            <RefreshCw size={15} /> แหล่งข้อมูลและอัปเดต
+          <button className={`nav-tab ${tab === 'datasets' ? 'active' : ''}`} aria-current={tab === 'datasets' ? 'page' : undefined} onClick={() => switchTab('datasets')}>
+            <Layers size={15} /> คลังชุดข้อมูล
           </button>
         </nav>
       </header>
 
-      <main className="main-content">
+      <main className="main-content" id="main-content">
         <ProvincePicker
           variant="mobile"
           selectedProvince={selectedProvince}
@@ -843,10 +1085,11 @@ export default function App() {
               switchTab('ask');
             }}
             onOpenAnalytics={(view = 'map', layer = 'pm25') => {
-              setAnalyticsInitialView(view);
-              setAnalyticsInitialLayer(layer);
+              setAnalyticsView(view);
+              setAnalyticsLayer(layer);
               switchTab('analytics');
             }}
+            onOpenDatasets={() => switchTab('datasets')}
             stats={stats}
             loadingOverview={loadingOverview}
             refreshingEnv={refreshingEnv}
@@ -862,8 +1105,14 @@ export default function App() {
             selectedProvince={selectedProvince}
             provinces={provinces}
             envReadings={envReadings}
-            initialView={analyticsInitialView}
-            initialLayer={analyticsInitialLayer}
+            subView={analyticsView}
+            onSubViewChange={setAnalyticsView}
+            layer={analyticsLayer}
+            onLayerChange={setAnalyticsLayer}
+            chartProvince={analyticsChartProvince}
+            onChartProvinceChange={setAnalyticsChartProvince}
+            compareSlugs={analyticsCompareSlugs}
+            onCompareSlugsChange={setAnalyticsCompareSlugs}
             onSelectProvince={(slug) => {
               setSelectedProvince(slug);
             }}
@@ -933,6 +1182,15 @@ export default function App() {
             loadingDatasets={loadingDatasets}
             loadingMoreDatasets={loadingMoreDatasets}
             bookmarkIds={bookmarkIds}
+            showBookmarksOnly={showBookmarksOnly}
+            onToggleBookmarksOnly={handleToggleBookmarksOnly}
+            bookmarkedDatasets={bookmarkedDatasets}
+            loadingBookmarkedDatasets={loadingBookmarkedDatasets}
+            bookmarkAuthPrompt={bookmarkAuthPrompt}
+            onConfirmBookmarkSignIn={handleConfirmBookmarkSignIn}
+            onDismissBookmarkPrompt={() =>
+              setBookmarkAuthPrompt({ open: false, pendingDatasetId: null, reason: 'save' })
+            }
             onToggleBookmark={handleToggleBookmark}
             onOpenDetail={openDetail}
             formatProvShort={formatProvShort}
@@ -1021,26 +1279,52 @@ export default function App() {
         </div>
       </footer>
 
+      <CommandPalette
+        open={cmdkOpen}
+        onClose={() => setCmdkOpen(false)}
+        provinces={provinces}
+        selectedProvince={selectedProvince}
+        formatProvShort={formatProvShort}
+        onSelectProvince={setSelectedProvince}
+        onOpenTab={switchTab}
+        onOpenDataset={openDetail}
+        onOpenEntity={(t, q, tid) => {
+          setEntityType(t);
+          setEntityQuery(q);
+          setEntityTaxId(tid || '');
+          switchTab('entity');
+        }}
+        onAskAi={(prompt) => {
+          setPendingAiPrompt(prompt);
+          switchTab('ask');
+        }}
+        onSearchDatasets={(q) => {
+          setDsQuery(q);
+          switchTab('datasets');
+          loadDatasets(q, dsCategory, dsFormat, selectedProvince, 0, dsHybrid);
+        }}
+      />
+
       <nav className="mobile-bottom-nav" aria-label="เมนูมือถือ">
-        <button className={`mobile-nav-btn ${tab === 'overview' ? 'active' : ''}`} onClick={() => switchTab('overview')}>
+        <button className={`mobile-nav-btn ${tab === 'overview' ? 'active' : ''}`} aria-current={tab === 'overview' ? 'page' : undefined} onClick={() => switchTab('overview')}>
           <Activity size={18} />
           <span>ภาพรวม</span>
         </button>
-        <button className={`mobile-nav-btn ${tab === 'analytics' ? 'active' : ''}`} onClick={() => switchTab('analytics')}>
+        <button className={`mobile-nav-btn ${tab === 'analytics' ? 'active' : ''}`} aria-current={tab === 'analytics' ? 'page' : undefined} onClick={() => switchTab('analytics')}>
           <MapIcon size={18} />
           <span>แผนที่</span>
         </button>
-        <button className={`mobile-nav-btn ${tab === 'ask' ? 'active' : ''}`} onClick={() => switchTab('ask')}>
+        <button className={`mobile-nav-btn ${tab === 'entity' ? 'active' : ''}`} aria-current={tab === 'entity' ? 'page' : undefined} onClick={() => switchTab('entity')}>
+          <Network size={18} />
+          <span>โปรไฟล์</span>
+        </button>
+        <button className={`mobile-nav-btn ${tab === 'ask' ? 'active' : ''}`} aria-current={tab === 'ask' ? 'page' : undefined} onClick={() => switchTab('ask')}>
           <Bot size={18} />
           <span>ถาม AI</span>
         </button>
-        <button className={`mobile-nav-btn ${tab === 'datasets' ? 'active' : ''}`} onClick={() => switchTab('datasets')}>
+        <button className={`mobile-nav-btn ${tab === 'datasets' ? 'active' : ''}`} aria-current={tab === 'datasets' ? 'page' : undefined} onClick={() => switchTab('datasets')}>
           <Layers size={18} />
           <span>ชุดข้อมูล</span>
-        </button>
-        <button className={`mobile-nav-btn ${tab === 'sources' ? 'active' : ''}`} onClick={() => switchTab('sources')}>
-          <RefreshCw size={18} />
-          <span>แหล่งข้อมูล</span>
         </button>
       </nav>
     </div>

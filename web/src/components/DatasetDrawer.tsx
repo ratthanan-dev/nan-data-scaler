@@ -26,6 +26,7 @@ import {
 import {
   buildCsvContent,
   compareRecordValues,
+  isNumericColumn,
   triggerFileDownload,
 } from '../utils';
 
@@ -106,14 +107,51 @@ export function DatasetDrawer({
   const [exporting, setExporting] = useState<'csv' | 'json' | null>(null);
   const [exportNote, setExportNote] = useState<string>('');
   const fetchSeqRef = useRef(0);
+  const drawerRef = useRef<HTMLDivElement | null>(null);
+  const closeBtnRef = useRef<HTMLButtonElement | null>(null);
+  const openerRef = useRef<HTMLElement | null>(null);
 
-  // Close drawer on Escape
+  // Focus trap, initial focus & restore focus on close
   useEffect(() => {
+    openerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const focusTimer = window.setTimeout(() => {
+      closeBtnRef.current?.focus();
+    }, 10);
+
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        onClose();
+        return;
+      }
+      if (e.key !== 'Tab' || !drawerRef.current) return;
+      const focusable = Array.from(
+        drawerRef.current.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        )
+      ).filter((el) => el.offsetParent !== null);
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement as HTMLElement | null;
+      if (e.shiftKey) {
+        if (!active || active === first || !drawerRef.current.contains(active)) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else {
+        if (!active || active === last || !drawerRef.current.contains(active)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
+
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      window.clearTimeout(focusTimer);
+      window.removeEventListener('keydown', onKeyDown);
+      openerRef.current?.focus?.();
+    };
   }, [onClose]);
 
   // Reset state whenever dataset changes
@@ -234,6 +272,17 @@ export function DatasetDrawer({
     return source;
   }, [rows, allBuffer, sortCol, sortDir, page, pageSize]);
 
+  const numericCols = useMemo(() => {
+    const set = new Set<string>();
+    const sample = displayedRows.length > 0 ? displayedRows : records;
+    for (const col of cols) {
+      if (isNumericColumn(col, sample.map((r) => r.record_data?.[col]))) {
+        set.add(col);
+      }
+    }
+    return set;
+  }, [cols, displayedRows, records]);
+
   const handleSortClick = (col: string) => {
     if (sortCol !== col) {
       setSortCol(col);
@@ -339,6 +388,7 @@ export function DatasetDrawer({
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div
+        ref={drawerRef}
         className="drawer drawer-explorer"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
@@ -356,7 +406,7 @@ export function DatasetDrawer({
               <span>อัปเดต {formatThaiDateTime(dataset.source_modified_at || dataset.updated_at)}</span>
             </div>
           </div>
-          <button className="btn btn-icon" onClick={onClose} aria-label="ปิดหน้าต่าง">
+          <button ref={closeBtnRef} className="btn btn-icon" onClick={onClose} aria-label="ปิดหน้าต่าง">
             <X size={18} />
           </button>
         </div>
@@ -436,7 +486,7 @@ export function DatasetDrawer({
                 <div className="explorer-head">
                   <h3 style={{ fontSize: '1rem', margin: 0 }}>
                     <FileSpreadsheet size={16} style={{ verticalAlign: '-2px', marginRight: 6 }} />
-                    สำรวจข้อมูลตาราง (Mini Data Explorer)
+                    สำรวจข้อมูลตาราง
                   </h3>
                   <span className="section-meta">
                     {loadingRows
@@ -523,8 +573,10 @@ export function DatasetDrawer({
                         <thead>
                           <tr>
                             <th className="explorer-row-num">#</th>
-                            {cols.map((col) => {
+                            {cols.map((col, colIdx) => {
                               const isSorted = sortCol === col && sortDir !== null;
+                              const isNum = numericCols.has(col);
+                              const isStickyFirst = colIdx === 0;
                               const SortIcon = !isSorted
                                 ? ArrowUpDown
                                 : sortDir === 'asc'
@@ -533,6 +585,7 @@ export function DatasetDrawer({
                               return (
                                 <th
                                   key={col}
+                                  className={[isStickyFirst ? 'explorer-sticky-col' : '', isNum ? 'explorer-num-th' : ''].filter(Boolean).join(' ') || undefined}
                                   aria-sort={
                                     !isSorted ? 'none' : sortDir === 'asc' ? 'ascending' : 'descending'
                                   }
@@ -554,13 +607,18 @@ export function DatasetDrawer({
                           {displayedRows.map((row) => (
                             <tr key={`${row.id}-${row.row_index}`}>
                               <td className="explorer-row-num">{row.row_index}</td>
-                              {cols.map((col) => {
+                              {cols.map((col, colIdx) => {
                                 const rawVal = row.record_data?.[col];
                                 const val = rawVal === null || rawVal === undefined ? '' : String(rawVal);
                                 const isUrl = /^https?:\/\/\S+$/i.test(val.trim());
+                                const isNum = numericCols.has(col);
+                                const isStickyFirst = colIdx === 0;
                                 const entityKind = onOpenEntity ? ENTITY_COLUMN_TYPES[col] : undefined;
                                 return (
-                                  <td key={col}>
+                                  <td
+                                    key={col}
+                                    className={[isStickyFirst ? 'explorer-sticky-col' : '', isNum ? 'explorer-num' : ''].filter(Boolean).join(' ') || undefined}
+                                  >
                                     {isUrl ? (
                                       <a
                                         href={val.trim()}

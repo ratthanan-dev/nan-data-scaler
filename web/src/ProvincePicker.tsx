@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, ChevronDown, MapPin, X } from 'lucide-react';
+import { Check, ChevronDown, MapPin, Search, X } from 'lucide-react';
 import type { ProvinceItem } from './api';
 
 interface ProvincePickerProps {
@@ -27,9 +27,12 @@ export function ProvincePicker({
 }: ProvincePickerProps) {
   const [open, setOpen] = useState(false);
   const [expandedRegions, setExpandedRegions] = useState<Set<string>>(() => new Set());
+  const [search, setSearch] = useState('');
   const wrapRef = useRef<HTMLDivElement | null>(null);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   const setOpenState = (next: boolean) => {
+    setSearch('');
     setOpen(next);
     onOpenChange?.(next);
   };
@@ -93,6 +96,98 @@ export function ProvincePicker({
     };
   }, [open, variant]);
 
+  // Auto-focus search input on desktop popover only (avoid obscuring mobile sheet with keyboard)
+  useEffect(() => {
+    if (!open || variant !== 'desktop') return;
+    const raf = window.requestAnimationFrame(() => searchInputRef.current?.focus());
+    return () => window.cancelAnimationFrame(raf);
+  }, [open, variant]);
+
+  const normalizedQuery = useMemo(
+    () => search.trim().toLowerCase().replace(/^จังหวัด\s*|^จ\.\s*/, ''),
+    [search]
+  );
+
+  const searchResults = useMemo(() => {
+    if (!normalizedQuery) return { matchesAll: false, items: [] as Array<{ province: ProvinceItem; region: string }> };
+    const allTerms = ['ภาพรวมทั้งหมด', 'ทั้งหมด', 'ทั่วไทย', 'all'];
+    const matchesAll = allTerms.some((t) => t.includes(normalizedQuery));
+    const items: Array<{ province: ProvinceItem; region: string }> = [];
+    for (const [region, list] of groups) {
+      const regionLower = region.toLowerCase();
+      for (const p of list) {
+        const nameTh = p.name_th.toLowerCase();
+        const nameEn = (p.name_en || '').toLowerCase();
+        const slug = p.slug.toLowerCase();
+        const code = (p.code || '').toLowerCase();
+        if (
+          nameTh.includes(normalizedQuery) ||
+          nameEn.includes(normalizedQuery) ||
+          slug.includes(normalizedQuery) ||
+          regionLower.includes(normalizedQuery) ||
+          code.includes(normalizedQuery)
+        ) {
+          items.push({ province: p, region });
+        }
+      }
+    }
+    items.sort((a, b) => {
+      const aPrefix =
+        a.province.name_th.toLowerCase().startsWith(normalizedQuery) ||
+        (a.province.name_en || '').toLowerCase().startsWith(normalizedQuery) ||
+        a.province.slug.toLowerCase().startsWith(normalizedQuery);
+      const bPrefix =
+        b.province.name_th.toLowerCase().startsWith(normalizedQuery) ||
+        (b.province.name_en || '').toLowerCase().startsWith(normalizedQuery) ||
+        b.province.slug.toLowerCase().startsWith(normalizedQuery);
+      if (aPrefix !== bPrefix) return aPrefix ? -1 : 1;
+      return a.province.name_th.localeCompare(b.province.name_th, 'th');
+    });
+    return { matchesAll, items };
+  }, [groups, normalizedQuery]);
+
+  const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'Enter' && normalizedQuery) {
+      e.preventDefault();
+      if (searchResults.items.length > 0) {
+        handlePick(searchResults.items[0].province.slug);
+      } else if (searchResults.matchesAll) {
+        handlePick('all');
+      }
+    }
+  };
+
+  const renderSearchBox = () => (
+    <div className="prov-search-box">
+      <div className="prov-search-wrap">
+        <Search size={14} className="prov-search-icon" aria-hidden="true" />
+        <input
+          ref={searchInputRef}
+          type="text"
+          className="input prov-search-input"
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          onKeyDown={handleSearchKeyDown}
+          placeholder="พิมพ์ชื่อจังหวัด ไทย/อังกฤษ หรือภาค..."
+          aria-label="ค้นหาจังหวัด"
+        />
+        {search && (
+          <button
+            type="button"
+            className="prov-search-clear"
+            onClick={() => {
+              setSearch('');
+              searchInputRef.current?.focus();
+            }}
+            aria-label="ล้างคำค้นจังหวัด"
+          >
+            <X size={14} />
+          </button>
+        )}
+      </div>
+    </div>
+  );
+
   const currentLabel = useMemo(() => {
     if (selectedProvince === 'all') {
       return variant === 'mobile'
@@ -108,63 +203,109 @@ export function ProvincePicker({
     return formatShort(selectedProvince);
   }, [selectedProvince, activeCount, groups, variant, formatShort]);
 
-  const renderPanelContent = () => (
-    <div className="prov-picker-list" role="listbox" aria-label="เลือกพื้นที่หรือจังหวัด">
-      <button
-        type="button"
-        role="option"
-        aria-selected={selectedProvince === 'all'}
-        className={`prov-picker-item prov-picker-all ${selectedProvince === 'all' ? 'active' : ''}`}
-        onClick={() => handlePick('all')}
-      >
-        <span>ภาพรวมทั้งหมด ({activeCount} จังหวัด)</span>
-        {selectedProvince === 'all' && <Check size={16} className="prov-picker-check" />}
-      </button>
-
-      {groups.map(([region, list]) => {
-        const isExpanded = expandedRegions.has(region);
-        const hasSelectedChild = list.some((p) => p.slug === selectedProvince);
-        return (
-          <div className="prov-region-group" key={region}>
+  const renderPanelContent = () => {
+    if (normalizedQuery) {
+      return (
+        <div className="prov-picker-list" role="listbox" aria-label="ผลการค้นหาจังหวัด">
+          {searchResults.matchesAll && (
             <button
               type="button"
-              className={`prov-region-header ${isExpanded ? 'expanded' : ''} ${hasSelectedChild ? 'has-active' : ''}`}
-              aria-expanded={isExpanded}
-              onClick={() => toggleRegion(region)}
+              role="option"
+              aria-selected={selectedProvince === 'all'}
+              className={`prov-picker-item prov-picker-all ${selectedProvince === 'all' ? 'active' : ''}`}
+              onClick={() => handlePick('all')}
             >
-              <span className="prov-region-title">
-                <span>{region}</span>
-                <span className="prov-region-count">{list.length}</span>
-              </span>
-              <ChevronDown size={16} className={`prov-region-chevron ${isExpanded ? 'rotated' : ''}`} />
+              <span>ภาพรวมทั้งหมด ({activeCount} จังหวัด)</span>
+              {selectedProvince === 'all' && <Check size={16} className="prov-picker-check" />}
             </button>
+          )}
 
-            {isExpanded && (
-              <div className="prov-region-items">
-                {list.map((p) => {
-                  const isActive = selectedProvince === p.slug;
-                  const label = p.slug === 'bangkok' ? p.name_th : `จังหวัด${p.name_th}`;
-                  return (
-                    <button
-                      type="button"
-                      key={p.slug}
-                      role="option"
-                      aria-selected={isActive}
-                      className={`prov-picker-item prov-picker-subitem ${isActive ? 'active' : ''}`}
-                      onClick={() => handlePick(p.slug)}
-                    >
-                      <span>{label}</span>
-                      {isActive && <Check size={16} className="prov-picker-check" />}
-                    </button>
-                  );
-                })}
-              </div>
-            )}
-          </div>
-        );
-      })}
-    </div>
-  );
+          {searchResults.items.map(({ province: p, region }) => {
+            const isActive = selectedProvince === p.slug;
+            const label = p.slug === 'bangkok' ? p.name_th : `จังหวัด${p.name_th}`;
+            return (
+              <button
+                type="button"
+                key={p.slug}
+                role="option"
+                aria-selected={isActive}
+                className={`prov-picker-item ${isActive ? 'active' : ''}`}
+                onClick={() => handlePick(p.slug)}
+              >
+                <span className="prov-search-item-main">
+                  <span>{label}</span>
+                  <span className="prov-search-region-tag">{region}</span>
+                </span>
+                {isActive && <Check size={16} className="prov-picker-check" />}
+              </button>
+            );
+          })}
+
+          {!searchResults.matchesAll && searchResults.items.length === 0 && (
+            <div className="prov-search-empty">ไม่พบจังหวัดที่ตรงกับ “{search.trim()}”</div>
+          )}
+        </div>
+      );
+    }
+
+    return (
+      <div className="prov-picker-list" role="listbox" aria-label="เลือกพื้นที่หรือจังหวัด">
+        <button
+          type="button"
+          role="option"
+          aria-selected={selectedProvince === 'all'}
+          className={`prov-picker-item prov-picker-all ${selectedProvince === 'all' ? 'active' : ''}`}
+          onClick={() => handlePick('all')}
+        >
+          <span>ภาพรวมทั้งหมด ({activeCount} จังหวัด)</span>
+          {selectedProvince === 'all' && <Check size={16} className="prov-picker-check" />}
+        </button>
+
+        {groups.map(([region, list]) => {
+          const isExpanded = expandedRegions.has(region);
+          const hasSelectedChild = list.some((p) => p.slug === selectedProvince);
+          return (
+            <div className="prov-region-group" key={region}>
+              <button
+                type="button"
+                className={`prov-region-header ${isExpanded ? 'expanded' : ''} ${hasSelectedChild ? 'has-active' : ''}`}
+                aria-expanded={isExpanded}
+                onClick={() => toggleRegion(region)}
+              >
+                <span className="prov-region-title">
+                  <span>{region}</span>
+                  <span className="prov-region-count">{list.length}</span>
+                </span>
+                <ChevronDown size={16} className={`prov-region-chevron ${isExpanded ? 'rotated' : ''}`} />
+              </button>
+
+              {isExpanded && (
+                <div className="prov-region-items">
+                  {list.map((p) => {
+                    const isActive = selectedProvince === p.slug;
+                    const label = p.slug === 'bangkok' ? p.name_th : `จังหวัด${p.name_th}`;
+                    return (
+                      <button
+                        type="button"
+                        key={p.slug}
+                        role="option"
+                        aria-selected={isActive}
+                        className={`prov-picker-item prov-picker-subitem ${isActive ? 'active' : ''}`}
+                        onClick={() => handlePick(p.slug)}
+                      >
+                        <span>{label}</span>
+                        {isActive && <Check size={16} className="prov-picker-check" />}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    );
+  };
 
   if (variant === 'desktop') {
     return (
@@ -184,6 +325,7 @@ export function ProvincePicker({
 
         {open && (
           <div className="prov-picker-popover">
+            {renderSearchBox()}
             {renderPanelContent()}
           </div>
         )}
@@ -227,6 +369,7 @@ export function ProvincePicker({
                 <X size={16} />
               </button>
             </div>
+            {renderSearchBox()}
             {renderPanelContent()}
           </div>
         </div>
