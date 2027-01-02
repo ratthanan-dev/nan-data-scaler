@@ -32,3 +32,6 @@ data/state/
 data/egp_raw/
 *.egp.csv
 
+# Auto-generated 77-province sync snapshots (published via GitHub Releases / Artifacts, not Git)
+data/snapshots/
+

@@ -198,6 +198,7 @@ export function buildSitemapPagesXml(origin) {
   const today = new Date().toISOString().slice(0, 10);
   const entries = [
     { loc: `${cleanOrigin}/`, changefreq: 'daily', priority: '1.0' },
+    { loc: `${cleanOrigin}/analytics`, changefreq: 'daily', priority: '0.92' },
     { loc: `${cleanOrigin}/ask`, changefreq: 'daily', priority: '0.9' },
     { loc: `${cleanOrigin}/datasets`, changefreq: 'daily', priority: '0.9' },
     { loc: `${cleanOrigin}/connect`, changefreq: 'weekly', priority: '0.8' },
@@ -227,12 +228,20 @@ export function buildSitemapPagesXml(origin) {
 }
 
 const FLAGSHIP_DATASET_IDS = [
-  // Phase 2: CGD e-GP 77-province national procurement
+  // Phase 2 & 3: CGD e-GP 77-province national procurement & multi-month time-series
   'bangkok:egp:provinces_summary',
+  'bangkok:egp:monthly_timeseries',
+  'bangkok:egp:provinces_monthly_timeseries',
   'bangkok:egp:top_agencies',
   'bangkok:egp:top_contractors',
-  'bangkok:egp:top_contracts',
+  'bangkok:egp:national_top_contracts',
   'bangkok:egp:single_bidder_ebidding',
+  // Phase 3: High-value open datasets (DOPA, DBD, HDC, MOE, Road Safety)
+  'bangkok:dopa:population_provinces_77',
+  'bangkok:dbd:egp_contractors_registry',
+  'bangkok:moph:hdc_provinces_summary',
+  'bangkok:moe:education_provinces_77',
+  'bangkok:ddc:road_accidents_provinces_77',
   // Phase 1: WeVis National Budget FY 2568-2570
   'bangkok:wevis:budget_2570_ministries',
   'bangkok:wevis:budget_2570_agencies',
@@ -488,7 +497,7 @@ async function renderHomeSsr(origin) {
 
   const flagshipLinks = [
     ['bangkok:egp:provinces_summary', 'สรุปจัดซื้อจัดจ้างภาครัฐ e-GP 77 จังหวัด (กรมบัญชีกลาง ต.ค. 2569)'],
-    ['bangkok:egp:top_contracts', '200 สัญญาจัดซื้อจัดจ้างภาครัฐ e-GP มูลค่าสูงสุดทั่วประเทศ'],
+    ['bangkok:egp:national_top_contracts', '200 สัญญาจัดซื้อจัดจ้างภาครัฐ e-GP มูลค่าสูงสุดทั่วประเทศ'],
     ['bangkok:egp:single_bidder_ebidding', 'โครงการ e-bidding ที่มีผู้เสนอราคารายเดียว มูลค่าสูงสุด (เชิงสถิติ)'],
     ['bangkok:wevis:budget_2570_ministries', 'งบประมาณแผ่นดินไทย พ.ศ. 2568–2570 แยกรายกระทรวง (WeVis)'],
     ['bangkok:ocp:bma_procurement_agencies', 'สรุปงบประมาณและการจัดซื้อจัดจ้าง กทม. รายสำนักและ 50 เขต (OCDS)'],
@@ -772,6 +781,12 @@ async function renderDatasetSsr(origin, rawId) {
 }
 
 const SECTION_SEO = {
+  analytics: {
+    title: `แผนที่ 77 จังหวัดและกราฟวิเคราะห์ข้อมูลภาครัฐ · PM2.5 e-GP งบ 2570 ท่องเที่ยว | ${SITE_NAME_TH}`,
+    description:
+      'แผนที่ Interactive 77 จังหวัดสลับเลเยอร์ PM2.5 มูลค่า e-GP พิกัดก่อสร้าง GPS จุดความร้อนไฟป่า แผ่นดินไหว และเขื่อนหลัก พร้อมกราฟท่องเที่ยว MOTS งบประมาณ 2570 และโหมดเปรียบเทียบ 2–5 จังหวัด',
+    heading: 'แผนที่ Interactive 77 จังหวัดและกราฟวิเคราะห์ข้อมูลเปิดภาครัฐ',
+  },
   ask: {
     title: `ถาม AI ข้อมูลเปิดภาครัฐไทย 77 จังหวัด · งบประมาณ e-GP กฎหมาย ฝุ่น PM2.5 | ${SITE_NAME_TH}`,
     description:
@@ -795,6 +810,12 @@ const SECTION_SEO = {
     description:
       'ทดลองยิง Hybrid Search, ตรวจสอบตารางข้อมูล DOPA 928 อำเภอ, แผ่นดินไหว TMD, Traffy Fondue และค่าสิ่งแวดล้อมสดผ่าน REST API ของศูนย์ข้อมูลเปิดภาครัฐไทย',
     heading: 'ทดลองเรียกค้นข้อมูลเปิดภาครัฐไทย (API Playground)',
+  },
+  entity: {
+    title: `โปรไฟล์เชื่อมโยงข้อมูลข้ามหน่วยงาน (Entity Profile) · ${SITE_NAME_TH}`,
+    description:
+      'สำรวจความเชื่อมโยงข้ามชุดข้อมูลของ ผู้รับเหมา/คู่สัญญา e-GP, หน่วยงานรัฐ และจังหวัด ทั้งสัญญา e-GP, single-bidder, งบประมาณ 2570, กทม. OCDS, ทุนจดทะเบียน DBD, สตง./ป.ป.ช. และคำพิพากษา',
+    heading: 'โปรไฟล์เชื่อมโยงข้อมูลข้ามหน่วยงาน (Entity Profile)',
   },
   sources: {
     title: `สถานะแหล่งข้อมูลเปิดภาครัฐไทย 1,163 แหล่ง ครบ 77 จังหวัด | ${SITE_NAME_TH}`,
@@ -886,6 +907,8 @@ export async function renderSeoPage({ templateHtml, req, origin }) {
     } else {
       result = await renderDatasetSsr(origin, rawId);
     }
+  } else if (cleanPath === '/entity' || cleanPath.startsWith('/entity/')) {
+    result = renderSectionSsr(origin, 'entity');
   } else if (Object.prototype.hasOwnProperty.call(SECTION_SEO, cleanPath.slice(1))) {
     result = renderSectionSsr(origin, cleanPath.slice(1));
   } else {

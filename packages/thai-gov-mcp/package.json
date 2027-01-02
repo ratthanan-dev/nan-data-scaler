@@ -1,13 +1,14 @@
 {
   "name": "thai-gov-mcp",
   "version": "0.3.0",
-  "description": "Open-source MCP server for Thai Open Government Data Hub (all 77 provinces live) — CGD e-GP procurement, National Budget, BMA OCDS, Royal Gazette, Parliament, MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, weather, official news, and Ask AI RAG.",
+  "description": "Open-source MCP server for Thai Open Government Data Hub (all 77 provinces live) — CGD e-GP procurement, National Budget, BMA OCDS, Royal Gazette, Parliament, 3 Thai court systems (Constitutional, COJ/Supreme, Administrative), MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, weather, official news, and Ask AI RAG.",
   "type": "module",
   "bin": {
     "thai-gov-mcp": "./bin/thai-gov-mcp.mjs"
   },
   "files": [
     "bin/",
+    "lib/",
     "README.md",
     "LICENSE"
   ],

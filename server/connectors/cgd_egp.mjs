@@ -166,7 +166,12 @@ function trimTopList(list, limit, maxBeforeTrim) {
  * Joins master contracts, bidder lists, completed contracts, and construction GPS coordinates
  * across all 77 Thai provinces while fixing CGD's upstream filename & lat/lon swaps.
  */
-export async function buildCgdEgpBundle({ inputPaths = [], targetSlugs = null } = {}) {
+export async function buildCgdEgpBundle({
+  inputPaths = [],
+  targetSlugs = null,
+  existingMonthlyRows = [],
+  existingProvinceMonthlyRows = [],
+} = {}) {
   const nowIso = new Date().toISOString();
   const tempDirs = [];
   const datasets = [];
@@ -983,8 +988,8 @@ export async function buildCgdEgpBundle({ inputPaths = [], targetSlugs = null } 
         'พิกัดก่อสร้าง (lat,lon)': c.gpsStr,
       }));
       await pushDataset({
-        id: 'bangkok:egp:top_contracts',
-        externalId: 'cgd_egp_top_contracts',
+        id: 'bangkok:egp:national_top_contracts',
+        externalId: 'cgd_egp_national_top_contracts',
         provinceSlug: 'bangkok',
         sourceId: 'bangkok_govspending',
         title: `200 สัญญาจัดซื้อจัดจ้างภาครัฐ e-GP มูลค่าสูงสุดทั่วประเทศ (ประจำเดือน${period.label})`,
@@ -1060,6 +1065,107 @@ export async function buildCgdEgpBundle({ inputPaths = [], targetSlugs = null } 
           .join('\n'),
         rowTextFn: (r) =>
           `${r.เลขที่โครงการ} ${r.จังหวัด} ${r.หน่วยงาน} ${r.ชื่อโครงการ} ${r.คู่สัญญา} e-bidding ผู้เสนอราคารายเดียว ${r['มูลค่าสัญญา (บาท)']} บาท`,
+      });
+
+      // 6. Multi-Month National Time-Series (accumulates across imports by งวดข้อมูล)
+      const monthIdxNum = Number(String(period.code).slice(4, 6)) || 10;
+      const beYearNum = Number(String(period.code).slice(0, 4)) || 2569;
+      const fiscalYearBe = monthIdxNum >= 10 ? beYearNum + 1 : beYearNum;
+      const natSavePct = totalBudgetThb > 0 ? roundPct(((totalBudgetThb - totalContractThb) / totalBudgetThb) * 100) : 0;
+
+      const currentMonthlyRow = {
+        งวดข้อมูล: period.code,
+        'เดือน/ปี': period.label,
+        ปีงบประมาณ: fiscalYearBe,
+        จำนวนโครงการ: seenProjects.size,
+        จำนวนสัญญา: validContracts,
+        'วงเงินงบประมาณรวม (ล้านบาท)': roundM(totalBudgetThb),
+        'มูลค่าสัญญารวม (ล้านบาท)': roundM(totalContractThb),
+        'วิธี e-bidding (สัญญา)': totalEbiddingContracts,
+        'วิธี e-bidding (ล้านบาท)': roundM(totalEbiddingThb),
+        'วิธีเฉพาะเจาะจง (สัญญา)': totalDirectContracts,
+        'วิธีเฉพาะเจาะจง (ล้านบาท)': roundM(totalDirectThb),
+        'e-bidding ผู้เสนอราคารายเดียว (โครงการ)': natSingleBidderPids.size,
+        'ประหยัดงบ (%)': natSavePct,
+      };
+      const monthlyMap = new Map();
+      for (const prev of existingMonthlyRows || []) {
+        const d = prev?.record_data || prev;
+        const pCode = String(d?.['งวดข้อมูล'] || '').trim();
+        if (pCode) monthlyMap.set(pCode, d);
+      }
+      monthlyMap.set(period.code, currentMonthlyRow);
+      const mergedMonthlyRows = [...monthlyMap.values()].sort((a, b) =>
+        String(a['งวดข้อมูล'] || '').localeCompare(String(b['งวดข้อมูล'] || ''))
+      );
+      await pushDataset({
+        id: 'bangkok:egp:monthly_timeseries',
+        externalId: 'cgd_egp_monthly_timeseries',
+        provinceSlug: 'bangkok',
+        sourceId: 'bangkok_govspending',
+        title: `แนวโน้มจัดซื้อจัดจ้างภาครัฐ e-GP รายเดือน/ปีงบประมาณ (${mergedMonthlyRows.length} งวด)`,
+        description: `ตารางสะสมหลายเดือน/ปีงบประมาณของข้อมูลจัดซื้อจัดจ้างภาครัฐ e-GP กรมบัญชีกลาง เพื่อติดตามแนวโน้มมูลค่าสัญญา วิธีจัดซื้อจัดจ้าง และโครงการ e-bidding ผู้เสนอราคารายเดียว`,
+        tags: ['e-GP', 'Time-Series', 'แนวโน้มรายเดือน', 'กรมบัญชีกลาง', 'ปีงบประมาณ', period.code],
+        columns: Object.keys(currentMonthlyRow),
+        rows: mergedMonthlyRows,
+        rowCount: mergedMonthlyRows.length,
+        rawMetadata: { latest_period: period.code, periods_count: mergedMonthlyRows.length },
+        searchExtras: mergedMonthlyRows.map((r) => `${r.งวดข้อมูล} ${r['เดือน/ปี']} ปีงบ ${r.ปีงบประมาณ}`),
+        extractedPreview: mergedMonthlyRows
+          .slice(-6)
+          .map((r) => `${r['เดือน/ปี']}: ${Number(r['มูลค่าสัญญารวม (ล้านบาท)']).toLocaleString()} ล้านบาท (${Number(r.จำนวนสัญญา).toLocaleString()} สัญญา)`)
+          .join('\n'),
+        rowTextFn: (r) =>
+          `e-GP ${r.งวดข้อมูล} ${r['เดือน/ปี']} ปีงบประมาณ ${r.ปีงบประมาณ} สัญญา ${r.จำนวนสัญญา} มูลค่า ${r['มูลค่าสัญญารวม (ล้านบาท)']} ล้านบาท`,
+      });
+
+      // 7. Multi-Month Province Time-Series (accumulates by งวดข้อมูล|province_slug)
+      const provTsMap = new Map();
+      for (const prev of existingProvinceMonthlyRows || []) {
+        const d = prev?.record_data || prev;
+        const pCode = String(d?.['งวดข้อมูล'] || '').trim();
+        const pSlug = String(d?.province_slug || '').trim();
+        if (pCode && pSlug) provTsMap.set(`${pCode}|${pSlug}`, d);
+      }
+      for (const pb of provSorted) {
+        if (pb.contracts === 0) continue;
+        provTsMap.set(`${period.code}|${pb.prov.slug}`, {
+          งวดข้อมูล: period.code,
+          ปีงบประมาณ: fiscalYearBe,
+          จังหวัด: pb.prov.name_th,
+          province_slug: pb.prov.slug,
+          จำนวนโครงการ: pb.projectPids.size,
+          จำนวนสัญญา: pb.contracts,
+          'มูลค่าสัญญารวม (ล้านบาท)': roundM(pb.contractThb),
+          'วิธี e-bidding (สัญญา)': pb.ebiddingCount,
+          'วิธีเฉพาะเจาะจง (สัญญา)': pb.directCount,
+          'e-bidding ผู้เสนอราคารายเดียว (โครงการ)': pb.singleBidderEbiddingPids.size,
+        });
+      }
+      const mergedProvTsRows = [...provTsMap.values()].sort((a, b) => {
+        const cCmp = String(a['งวดข้อมูล'] || '').localeCompare(String(b['งวดข้อมูล'] || ''));
+        if (cCmp !== 0) return cCmp;
+        return Number(b['มูลค่าสัญญารวม (ล้านบาท)'] || 0) - Number(a['มูลค่าสัญญารวม (ล้านบาท)'] || 0);
+      });
+      await pushDataset({
+        id: 'bangkok:egp:provinces_monthly_timeseries',
+        externalId: 'cgd_egp_provinces_monthly_timeseries',
+        provinceSlug: 'bangkok',
+        sourceId: 'bangkok_govspending',
+        title: `แนวโน้มจัดซื้อจัดจ้าง e-GP รายจังหวัดและรายเดือน (${mergedMonthlyRows.length} งวด)`,
+        description: `ข้อมูลอนุกรมเวลารายจังหวัด×รายเดือนของสัญญาจัดซื้อจัดจ้าง e-GP กรมบัญชีกลาง สะสมอัตโนมัติทุกครั้งที่นำเข้างวดใหม่`,
+        tags: ['e-GP', 'Time-Series', '77 จังหวัด', 'รายเดือน', 'กรมบัญชีกลาง', period.code],
+        columns: Object.keys(mergedProvTsRows[0] || {}),
+        rows: mergedProvTsRows,
+        rowCount: mergedProvTsRows.length,
+        rawMetadata: { latest_period: period.code, periods_count: mergedMonthlyRows.length, rows: mergedProvTsRows.length },
+        searchExtras: [period.code, period.label, 'แนวโน้มรายจังหวัด'],
+        extractedPreview: mergedProvTsRows
+          .slice(-6)
+          .map((r) => `[${r.งวดข้อมูล}] ${r.จังหวัด}: ${Number(r['มูลค่าสัญญารวม (ล้านบาท)']).toLocaleString()} ล้านบาท`)
+          .join('\n'),
+        rowTextFn: (r) =>
+          `${r.งวดข้อมูล} ${r.จังหวัด} ${r.province_slug} e-GP สัญญา ${r.จำนวนสัญญา} มูลค่า ${r['มูลค่าสัญญารวม (ล้านบาท)']} ล้านบาท`,
       });
     }
 
@@ -1205,7 +1311,7 @@ export async function buildCgdEgpBundle({ inputPaths = [], targetSlugs = null } 
 
       sourceResults[srcId] = {
         ok: true,
-        count: slug === 'bangkok' && includeNational ? 7 : 2,
+        count: slug === 'bangkok' && includeNational ? 9 : 2,
       };
     }
 

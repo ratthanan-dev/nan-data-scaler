@@ -1,0 +1,47 @@
+name: Monthly e-GP Multi-Month Time-Series Sync
+
+on:
+  schedule:
+    # Run on the 5th of every month at 03:00 UTC (10:00 ICT)
+    - cron: '0 3 5 * *'
+  workflow_dispatch:
+    inputs:
+      batch_urls:
+        description: 'Optional comma-separated direct ZIP/CSV URLs for new CGD e-GP monthly batch(es)'
+        required: false
+        default: ''
+      province:
+        description: 'Province scope (default: all)'
+        required: false
+        default: 'all'
+
+permissions:
+  contents: read
+
+jobs:
+  egp-monthly-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --omit=dev
+
+      - name: Run automated e-GP discovery / batch ingestion
+        env:
+          EGP_BATCH_URLS: ${{ github.event.inputs.batch_urls || secrets.EGP_BATCH_URLS }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          PROVINCE: ${{ github.event.inputs.province || 'all' }}
+        run: |
+          if [ -n "$EGP_BATCH_URLS" ]; then
+            echo "Running multi-month e-GP ingestion from configured batch URLs..."
+            node scripts/import-egp-csv.mjs --urls "$EGP_BATCH_URLS" --province "$PROVINCE" --merge-existing --dry-run
+          else
+            echo "No EGP_BATCH_URLS provided — refreshing DGA/CGD e-GP fiscal-year catalog snapshot..."
+            node scripts/sync.mjs --province bangkok --source egp-auto --snapshot-only
+          fi

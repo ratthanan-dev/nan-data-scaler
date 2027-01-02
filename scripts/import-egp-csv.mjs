@@ -9,8 +9,11 @@
  * Detects CSV role strictly from pipe-delimited header columns (safe against CGD filename swaps)
  * and automatically corrects CGD's swapped latitude/longitude coordinates.
  */
+import fs from 'node:fs';
+import path from 'node:path';
 import { PROVINCES, getActiveProvinces, getProvinceDbRows, buildDefaultSources } from '../server/connectors/provinces.mjs';
 import { buildCgdEgpBundle } from '../server/connectors/cgd_egp.mjs';
+import { buildAutoEgpTimeseriesBundle } from '../server/connectors/cgd_egp_auto.mjs';
 
 const args = process.argv.slice(2);
 function getFlag(name, fallback = '') {
@@ -41,17 +44,30 @@ Notes:
 }
 
 const dirArg = getFlag('dir', '').trim();
+const dirRootArg = getFlag('dir-root', '').trim();
 const filesArg = getFlag('files', '').trim();
+const urlsArg = getFlag('urls', '').trim();
 const provinceArg = getFlag('province', 'all').trim().toLowerCase();
 const dryRun = hasFlag('dry-run');
+const mergeExisting = hasFlag('merge-existing') || !hasFlag('no-merge');
 
 const inputPaths = [
   ...dirArg.split(',').map((s) => s.trim()).filter(Boolean),
   ...filesArg.split(',').map((s) => s.trim()).filter(Boolean),
 ];
+const remoteUrls = urlsArg.split(',').map((s) => s.trim()).filter(Boolean);
 
-if (inputPaths.length === 0) {
-  console.error('[import-egp-csv] Error: please provide --dir <path> and/or --files <path>. Run with --help for usage.');
+if (dirRootArg && fs.existsSync(dirRootArg)) {
+  const entries = fs.readdirSync(dirRootArg, { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .sort((a, b) => a.name.localeCompare(b.name));
+  for (const d of entries) {
+    inputPaths.push(path.join(dirRootArg, d.name));
+  }
+}
+
+if (inputPaths.length === 0 && remoteUrls.length === 0) {
+  console.error('[import-egp-csv] Error: please provide --dir, --dir-root, --files, and/or --urls. Run with --help for usage.');
   process.exit(1);
 }
 
@@ -76,15 +92,43 @@ async function main() {
   const targetSlugs = resolveSlugs(provinceArg);
   console.log(`[import-egp-csv] Parsing inputs=${JSON.stringify(inputPaths)} provinces=${targetSlugs.length} dryRun=${dryRun}`);
 
-  const bundle = await buildCgdEgpBundle({ inputPaths, targetSlugs });
+  const db = dryRun ? null : await import('../server/lib/db.mjs');
+  let existingMonthlyRows = [];
+  let existingProvinceMonthlyRows = [];
+  if (db && mergeExisting) {
+    try {
+      const [mRes, pmRes] = await Promise.all([
+        db.fetchAllTabularRows({ datasetId: 'bangkok:egp:monthly_timeseries', maxRows: 200 }),
+        db.fetchAllTabularRows({ datasetId: 'bangkok:egp:provinces_monthly_timeseries', maxRows: 10000 }),
+      ]);
+      existingMonthlyRows = mRes || [];
+      existingProvinceMonthlyRows = pmRes || [];
+      console.log(`[import-egp-csv] Loaded existing time-series: monthly=${existingMonthlyRows.length} provMonthly=${existingProvinceMonthlyRows.length}`);
+    } catch {
+      console.log('[import-egp-csv] No prior e-GP time-series found — starting fresh.');
+    }
+  }
+
+  const bundle =
+    remoteUrls.length > 0 && inputPaths.length === 0
+      ? await buildAutoEgpTimeseriesBundle({
+          batchUrls: remoteUrls,
+          targetSlugs,
+          existingMonthlyRows,
+          existingProvinceMonthlyRows,
+        })
+      : await buildCgdEgpBundle({
+          inputPaths,
+          targetSlugs,
+          existingMonthlyRows,
+          existingProvinceMonthlyRows,
+        });
   console.log('[import-egp-csv] Summary:', JSON.stringify(bundle.summary, null, 2));
 
   if (dryRun) {
     console.log('[import-egp-csv] Dry run complete — no database writes performed.');
     return;
   }
-
-  const db = await import('../server/lib/db.mjs');
   const statusSlugs =
     targetSlugs.includes('bangkok') || targetSlugs.length >= PROVINCES.length
       ? [...new Set(targetSlugs)]

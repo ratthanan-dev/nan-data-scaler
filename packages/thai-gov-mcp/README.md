@@ -1,6 +1,6 @@
 # thai-gov-mcp
 
-Open-source **Model Context Protocol (MCP)** server for the **Thai Open Government Data Hub** — covering **all 77 provinces of Thailand (928 districts)** with CGD e-GP procurement, National Budget FY 2568–2570, BMA OCDS, Royal Gazette/Krisdika, Parliament (Politigraph), MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, official news, and grounded Thai RAG Q&A.
+Open-source **Model Context Protocol (MCP)** server for the **Thai Open Government Data Hub** — covering **all 77 provinces of Thailand (928 districts)** with CGD e-GP procurement, National Budget FY 2568–2570, BMA OCDS, Royal Gazette/Krisdika, Parliament (Politigraph), **3 Thai court systems** (Constitutional Court, Courts of Justice COJ / Supreme Court, Administrative Courts), MOTS Tourism, SAO/NACC oversight, Traffy Fondue, PM2.5, rivers, dams, earthquakes, NASA FIRMS hotspots, official news, and grounded Thai RAG Q&A.
 
 แพ็กเกจ MCP โอเพนซอร์สสำหรับให้ AI Client ทุกตัว (Claude Desktop, Cursor, VS Code, Windsurf, Antigravity) เรียกค้นข้อมูลเปิดภาครัฐไทยครบทั้ง 77 จังหวัด แบบประหยัด token (`compact JSON` + สรุปอัตโนมัติ) พร้อมเครื่องมือถามตอบ AI (`ask_gov_data`)
 

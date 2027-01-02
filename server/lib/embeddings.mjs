@@ -1,8 +1,14 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { extractConceptFeatures, expandThaiQueryTerms } from './hybrid_rrf.mjs';
 
 export const EMBEDDING_DIM = 256;
+export { expandThaiQueryTerms };
+
+const QUERY_EMBED_TTL_MS = 10 * 60 * 1000;
+const QUERY_EMBED_MAX = 200;
+const queryEmbedCache = new Map();
 
 let cachedVectorMode = null;
 export function getVectorMode() {
@@ -54,6 +60,12 @@ export function localHashEmbed(text, dim = EMBEDDING_DIM) {
     addFeature(`c3:${tri}`, 1.0);
   }
 
+  // Canonical Thai semantic concept features (links น้ำท่วม ↔ อุทกภัย, โรงพยาบาล ↔ สาธารณสุข, etc.)
+  const concepts = extractConceptFeatures(clean);
+  for (const concept of concepts) {
+    addFeature(`concept:${concept}`, 3.5);
+  }
+
   // L2 normalize
   let normSq = 0;
   for (let i = 0; i < dim; i++) normSq += vec[i] * vec[i];
@@ -101,6 +113,24 @@ export async function generateEmbedding(text) {
   }
 
   return localHashEmbed(sample, EMBEDDING_DIM);
+}
+
+/**
+ * Cached wrapper around generateEmbedding for search queries.
+ */
+export async function generateQueryEmbedding(text) {
+  const key = String(text || '').trim().toLowerCase().slice(0, 500);
+  if (!key) return localHashEmbed('');
+  const now = Date.now();
+  const hit = queryEmbedCache.get(key);
+  if (hit && hit.expiresAt > now) return hit.value;
+  const vec = await generateEmbedding(key);
+  if (queryEmbedCache.size >= QUERY_EMBED_MAX) {
+    const oldest = queryEmbedCache.keys().next().value;
+    if (oldest !== undefined) queryEmbedCache.delete(oldest);
+  }
+  queryEmbedCache.set(key, { expiresAt: now + QUERY_EMBED_TTL_MS, value: vec });
+  return vec;
 }
 
 /**

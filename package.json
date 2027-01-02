@@ -1,6 +1,6 @@
 {
   "name": "thailand-gov-data-hub",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "description": "AI-ready Thai Open Government Data Hub covering all 77 provinces with CGD e-GP procurement, National Budget, Open Law, Parliament, Tourism, Ask AI, Remote MCP, REST API/OpenAPI, Web Dashboard, CLI, and Python SDK",
   "type": "module",
   "scripts": {
@@ -8,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
     "sync": "node scripts/sync.mjs",
+    "reembed": "node scripts/reembed-datasets.mjs",
     "import:egp": "node scripts/import-egp-csv.mjs",
     "mcp:stdio": "node cli/mcp-stdio.mjs",
     "cli": "node cli/govdata.mjs"

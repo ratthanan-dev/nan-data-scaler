@@ -2,25 +2,13 @@ import React, { useEffect, useState, useCallback, useMemo, useRef } from 'react'
 import { onAuthStateChanged, type User } from 'firebase/auth';
 import {
   Database,
-  Search,
   Plug,
   Activity,
-  CloudRain,
-  Wind,
-  Waves,
-  Thermometer,
-  Newspaper,
-  Bookmark,
   ExternalLink,
-  Copy,
-  Check,
   X,
   RefreshCw,
   LogIn,
   LogOut,
-  FileSpreadsheet,
-  MapPin,
-  Send,
   Layers,
   Terminal,
   Menu,
@@ -30,15 +18,12 @@ import {
   Sun,
   Moon,
   Monitor,
-  ChevronRight,
-  Flame,
-  Droplets,
   Bot,
+  Map as MapIcon,
+  Network,
 } from 'lucide-react';
 import {
   api,
-  CATEGORY_LABELS,
-  formatThaiDateTime,
   type HubStats,
   type DatasetItem,
   type DatasetResource,
@@ -48,6 +33,8 @@ import {
   type DataSourceItem,
   type ProvinceItem,
   type SyncRunItem,
+  type SearchMeta,
+  type ObservabilityHealthResponse,
 } from './api';
 import {
   auth,
@@ -64,49 +51,16 @@ import {
 } from './firebase';
 import { ProvincePicker } from './ProvincePicker';
 import { AskAiPanel, type ChatMessage } from './AskAiPanel';
-
-type TabKey = 'overview' | 'ask' | 'datasets' | 'connect' | 'playground' | 'sources';
-
-function statusBadgeClass(label: string): string {
-  if (/ดีมาก|ดี$|ปกติ|ไม่มีฝน|เบามาก|เบา$|ok|completed/.test(label)) return 'badge badge-ok';
-  if (/ปานกลาง|เล็กน้อย|น้ำน้อย|อากาศเย็น|น้ำปานกลาง|skipped/.test(label)) return 'badge badge-warn';
-  if (/กระทบ|หนัก|ล้นตลิ่ง|วิกฤติ|หนาแน่นสูง|น้ำมาก|รุนแรง|error|failed/.test(label)) return 'badge badge-alert';
-  return 'badge badge-neutral';
-}
-
-function parseInitialRoute(): {
-  tab: TabKey;
-  province: string | null;
-  datasetId: string | null;
-  query: string;
-} {
-  try {
-    const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
-    const params = new URLSearchParams(window.location.search);
-    const qProv = params.get('province')?.trim().toLowerCase() || null;
-    const qSearch = params.get('q')?.trim() || '';
-
-    if (pathname.startsWith('/province/')) {
-      const slug = decodeURIComponent(pathname.slice('/province/'.length)).trim().toLowerCase();
-      return { tab: 'overview', province: slug || 'all', datasetId: null, query: qSearch };
-    }
-    if (pathname.startsWith('/dataset/')) {
-      const dsId = decodeURIComponent(pathname.slice('/dataset/'.length)).trim();
-      return { tab: 'datasets', province: qProv, datasetId: dsId || null, query: qSearch };
-    }
-    const section = pathname.slice(1) as TabKey;
-    if (['ask', 'datasets', 'connect', 'playground', 'sources'].includes(section)) {
-      return { tab: section, province: qProv, datasetId: null, query: qSearch };
-    }
-    return { tab: 'overview', province: qProv, datasetId: null, query: qSearch };
-  } catch {
-    return { tab: 'overview', province: null, datasetId: null, query: '' };
-  }
-}
-
-function encodeDatasetPath(id: string): string {
-  return encodeURIComponent(id).replace(/%3A/gi, ':');
-}
+import { OverviewTab } from './components/OverviewTab';
+import { AnalyticsTab, type AnalyticsSubView } from './components/AnalyticsTab';
+import { EntityProfileTab } from './components/EntityProfileTab';
+import type { MapLayerKey } from './components/ThailandMap';
+import { DatasetsTab } from './components/DatasetsTab';
+import { DatasetDrawer } from './components/DatasetDrawer';
+import { ConnectTab } from './components/ConnectTab';
+import { PlaygroundTab } from './components/PlaygroundTab';
+import { SourcesTab, type SubFormState } from './components/SourcesTab';
+import { encodeDatasetPath, parseInitialRoute, type TabKey } from './utils';
 
 export default function App() {
   const initialRoute = useMemo(() => parseInitialRoute(), []);
@@ -132,8 +86,17 @@ export default function App() {
   const [envReadings, setEnvReadings] = useState<EnvReading[]>([]);
   const [news, setNews] = useState<NewsItem[]>([]);
   const [syncRuns, setSyncRuns] = useState<SyncRunItem[]>([]);
+  const [obsHealth, setObsHealth] = useState<ObservabilityHealthResponse | null>(null);
   const [loadingOverview, setLoadingOverview] = useState(true);
   const [refreshingEnv, setRefreshingEnv] = useState(false);
+
+  // Entity Profile navigation state
+  const [entityType, setEntityType] = useState<'auto' | 'province' | 'agency' | 'contractor'>(initialRoute.entityType || 'auto');
+  const [entityQuery, setEntityQuery] = useState<string>(initialRoute.entityQuery || '');
+  const [entityTaxId, setEntityTaxId] = useState<string>('');
+
+  // Admin moderation auth state
+  const [adminAuthHeaders, setAdminAuthHeaders] = useState<Record<string, string> | null>(null);
 
   // Datasets tab state
   const [datasets, setDatasets] = useState<DatasetItem[]>([]);
@@ -141,9 +104,15 @@ export default function App() {
   const [dsQuery, setDsQuery] = useState(initialRoute.query);
   const [dsCategory, setDsCategory] = useState('all');
   const [dsFormat, setDsFormat] = useState('all');
+  const [dsHybrid, setDsHybrid] = useState(true);
+  const [dsSearchMeta, setDsSearchMeta] = useState<SearchMeta | null>(null);
   const [loadingDatasets, setLoadingDatasets] = useState(false);
   const [loadingMoreDatasets, setLoadingMoreDatasets] = useState(false);
-  const [heroSearch, setHeroSearch] = useState(initialRoute.query);
+  const [heroSearch, setHeroSearch] = useState(initialRoute.tab === 'ask' ? '' : initialRoute.query);
+
+  // Analytics tab state
+  const [analyticsInitialView, setAnalyticsInitialView] = useState<AnalyticsSubView>('map');
+  const [analyticsInitialLayer, setAnalyticsInitialLayer] = useState<MapLayerKey>('pm25');
 
   // Detail drawer state
   const [selectedDataset, setSelectedDataset] = useState<DatasetItem | null>(null);
@@ -154,7 +123,7 @@ export default function App() {
   // Bookmarks & submissions (authenticated)
   const [bookmarkIds, setBookmarkIds] = useState<Set<string>>(new Set());
   const [submissions, setSubmissions] = useState<SubmissionRow[]>([]);
-  const [subForm, setSubForm] = useState({
+  const [subForm, setSubForm] = useState<SubFormState>({
     province_slug: 'nan',
     title: '',
     agency: '',
@@ -164,18 +133,28 @@ export default function App() {
   });
   const [subMessage, setSubMessage] = useState('');
 
-  // Connect hub copy state
+  // Copy feedback state
   const [copiedKey, setCopiedKey] = useState<string>('');
-
-  // Playground state
-  const [pgQuery, setPgQuery] = useState('PM2.5');
-  const [pgType, setPgType] = useState('all');
-  const [pgResult, setPgResult] = useState<unknown>(null);
-  const [pgLoading, setPgLoading] = useState(false);
 
   // Ask AI state (persisted across tab switches)
   const [chatMessages, setChatMessages] = useState<ChatMessage[]>([]);
-  const [pendingAiPrompt, setPendingAiPrompt] = useState<string | null>(null);
+  const [pendingAiPrompt, setPendingAiPrompt] = useState<string | null>(
+    initialRoute.tab === 'ask' && initialRoute.query ? initialRoute.query : null
+  );
+
+  // Menu & theme state
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [provMenuOpen, setProvMenuOpen] = useState(false);
+  const [themeMode, setThemeMode] = useState<'system' | 'light' | 'dark'>(() => {
+    try {
+      const v = localStorage.getItem('nan-theme');
+      return v === 'light' || v === 'dark' ? v : 'system';
+    } catch {
+      return 'system';
+    }
+  });
+  const menuRef = useRef<HTMLDivElement | null>(null);
+  const [topHidden, setTopHidden] = useState(false);
 
   const origin = useMemo(() => window.location.origin, []);
   const activeProvinces = useMemo(() => provinces.filter((p) => p.is_active), [provinces]);
@@ -258,12 +237,17 @@ export default function App() {
         const qs = params.toString();
         nextPath = qs ? `/${tab}?${qs}` : `/${tab}`;
         const tabTitles: Record<Exclude<TabKey, 'overview'>, string> = {
+          analytics: `แผนที่ 77 จังหวัดและกราฟวิเคราะห์ · ${provinceDisplayName} | ศูนย์ข้อมูลเปิดภาครัฐไทย`,
+          entity: `โปรไฟล์เชื่อมโยงข้ามหน่วยงาน${entityQuery ? ` · ${entityQuery}` : ''} | ศูนย์ข้อมูลเปิดภาครัฐไทย`,
           ask: `ถาม AI ข้อมูลเปิดภาครัฐ${provinceDisplayName} · ศูนย์ข้อมูลเปิดภาครัฐไทย`,
           datasets: `คลังชุดข้อมูลเปิดภาครัฐ${provinceDisplayName} · ศูนย์ข้อมูลเปิดภาครัฐไทย`,
           connect: 'เชื่อมต่อข้อมูลเปิดภาครัฐไทยกับ AI (MCP / REST API / Python SDK)',
           playground: 'ทดลองเรียกค้น API ข้อมูลเปิดภาครัฐไทยแบบสด',
           sources: `สถานะแหล่งข้อมูลเปิดภาครัฐ${provinceDisplayName} · ศูนย์ข้อมูลเปิดภาครัฐไทย`,
         };
+        if (tab === 'entity' && entityQuery.trim()) {
+          nextPath = `/entity/${encodeURIComponent(entityType)}/${encodeURIComponent(entityQuery.trim())}`;
+        }
         nextTitle = tabTitles[tab];
       }
 
@@ -288,20 +272,29 @@ export default function App() {
     }
   }, [tab, selectedProvince, selectedDataset, dsQuery, provinceDisplayName, origin]);
 
-  // Auth listener (attach private DB queries strictly inside onAuthStateChanged)
+  // Auth listener
   useEffect(() => {
     const unsub = onAuthStateChanged(auth, async (u) => {
       setUser(u);
       if (u) {
-        const [bms, subs] = await Promise.all([
+        const [bms, subs, idToken] = await Promise.all([
           fetchUserBookmarks(u.uid),
           fetchUserSubmissions(u.uid),
+          u.getIdToken().catch(() => ''),
         ]);
         setBookmarkIds(new Set(bms.map((b) => b.dataset_id)));
         setSubmissions(subs);
+        if (idToken) {
+          const headers = { Authorization: `Bearer ${idToken}` };
+          const me = await api.adminMe(headers).catch(() => ({ is_admin: false }));
+          setAdminAuthHeaders(me.is_admin ? headers : null);
+        } else {
+          setAdminAuthHeaders(null);
+        }
       } else {
         setBookmarkIds(new Set());
         setSubmissions([]);
+        setAdminAuthHeaders(null);
       }
     });
     return () => unsub();
@@ -314,13 +307,14 @@ export default function App() {
     const reqId = ++overviewReqIdRef.current;
     setLoadingOverview(true);
     try {
-      const [stRes, provinceRes, srcRes, envRes, nwRes, srRes] = await Promise.allSettled([
+      const [stRes, provinceRes, srcRes, envRes, nwRes, srRes, obsRes] = await Promise.allSettled([
         api.stats(prov),
         api.provinces(),
         api.sources(prov),
         api.environment(prov, 'all', false),
         api.news(prov, '', 14),
         api.syncRuns(prov),
+        api.observabilityHealth(prov),
       ]);
       if (reqId !== overviewReqIdRef.current) return;
       if (stRes.status === 'fulfilled') setStats(stRes.value);
@@ -335,6 +329,7 @@ export default function App() {
       else console.error('News load error:', nwRes.reason);
       if (srRes.status === 'fulfilled') setSyncRuns(srRes.value.items);
       else console.error('Sync runs load error:', srRes.reason);
+      if (obsRes.status === 'fulfilled') setObsHealth(obsRes.value);
     } catch (err) {
       if (reqId !== overviewReqIdRef.current) return;
       console.error('Overview load error:', err);
@@ -344,7 +339,14 @@ export default function App() {
   }, [selectedProvince]);
 
   const loadDatasets = useCallback(
-    async (q = dsQuery, cat = dsCategory, fmt = dsFormat, prov = selectedProvince, appendOffset = 0) => {
+    async (
+      q = dsQuery,
+      cat = dsCategory,
+      fmt = dsFormat,
+      prov = selectedProvince,
+      appendOffset = 0,
+      hybrid = dsHybrid
+    ) => {
       const reqId = ++datasetsReqIdRef.current;
       if (appendOffset > 0) setLoadingMoreDatasets(true);
       else setLoadingDatasets(true);
@@ -356,10 +358,14 @@ export default function App() {
           format: fmt,
           limit: 40,
           offset: appendOffset,
+          hybrid: Boolean(hybrid && q.trim()),
         });
         if (reqId !== datasetsReqIdRef.current) return;
         setDatasets((prev) => (appendOffset > 0 ? [...prev, ...res.items] : res.items));
         setDatasetTotal(res.total);
+        if (appendOffset === 0) {
+          setDsSearchMeta(res.search_meta || null);
+        }
       } catch (err) {
         if (reqId !== datasetsReqIdRef.current) return;
         console.error('Datasets load error:', err);
@@ -370,7 +376,7 @@ export default function App() {
         }
       }
     },
-    [dsQuery, dsCategory, dsFormat, selectedProvince]
+    [dsQuery, dsCategory, dsFormat, dsHybrid, selectedProvince]
   );
 
   useEffect(() => {
@@ -386,6 +392,63 @@ export default function App() {
       document.body.style.overflow = prev;
     };
   }, [selectedDataset]);
+
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      const dark = themeMode === 'dark' || (themeMode === 'system' && mq.matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document
+        .querySelector('meta[name=theme-color]')
+        ?.setAttribute('content', dark ? '#0f1714' : '#14533c');
+    };
+    apply();
+    try {
+      localStorage.setItem('nan-theme', themeMode);
+    } catch {
+      /* ignore */
+    }
+    mq.addEventListener('change', apply);
+    return () => mq.removeEventListener('change', apply);
+  }, [themeMode]);
+
+  useEffect(() => {
+    let lastY = window.scrollY;
+    let acc = 0;
+    const onScroll = () => {
+      const y = window.scrollY;
+      const dy = y - lastY;
+      lastY = y;
+      if (y < 80) {
+        acc = 0;
+        setTopHidden(false);
+        return;
+      }
+      acc = Math.sign(dy) === Math.sign(acc) ? acc + dy : dy;
+      if (acc > 40) setTopHidden(true);
+      else if (acc < -20) setTopHidden(false);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
+        setMenuOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMenuOpen(false);
+    };
+    document.addEventListener('mousedown', onPointerDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', onPointerDown);
+      document.removeEventListener('keydown', onKeyDown);
+    };
+  }, [menuOpen]);
 
   const handleSignIn = async () => {
     setAuthNotice('');
@@ -465,19 +528,6 @@ export default function App() {
     }
   };
 
-  const [pressedCardId, setPressedCardId] = useState<string | null>(null);
-  const [cardRipple, setCardRipple] = useState<{ id: string; x: number; y: number; key: number } | null>(null);
-  const pointerStartRef = useRef<{ x: number; y: number } | null>(null);
-  const tapOpenTimerRef = useRef<number | null>(null);
-  const tapClearTimerRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    return () => {
-      if (tapOpenTimerRef.current) window.clearTimeout(tapOpenTimerRef.current);
-      if (tapClearTimerRef.current) window.clearTimeout(tapClearTimerRef.current);
-    };
-  }, []);
-
   const openDetail = async (ds: DatasetItem) => {
     setSelectedDataset(ds);
     setLoadingDetail(true);
@@ -541,36 +591,6 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const triggerCardTap = (ds: DatasetItem, el: HTMLElement, clientX?: number, clientY?: number) => {
-    const rect = el.getBoundingClientRect();
-    const hasCoords = typeof clientX === 'number' && typeof clientY === 'number' && (clientX !== 0 || clientY !== 0);
-    const x = hasCoords ? clientX - rect.left : rect.width / 2;
-    const y = hasCoords ? clientY - rect.top : rect.height / 2;
-    const key = Date.now();
-    setPressedCardId(ds.id);
-    setCardRipple({ id: ds.id, x, y, key });
-
-    if (tapOpenTimerRef.current) window.clearTimeout(tapOpenTimerRef.current);
-    if (tapClearTimerRef.current) window.clearTimeout(tapClearTimerRef.current);
-
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reducedMotion) {
-      setPressedCardId(null);
-      setCardRipple(null);
-      openDetail(ds);
-      return;
-    }
-
-    tapOpenTimerRef.current = window.setTimeout(() => {
-      setPressedCardId((prev) => (prev === ds.id ? null : prev));
-      openDetail(ds);
-    }, 110);
-
-    tapClearTimerRef.current = window.setTimeout(() => {
-      setCardRipple((prev) => (prev?.key === key ? null : prev));
-    }, 480);
-  };
-
   const refreshLiveEnv = async () => {
     const reqId = overviewReqIdRef.current;
     setRefreshingEnv(true);
@@ -584,238 +604,17 @@ export default function App() {
     }
   };
 
-  const runPlayground = async () => {
-    setPgLoading(true);
-    try {
-      if (pgType === 'environment') {
-        setPgResult(await api.environment(selectedProvince, 'all', false));
-      } else if (pgType === 'earthquake') {
-        setPgResult(await api.environment(selectedProvince, 'earthquake', false));
-      } else if (pgType === 'earthquake_table') {
-        setPgResult(await api.datasetRecords('bangkok:tmd:earthquakes_latest', pgQuery, 30));
-      } else if (pgType === 'hotspot') {
-        setPgResult(await api.environment(selectedProvince, 'hotspot', false));
-      } else if (pgType === 'dam_storage') {
-        setPgResult(await api.environment(selectedProvince, 'dam_storage', false));
-      } else if (pgType === 'traffy') {
-        setPgResult(await api.datasetRecords('bangkok:traffy:live_reports', pgQuery, 20));
-      } else if (pgType === 'traffy_stats_77') {
-        setPgResult(await api.datasetRecords('bangkok:traffy:national_province_stats', pgQuery, 30));
-      } else if (pgType === 'traffy_phuket') {
-        setPgResult(await api.datasetRecords('phuket:traffy:live_reports', pgQuery, 20));
-      } else if (pgType === 'traffy_songkhla') {
-        setPgResult(await api.datasetRecords('songkhla:traffy:live_reports', pgQuery, 20));
-      } else if (pgType === 'bkk_districts') {
-        setPgResult(await api.datasetRecords('bangkok:ref:dopa_districts_50', pgQuery, 50));
-      } else if (pgType === 'districts') {
-        const dsId =
-          selectedProvince === 'bangkok'
-            ? 'bangkok:ref:dopa_districts_50'
-            : currentProvinceObj
-              ? `${currentProvinceObj.slug}:ref:dopa_districts_${currentProvinceObj.code}`
-              : 'nan:ref:dopa_districts_55';
-        setPgResult(await api.datasetRecords(dsId, pgQuery, 60));
-      } else {
-        setPgResult(await api.search(pgQuery, selectedProvince, pgType === 'all' ? 'all' : pgType, 10));
-      }
-    } catch (err) {
-      setPgResult({ error: err instanceof Error ? err.message : 'Query failed' });
-    } finally {
-      setPgLoading(false);
-    }
-  };
-
   const handleCopy = (key: string, text: string) => {
     navigator.clipboard.writeText(text).catch(() => {});
     setCopiedKey(key);
     setTimeout(() => setCopiedKey(''), 1800);
   };
 
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [provMenuOpen, setProvMenuOpen] = useState(false);
-  const [themeMode, setThemeMode] = useState<'system' | 'light' | 'dark'>(() => {
-    try {
-      const v = localStorage.getItem('nan-theme');
-      return v === 'light' || v === 'dark' ? v : 'system';
-    } catch {
-      return 'system';
-    }
-  });
-  useEffect(() => {
-    const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    const apply = () => {
-      const dark = themeMode === 'dark' || (themeMode === 'system' && mq.matches);
-      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-      document
-        .querySelector('meta[name=theme-color]')
-        ?.setAttribute('content', dark ? '#0f1714' : '#14533c');
-    };
-    apply();
-    try {
-      localStorage.setItem('nan-theme', themeMode);
-    } catch {
-      /* ignore */
-    }
-    mq.addEventListener('change', apply);
-    return () => mq.removeEventListener('change', apply);
-  }, [themeMode]);
-  const menuRef = useRef<HTMLDivElement | null>(null);
-  const [topHidden, setTopHidden] = useState(false);
-  useEffect(() => {
-    let lastY = window.scrollY;
-    let acc = 0;
-    const onScroll = () => {
-      const y = window.scrollY;
-      const dy = y - lastY;
-      lastY = y;
-      if (y < 80) {
-        acc = 0;
-        setTopHidden(false);
-        return;
-      }
-      // สะสมระยะเลื่อนทิศเดียวกันก่อนสลับ เพื่อไม่ให้กระพริบ
-      acc = Math.sign(dy) === Math.sign(acc) ? acc + dy : dy;
-      if (acc > 40) setTopHidden(true);
-      else if (acc < -20) setTopHidden(false);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  useEffect(() => {
-    if (!menuOpen) return;
-    const onPointerDown = (e: MouseEvent) => {
-      if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
-        setMenuOpen(false);
-      }
-    };
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setMenuOpen(false);
-    };
-    document.addEventListener('mousedown', onPointerDown);
-    document.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.removeEventListener('mousedown', onPointerDown);
-      document.removeEventListener('keydown', onKeyDown);
-    };
-  }, [menuOpen]);
-
   const switchTab = (next: TabKey) => {
     setTab(next);
     setMenuOpen(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
-
-  // Group environmental cards for clean overview highlights
-  const hotspotStations = useMemo(
-    () =>
-      envReadings
-        .filter((r) => r.metric_type === 'hotspot')
-        .sort((a, b) => (b.primary_value ?? 0) - (a.primary_value ?? 0)),
-    [envReadings]
-  );
-  const totalHotspots = useMemo(
-    () => hotspotStations.reduce((sum, r) => sum + (r.primary_value ?? 0), 0),
-    [hotspotStations]
-  );
-  const damStations = useMemo(
-    () =>
-      envReadings
-        .filter((r) => r.metric_type === 'dam_storage')
-        .sort((a, b) => (b.primary_value ?? 0) - (a.primary_value ?? 0)),
-    [envReadings]
-  );
-  const damHighlights = useMemo(() => {
-    if (selectedProvince !== 'all') return damStations;
-    const seen = new Set<string>();
-    const out: EnvReading[] = [];
-    for (const r of damStations) {
-      if (!seen.has(r.province_slug)) {
-        seen.add(r.province_slug);
-        out.push(r);
-      }
-    }
-    return out.length > 0 ? out : damStations;
-  }, [damStations, selectedProvince]);
-  const airStations = useMemo(
-    () =>
-      envReadings
-        .filter((r) => r.metric_type === 'air_quality' || r.metric_type === 'air_quality_model')
-        .sort((a, b) => (b.primary_value ?? 0) - (a.primary_value ?? 0)),
-    [envReadings]
-  );
-  const airHighlights = useMemo(() => {
-    if (selectedProvince !== 'all') return airStations;
-    const seen = new Set<string>();
-    const out: EnvReading[] = [];
-    for (const r of airStations) {
-      if (!seen.has(r.province_slug)) {
-        seen.add(r.province_slug);
-        out.push(r);
-      }
-    }
-    return out.length > 0 ? out : airStations;
-  }, [airStations, selectedProvince]);
-  const weatherStations = useMemo(
-    () => envReadings.filter((r) => r.metric_type === 'weather'),
-    [envReadings]
-  );
-  const waterStations = useMemo(
-    () => envReadings.filter((r) => r.metric_type === 'water_level').slice(0, 6),
-    [envReadings]
-  );
-  const rainStations = useMemo(
-    () =>
-      envReadings
-        .filter((r) => r.metric_type === 'rainfall')
-        .sort((a, b) => (b.primary_value ?? 0) - (a.primary_value ?? 0))
-        .slice(0, 4),
-    [envReadings]
-  );
-  const earthquakeReadings = useMemo(
-    () =>
-      envReadings
-        .filter((r) => r.metric_type === 'earthquake')
-        .filter((r) => (selectedProvince === 'all' ? true : r.metrics?.in_thailand === true))
-        .sort((a, b) => (new Date(b.observed_at || 0).getTime() || 0) - (new Date(a.observed_at || 0).getTime() || 0)),
-    [envReadings, selectedProvince]
-  );
-
-  const npxMcpConfigJson = JSON.stringify(
-    {
-      mcpServers: {
-        'thai-gov-data': {
-          command: 'npx',
-          args: ['-y', 'thai-gov-mcp'],
-        },
-      },
-    },
-    null,
-    2
-  );
-
-  const mcpConfigJson = JSON.stringify(
-    {
-      mcpServers: {
-        'thai-gov-data': {
-          url: `${origin}/mcp`,
-        },
-      },
-    },
-    null,
-    2
-  );
-
-  const curlExample = `curl "${origin}/api/v1/search?q=${encodeURIComponent('PM2.5')}&province=${encodeURIComponent(selectedProvince)}&limit=5"`;
-
-  const pythonExample = `from thai_gov_data import GovDataClient, as_openai_tools
-
-client = GovDataClient("${origin}")
-print(client.search("ขยะ", province="${selectedProvince}"))
-print(client.environment("${selectedProvince}", metric_type="hotspot"))
-
-# ใช้ Tool Definitions กับ OpenAI / Gemini / Agent ได้ทันที
-tools = as_openai_tools()`;
 
   return (
     <div className="app-shell">
@@ -977,6 +776,12 @@ tools = as_openai_tools()`;
           <button className={`nav-tab ${tab === 'overview' ? 'active' : ''}`} onClick={() => switchTab('overview')}>
             <Activity size={15} /> ภาพรวม{selectedProvince === 'all' ? 'ทั้งหมด' : currentProvinceObj?.slug === 'bangkok' ? ' กทม.' : currentProvinceObj?.name_th || ''}
           </button>
+          <button className={`nav-tab ${tab === 'analytics' ? 'active' : ''}`} onClick={() => switchTab('analytics')}>
+            <MapIcon size={15} /> แผนที่และกราฟ
+          </button>
+          <button className={`nav-tab ${tab === 'entity' ? 'active' : ''}`} onClick={() => switchTab('entity')}>
+            <Network size={15} /> โปรไฟล์เชื่อมโยง
+          </button>
           <button className={`nav-tab ${tab === 'ask' ? 'active' : ''}`} onClick={() => switchTab('ask')}>
             <Bot size={15} /> ถาม AI
           </button>
@@ -1021,342 +826,77 @@ tools = as_openai_tools()`;
           </div>
         )}
 
-        {/* ==================== TAB: OVERVIEW ==================== */}
         {tab === 'overview' && (
-          <>
-            <section className="hero">
-              <div>
-                <span className="province-chip hero-province-mobile">
-                  <MapPin size={12} />
-                  {selectedProvince === 'all'
-                    ? `ครบทั้ง ${activeCount}/77 จังหวัดทั่วไทย · เหนือ 17 · กลาง 19 · อีสาน 20 · ตะวันออก 7 · ใต้ 14`
-                    : `${provinceDisplayName} (${activeCount}/77 จังหวัด)`}
-                </span>
-                <h1>ข้อมูลรัฐ{provinceDisplayName} รวมไว้ที่เดียว พร้อมให้ AI เรียกใช้ได้ทันที</h1>
-                <p>
-                  รวบรวมบัญชีข้อมูลเปิดภาครัฐ ตาราง CSV/XLSX/JSON 928 อำเภอทั่วไทย (DOPA) แผ่นดินไหว TMD แบบเรียลไทม์
-                  Traffy Fondue 77 จังหวัดและหัวเมืองหลัก (กทม./ภูเก็ต/หาดใหญ่–สงขลา) ค่าฝุ่น PM2.5 จุดความร้อนไฟป่า 24 ชม.
-                  ระดับน้ำท่า เขื่อนหลัก และข่าวราชการ
-                </p>
-                <form
-                  className="hero-search"
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    setDsQuery(heroSearch);
-                    switchTab('datasets');
-                    loadDatasets(heroSearch, dsCategory, dsFormat, selectedProvince, 0);
-                  }}
-                >
-                  <input
-                    className="input"
-                    placeholder="ค้นหา เช่น ขยะ, ข้าว, ชลบุรี, ภูเก็ต, ขอนแก่น, เชียงใหม่..."
-                    value={heroSearch}
-                    onChange={(e) => setHeroSearch(e.target.value)}
-                  />
-                  <div className="hero-search-actions">
-                    <button type="submit" className="btn btn-primary">
-                      <Search size={16} /> ค้นหา
-                    </button>
-                    <button
-                      type="button"
-                      className="btn"
-                      onClick={() => {
-                        const q = heroSearch.trim();
-                        if (q) setPendingAiPrompt(q);
-                        switchTab('ask');
-                      }}
-                    >
-                      <Bot size={16} /> ถาม AI
-                    </button>
-                  </div>
-                </form>
-              </div>
-
-              <div className="kpi-grid">
-                <div className="kpi-card">
-                  <div className="kpi-value">{stats ? stats.datasets_count.toLocaleString() : '—'}</div>
-                  <div className="kpi-label">ชุดข้อมูลเปิด</div>
-                </div>
-                <div className="kpi-card">
-                  <div className="kpi-value">{stats ? stats.env_readings_count.toLocaleString() : '—'}</div>
-                  <div className="kpi-label">จุดตรวจวัด/ดาวเทียม</div>
-                </div>
-                <div className="kpi-card">
-                  <div className="kpi-value">{stats ? stats.tabular_records_count.toLocaleString() : '—'}</div>
-                  <div className="kpi-label">แถวตารางพร้อมค้น</div>
-                </div>
-                <div className="kpi-card">
-                  <div className="kpi-value">{stats ? stats.news_count.toLocaleString() : '—'}</div>
-                  <div className="kpi-label">ข่าวประกาศราชการ</div>
-                </div>
-              </div>
-            </section>
-
-            <div className="section-header">
-              <h2>สถานการณ์สิ่งแวดล้อม ไฟป่า และน้ำ · {provinceDisplayName}</h2>
-              <div className="section-actions">
-                <span className="section-meta">
-                  อัปเดตฐานข้อมูล: {formatThaiDateTime(stats?.last_synced_at)}
-                </span>
-                <button className="btn btn-sm" onClick={refreshLiveEnv} disabled={refreshingEnv}>
-                  <RefreshCw size={13} className={refreshingEnv ? 'spin' : ''} />
-                  {refreshingEnv ? 'กำลังดึงสด...' : 'ดึงค่าสด'}
-                </button>
-              </div>
-            </div>
-
-            {loadingOverview ? (
-              <div className="empty-state">กำลังโหลดข้อมูลตรวจวัด{provinceDisplayName}...</div>
-            ) : (
-              <div className="env-grid">
-                {hotspotStations.length > 0 && selectedProvince === 'all' && (
-                  <div className="env-card" key="hotspot-agg">
-                    <div className="env-card-head">
-                      <span>
-                        <Flame size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
-                        จุดความร้อน 24 ชม. (รวม {hotspotStations.length} จังหวัด)
-                      </span>
-                      <span className={statusBadgeClass(totalHotspots > 30 ? 'หนาแน่นสูง' : totalHotspots > 10 ? 'ปานกลาง' : totalHotspots > 0 ? 'เฝ้าระวังเล็กน้อย' : 'ปกติ')}>
-                        {totalHotspots > 30 ? 'หนาแน่นสูง' : totalHotspots > 10 ? 'ปานกลาง' : totalHotspots > 0 ? 'เฝ้าระวังเล็กน้อย' : 'ปกติ'}
-                      </span>
-                    </div>
-                    <div className="env-metric-val">
-                      {totalHotspots.toLocaleString()}
-                      <span className="env-metric-unit">จุด/24ชม.</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      สูงสุด: {formatProvShort(hotspotStations[0].province_slug)} ({hotspotStations[0].primary_value ?? 0} จุด) · NASA FIRMS VIIRS
-                    </div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(hotspotStations[0].observed_at)}</span>
-                    </div>
-                  </div>
-                )}
-
-                {selectedProvince !== 'all' && hotspotStations.slice(0, 1).map((r) => (
-                  <div className="env-card" key={r.id}>
-                    <div className="env-card-head">
-                      <span>
-                        <Flame size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
-                        จุดความร้อนไฟป่า 24 ชม.
-                      </span>
-                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
-                    </div>
-                    <div className="env-metric-val">
-                      {r.primary_value ?? 0}
-                      <span className="env-metric-unit">จุด/24ชม.</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      พื้นที่จังหวัดและแนวชายแดน · ความแรงสูงสุด {String(r.metrics?.max_frp_mw ?? 0)} MW
-                    </div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(r.observed_at)}</span>
-                    </div>
-                  </div>
-                ))}
-
-                {airHighlights.slice(0, 2).map((r) => (
-                  <div className="env-card" key={r.id}>
-                    <div className="env-card-head">
-                      <span>
-                        <Wind size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-                        ฝุ่น PM2.5 · {selectedProvince === 'all' ? formatProvShort(r.province_slug) : r.district || formatProvShort(r.province_slug)}
-                      </span>
-                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
-                    </div>
-                    <div className="env-metric-val">
-                      {r.primary_value ?? '—'}
-                      <span className="env-metric-unit">µg/m³</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>{r.station_name}</div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(r.observed_at)}</span>
-                    </div>
-                  </div>
-                ))}
-
-                {damHighlights.slice(0, 2).map((r) => (
-                  <div className="env-card" key={r.id}>
-                    <div className="env-card-head">
-                      <span>
-                        <Droplets size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--teal)' }} />
-                        เขื่อนหลัก · {formatProvShort(r.province_slug)}
-                      </span>
-                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
-                    </div>
-                    <div className="env-metric-val">
-                      {r.primary_value ?? '—'}
-                      <span className="env-metric-unit">% ความจุ</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      {r.station_name}
-                      {r.metrics?.dam_storage_mcm !== undefined && r.metrics?.dam_storage_mcm !== null
-                        ? ` · ${String(r.metrics.dam_storage_mcm)} ล้าน ลบ.ม.`
-                        : ''}
-                    </div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(r.observed_at)}</span>
-                    </div>
-                  </div>
-                ))}
-
-                {weatherStations.slice(0, 1).map((r) => (
-                  <div className="env-card" key={r.id}>
-                    <div className="env-card-head">
-                      <span>
-                        <Thermometer size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-                        สภาพอากาศ · {formatProvShort(r.province_slug)}
-                      </span>
-                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
-                    </div>
-                    <div className="env-metric-val">
-                      {r.primary_value ?? '—'}
-                      <span className="env-metric-unit">°C</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      {r.station_name}
-                      {r.metrics?.relative_humidity_pct !== undefined && r.metrics?.relative_humidity_pct !== null
-                        ? ` · ความชื้น ${String(r.metrics.relative_humidity_pct)}%`
-                        : ''}
-                    </div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(r.observed_at)}</span>
-                    </div>
-                  </div>
-                ))}
-
-                {rainStations.slice(0, 1).map((r) => (
-                  <div className="env-card" key={r.id}>
-                    <div className="env-card-head">
-                      <span>
-                        <CloudRain size={13} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-                        ฝนสะสมสูงสุด 24 ชม.
-                      </span>
-                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
-                    </div>
-                    <div className="env-metric-val">
-                      {r.primary_value ?? 0}
-                      <span className="env-metric-unit">มม.</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      {r.station_name} · {r.district} {selectedProvince === 'all' ? `(${formatProvShort(r.province_slug)})` : ''}
-                    </div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(r.observed_at)}</span>
-                    </div>
-                  </div>
-                ))}
-
-                {earthquakeReadings.slice(0, 1).map((r) => (
-                  <div className="env-card" key={r.id}>
-                    <div className="env-card-head">
-                      <span>
-                        <Activity size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--terracotta)' }} />
-                        แผ่นดินไหวล่าสุด (TMD)
-                      </span>
-                      <span className={statusBadgeClass(r.status_label)}>{r.status_label}</span>
-                    </div>
-                    <div className="env-metric-val">
-                      M {r.primary_value ?? '—'}
-                      <span className="env-metric-unit">ลึก {String(r.metrics?.depth_km ?? '—')} กม.</span>
-                    </div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)' }}>
-                      {r.station_name}
-                      {selectedProvince === 'all' && r.metrics?.in_thailand === false ? ' (ภูมิภาคใกล้เคียง)' : ''}
-                      {earthquakeReadings.length > 1 ? ` · รวม ${earthquakeReadings.length} เหตุการณ์ล่าสุด` : ''}
-                    </div>
-                    <div className="news-meta">
-                      <span>{formatThaiDateTime(r.observed_at)}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-
-            <div className="two-col" style={{ marginTop: 22 }}>
-              <div className="card">
-                <div className="section-header" style={{ marginTop: 0 }}>
-                  <h2>
-                    <Waves size={17} style={{ verticalAlign: '-3px', marginRight: 6, color: 'var(--teal)' }} />
-                    สถานีวัดระดับน้ำท่า · {provinceDisplayName}
-                  </h2>
-                  <span className="section-meta">สสน. / ThaiWater</span>
-                </div>
-                <div className="table-wrap">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>สถานี</th>
-                        <th>{selectedProvince === 'all' ? 'จังหวัด' : 'อำเภอ/เขต'}</th>
-                        <th>ระดับน้ำ</th>
-                        <th>สถานะ</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {waterStations.length === 0 ? (
-                        <tr>
-                          <td colSpan={4} style={{ color: 'var(--ink-muted)' }}>ยังไม่มีข้อมูลระดับน้ำ</td>
-                        </tr>
-                      ) : (
-                        waterStations.map((w) => (
-                          <tr key={w.id}>
-                            <td>{w.station_name}</td>
-                            <td>
-                              {selectedProvince === 'all'
-                                ? formatProvShort(w.province_slug)
-                                : w.district || '—'}
-                            </td>
-                            <td style={{ fontFamily: 'var(--font-mono)' }}>
-                              {w.primary_value ?? '—'} {w.primary_unit}
-                            </td>
-                            <td>
-                              <span className={statusBadgeClass(w.status_label)}>{w.status_label}</span>
-                            </td>
-                          </tr>
-                        ))
-                      )}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="section-header" style={{ marginTop: 0 }}>
-                  <h2>
-                    <Newspaper size={17} style={{ verticalAlign: '-3px', marginRight: 6, color: 'var(--emerald)' }} />
-                    ข่าวประกาศและภารกิจราชการล่าสุด
-                  </h2>
-                  <span className="section-meta">{news.length} รายการ</span>
-                </div>
-                <div className="news-list">
-                  {news.slice(0, 6).map((item) => (
-                    <div className="news-item" key={item.id}>
-                      <a className="news-title" href={item.url} target="_blank" rel="noopener noreferrer">
-                        {item.title}
-                      </a>
-                      <div className="news-meta">
-                        <span>
-                          {selectedProvince === 'all' && item.province_slug
-                            ? `${formatProvShort(item.province_slug)} · `
-                            : ''}
-                          {item.agency}
-                        </span>
-                        <span>{formatThaiDateTime(item.published_at)}</span>
-                      </div>
-                    </div>
-                  ))}
-                  {news.length === 0 && (
-                    <p style={{ color: 'var(--ink-muted)', margin: 0 }}>ยังไม่มีข่าวล่าสุด</p>
-                  )}
-                </div>
-              </div>
-            </div>
-          </>
+          <OverviewTab
+            selectedProvince={selectedProvince}
+            activeCount={activeCount}
+            provinceDisplayName={provinceDisplayName}
+            heroSearch={heroSearch}
+            onHeroSearchChange={setHeroSearch}
+            onSearchSubmit={(q) => {
+              setDsQuery(q);
+              switchTab('datasets');
+              loadDatasets(q, dsCategory, dsFormat, selectedProvince, 0);
+            }}
+            onAskAi={(prompt) => {
+              if (prompt) setPendingAiPrompt(prompt);
+              switchTab('ask');
+            }}
+            onOpenAnalytics={(view = 'map', layer = 'pm25') => {
+              setAnalyticsInitialView(view);
+              setAnalyticsInitialLayer(layer);
+              switchTab('analytics');
+            }}
+            stats={stats}
+            loadingOverview={loadingOverview}
+            refreshingEnv={refreshingEnv}
+            onRefreshLiveEnv={refreshLiveEnv}
+            envReadings={envReadings}
+            news={news}
+            formatProvShort={formatProvShort}
+          />
         )}
 
-        {/* ==================== TAB: ASK AI ==================== */}
+        {tab === 'analytics' && (
+          <AnalyticsTab
+            selectedProvince={selectedProvince}
+            provinces={provinces}
+            envReadings={envReadings}
+            initialView={analyticsInitialView}
+            initialLayer={analyticsInitialLayer}
+            onSelectProvince={(slug) => {
+              setSelectedProvince(slug);
+            }}
+            onAskAi={(prompt) => {
+              if (prompt) setPendingAiPrompt(prompt);
+              switchTab('ask');
+            }}
+          />
+        )}
+
+        {tab === 'entity' && (
+          <EntityProfileTab
+            selectedProvince={selectedProvince}
+            initialType={entityType}
+            initialQuery={entityQuery}
+            initialTaxId={entityTaxId}
+            onOpenEntity={(t, q, tid) => {
+              setEntityType(t);
+              setEntityQuery(q);
+              setEntityTaxId(tid || '');
+              switchTab('entity');
+            }}
+            onOpenDatasetById={openDetailById}
+            onAskAi={(prompt) => {
+              if (prompt) setPendingAiPrompt(prompt);
+              switchTab('ask');
+            }}
+          />
+        )}
+
         {tab === 'ask' && (
           <AskAiPanel
+            user={user}
             messages={chatMessages}
             onMessagesChange={setChatMessages}
             selectedProvince={selectedProvince}
@@ -1368,745 +908,105 @@ tools = as_openai_tools()`;
           />
         )}
 
-        {/* ==================== TAB: DATASETS ==================== */}
         {tab === 'datasets' && (
-          <>
-            <div className="section-header" style={{ marginTop: 0 }}>
-              <h2>คลังชุดข้อมูลเปิด · {provinceDisplayName} ({datasetTotal.toLocaleString()} รายการ)</h2>
-              <span className="section-meta">
-                {user ? `บันทึกไว้แล้ว ${bookmarkIds.size} รายการ` : 'เข้าสู่ระบบเพื่อบันทึกชุดข้อมูลโปรด'}
-              </span>
-            </div>
-
-            <form
-              className="filter-bar"
-              onSubmit={(e) => {
-                e.preventDefault();
-                loadDatasets(dsQuery, dsCategory, dsFormat, selectedProvince, 0);
-              }}
-            >
-              <input
-                className="input"
-                placeholder="ค้นหาชื่อชุดข้อมูล หน่วยงาน หรือคำสำคัญ..."
-                value={dsQuery}
-                onChange={(e) => setDsQuery(e.target.value)}
-              />
-              <select
-                className="input"
-                value={dsCategory}
-                onChange={(e) => {
-                  setDsCategory(e.target.value);
-                  loadDatasets(dsQuery, e.target.value, dsFormat, selectedProvince, 0);
-                }}
-              >
-                {Object.entries(CATEGORY_LABELS).map(([k, v]) => (
-                  <option key={k} value={k}>{v}</option>
-                ))}
-              </select>
-              <select
-                className="input"
-                value={dsFormat}
-                onChange={(e) => {
-                  setDsFormat(e.target.value);
-                  loadDatasets(dsQuery, dsCategory, e.target.value, selectedProvince, 0);
-                }}
-              >
-                <option value="all">ทุกไฟล์</option>
-                <option value="CSV">CSV</option>
-                <option value="XLSX">XLSX</option>
-                <option value="XLS">XLS</option>
-                <option value="PDF">PDF</option>
-                <option value="JSON">JSON</option>
-                <option value="TABLE">TABLE</option>
-              </select>
-              <button type="submit" className="btn btn-primary">
-                <Search size={15} /> กรองข้อมูล
-              </button>
-            </form>
-
-            {loadingDatasets ? (
-              <div className="empty-state">กำลังค้นหาชุดข้อมูล...</div>
-            ) : datasets.length === 0 ? (
-              <div className="empty-state">ไม่พบชุดข้อมูลที่ตรงกับเงื่อนไข</div>
-            ) : (
-              <>
-                <div className="dataset-grid">
-                  {datasets.map((ds) => {
-                    const saved = bookmarkIds.has(ds.id);
-                    const isPressed = pressedCardId === ds.id;
-                    const activeRipple = cardRipple?.id === ds.id ? cardRipple : null;
-                    return (
-                      <article
-                        className={`dataset-card dataset-card-clickable ${isPressed ? 'is-pressed' : ''}`}
-                        key={ds.id}
-                        role="button"
-                        tabIndex={0}
-                        aria-label={`ดูรายละเอียด ${ds.title}`}
-                        onPointerDown={(e) => {
-                          if ((e.target as HTMLElement).closest('button')) return;
-                          pointerStartRef.current = { x: e.clientX, y: e.clientY };
-                          setPressedCardId(ds.id);
-                        }}
-                        onPointerMove={(e) => {
-                          if (!pointerStartRef.current || pressedCardId !== ds.id) return;
-                          const dx = e.clientX - pointerStartRef.current.x;
-                          const dy = e.clientY - pointerStartRef.current.y;
-                          if (Math.hypot(dx, dy) > 8) {
-                            pointerStartRef.current = null;
-                            setPressedCardId(null);
-                          }
-                        }}
-                        onPointerUp={() => {
-                          pointerStartRef.current = null;
-                          window.setTimeout(() => {
-                            setPressedCardId((prev) => (prev === ds.id ? null : prev));
-                          }, 130);
-                        }}
-                        onPointerCancel={() => {
-                          pointerStartRef.current = null;
-                          setPressedCardId((prev) => (prev === ds.id ? null : prev));
-                        }}
-                        onClick={(e) => {
-                          if (window.getSelection()?.toString()) return;
-                          triggerCardTap(ds, e.currentTarget, e.clientX, e.clientY);
-                        }}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            triggerCardTap(ds, e.currentTarget);
-                          }
-                        }}
-                      >
-                        {activeRipple && (
-                          <span
-                            key={activeRipple.key}
-                            className="tap-ripple"
-                            style={{ left: activeRipple.x, top: activeRipple.y }}
-                            aria-hidden="true"
-                          />
-                        )}
-                        <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, alignItems: 'flex-start' }}>
-                          <div className="tag-row">
-                            <span className="badge badge-teal">{CATEGORY_LABELS[ds.category] || ds.category}</span>
-                            {selectedProvince === 'all' && (
-                              <span className="badge badge-neutral">
-                                {formatProvShort(ds.province_slug)}
-                              </span>
-                            )}
-                          </div>
-                          <button
-                            type="button"
-                            className="btn btn-sm btn-icon"
-                            onPointerDown={(e) => e.stopPropagation()}
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              handleToggleBookmark(ds.id);
-                            }}
-                            onKeyDown={(e) => e.stopPropagation()}
-                            title={saved ? 'นำออกจากรายการโปรด' : 'บันทึกไว้ดูภายหลัง'}
-                            aria-label={saved ? 'นำออกจากรายการโปรด' : 'บันทึกไว้ดูภายหลัง'}
-                            style={saved ? { color: 'var(--emerald)', borderColor: 'var(--emerald)', background: 'var(--emerald-soft)' } : undefined}
-                          >
-                            <Bookmark size={14} fill={saved ? 'currentColor' : 'none'} />
-                          </button>
-                        </div>
-                        <h3 className="dataset-title">{ds.title}</h3>
-                        <p className="dataset-desc">{ds.description || 'ชุดข้อมูลเปิดเผยโดยหน่วยงานภาครัฐ'}</p>
-                        <div className="tag-row">
-                          {(ds.formats || []).slice(0, 4).map((f) => (
-                            <span className="badge badge-neutral" key={f}>{f}</span>
-                          ))}
-                        </div>
-                        <div className="news-meta">
-                          <span>{ds.organization}</span>
-                        </div>
-                        <div className="card-footer">
-                          <span style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
-                            อัปเดต {formatThaiDateTime(ds.source_modified_at || ds.updated_at)}
-                          </span>
-                          <span className="dataset-card-cta">
-                            ดูรายละเอียด <ChevronRight size={15} className="dataset-card-arrow" />
-                          </span>
-                        </div>
-                      </article>
-                    );
-                  })}
-                </div>
-
-                {datasets.length < datasetTotal && (
-                  <div className="load-more-wrap">
-                    <span className="load-more-meta">
-                      แสดง {datasets.length.toLocaleString()} จาก {datasetTotal.toLocaleString()} ชุดข้อมูล
-                    </span>
-                    <button
-                      type="button"
-                      className="btn"
-                      disabled={loadingMoreDatasets}
-                      onClick={() => loadDatasets(dsQuery, dsCategory, dsFormat, selectedProvince, datasets.length)}
-                    >
-                      {loadingMoreDatasets ? 'กำลังโหลด...' : 'โหลดเพิ่มเติม'}
-                    </button>
-                  </div>
-                )}
-              </>
-            )}
-          </>
+          <DatasetsTab
+            user={user}
+            selectedProvince={selectedProvince}
+            provinceDisplayName={provinceDisplayName}
+            datasets={datasets}
+            datasetTotal={datasetTotal}
+            dsQuery={dsQuery}
+            dsCategory={dsCategory}
+            dsFormat={dsFormat}
+            dsHybrid={dsHybrid}
+            searchMeta={dsSearchMeta}
+            onDsQueryChange={setDsQuery}
+            onDsCategoryChange={setDsCategory}
+            onDsFormatChange={setDsFormat}
+            onDsHybridChange={(next) => {
+              setDsHybrid(next);
+              if (dsQuery.trim()) {
+                loadDatasets(dsQuery, dsCategory, dsFormat, selectedProvince, 0, next);
+              }
+            }}
+            onLoadDatasets={loadDatasets}
+            loadingDatasets={loadingDatasets}
+            loadingMoreDatasets={loadingMoreDatasets}
+            bookmarkIds={bookmarkIds}
+            onToggleBookmark={handleToggleBookmark}
+            onOpenDetail={openDetail}
+            formatProvShort={formatProvShort}
+          />
         )}
 
-        {/* ==================== TAB: AI CONNECT ==================== */}
         {tab === 'connect' && (
-          <>
-            <div className="section-header" style={{ marginTop: 0 }}>
-              <h2>เชื่อมต่อข้อมูลนี้กับ AI โมเดลไหนก็ได้</h2>
-              <div className="section-actions">
-                <span className="section-meta">รองรับ npx thai-gov-mcp, Remote MCP, OpenAPI, REST API และ Python SDK</span>
-                <button type="button" className="btn btn-sm" onClick={() => switchTab('playground')}>
-                  <Terminal size={13} /> ทดลองค้นหา JSON
-                </button>
-              </div>
-            </div>
-
-            <div className="connect-grid">
-              <div className="card">
-                <div className="copy-row">
-                  <strong>1. แพ็กเกจ Open-Source: npx thai-gov-mcp</strong>
-                  <button className="btn btn-sm" onClick={() => handleCopy('npx-mcp', npxMcpConfigJson)}>
-                    {copiedKey === 'npx-mcp' ? <Check size={13} /> : <Copy size={13} />} คัดลอก JSON
-                  </button>
-                </div>
-                <p style={{ fontSize: '0.86rem', color: 'var(--ink-soft)', marginTop: 0 }}>
-                  ใช้งานผ่าน Claude Desktop, Cursor, VS Code หรือ Windsurf ด้วยคำสั่งเดียว (พร้อมแพ็กเกจใน <span style={{ fontFamily: 'var(--font-mono)' }}>packages/thai-gov-mcp</span>)
-                </p>
-                <div className="code-block">{npxMcpConfigJson}</div>
-                <div className="code-block" style={{ marginTop: 10 }}>{`npx -y thai-gov-mcp --self-test`}</div>
-              </div>
-
-              <div className="card">
-                <div className="copy-row">
-                  <strong>2. Remote MCP Endpoint (แนะนำสำหรับ Agent)</strong>
-                  <button className="btn btn-sm" onClick={() => handleCopy('mcp-url', `${origin}/mcp`)}>
-                    {copiedKey === 'mcp-url' ? <Check size={13} /> : <Copy size={13} />} คัดลอก
-                  </button>
-                </div>
-                <p style={{ fontSize: '0.86rem', color: 'var(--ink-soft)', marginTop: 0 }}>
-                  นำ URL นี้ไปเชื่อมต่อกับ Claude, Cursor, Antigravity หรือ AI Client ที่รองรับ Streamable HTTP MCP ได้ทันที
-                </p>
-                <div className="code-block">{`${origin}/mcp`}</div>
-                <div className="copy-row" style={{ marginTop: 12 }}>
-                  <span style={{ fontSize: '0.82rem', fontWeight: 600 }}>ตัวอย่างไฟล์ตั้งค่า MCP JSON</span>
-                  <button className="btn btn-sm" onClick={() => handleCopy('mcp-json', mcpConfigJson)}>
-                    {copiedKey === 'mcp-json' ? <Check size={13} /> : <Copy size={13} />} คัดลอก JSON
-                  </button>
-                </div>
-                <div className="code-block">{mcpConfigJson}</div>
-              </div>
-
-              <div className="card">
-                <div className="copy-row">
-                  <strong>3. OpenAPI 3.1 / Swagger (ChatGPT / Gemini / n8n)</strong>
-                  <button className="btn btn-sm" onClick={() => handleCopy('openapi', `${origin}/openapi.json`)}>
-                    {copiedKey === 'openapi' ? <Check size={13} /> : <Copy size={13} />} คัดลอก
-                  </button>
-                </div>
-                <p style={{ fontSize: '0.86rem', color: 'var(--ink-soft)', marginTop: 0 }}>
-                  Import Schema URL ด้านล่างเข้า ChatGPT GPT Actions, n8n, Dify หรือ Gemini Function Calling
-                </p>
-                <div className="code-block">{`${origin}/openapi.json`}</div>
-                <div className="tag-row" style={{ marginTop: 12 }}>
-                  <a className="btn btn-sm btn-primary" href="/docs" target="_blank" rel="noopener noreferrer">
-                    เปิด Swagger Docs <ExternalLink size={12} />
-                  </a>
-                  <a className="btn btn-sm" href="/llms.txt" target="_blank" rel="noopener noreferrer">
-                    เปิด llms.txt <ExternalLink size={12} />
-                  </a>
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="copy-row">
-                  <strong>4. เรียกผ่าน REST API (cURL)</strong>
-                  <button className="btn btn-sm" onClick={() => handleCopy('curl', curlExample)}>
-                    {copiedKey === 'curl' ? <Check size={13} /> : <Copy size={13} />} คัดลอก
-                  </button>
-                </div>
-                <div className="code-block">{curlExample}</div>
-              </div>
-
-              <div className="card">
-                <div className="copy-row">
-                  <strong>5. Python SDK & Tool Schemas</strong>
-                  <button className="btn btn-sm" onClick={() => handleCopy('py', pythonExample)}>
-                    {copiedKey === 'py' ? <Check size={13} /> : <Copy size={13} />} คัดลอก
-                  </button>
-                </div>
-                <div className="code-block">{pythonExample}</div>
-              </div>
-            </div>
-          </>
+          <ConnectTab
+            origin={origin}
+            selectedProvince={selectedProvince}
+            copiedKey={copiedKey}
+            onCopy={handleCopy}
+            onOpenPlayground={() => switchTab('playground')}
+          />
         )}
 
-        {/* ==================== TAB: PLAYGROUND ==================== */}
         {tab === 'playground' && (
-          <div className="card">
-            <div className="section-header" style={{ marginTop: 0 }}>
-              <h2>ทดลองเรียกค้นข้อมูลจริง</h2>
-              <span className="section-meta">ทดสอบคำสั่งแบบเดียวกับที่ AI เรียกใช้ · {provinceDisplayName}</span>
-            </div>
-            <div className="filter-bar-3">
-              <input
-                className="input"
-                value={pgQuery}
-                onChange={(e) => setPgQuery(e.target.value)}
-                placeholder="พิมพ์คำค้น เช่น PM2.5, ขยะ, ข้าว, พิษณุโลก, ทางเท้า..."
-              />
-              <select className="input" value={pgType} onChange={(e) => setPgType(e.target.value)}>
-                <option value="all">ค้นหาทั้งหมด (Hybrid)</option>
-                <option value="datasets">เฉพาะชุดข้อมูล</option>
-                <option value="tabular">เฉพาะตารางข้อมูล</option>
-                <option value="news">เฉพาะข่าวประกาศ</option>
-                <option value="earthquake">แผ่นดินไหวล่าสุด (TMD)</option>
-                <option value="earthquake_table">ตารางเหตุการณ์แผ่นดินไหว (80 ล่าสุด)</option>
-                <option value="traffy_stats_77">สถิติ Traffy Fondue 77 จังหวัด</option>
-                <option value="traffy">Traffy Fondue กทม. (ล่าสุด)</option>
-                <option value="traffy_phuket">Traffy Fondue ภูเก็ต (ล่าสุด)</option>
-                <option value="traffy_songkhla">Traffy Fondue หาดใหญ่–สงขลา</option>
-                <option value="districts">ตารางอำเภอ/เขต (DOPA จังหวัดที่เลือก)</option>
-                <option value="bkk_districts">ตาราง 50 เขต กทม.</option>
-                <option value="hotspot">จุดความร้อนไฟป่า 24 ชม.</option>
-                <option value="dam_storage">ปริมาณน้ำเขื่อนหลัก</option>
-                <option value="environment">ค่าตรวจวัดสิ่งแวดล้อมทั้งหมด</option>
-              </select>
-              <button className="btn btn-primary" onClick={runPlayground} disabled={pgLoading}>
-                <Search size={15} /> {pgLoading ? 'กำลังค้นหา...' : 'รันคำสั่ง'}
-              </button>
-            </div>
-            {pgResult !== null ? (
-              <div className="code-block" style={{ maxHeight: 460 }}>
-                {JSON.stringify(pgResult, null, 2)}
-              </div>
-            ) : (
-              <div className="empty-state">กดปุ่ม “รันคำสั่ง” เพื่อดูผลลัพธ์ JSON จริงที่ AI จะได้รับ</div>
-            )}
-          </div>
+          <PlaygroundTab
+            selectedProvince={selectedProvince}
+            provinceDisplayName={provinceDisplayName}
+            currentProvinceObj={currentProvinceObj}
+          />
         )}
 
-        {/* ==================== TAB: SOURCES & SYNC ==================== */}
         {tab === 'sources' && (
-          <>
-            <div className="card" style={{ marginBottom: 18 }}>
-              <div className="section-header" style={{ marginTop: 0 }}>
-                <h2>สถานะแหล่งข้อมูล · {provinceDisplayName}</h2>
-                <span className="section-meta">{sources.length} แหล่งข้อมูล</span>
-              </div>
-              <div className="table-wrap desktop-only-table">
-                <table>
-                  <thead>
-                    <tr>
-                      <th>แหล่งข้อมูล</th>
-                      <th>หน่วยงาน</th>
-                      <th>ประเภท</th>
-                      <th>จำนวนรายการ</th>
-                      <th>สถานะ</th>
-                      <th>ซิงก์ล่าสุด</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {sources.map((s) => (
-                      <tr key={s.id}>
-                        <td>
-                          <strong>{s.name}</strong>
-                          <div className="url-break" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>{s.base_url}</div>
-                        </td>
-                        <td>{s.agency}</td>
-                        <td><span className="badge badge-neutral">{s.source_type}</span></td>
-                        <td style={{ fontFamily: 'var(--font-mono)' }}>{s.record_count}</td>
-                        <td><span className={statusBadgeClass(s.last_status)}>{s.last_status}</span></td>
-                        <td>{formatThaiDateTime(s.last_synced_at)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-
-              <div className="mobile-only-cards">
-                {sources.slice(0, 24).map((s) => (
-                  <div className="source-mobile-card" key={`m-${s.id}`}>
-                    <div className="source-mobile-head">
-                      <strong style={{ fontSize: '0.9rem', lineHeight: 1.3 }}>{s.name}</strong>
-                      <span className={statusBadgeClass(s.last_status)}>{s.last_status}</span>
-                    </div>
-                    <div style={{ fontSize: '0.8rem', color: 'var(--ink-soft)' }}>{s.agency}</div>
-                    <div className="source-mobile-url">{s.base_url}</div>
-                    <div className="news-meta" style={{ alignItems: 'center' }}>
-                      <span className="badge badge-neutral">{s.source_type}</span>
-                      <span style={{ fontFamily: 'var(--font-mono)' }}>{s.record_count} รายการ</span>
-                      <span>อัปเดต {formatThaiDateTime(s.last_synced_at)}</span>
-                    </div>
-                  </div>
-                ))}
-                {sources.length > 24 && (
-                  <div style={{ fontSize: '0.8rem', color: 'var(--ink-muted)', textAlign: 'center', paddingTop: 4 }}>
-                    แสดง 24 จาก {sources.length} แหล่งข้อมูล — เลือกจังหวัดด้านบนเพื่อดูรายจังหวัด
-                  </div>
-                )}
-              </div>
-            </div>
-
-            <div className="two-col">
-              <div className="card">
-                <div className="section-header" style={{ marginTop: 0 }}>
-                  <h2>จังหวัดที่รองรับ ({activeCount}/{provinces.length || 77})</h2>
-                  <span className="section-meta">แตะจังหวัดที่เปิดแล้วเพื่อสลับมุมมอง</span>
-                </div>
-                <div className="table-wrap desktop-only-table">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>รหัส</th>
-                        <th>จังหวัด</th>
-                        <th>ภูมิภาค</th>
-                        <th>อำเภอ</th>
-                        <th>สถานะ</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {provinces.map((p) => (
-                        <tr
-                          key={p.slug}
-                          className={p.is_active ? 'province-row-clickable' : undefined}
-                          onClick={
-                            p.is_active
-                              ? () => {
-                                  setSelectedProvince(p.slug);
-                                  switchTab('overview');
-                                }
-                              : undefined
-                          }
-                        >
-                          <td style={{ fontFamily: 'var(--font-mono)' }}>{p.code}</td>
-                          <td>
-                            <strong>{p.name_th}</strong> <span style={{ color: 'var(--ink-muted)', fontSize: '0.8rem' }}>({p.name_en})</span>
-                          </td>
-                          <td>{p.region}</td>
-                          <td>{p.district_count}</td>
-                          <td>
-                            <span className={`badge ${p.is_active ? 'badge-ok' : 'badge-neutral'}`}>
-                              {p.is_active ? 'เปิดใช้งานแล้ว' : 'เฟสถัดไป'}
-                            </span>
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-
-                <div className="mobile-only-cards">
-                  {provinces.map((p) =>
-                    p.is_active ? (
-                      <button
-                        type="button"
-                        key={`pm-${p.slug}`}
-                        className={`province-mobile-card is-active ${selectedProvince === p.slug ? 'is-selected' : ''}`}
-                        onClick={() => {
-                          setSelectedProvince(p.slug);
-                          switchTab('overview');
-                        }}
-                      >
-                        <div className="province-mobile-info">
-                          <span className="province-mobile-name">{p.name_th}</span>
-                          <span className="province-mobile-meta">
-                            รหัส {p.code} · {p.region} · {p.district_count} อำเภอ
-                          </span>
-                        </div>
-                        <span className="badge badge-ok">เปิดใช้งานแล้ว</span>
-                      </button>
-                    ) : (
-                      <div key={`pm-${p.slug}`} className="province-mobile-card">
-                        <div className="province-mobile-info">
-                          <span className="province-mobile-name">{p.name_th}</span>
-                          <span className="province-mobile-meta">
-                            รหัส {p.code} · {p.region} · {p.district_count} อำเภอ
-                          </span>
-                        </div>
-                        <span className="badge badge-neutral">เฟสถัดไป</span>
-                      </div>
-                    )
-                  )}
-                </div>
-
-                <div className="section-header">
-                  <h2>ประวัติการอัปเดตล่าสุด</h2>
-                </div>
-                <div className="table-wrap desktop-only-table">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>จังหวัด</th>
-                        <th>เวลา</th>
-                        <th>ตรวจ</th>
-                        <th>เพิ่ม/อัปเดต</th>
-                        <th>ข้าม</th>
-                        <th>สถานะ</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {syncRuns.map((sr) => (
-                        <tr key={sr.id}>
-                          <td>{provinceNameMap[sr.province_slug] || sr.province_slug}</td>
-                          <td>{formatThaiDateTime(sr.started_at)}</td>
-                          <td>{sr.items_checked}</td>
-                          <td>{sr.items_inserted + sr.items_updated}</td>
-                          <td>{sr.items_skipped}</td>
-                          <td><span className={statusBadgeClass(sr.status)}>{sr.status}</span></td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-
-                <div className="mobile-only-cards">
-                  {syncRuns.map((sr) => (
-                    <div className="source-mobile-card" key={`srm-${sr.id}`}>
-                      <div className="source-mobile-head">
-                        <strong style={{ fontSize: '0.9rem' }}>
-                          {provinceNameMap[sr.province_slug] || sr.province_slug}
-                        </strong>
-                        <span className={statusBadgeClass(sr.status)}>{sr.status}</span>
-                      </div>
-                      <div style={{ fontSize: '0.78rem', color: 'var(--ink-soft)' }}>
-                        {formatThaiDateTime(sr.started_at)}
-                      </div>
-                      <div className="news-meta">
-                        <span>
-                          ตรวจ {sr.items_checked} · เพิ่ม/อัปเดต {sr.items_inserted + sr.items_updated} · ข้าม {sr.items_skipped}
-                        </span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="section-header" style={{ marginTop: 0 }}>
-                  <h2>เสนอแหล่งข้อมูลรัฐเพิ่มเติม</h2>
-                  <span className="section-meta">ช่วยเพิ่มความครอบคลุม{provinceDisplayName}</span>
-                </div>
-                <form className="form-grid" onSubmit={handleSubmitSource}>
-                  <div className="form-field full">
-                    <label htmlFor="sub-title">ชื่อชุดข้อมูลหรือเว็บไซต์หน่วยงาน</label>
-                    <input
-                      id="sub-title"
-                      className="input"
-                      required
-                      value={subForm.title}
-                      onChange={(e) => setSubForm((s) => ({ ...s, title: e.target.value }))}
-                      placeholder="เช่น ข้อมูลประกาศจัดซื้อจัดจ้าง อบจ.น่าน"
-                    />
-                  </div>
-                  <div className="form-field">
-                    <label htmlFor="sub-agency">หน่วยงานเจ้าของข้อมูล</label>
-                    <input
-                      id="sub-agency"
-                      className="input"
-                      value={subForm.agency}
-                      onChange={(e) => setSubForm((s) => ({ ...s, agency: e.target.value }))}
-                      placeholder="เช่น องค์การบริหารส่วนจังหวัดน่าน"
-                    />
-                  </div>
-                  <div className="form-field">
-                    <label htmlFor="sub-type">ประเภทแหล่งข้อมูล</label>
-                    <select
-                      id="sub-type"
-                      className="input"
-                      value={subForm.source_type}
-                      onChange={(e) => setSubForm((s) => ({ ...s, source_type: e.target.value }))}
-                    >
-                      <option value="web_portal">เว็บไซต์หน่วยงาน</option>
-                      <option value="ckan_api">CKAN / Open Data API</option>
-                      <option value="rss_feed">RSS ข่าวประกาศ</option>
-                      <option value="csv_pdf">ไฟล์ PDF / CSV</option>
-                    </select>
-                  </div>
-                  <div className="form-field full">
-                    <label htmlFor="sub-url">URL ต้นทาง</label>
-                    <input
-                      id="sub-url"
-                      className="input"
-                      type="url"
-                      required
-                      value={subForm.url}
-                      onChange={(e) => setSubForm((s) => ({ ...s, url: e.target.value }))}
-                      placeholder="https://..."
-                    />
-                  </div>
-                  <div className="form-field full">
-                    <label htmlFor="sub-notes">รายละเอียดเพิ่มเติม</label>
-                    <textarea
-                      id="sub-notes"
-                      className="input"
-                      rows={3}
-                      value={subForm.notes}
-                      onChange={(e) => setSubForm((s) => ({ ...s, notes: e.target.value }))}
-                    />
-                  </div>
-                  <div className="form-field full">
-                    <button type="submit" className="btn btn-primary">
-                      <Send size={14} /> ส่งข้อเสนอแหล่งข้อมูล
-                    </button>
-                    {subMessage && <span style={{ fontSize: '0.84rem', color: 'var(--emerald)' }}>{subMessage}</span>}
-                  </div>
-                </form>
-
-                {submissions.length > 0 && (
-                  <div style={{ marginTop: 18 }}>
-                    <h3 style={{ fontSize: '0.94rem', marginBottom: 8 }}>ข้อเสนอที่คุณส่งไว้</h3>
-                    {submissions.map((s) => (
-                      <div key={s.id} className="news-item">
-                        <div className="news-title">{s.title}</div>
-                        <div className="news-meta">
-                          <span className="url-break">{s.url}</span>
-                          <span className="badge badge-warn">{s.status}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            </div>
-          </>
+          <SourcesTab
+            selectedProvince={selectedProvince}
+            provinceDisplayName={provinceDisplayName}
+            activeCount={activeCount}
+            sources={sources}
+            provinces={provinces}
+            provinceNameMap={provinceNameMap}
+            syncRuns={syncRuns}
+            subForm={subForm}
+            onSubFormChange={setSubForm}
+            subMessage={subMessage}
+            onSubmitSource={handleSubmitSource}
+            submissions={submissions}
+            onSelectProvince={(slug) => {
+              setSelectedProvince(slug);
+              switchTab('overview');
+            }}
+            health={obsHealth}
+            adminAuthHeaders={adminAuthHeaders}
+            onModerationChanged={() => loadOverview(selectedProvince)}
+          />
         )}
       </main>
 
-      {/* ==================== DETAIL DRAWER ==================== */}
       {selectedDataset && (
-        <div className="modal-backdrop" onClick={() => setSelectedDataset(null)}>
-          <div className="drawer" onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true">
-            <div className="drawer-header">
-              <div style={{ minWidth: 0 }}>
-                <span className="badge badge-teal">{CATEGORY_LABELS[selectedDataset.category] || selectedDataset.category}</span>
-                <h2 style={{ margin: '8px 0 4px', fontSize: '1.15rem', lineHeight: 1.35, overflowWrap: 'anywhere' }}>
-                  {selectedDataset.title}
-                </h2>
-                <div className="news-meta">
-                  <span>{selectedDataset.organization}</span>
-                  <span>อัปเดต {formatThaiDateTime(selectedDataset.source_modified_at || selectedDataset.updated_at)}</span>
-                </div>
-              </div>
-              <button className="btn btn-icon" onClick={() => setSelectedDataset(null)} aria-label="ปิดหน้าต่าง">
-                <X size={18} />
-              </button>
-            </div>
-
-            <p style={{ margin: 0, color: 'var(--ink-soft)', fontSize: '0.9rem' }}>
-              {selectedDataset.description || 'ไม่มีคำอธิบายเพิ่มเติมจากแหล่งข้อมูลต้นทาง'}
-            </p>
-
-            <div className="drawer-id-pill">ID: {selectedDataset.id}</div>
-
-            <div className="tag-row">
-              <a className="btn btn-sm btn-primary" href={selectedDataset.source_url} target="_blank" rel="noopener noreferrer">
-                เปิดหน้าต้นทาง <ExternalLink size={12} />
-              </a>
-              <button className="btn btn-sm" onClick={() => handleCopy('ds-id', selectedDataset.id)}>
-                {copiedKey === 'ds-id' ? <Check size={12} /> : <Copy size={12} />}
-                {copiedKey === 'ds-id' ? 'คัดลอกแล้ว' : 'คัดลอก Dataset ID'}
-              </button>
-            </div>
-
-            {loadingDetail ? (
-              <div className="empty-state">กำลังโหลดรายการไฟล์และตัวอย่างข้อมูลตาราง...</div>
-            ) : (
-              <>
-                <div>
-                  <h3 style={{ fontSize: '1rem', marginBottom: 8 }}>ไฟล์ทรัพยากร ({detailResources.length})</h3>
-                  <div className="table-wrap">
-                    <table>
-                      <thead>
-                        <tr>
-                          <th>ชื่อไฟล์</th>
-                          <th>รูปแบบ</th>
-                          <th>แถวที่อ่านได้</th>
-                          <th>ลิงก์</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {detailResources.map((r) => (
-                          <tr key={r.id}>
-                            <td>{r.name}</td>
-                            <td><span className="badge badge-neutral">{r.format || 'FILE'}</span></td>
-                            <td>{r.row_count ?? '—'}</td>
-                            <td>
-                              {r.url ? (
-                                <a href={r.url} target="_blank" rel="noopener noreferrer">ดาวน์โหลด</a>
-                              ) : '—'}
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-
-                {detailRecords.length > 0 && (() => {
-                  const firstRowKeys = Object.keys(detailRecords[0].record_data);
-                  const declaredCols = Array.isArray(detailResources[0]?.columns)
-                    ? detailResources[0].columns.filter((c) => firstRowKeys.includes(c))
-                    : [];
-                  const cols =
-                    declaredCols.length > 0
-                      ? [...declaredCols, ...firstRowKeys.filter((k) => !declaredCols.includes(k))]
-                      : firstRowKeys;
-                  return (
-                    <div>
-                      <h3 style={{ fontSize: '1rem', marginBottom: 8 }}>
-                        <FileSpreadsheet size={16} style={{ verticalAlign: '-2px', marginRight: 6 }} />
-                        ตัวอย่างข้อมูลตาราง ({detailRecords.length} แถว)
-                      </h3>
-                      <div className="table-wrap">
-                        <table>
-                          <thead>
-                            <tr>
-                              {cols.map((col) => (
-                                <th key={col}>{col}</th>
-                              ))}
-                            </tr>
-                          </thead>
-                          <tbody>
-                            {detailRecords.slice(0, 15).map((row) => (
-                              <tr key={row.id}>
-                                {cols.map((col) => {
-                                  const val = String(row.record_data[col] ?? '');
-                                  const isUrl = /^https?:\/\/\S+$/i.test(val.trim());
-                                  return (
-                                    <td key={col}>
-                                      {isUrl ? (
-                                        <a
-                                          href={val.trim()}
-                                          target="_blank"
-                                          rel="noopener noreferrer"
-                                          className="ai-inline-link"
-                                          style={{ whiteSpace: 'nowrap' }}
-                                        >
-                                          เปิดลิงก์ ↗
-                                        </a>
-                                      ) : (
-                                        val
-                                      )}
-                                    </td>
-                                  );
-                                })}
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
-                      </div>
-                    </div>
-                  );
-                })()}
-              </>
-            )}
-          </div>
-        </div>
+        <DatasetDrawer
+          dataset={selectedDataset}
+          resources={detailResources}
+          records={detailRecords}
+          loading={loadingDetail}
+          copiedKey={copiedKey}
+          onCopy={handleCopy}
+          onClose={() => setSelectedDataset(null)}
+          onAskAiAboutDataset={(ds, activeQ) => {
+            const prompt = activeQ
+              ? `ช่วยวิเคราะห์และสรุปข้อมูลสำคัญจากชุดข้อมูล “${ds.title}” (ID: ${ds.id}) โดยเน้นคำค้น “${activeQ}”`
+              : `ช่วยสรุปข้อมูลสำคัญและประเด็นน่าสนใจจากชุดข้อมูล “${ds.title}” (ID: ${ds.id})`;
+            setSelectedDataset(null);
+            setPendingAiPrompt(prompt);
+            switchTab('ask');
+          }}
+          onOpenEntity={(t, q) => {
+            setSelectedDataset(null);
+            setEntityType(t);
+            setEntityQuery(q);
+            setEntityTaxId('');
+            switchTab('entity');
+          }}
+        />
       )}
 
       <footer className="footer">
@@ -2126,6 +1026,10 @@ tools = as_openai_tools()`;
           <Activity size={18} />
           <span>ภาพรวม</span>
         </button>
+        <button className={`mobile-nav-btn ${tab === 'analytics' ? 'active' : ''}`} onClick={() => switchTab('analytics')}>
+          <MapIcon size={18} />
+          <span>แผนที่</span>
+        </button>
         <button className={`mobile-nav-btn ${tab === 'ask' ? 'active' : ''}`} onClick={() => switchTab('ask')}>
           <Bot size={18} />
           <span>ถาม AI</span>
@@ -2133,10 +1037,6 @@ tools = as_openai_tools()`;
         <button className={`mobile-nav-btn ${tab === 'datasets' ? 'active' : ''}`} onClick={() => switchTab('datasets')}>
           <Layers size={18} />
           <span>ชุดข้อมูล</span>
-        </button>
-        <button className={`mobile-nav-btn ${tab === 'connect' || tab === 'playground' ? 'active' : ''}`} onClick={() => switchTab('connect')}>
-          <Plug size={18} />
-          <span>เชื่อม AI</span>
         </button>
         <button className={`mobile-nav-btn ${tab === 'sources' ? 'active' : ''}`} onClick={() => switchTab('sources')}>
           <RefreshCw size={18} />

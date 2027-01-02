@@ -1473,6 +1473,16 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       sync_interval_minutes: 10080,
       is_enabled: true,
     },
+    {
+      id: `${p.slug}_dopa_population`,
+      province_slug: p.slug,
+      name: `สถิติประชากรทะเบียนราษฎรรายอำเภอ/ตำบล${p.slug === 'bangkok' ? 'กทม.' : `จังหวัด${nameTh}`} (DOPA)`,
+      agency: 'สำนักบริหารการทะเบียน กรมการปกครอง (DOPA)',
+      source_type: 'bulk_open_data',
+      base_url: 'https://catalog.dopa.go.th/dataset/dopa-star',
+      sync_interval_minutes: 43200,
+      is_enabled: Boolean(p.is_active),
+    },
   ];
 
   if (p.slug === 'bangkok') {
@@ -1574,6 +1584,46 @@ export function buildDefaultSources(provinceSlug = 'nan') {
       source_type: 'web_portal',
       base_url: 'https://aclib.admincourt.go.th/',
       sync_interval_minutes: 1440,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_dbd_juristic',
+      province_slug: 'bangkok',
+      name: 'ทะเบียนนิติบุคคลคู่สัญญา e-GP (กรมพัฒนาธุรกิจการค้า DBD Open API)',
+      agency: 'กรมพัฒนาธุรกิจการค้า (DBD)',
+      source_type: 'realtime_api',
+      base_url: 'https://openapi.dbd.go.th/api/v1/juristic_person',
+      sync_interval_minutes: 10080,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_moph_hdc',
+      province_slug: 'bangkok',
+      name: 'ตัวชี้วัดสาธารณสุข 77 จังหวัด (MOPH HDC Open Data)',
+      agency: 'กระทรวงสาธารณสุข (HDC)',
+      source_type: 'realtime_api',
+      base_url: 'https://opendata.moph.go.th/',
+      sync_interval_minutes: 10080,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_moe_education',
+      province_slug: 'bangkok',
+      name: 'สถิติสถานศึกษาและนักเรียน 77 จังหวัด (กระทรวงศึกษาธิการ ศธ.)',
+      agency: 'กระทรวงศึกษาธิการ (MOE Open API)',
+      source_type: 'realtime_api',
+      base_url: 'https://data.go.th/dataset/gdpublish-dataset-15-57',
+      sync_interval_minutes: 43200,
+      is_enabled: true,
+    });
+    list.push({
+      id: 'bangkok_ddc_road_accidents',
+      province_slug: 'bangkok',
+      name: 'สถิติผู้เสียชีวิตจากอุบัติเหตุทางถนน 77 จังหวัด (ระบบ 3 ฐาน / ThaiRSC / กรมควบคุมโรค)',
+      agency: 'กรมควบคุมโรค (DDC) / ThaiRSC',
+      source_type: 'bulk_open_data',
+      base_url: 'https://opendata.ddc.moph.go.th/',
+      sync_interval_minutes: 10080,
       is_enabled: true,
     });
   }

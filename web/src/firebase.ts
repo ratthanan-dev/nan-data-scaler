@@ -117,3 +117,73 @@ export async function createSourceSubmission(input: SubmissionInput): Promise<vo
   });
   if (!res.success) throw new Error(res.error?.message || 'ส่งข้อเสนอไม่สำเร็จ');
 }
+
+export interface CloudAiSessionRow {
+  session_id: string;
+  title: string;
+  province: string;
+  messages: unknown[];
+  updated_at: string;
+}
+
+/**
+ * Optional cloud sync for Ask AI chat history (user_ai_sessions table).
+ * Fails silently when the DB migration has not been applied yet.
+ */
+export async function fetchUserAiSessions(userId: string): Promise<CloudAiSessionRow[]> {
+  try {
+    const res = await sql
+      .from('user_ai_sessions')
+      .select('session_id,title,province,messages,updated_at')
+      .eq('user_id', userId)
+      .order('updated_at', { ascending: false })
+      .limit(25);
+    if (!res.success) return [];
+    return (res.data as unknown as CloudAiSessionRow[]) || [];
+  } catch {
+    return [];
+  }
+}
+
+export async function upsertUserAiSession(session: {
+  session_id: string;
+  title: string;
+  province: string;
+  messages: unknown[];
+}): Promise<void> {
+  try {
+    const existing = await sql
+      .from('user_ai_sessions')
+      .select('id')
+      .eq('session_id', session.session_id)
+      .maybeSingle();
+    if (existing.success && existing.data) {
+      await sql
+        .from('user_ai_sessions')
+        .update({
+          title: session.title.slice(0, 120),
+          province: session.province,
+          messages: session.messages,
+          updated_at: new Date().toISOString(),
+        })
+        .eq('session_id', session.session_id);
+    } else {
+      await sql.from('user_ai_sessions').insert({
+        session_id: session.session_id,
+        title: session.title.slice(0, 120),
+        province: session.province,
+        messages: session.messages,
+      });
+    }
+  } catch {
+    // Silent fallback to localStorage if table is not yet migrated
+  }
+}
+
+export async function deleteUserAiSession(sessionId: string): Promise<void> {
+  try {
+    await sql.from('user_ai_sessions').delete().eq('session_id', sessionId);
+  } catch {
+    // Silent fallback
+  }
+}

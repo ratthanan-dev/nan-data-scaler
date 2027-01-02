@@ -11,7 +11,7 @@ on:
         required: false
         default: 'active'
       source:
-        description: 'Source group (all, phase1, ckan, env, oversight, news, geo, budget, procurement, law, parliament, tourism)'
+        description: 'Source group (all, phase1, ckan, env, oversight, news, geo, budget, procurement, law, parliament, court, ccourt, coj, supreme, admincourt, tourism)'
         required: false
         default: 'all'
 
@@ -55,14 +55,41 @@ jobs:
           SOURCE: ${{ github.event.inputs.source || 'all' }}
         run: node scripts/sync.mjs --province "$PROVINCE" --source "$SOURCE" --export-snapshot --snapshot-only
 
-      - name: Commit updated snapshot if changed
+      - name: Package & upload snapshot artifact
+        id: pack_snapshot
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain data/snapshots/)" ]; then
-            git add data/snapshots/
-            git commit -m "chore(data): auto-sync ${{ github.event.inputs.province || 'active' }} gov data snapshot"
-            git push
+          if [ -d data/snapshots ] && [ -n "$(find data/snapshots -maxdepth 1 -name '*.json' -print -quit)" ]; then
+            tar -czf thai-gov-snapshots-latest.tar.gz -C data snapshots
+            echo "packed=true" >> "$GITHUB_OUTPUT"
+            ls -lh thai-gov-snapshots-latest.tar.gz
           else
-            echo "No snapshot changes."
+            echo "packed=false" >> "$GITHUB_OUTPUT"
+            echo "No snapshot JSON files found."
+          fi
+
+      - name: Upload snapshot artifact
+        if: steps.pack_snapshot.outputs.packed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: thai-gov-snapshots-${{ github.run_id }}
+          path: thai-gov-snapshots-latest.tar.gz
+          retention-days: 14
+
+      - name: Publish rolling snapshot release (snapshots-latest)
+        if: steps.pack_snapshot.outputs.packed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROVINCE: ${{ github.event.inputs.province || 'active' }}
+          SOURCE: ${{ github.event.inputs.source || 'all' }}
+        run: |
+          if [ -f thai-gov-snapshots-latest.tar.gz ]; then
+            NOTE="Auto-synced 77-province snapshot (province=${PROVINCE}, source=${SOURCE}) at $(date -u '+%Y-%m-%d %H:%M:%S UTC') from run ${{ github.run_id }}."
+            if gh release view snapshots-latest >/dev/null 2>&1; then
+              gh release upload snapshots-latest thai-gov-snapshots-latest.tar.gz --clobber
+              gh release edit snapshots-latest --notes "$NOTE"
+            else
+              gh release create snapshots-latest thai-gov-snapshots-latest.tar.gz \
+                --title "Latest 77-Province Gov Data Snapshots" \
+                --notes "$NOTE"
+            fi
           fi

@@ -43,6 +43,13 @@ import {
 } from '../server/connectors/thai_courts.mjs';
 import { fetchMotsTourismBatch } from '../server/connectors/mots_tourism.mjs';
 import { buildCgdEgpBundle } from '../server/connectors/cgd_egp.mjs';
+import { buildAutoEgpTimeseriesBundle } from '../server/connectors/cgd_egp_auto.mjs';
+import { fetchDopaPopulationBundle } from '../server/connectors/dopa_population.mjs';
+import { fetchDbdContractorsBundle } from '../server/connectors/dbd_juristic.mjs';
+import { fetchMophHdcBundle } from '../server/connectors/moph_hdc.mjs';
+import { fetchMoeEducationBundle } from '../server/connectors/moe_education.mjs';
+import { fetchRoadAccidentsBundle } from '../server/connectors/road_accidents.mjs';
+import { computeNextFailureState, dispatchFailureAlerts } from '../server/lib/observability.mjs';
 
 const args = process.argv.slice(2);
 function getFlag(name, fallback = '') {
@@ -55,11 +62,15 @@ const provinceArg = getFlag('province', 'nan').trim().toLowerCase();
 const sourceFilter = getFlag('source', 'all').trim().toLowerCase();
 const egpDir = getFlag('egp-dir', '').trim();
 const egpFiles = getFlag('egp-files', '').trim();
+const egpUrls = getFlag('egp-urls', '').trim();
+const egpManifest = getFlag('egp-manifest', '').trim();
 const sourceSet = new Set(sourceFilter.split(',').map((s) => s.trim()).filter(Boolean));
 const PHASE1_SOURCES = new Set(['budget', 'procurement', 'ocp', 'law', 'ratchakitcha', 'parliament', 'politigraph', 'court', 'ccourt', 'coj', 'supreme', 'admincourt', 'tourism', 'mots']);
+const PHASE3_SOURCES = new Set(['dopa', 'population', 'dbd', 'hdc', 'health', 'moe', 'education', 'road', 'accident', 'egp-auto']);
 const wantSource = (...names) =>
   sourceSet.has('all') ||
   (sourceSet.has('phase1') && names.some((n) => PHASE1_SOURCES.has(n))) ||
+  (sourceSet.has('phase3') && names.some((n) => PHASE3_SOURCES.has(n))) ||
   names.some((n) => sourceSet.has(n));
 const exportSnapshot = hasFlag('export-snapshot');
 const snapshotOnly = hasFlag('snapshot-only');
@@ -582,12 +593,103 @@ async function main() {
     } else {
       console.log(`[sync] Parsing CGD e-GP batch inputs=${JSON.stringify(inputPaths)} for ${targetSlugs.length} provinces...`);
       try {
-        const egpBundle = await buildCgdEgpBundle({ inputPaths, targetSlugs });
+        const existingMonthlyRows = db ? await db.fetchAllTabularRows({ datasetId: 'bangkok:egp:monthly_timeseries', maxRows: 200 }).catch(() => []) : [];
+        const existingProvinceMonthlyRows = db ? await db.fetchAllTabularRows({ datasetId: 'bangkok:egp:provinces_monthly_timeseries', maxRows: 10000 }).catch(() => []) : [];
+        const egpBundle = await buildCgdEgpBundle({ inputPaths, targetSlugs, existingMonthlyRows, existingProvinceMonthlyRows });
         await persistBundle('CGD e-GP 77-Province Procurement', egpBundle);
       } catch (err) {
         globalErrors.push(`egp_batch: ${err.message}`);
         console.error('[sync] CGD e-GP error:', err.message);
       }
+    }
+  }
+
+  // 2k. Phase 3: Automated e-GP discovery / multi-month URL ingestion
+  if (wantSource('egp-auto') || Boolean(egpUrls) || Boolean(egpManifest)) {
+    console.log('[sync] Running automated e-GP discovery / time-series sync...');
+    try {
+      const urls = [...egpUrls.split(',').map((s) => s.trim()).filter(Boolean)];
+      const existingMonthlyRows = db ? await db.fetchAllTabularRows({ datasetId: 'bangkok:egp:monthly_timeseries', maxRows: 200 }).catch(() => []) : [];
+      const existingProvinceMonthlyRows = db ? await db.fetchAllTabularRows({ datasetId: 'bangkok:egp:provinces_monthly_timeseries', maxRows: 10000 }).catch(() => []) : [];
+      const egpAuto = await buildAutoEgpTimeseriesBundle({
+        batchUrls: urls,
+        manifestPath: egpManifest,
+        targetSlugs,
+        existingMonthlyRows,
+        existingProvinceMonthlyRows,
+      });
+      await persistBundle('CGD e-GP Automated Pipeline', egpAuto);
+    } catch (err) {
+      globalErrors.push(`egp_auto: ${err.message}`);
+      console.error('[sync] e-GP auto error:', err.message);
+    }
+  }
+
+  // 2l. Phase 3: DOPA Civil Registration Population (77 provinces + district/subdistrict)
+  if (wantSource('dopa', 'population')) {
+    console.log(`[sync] Fetching DOPA population registry for ${targetSlugs.length} provinces...`);
+    try {
+      const dopa = await fetchDopaPopulationBundle(targetSlugs);
+      await persistBundle('DOPA Population', dopa);
+    } catch (err) {
+      globalErrors.push(`dopa_population: ${err.message}`);
+      console.error('[sync] DOPA population error:', err.message);
+    }
+  }
+
+  // 2m. Phase 3: DBD Open Data Juristic Persons (linked to top e-GP/BMA contractors)
+  if (wantSource('dbd')) {
+    console.log('[sync] Fetching DBD juristic person profiles for top e-GP/BMA contractors...');
+    try {
+      let contractorRows = [];
+      if (db) {
+        const [egpCo, bmaSup] = await Promise.all([
+          db.queryTabularRecords({ datasetId: 'bangkok:egp:top_contractors', limit: 60 }).catch(() => ({ items: [] })),
+          db.queryTabularRecords({ datasetId: 'bangkok:ocp:bma_procurement_top_suppliers', limit: 30 }).catch(() => ({ items: [] })),
+        ]);
+        contractorRows = [...(egpCo.items || []), ...(bmaSup.items || [])];
+      }
+      const dbd = await fetchDbdContractorsBundle({ contractorRows, limit: 60 });
+      await persistBundle('DBD Juristic Registry', dbd);
+    } catch (err) {
+      globalErrors.push(`dbd_juristic: ${err.message}`);
+      console.error('[sync] DBD error:', err.message);
+    }
+  }
+
+  // 2n. Phase 3: MOPH HDC Public Health Indicators
+  if (wantSource('hdc', 'health')) {
+    console.log(`[sync] Fetching MOPH HDC public health indicators for ${targetSlugs.length} provinces...`);
+    try {
+      const hdc = await fetchMophHdcBundle(targetSlugs);
+      await persistBundle('MOPH HDC Health', hdc);
+    } catch (err) {
+      globalErrors.push(`moph_hdc: ${err.message}`);
+      console.error('[sync] MOPH HDC error:', err.message);
+    }
+  }
+
+  // 2o. Phase 3: MOE Education Open API
+  if (wantSource('moe', 'education')) {
+    console.log('[sync] Fetching MOE education statistics...');
+    try {
+      const moe = await fetchMoeEducationBundle();
+      await persistBundle('MOE Education', moe);
+    } catch (err) {
+      globalErrors.push(`moe_education: ${err.message}`);
+      console.error('[sync] MOE education error:', err.message);
+    }
+  }
+
+  // 2p. Phase 3: DDC 3-Base / ThaiRSC Road Accident Statistics
+  if (wantSource('road', 'accident')) {
+    console.log('[sync] Fetching DDC 3-base / ThaiRSC road accident fatalities...');
+    try {
+      const road = await fetchRoadAccidentsBundle();
+      await persistBundle('DDC/ThaiRSC Road Accidents', road);
+    } catch (err) {
+      globalErrors.push(`road_accidents: ${err.message}`);
+      console.error('[sync] Road accidents error:', err.message);
     }
   }
 
@@ -768,8 +870,72 @@ async function main() {
       if (sourceUpdates.length > 0) allSourceUpdates.push(...sourceUpdates);
     }
     if (allSourceUpdates.length > 0) {
-      console.log(`[sync] Batch-updating ${allSourceUpdates.length} data_sources statuses...`);
-      await db.upsertRows('data_sources', allSourceUpdates, { chunkSize: 60 });
+      console.log(`[sync] Batch-updating ${allSourceUpdates.length} data_sources statuses with observability tracking...`);
+      let prevById = new Map();
+      try {
+        const existing = await db.adminPostgrest('data_sources?select=id,consecutive_failures&limit=2000', { method: 'GET' });
+        if (Array.isArray(existing)) {
+          prevById = new Map(existing.map((r) => [r.id, r]));
+        }
+      } catch {
+        // Pre-migration schema without consecutive_failures column
+      }
+
+      const threshold = Number(process.env.ALERT_FAILURE_THRESHOLD || 3);
+      const alertCandidates = [];
+      const enrichedUpdates = allSourceUpdates.map((u) => {
+        const prev = prevById.get(u.id);
+        const resLike = {
+          ok: u.last_status !== 'error',
+          note: u.last_status === 'skipped' ? 'skipped' : '',
+          error: u.last_status === 'error' ? 'connector sync error' : '',
+        };
+        const nextState = computeNextFailureState(prev, resLike, u.last_synced_at);
+        if (nextState.consecutive_failures >= threshold) {
+          alertCandidates.push({
+            source_id: u.id,
+            id: u.id,
+            province_slug: u.province_slug,
+            consecutive_failures: nextState.consecutive_failures,
+            last_error: nextState.last_error || '',
+            severity: 'critical',
+            status: 'open',
+          });
+        }
+        return {
+          ...u,
+          consecutive_failures: nextState.consecutive_failures,
+          last_error: nextState.last_error,
+        };
+      });
+
+      try {
+        await db.upsertRows('data_sources', enrichedUpdates, { chunkSize: 60 });
+      } catch {
+        // Graceful fallback if observability migration has not yet been applied
+        await db.upsertRows('data_sources', allSourceUpdates, { chunkSize: 60 });
+      }
+
+      if (alertCandidates.length > 0) {
+        const dispatch = await dispatchFailureAlerts(alertCandidates, { threshold });
+        try {
+          await db.insertRows(
+            'connector_alerts',
+            alertCandidates.map((a) => ({
+              source_id: a.source_id,
+              province_slug: a.province_slug,
+              consecutive_failures: a.consecutive_failures,
+              last_error: a.last_error,
+              severity: a.severity,
+              status: 'open',
+              notified_channels: dispatch.channels || [],
+            })),
+            { chunkSize: 30 }
+          );
+        } catch {
+          // connector_alerts table not migrated yet
+        }
+      }
     }
     if (allSyncRuns.length > 0) {
       console.log(`[sync] Batch-inserting ${allSyncRuns.length} sync_runs logs...`);

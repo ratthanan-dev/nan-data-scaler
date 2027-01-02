@@ -3,7 +3,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
     openapi: '3.1.0',
     info: {
       title: 'Thai Open Government Data Hub API',
-      version: '3.4.0',
+      version: '3.5.0',
       description:
         'ศูนย์รวมข้อมูลเปิดภาครัฐไทย (ครบ 77 จังหวัด / 928 อำเภอ DOPA + งบประมาณแผ่นดิน 2568–2570 WeVis + จัดซื้อจัดจ้าง กทม. OCDS + ราชกิจจานุเบกษา 2569/กฤษฎีกา 2568 + รัฐสภา Politigraph + ครบ 3 ระบบศาลไทย: ศาลรัฐธรรมนูญ / ศาลยุติธรรม COJ / ศาลฎีกา / ศาลปกครอง + สถิติท่องเที่ยว 77 จังหวัด MOTS + แผ่นดินไหว TMD + Traffy Fondue) รองรับ REST API, OpenAPI 3.1, Remote MCP (`/mcp`) และ `npx -y thai-gov-mcp`.',
     },
@@ -70,6 +70,7 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
             { name: 'organization', in: 'query', schema: { type: 'string' } },
             { name: 'limit', in: 'query', schema: { type: 'integer', default: 20, minimum: 1, maximum: 100 } },
             { name: 'offset', in: 'query', schema: { type: 'integer', default: 0, minimum: 0 } },
+            { name: 'hybrid', in: 'query', schema: { type: 'boolean', default: false }, description: 'เปิดใช้ Hybrid RRF + pgvector + ขยายคำพ้องภาษาไทย' },
           ],
           responses: { '200': { description: 'รายการชุดข้อมูล' } },
         },
@@ -140,6 +141,138 @@ export function buildOpenApiSpec(origin = 'http://localhost:8080') {
           responses: { '200': { description: 'ประวัติการซิงก์' } },
         },
       },
+      '/api/v1/analytics/map': {
+        get: {
+          operationId: 'getAnalyticsMapData',
+          summary: 'ข้อมูลแผนที่ Interactive 77 จังหวัด (สรุป e-GP, ท่องเที่ยว, งบประมาณ 2570, Traffy, พิกัดก่อสร้าง GPS และแผ่นดินไหว TMD)',
+          parameters: [{ name: 'province', in: 'query', schema: { type: 'string', default: 'all' } }],
+          responses: { '200': { description: 'ข้อมูลรวมสำหรับแผนที่ 77 จังหวัด' } },
+        },
+      },
+      '/api/v1/analytics/charts': {
+        get: {
+          operationId: 'getAnalyticsChartsData',
+          summary: 'ข้อมูลกราฟแนวโน้มท่องเที่ยวรายเดือน (MOTS) และสัดส่วนงบประมาณ 2570 รายกระทรวง (WeVis)',
+          parameters: [{ name: 'province', in: 'query', schema: { type: 'string', default: 'chiangmai' } }],
+          responses: { '200': { description: 'ข้อมูลอนุกรมเวลาและสัดส่วนงบประมาณ' } },
+        },
+      },
+      '/api/v1/analytics/compare': {
+        get: {
+          operationId: 'getAnalyticsCompareData',
+          summary: 'เปรียบเทียบตัวชี้วัด 2–5 จังหวัดเคียงข้างกัน (PM2.5, ไฟป่า, เขื่อน, e-GP, งบฯ 2570, ท่องเที่ยว, Traffy)',
+          parameters: [
+            { name: 'provinces', in: 'query', required: true, schema: { type: 'string' }, description: 'เช่น bangkok,chiangmai,phuket (2–5 จังหวัด)' },
+          ],
+          responses: { '200': { description: 'ข้อมูลเปรียบเทียบรายจังหวัด' }, '400': { description: 'จำนวนจังหวัดไม่ถูกต้อง' } },
+        },
+      },
+      '/api/v1/ask/stream': {
+        post: {
+          operationId: 'askGovDataAiStream',
+          summary: 'ถาม AI ข้อมูลเปิดภาครัฐแบบ SSE Streaming (ส่ง status, meta, delta, done)',
+          requestBody: {
+            required: true,
+            content: {
+              'application/json': {
+                schema: {
+                  type: 'object',
+                  required: ['message'],
+                  properties: {
+                    message: { type: 'string', maxLength: 800 },
+                    province: { type: 'string', default: 'all' },
+                    history: { type: 'array', items: { type: 'object' } },
+                  },
+                },
+              },
+            },
+          },
+          responses: { '200': { description: 'text/event-stream (status, meta, delta, done)' }, '400': { description: 'คำถามว่างหรือยาวเกินกำหนด' }, '429': { description: 'เรียกใช้งานถี่เกินกำหนด' } },
+        },
+      },
+      '/api/v1/entities/search': {
+        get: {
+          operationId: 'searchEntities',
+          summary: 'ค้นหา Entity ข้ามหน่วยงาน (จังหวัด / หน่วยงานรัฐ / ผู้รับเหมา)',
+          parameters: [
+            { name: 'q', in: 'query', schema: { type: 'string' } },
+            { name: 'type', in: 'query', schema: { type: 'string', enum: ['all', 'province', 'agency', 'contractor'], default: 'all' } },
+            { name: 'province', in: 'query', schema: { type: 'string', default: 'all' } },
+            { name: 'limit', in: 'query', schema: { type: 'integer', default: 20 } },
+          ],
+          responses: { '200': { description: 'รายการ Entity ที่ตรงกับคำค้น' } },
+        },
+      },
+      '/api/v1/entities/profile': {
+        get: {
+          operationId: 'getEntityProfile',
+          summary: 'ดึงโปรไฟล์เชื่อมโยงข้ามชุดข้อมูล (e-GP + งบปี 2570 + กทม. OCDS + DBD + DOPA + สตง./ป.ป.ช. + ศาล + กฎหมาย)',
+          parameters: [
+            { name: 'q', in: 'query', required: true, schema: { type: 'string' } },
+            { name: 'type', in: 'query', schema: { type: 'string', enum: ['auto', 'province', 'agency', 'contractor'], default: 'auto' } },
+            { name: 'tax_id', in: 'query', schema: { type: 'string' } },
+            { name: 'province', in: 'query', schema: { type: 'string', default: 'all' } },
+          ],
+          responses: { '200': { description: 'โปรไฟล์ Entity เชื่อมโยงข้ามหน่วยงาน' }, '404': { description: 'ไม่พบ Entity' } },
+        },
+      },
+      '/api/v1/analytics/aggregate': {
+        post: {
+          operationId: 'aggregateTabularData',
+          summary: 'คำนวณยอดรวม ค่าเฉลี่ย และจัดอันดับกลุ่มจากตารางใหญ่ทั้งชุดแบบแม่นยำฝั่งเซิร์ฟเวอร์',
+          requestBody: {
+            required: true,
+            content: {
+              'application/json': {
+                schema: {
+                  type: 'object',
+                  required: ['dataset_id'],
+                  properties: {
+                    dataset_id: { type: 'string' },
+                    province: { type: 'string', default: 'all' },
+                    query: { type: 'string' },
+                    group_by: { type: 'string' },
+                    metric_field: { type: 'string' },
+                    agg: { type: 'string', enum: ['sum', 'avg', 'min', 'max', 'count', 'distinct_count'], default: 'sum' },
+                    sort_order: { type: 'string', enum: ['desc', 'asc'], default: 'desc' },
+                    limit: { type: 'integer', default: 20 },
+                  },
+                },
+              },
+            },
+          },
+          responses: { '200': { description: 'ผลรวม/ค่าเฉลี่ย/การจัดอันดับรายกลุ่ม' } },
+        },
+      },
+      '/api/v1/analytics/compare-provinces': {
+        get: {
+          operationId: 'compareProvinces',
+          summary: 'เปรียบเทียบหลายจังหวัดข้ามทุกชุดข้อมูลพร้อมค่าต่อหัวประชากร',
+          parameters: [
+            { name: 'provinces', in: 'query', schema: { type: 'string' } },
+            { name: 'region', in: 'query', schema: { type: 'string' } },
+            { name: 'metrics', in: 'query', schema: { type: 'string' } },
+            { name: 'sort_by', in: 'query', schema: { type: 'string', default: 'egp_contract_m' } },
+            { name: 'sort_order', in: 'query', schema: { type: 'string', enum: ['desc', 'asc'], default: 'desc' } },
+            { name: 'limit', in: 'query', schema: { type: 'integer', default: 15 } },
+          ],
+          responses: { '200': { description: 'ตารางเปรียบเทียบจังหวัดพร้อมค่าต่อหัวประชากร' } },
+        },
+      },
+      '/api/v1/observability/health': {
+        get: {
+          operationId: 'getObservabilityHealth',
+          summary: 'ตรวจสอบสุขภาพ connector การล้มเหลวติดต่อกัน และความสดใหม่ของข้อมูล',
+          responses: { '200': { description: 'สถานะสุขภาพ connector' } },
+        },
+      },
+      '/api/v1/admin/submissions': {
+        get: {
+          operationId: 'listAdminSubmissions',
+          summary: 'ดูรายการ source_submissions ทั้งหมดสำหรับผู้ดูแลระบบ (ต้องยืนยันสิทธิ์ Admin)',
+          responses: { '200': { description: 'รายการคำขอเพิ่มแหล่งข้อมูล' }, '401': { description: 'Unauthorized' }, '403': { description: 'Forbidden' } },
+        },
+      },
       '/api/v1/ask': {
         post: {
           operationId: 'askGovDataAi',
@@ -198,7 +331,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 </head>
 <body>
   <div class="top-bar">
-    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.4.0 · 77 จังหวัด / e-GP กรมบัญชีกลาง / งบแผ่นดิน / จัดซื้อ กทม. / กฎหมาย-รัฐสภา / ท่องเที่ยว MOTS / Ask AI MCP)</strong>
+    <strong>ศูนย์ข้อมูลเปิดภาครัฐไทย · OpenAPI 3.1 (v3.5.0 · 77 จังหวัด / Entity Linking / Agentic AI + Aggregation MCP / DOPA / DBD / HDC / MOE / ThaiRSC / Observability)</strong>
     <div class="top-bar-links"><a href="${origin}/llms.txt">llms.txt</a> · <a href="${origin}/openapi.json">openapi.json</a> · <a href="${origin}/">กลับหน้าหลัก</a></div>
   </div>
   <div id="swagger-ui"></div>
@@ -211,7 +344,7 @@ export function buildSwaggerHtml(origin = 'http://localhost:8080') {
 }
 
 export function buildLlmsTxt(origin = 'http://localhost:8080') {
-  return `# Thai Open Government Data Hub — Phase 2 CGD e-GP 77 Provinces + Phase 1 National Datasets (v3.4.0)
+  return `# Thai Open Government Data Hub — v3.5.0 (Cross-Dataset Entity Linking, Agentic AI, Aggregation MCP, DOPA/DBD/HDC/MOE/Road Safety, Observability)
 
 > Unified, auto-updating Thai government open data hub covering all 77 provinces (928 DOPA districts, 7,436 subdistricts), CGD e-GP 77-province procurement (Oct 2569: 199,083 contracts, 79,243.25M THB, corrected construction GPS, single-bidder stats), WeVis National Budget FY 2568–2570, BMA OCDS Procurement (~208k plans), Open Law Data Thailand (2026 Royal Gazette + 2025 Krisdika), WeVis Politigraph Parliament GraphQL API, MOTS 77-province tourism statistics (2019–2026), real-time TMD earthquakes, and Traffy Fondue.
 
@@ -248,7 +381,12 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - GET ${origin}/api/v1/datasets?province=all&category=&format=&q=&limit=40&offset=0 — Paginated open dataset catalog (categories include: agriculture, environment, health, demographics, tourism, economy, education, infrastructure, law, general)
 - GET ${origin}/api/v1/datasets/<id> — Full metadata, downloadable resource links, and sample tabular rows
 - GET ${origin}/api/v1/datasets/<id>/records?q=<keyword> — Query exact structured table rows:
-  - CGD e-GP 77-Province Procurement (Oct 2569): bangkok:egp:provinces_summary, bangkok:egp:top_agencies, bangkok:egp:top_contractors, bangkok:egp:top_contracts, bangkok:egp:single_bidder_ebidding, <slug>:egp:top_contracts, <slug>:egp:agencies_and_contractors
+  - CGD e-GP 77-Province Procurement & Multi-Month Time-Series: bangkok:egp:provinces_summary, bangkok:egp:monthly_timeseries, bangkok:egp:provinces_monthly_timeseries, bangkok:egp:top_agencies, bangkok:egp:top_contractors, bangkok:egp:national_top_contracts, bangkok:egp:single_bidder_ebidding, <slug>:egp:top_contracts, <slug>:egp:agencies_and_contractors
+  - DOPA Population (77 provinces + districts/subdistricts): bangkok:dopa:population_provinces_77, <slug>:dopa:population_districts
+  - DBD Open Data Juristic Persons (linked to e-GP contractors): bangkok:dbd:egp_contractors_registry
+  - MOPH HDC Public Health Indicators: bangkok:moph:hdc_provinces_summary
+  - MOE Education Statistics: bangkok:moe:education_provinces_77, bangkok:moe:students_by_grade, bangkok:moe:schools_by_agency
+  - DDC / ThaiRSC 3-Base Road Accidents: bangkok:ddc:road_accidents_provinces_77, bangkok:ddc:road_accident_rates_yearly
   - National Budget FY 2568–2570 (WeVis): bangkok:wevis:budget_2570_ministries, bangkok:wevis:budget_2570_agencies, bangkok:wevis:budget_2570_top_items, bangkok:wevis:budget_2570_provinces
   - BMA OCDS Procurement (OCP 158): bangkok:ocp:bma_procurement_agencies, bangkok:ocp:bma_procurement_top_suppliers, bangkok:ocp:bma_procurement_contracts
   - Royal Gazette & Krisdika (Open Law Data Thailand): bangkok:openlaw:ratchakitcha_2026_laws, bangkok:openlaw:ratchakitcha_latest, bangkok:openlaw:krisdika_2025_laws
@@ -266,11 +404,14 @@ export function buildLlmsTxt(origin = 'http://localhost:8080') {
 - GET ${origin}/api/v1/news?province=all&limit=20 — Latest official provincial announcements, Royal Gazette Category ก laws & news
 - POST ${origin}/api/v1/ask — Grounded Thai Q&A (RAG) with real-time citations and follow-up suggestions ({ "message": "...", "province": "all" })
 
-## MCP Tools Available (8 Tools, Compact Token-Safe Defaults) at ${origin}/mcp and via \`npx -y thai-gov-mcp\`
+## MCP Tools Available (11 Tools, Compact Token-Safe Defaults) at ${origin}/mcp and via \`npx -y thai-gov-mcp\`
 - search_gov_data
 - list_datasets
 - get_dataset_detail (default sample_limit=8, strips raw_metadata)
 - query_tabular_data
+- aggregate_tabular_data (exact server-side sum/avg/min/max/count/distinct_count & group_by beyond 100 rows)
+- compare_provinces (cross-province comparison with per-capita budget, e-GP, tourism, and road fatalities)
+- get_entity_profile (cross-dataset profile for contractor / agency / province including DBD capital lookup)
 - get_realtime_environment (supports metric_type: all, air_quality, air_quality_model, water_level, rainfall, dam_storage, hotspot, weather, earthquake; default limit=25 with summary_by_type)
 - get_provincial_news
 - list_provinces_and_sources (default returns 77 provinces grouped by region + sources_summary; set include_all_sources=true for first 100 sources or specify province)
